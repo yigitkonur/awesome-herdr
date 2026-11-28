@@ -637,7 +637,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**edbienes/drovr**](https://github.com/edbienes/drovr) | 0 | Runs a Herdr-based development loop with isolated implementation, a repository quality gate, two independent reviews, and a human-gated merge. |
 | [**sarmientoF/herdr-pr-loop**](https://github.com/sarmientoF/herdr-pr-loop) | 0 | Runs tester, coder, and reviewer agents through local task cycles and GitHub pull-request reviews in separate tabs. State is stored in files, while approval gates, logs, a budget limit, and a pause file keep runs controllable. |
 | [**henrywang/herdr-workflow**](https://github.com/henrywang/herdr-workflow) | 0 | Runs multi-agent Herdr TUI workflows with cross-model planning, adversarial review and bounded iterations toward pull requests. |
-| [**Ayberkone/nightlane**](https://github.com/Ayberkone/nightlane/tree/main/integrations/herdr) | 0 | Runs Claude Code on a goal file overnight in a Herdr TUI tab, waits out usage limits, and counts a ticked unit only when git has its commit. A popup shows the morning report of verified and claimed units. |
+| [**Ayberkone/nightlane**](https://github.com/Ayberkone/nightlane/tree/main/integrations/herdr) | 0 | Runs Claude Code on a goal file overnight in a Herdr TUI tab, waits out usage limits, and counts a ticked unit only when git has its commit. Shows the morning report of verified and claimed units in a popup. |
 
 ### Tracker-driven agent factories
 

@@ -90,13 +90,14 @@ Inside a domain, subcategories group genuinely similar tools so a reader can com
 
 ## 6. Finding New Projects
 
-Run `python3 scripts/discover.py` (add `--since YYYY-MM-DD` for the last run date). It writes every Herdr repo that is not in `catalog/` or `scripts/skipped.txt` yet to `.tmp/candidates.json`, sorted by stars, from three sources:
+Run `python3 scripts/discover.py` (add `--since YYYY-MM-DD` for the last run date, and `--era new` to drop legacy-only candidates). It writes every Herdr repo that is not in `catalog/` or `scripts/skipped.txt` yet to `.tmp/candidates.json`, sorted by stars, from four sources:
 
 | Source | What it holds | Product |
 |---|---|---|
 | `assets.herdr.dev/plugins/index.json` | The TUI plugin marketplace: GitHub repos tagged `herdr-plugin` with a valid `herdr-plugin.toml` | Herdr TUI |
 | `herdr.dev/gallery/` | Layouts and mods for the Herdr app; one repo can hold many | Herdr app |
-| GitHub topics `herdr`, `herdr-layout`, `herdr-mod`, `herdr-app` | Everything else, including clients, SDKs, and dotfiles | Mixed |
+| GitHub topics `herdr`, `herdr-layout`, `herdr-mod`, `herdr-app`, `herdr-core`, `hc` | Everything else, including clients, SDKs, and dotfiles | Mixed |
+| GitHub code search (`HC_TERMINAL_ID`, `"hc send"`, `"herdr-core"`, `"herdr-app do"`, `"OSC 7501"`) | Repos using the new-world CLI or protocols without topics (skip with `--no-code`) | herdr-core / Herdr app |
 
 Then triage in batches of about 25 candidates per agent:
 
@@ -106,3 +107,26 @@ Then triage in batches of about 25 candidates per agent:
 4. Insert the rows in the right `catalog/` file, add every skipped repo with its reason to `scripts/skipped.txt`, run `python3 scripts/sync-counts.py`, lint, and commit.
 
 Open pull requests go through the same checks; correct the description or section and merge rather than ask the author.
+
+---
+
+## 7. Old and New Herdr
+
+The ecosystem splits into two eras:
+
+- **New world (`herdr-core` / `hc` and `herdr-app`):** `herdrdev/herdr-core` and `herdrdev/herdr-app` launched on `2026-10-16`. Signals include `hc <subcommand>` and `hc --skill`, `HC_TERMINAL_ID`, `HC_SESSION`, `HC_SOCKET`, `<hc from=`, `herdr-core`, `~/.config/herdr-core`, `OSC 7501`, `herdr-app`, `HERDR_APP_HOME`, `mod.json`, `mods/<name>/`, `layouts/<name>.json`, `RECIPE.md`, `keys.json`, and topics `herdr-core`, `hc`, `herdr-layout`, `herdr-mod`, `herdr-app`.
+- **Legacy world (Herdr TUI `herdr` 0.9.x):** The older terminal multiplexer (`herdrdev/herdr`, last release `v0.9.5` on `2026-10-14`). Signals include `herdr-plugin.toml`, topic `herdr-plugin`, `~/.config/herdr/herdr.sock`, `~/.config/herdr/config.toml`, `HERDR_SOCKET_PATH`, `HERDR_PANE_ID`, `HERDR_WORKSPACE_ID`, `HERDR_TAB_ID`, `HERDR_SESSION`, `HERDR_BIN_PATH`, `HERDR_ENV`, `HERDR_PLUGIN_*`, `HERDR_ACTIVE_*`, `herdr api|pane|workspace|tab|plugin|session`, and `Herdr TUI`.
+
+### Deterministic classification (`scripts/era.py`)
+
+Run `python3 scripts/era.py` (or `--only owner/repo ...` for specific additions) to update `scripts/eras.tsv` and generate `.tmp/eras-report.md`:
+
+1. Repos pushed before `2026-10-16T00:00:00Z` (`--cutoff`) classify as `legacy` (`age`).
+2. Newer repos score topics, root/`mods`/`layouts` tree entries, README, and subpath `README.md`/`SKILL.md`:
+   - New and legacy signals both present -> `both`
+   - Only new signals -> `new`
+   - Only legacy signals -> `legacy` (`content`)
+   - Neither -> `unclear` (`none`)
+3. Missing, private, or 404 repos classify as `missing`.
+
+When triaging new submissions, prioritize `new` and `both` entries; legacy-only TUI plugins remain accepted for now and are recorded as `legacy` in `scripts/eras.tsv`.

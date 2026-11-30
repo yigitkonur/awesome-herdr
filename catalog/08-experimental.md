@@ -2,27 +2,28 @@
 
 The full list for domain 8 of [Awesome Herdr](../README.md#8-experimental-projects), ordered by GitHub stars.
 
-- [Plugin labs and alternative interface experiments (6)](#plugin-labs-and-alternative-interface-experiments)
+- [Plugin labs and alternative interface experiments (7)](#plugin-labs-and-alternative-interface-experiments)
 - [Courses, maps and side projects built around Herdr (6)](#courses-maps-and-side-projects-built-around-herdr)
 
 ---
 
 ## 8. Experimental projects
 
-*12 projects. Experimental Herdr projects and prototypes.*
+*13 projects. Experimental Herdr projects and prototypes.*
 
 ### Plugin labs and alternative interface experiments
 
-*6 projects. Plugin laboratories and prototypes that try new ways to drive or view Herdr, such as voice commands, agent-friendly CLIs, and web frames.*
+*7 projects. Plugin laboratories and prototypes that try new ways to drive or view Herdr, such as voice commands, agent-friendly CLIs, and web frames.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**eliasstravik/herdr-call**](https://github.com/eliasstravik/herdr-call) | 16 | An early TypeScript prototype for translating spoken commands into Herdr navigation and input through the local socket. |
+| [**eliasstravik/herdr-call**](https://github.com/eliasstravik/herdr-call) | 17 | An early TypeScript prototype for translating spoken commands into Herdr navigation and input through the local socket. |
 | [**hmu332233/herdr-plugins-labs**](https://github.com/hmu332233/herdr-plugins-labs) | 2 | An experimental plugin laboratory containing early prototypes for agent launching, workspace metrics, and worktree symlinking before they move into separate projects. |
 | [**rohanthewiz/herdr-web**](https://github.com/rohanthewiz/herdr-web) | 1 | Renders Herdr pane frames with color, mouse, clipboard, and hyperlink support; keyboard and paste input are currently disabled, so it mainly works as a viewer. |
 | [**speardragon/herdr-labs**](https://github.com/speardragon/herdr-labs) | 1 | Provides herdr plugin lab, AI-agent plugin idea contests: 9 agents compete, AI judges score. |
 | [**5qln/5qln-herdr-plugin**](https://github.com/5qln/5qln-herdr-plugin) | 0 | Provides the 4+1 cell as a Herdr instrument, sealed podium for human questions, and four agent desks. |
 | [**robinbraemer/herdr-axi**](https://github.com/robinbraemer/herdr-axi) | 0 | An early command-line interface designed to make Herdr workspace operations easier for coding agents to use. |
+| [**contursofran/contr-rune**](https://github.com/contursofran/contr-rune) | 0 | Experiments with a GPU-rendered Rust UI client built on Rune for projects, tabs, split terminals, file diffs, and herdr-core agent rows. Integrates contr session hooks while omitting features such as text selection and interactive split actions. |
 
 ### Courses, maps and side projects built around Herdr
 

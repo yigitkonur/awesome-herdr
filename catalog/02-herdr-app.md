@@ -23,7 +23,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-m
 - [Herdr app animated pets, creatures and farm scenes (16)](#herdr-app-animated-pets-creatures-and-farm-scenes)
 - [Herdr app airport, sports and ship scene layouts (9)](#herdr-app-airport-sports-and-ship-scene-layouts)
 - [Herdr app automatic tab and space namers (15)](#herdr-app-automatic-tab-and-space-namers)
-- [Herdr app space folders, groups and tab groups (17)](#herdr-app-space-folders-groups-and-tab-groups)
+- [Herdr app space folders, groups and tab groups (18)](#herdr-app-space-folders-groups-and-tab-groups)
 - [Herdr app space icons, avatars and sidebar branding (8)](#herdr-app-space-icons-avatars-and-sidebar-branding)
 - [Herdr app pane headers, terminal IDs and agent labels (10)](#herdr-app-pane-headers-terminal-ids-and-agent-labels)
 - [Herdr app closing, pinning and archiving spaces and tabs (12)](#herdr-app-closing-pinning-and-archiving-spaces-and-tabs)
@@ -78,7 +78,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-m
 
 ## 2. Herdr app layouts, mods, and themes
 
-*782 projects. Layouts, mods, and themes for customizing the Herdr desktop app.*
+*783 projects. Layouts, mods, and themes for customizing the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community extensions.
 
@@ -529,7 +529,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-m
 
 ### Herdr app space folders, groups and tab groups
 
-*17 projects. Mods and layouts that organize spaces into named, colored, foldable folders, workspaces and project groups, with drag and drop or rules.*
+*18 projects. Mods and layouts that organize spaces into named, colored, foldable folders, workspaces and project groups, with drag and drop or rules.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -539,6 +539,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-m
 | [**pixeline/herdr-projects-mod**](https://github.com/pixeline/herdr-projects-mod) | 2 | Groups Herdr app spaces by project across machines, with agent status, branch, and ahead/behind under one header. Adds buttons to open a URL or terminal, run a confirmed command, or start and stop a dev server. |
 | [**cuqe/Hmux**](https://github.com/cuqe/Hmux) | 1 | Lays out the Herdr app with a glass sidebar of agents, sub-agents and user-made session groups, a title bar and a footer showing folder, branch and SSH machines. Includes light and dark themes that crossfade with the system appearance. |
 | [**suppa-duppa-labs/herdr-space-groups**](https://github.com/suppa-duppa-labs/herdr-space-groups) | 1 | Adds foldable, named groups to the Herdr app Spaces sidebar, with drag and drop between groups. Groups are kept per machine and survive restarts. |
+| [**cofoundy/herdr-spacebar**](https://github.com/cofoundy/herdr-spacebar) | 1 | Replaces the Spaces sidebar with foldable folders and gives each space its project's own icon, found in the repo: `.herdr/icon.svg`, then the app's favicon or logo, then the GitHub owner's photo, then the letter. Includes light and dark variants. |
 | [**Bruno-Tome/herdr-folders**](https://github.com/Bruno-Tome/herdr-folders) | 0 | Sorts spaces and agents in the Herdr app sidebar into folders such as Work and Personal, with a header and count for each folder. |
 | [**ejklock/herdr-workspaces**](https://github.com/ejklock/herdr-workspaces) | 0 | Groups spaces into named workspaces in the Herdr app, each tied to a machine and shown with an icon and color. Hides other workspaces' spaces and agents and supports folding groups. |
 | [**madtocc/herdr-workspaces**](https://github.com/madtocc/herdr-workspaces) | 0 | Adds a workspace level above spaces in the Herdr app, where a workspace is a folder of repos with its own agent instructions. Shows only that workspace's spaces and agents after you pick it in a switcher. |

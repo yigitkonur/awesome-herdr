@@ -17,7 +17,7 @@ The full list for domain 8 of [Awesome Herdr](../README.md#8-experimental-projec
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**eliasstravik/herdr-call**](https://github.com/eliasstravik/herdr-call) | 16 | An early TypeScript prototype for translating spoken commands into Herdr navigation and input through the local socket. |
+| [**eliasstravik/herdr-call**](https://github.com/eliasstravik/herdr-call) | 17 | An early TypeScript prototype for translating spoken commands into Herdr navigation and input through the local socket. |
 | [**hmu332233/herdr-plugins-labs**](https://github.com/hmu332233/herdr-plugins-labs) | 2 | An experimental plugin laboratory containing early prototypes for agent launching, workspace metrics, and worktree symlinking before they move into separate projects. |
 | [**rohanthewiz/herdr-web**](https://github.com/rohanthewiz/herdr-web) | 1 | Renders Herdr pane frames with color, mouse, clipboard, and hyperlink support; keyboard and paste input are currently disabled, so it mainly works as a viewer. |
 | [**speardragon/herdr-labs**](https://github.com/speardragon/herdr-labs) | 1 | Provides herdr plugin lab, AI-agent plugin idea contests: 9 agents compete, AI judges score. |

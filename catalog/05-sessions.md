@@ -2,7 +2,7 @@
 
 The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-sessions), ordered by GitHub stars.
 
-- [Fuzzy jump pickers for workspaces, tabs and agents (16)](#fuzzy-jump-pickers-for-workspaces-tabs-and-agents)
+- [Fuzzy jump pickers for workspaces, tabs and agents (15)](#fuzzy-jump-pickers-for-workspaces-tabs-and-agents)
 - [Tree and preview navigators for workspaces and panes (10)](#tree-and-preview-navigators-for-workspaces-and-panes)
 - [Agent pickers ranked by status and recency (16)](#agent-pickers-ranked-by-status-and-recency)
 - [Jump to the next blocked or finished agent (13)](#jump-to-the-next-blocked-or-finished-agent)
@@ -12,7 +12,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 - [Multi-agent conversation search and resume pickers (12)](#multi-agent-conversation-search-and-resume-pickers)
 - [Project folder finders that open or focus a workspace (13)](#project-folder-finders-that-open-or-focus-a-workspace)
 - [Zoxide directory workspace pickers (7)](#zoxide-directory-workspace-pickers)
-- [Git repository and worktree pickers (9)](#git-repository-and-worktree-pickers)
+- [Git repository and worktree pickers (8)](#git-repository-and-worktree-pickers)
 - [Saved project lists and bookmarked directories (4)](#saved-project-lists-and-bookmarked-directories)
 - [Directory pickers for new workspaces and tabs (6)](#directory-pickers-for-new-workspaces-and-tabs)
 - [Sessionizer-style project launchers with tab templates (5)](#sessionizer-style-project-launchers-with-tab-templates)
@@ -22,42 +22,41 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 - [Session managers shared across Herdr, tmux, sesh and Zellij (7)](#session-managers-shared-across-herdr-tmux-sesh-and-zellij)
 - [Multi-server sidebars that mirror remote Herdr machines (9)](#multi-server-sidebars-that-mirror-remote-herdr-machines)
 - [Workspace groups, profiles and focus filters (9)](#workspace-groups-profiles-and-focus-filters)
-- [Workspace sorters by name, recent use or category (9)](#workspace-sorters-by-name-recent-use-or-category)
+- [Workspace sorters by name, recent use or category (7)](#workspace-sorters-by-name-recent-use-or-category)
 - [Move panes and tabs between workspaces (14)](#move-panes-and-tabs-between-workspaces)
 - [Session labels, notes and context locators (7)](#session-labels-notes-and-context-locators)
-- [Declarative workspace layouts in YAML, TOML and Lua (13)](#declarative-workspace-layouts-in-yaml-toml-and-lua)
+- [Declarative workspace layouts in YAML, TOML and Lua (12)](#declarative-workspace-layouts-in-yaml-toml-and-lua)
 - [tmuxinator-style project launchers (8)](#tmuxinator-style-project-launchers)
 - [Saved layout snapshots and screen grids (4)](#saved-layout-snapshots-and-screen-grids)
-- [Full workspace save and restore after restart (10)](#full-workspace-save-and-restore-after-restart)
+- [Full workspace save and restore after restart (9)](#full-workspace-save-and-restore-after-restart)
 - [Pane command relaunchers after restart (7)](#pane-command-relaunchers-after-restart)
 - [Agent auto-resume after a server restart (15)](#agent-auto-resume-after-a-server-restart)
 - [Idle agent parking and hibernation (15)](#idle-agent-parking-and-hibernation)
 - [Stale and idle agent cleanup (5)](#stale-and-idle-agent-cleanup)
-- [Workspace stash, suspend and archive (9)](#workspace-stash-suspend-and-archive)
+- [Workspace stash, suspend and archive (8)](#workspace-stash-suspend-and-archive)
 - [Undo close and reopen closed panes (6)](#undo-close-and-reopen-closed-panes)
 - [Fork Claude Code, Codex and OpenCode conversations into a new pane (11)](#fork-claude-code-codex-and-opencode-conversations-into-a-new-pane)
 - [Pi side conversations and session forks (8)](#pi-side-conversations-and-session-forks)
 - [Moving sessions and workspaces to another machine or app (5)](#moving-sessions-and-workspaces-to-another-machine-or-app)
-- [Crash-proof and always-on sessions (7)](#crash-proof-and-always-on-sessions)
+- [Crash-proof and always-on sessions (5)](#crash-proof-and-always-on-sessions)
 
 ---
 
 ## 5. Switch and restore sessions
 
-*342 projects. Fuzzy switchers, state managers, and layout restoration tools for organizing agent workspaces.*
+*333 projects. Fuzzy switchers, state managers, and layout restoration tools for organizing agent workspaces.*
 
 ### Fuzzy jump pickers for workspaces, tabs and agents
 
-*16 projects. General-purpose fuzzy pickers that list workspaces, tabs, panes, and agents in one popup and jump to the one you choose.*
+*15 projects. General-purpose fuzzy pickers that list workspaces, tabs, panes, and agents in one popup and jump to the one you choose.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**jeffarese/herdr-bar**](https://github.com/jeffarese/herdr-bar) | 214 | A dependency-free Python command palette for jumping to any Herdr tab, agent, repository, or branch. |
-| [**thanhdat77/herdr-navigator**](https://github.com/thanhdat77/herdr-navigator) | 188 | Searches and switches between active Herdr sessions and workspaces using an interactive fuzzy picker. |
+| [**jeffarese/herdr-bar**](https://github.com/jeffarese/herdr-bar) | 226 | A dependency-free Python command palette for jumping to any Herdr tab, agent, repository, or branch. |
+| [**thanhdat77/herdr-navigator**](https://github.com/thanhdat77/herdr-navigator) | 190 | Searches and switches between active Herdr sessions and workspaces using an interactive fuzzy picker. |
+| [**purehate/herdr-plugin-picker**](https://github.com/purehate/herdr-plugin-picker) | 4 | Finds Herdr TUI spaces, agents, tabs, and panes in a popup, broadcasts to marked panes, and connects to SSH hosts. |
 | [**haphamdev/herdr-simple-switcher**](https://github.com/haphamdev/herdr-simple-switcher) | 3 | Fuzzy-searches Herdr TUI workspaces, tabs, and agents and opens projects as workspaces. |
-| [**purehate/herdr-plugin-picker**](https://github.com/purehate/herdr-plugin-picker) | 3 | Finds Herdr TUI spaces, agents, tabs, and panes in a popup, broadcasts to marked panes, and connects to SSH hosts. |
 | [**jackfrancisdalton/herdr-turbo-palette**](https://github.com/jackfrancisdalton/herdr-turbo-palette) | 1 | Fuzzy-finds Herdr spaces, tabs, agents, or panes and jumps directly to the selected target. |
-| [**black-atom-industries/helm.herdr**](https://github.com/black-atom-industries/helm.herdr) | 1 | Jumps to any Herdr workspace, agent, project, session, remote, directory, or action from one fuzzy navigator. |
 | [**agustinvalencia/herdr-jump**](https://github.com/agustinvalencia/herdr-jump) | 1 | Opens separate overlay pickers for Herdr TUI spaces and agents with live status colors. |
 | [**shippy/raycast-herdr · extensions/herdr**](https://github.com/shippy/raycast-herdr/tree/main/extensions/herdr) | 1 | Controls Herdr TUI workspaces from Raycast and launches Claude prompts or configured actions. |
 | [**kodama24ek/herdr-picker**](https://github.com/kodama24ek/herdr-picker) | 0 | Adds an fzf session picker for herdr, as fish functions. |
@@ -75,8 +74,8 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**yoshiori/herdr-configurable-picker**](https://github.com/yoshiori/herdr-configurable-picker) | 6 | Opens a tree-style Herdr TUI navigator with configurable keys and input-method-friendly shortcuts. |
 | [**mr04vv/herdr-pane-navigator**](https://github.com/mr04vv/herdr-pane-navigator) | 5 | A fuzzy tree for workspaces, tabs, and panes, sorted by agent urgency. Its preview shows directory, status, and recent scrollback so blocked or completed work can be triaged quickly. |
-| [**yoshiori/herdr-configurable-picker**](https://github.com/yoshiori/herdr-configurable-picker) | 5 | Opens a tree-style Herdr TUI navigator with configurable keys and input-method-friendly shortcuts. |
 | [**javoscript/herdr-pickr**](https://github.com/javoscript/herdr-pickr) | 5 | Finds Herdr TUI tabs, spaces, agents, and panes with fuzzy pickers and terminal previews. |
 | [**caneppelevitor/herdr-tmux-session-navigator**](https://github.com/caneppelevitor/herdr-tmux-session-navigator) | 4 | Navigates Herdr TUI workspaces and tabs through a tmux-style tree with live pane previews. |
 | [**bkarpinos/herdr-picker**](https://github.com/bkarpinos/herdr-picker) | 2 | Adds a fast popup picker for searching and previewing workspaces, agents, and tabs in herdr. |
@@ -92,12 +91,12 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**douglascorrea/herdr-agent-inbox**](https://github.com/douglascorrea/herdr-agent-inbox) | 11 | Shows Herdr TUI agent session titles, runtimes, workspace statistics, and unread state in a central inbox. |
+| [**douglascorrea/herdr-agent-inbox**](https://github.com/douglascorrea/herdr-agent-inbox) | 12 | Shows Herdr TUI agent session titles, runtimes, workspace statistics, and unread state in a central inbox. |
 | [**dartyuhov/herdr-blink**](https://github.com/dartyuhov/herdr-blink) | 9 | Opens a fuzzy Herdr TUI agent picker that prioritizes agents needing attention and sorts the rest by recent use. |
 | [**umutciloglu/herdr-session-manager**](https://github.com/umutciloglu/herdr-session-manager) | 5 | Browses agent sessions and supports agent-to-agent chat across Claude Code and Codex in Herdr TUI. |
 | [**emanuel2718/herdscope**](https://github.com/emanuel2718/herdscope) | 3 | Finds Herdr TUI agents, terminals and commands with status ranking and live pane previews. |
-| [**ugurtarlig/herdr-agent-recency**](https://github.com/ugurtarlig/herdr-agent-recency) | 3 | Ranks agents and workspaces by the time of their latest real Claude or Codex turn, bringing the most recently finished or stalled sessions to the top. |
 | [**ofelcan164/muster**](https://github.com/ofelcan164/muster) | 3 | Shows agents across Herdr TUI workspaces and jumps to the selected agent or orchestrator. |
+| [**ugurtarlig/herdr-agent-recency**](https://github.com/ugurtarlig/herdr-agent-recency) | 2 | Ranks agents and workspaces by the time of their latest real Claude or Codex turn, bringing the most recently finished or stalled sessions to the top. |
 | [**mrpbennett/qs-herdr-agents**](https://github.com/mrpbennett/qs-herdr-agents) | 2 | Displays Herdr agent panels inside the Omarchy quick-switch menu. |
 | [**leonho/herdr-agent-inbox**](https://github.com/leonho/herdr-agent-inbox) | 2 | Shows a popup inbox of all agents and their latest recap. Pressing Enter jumps directly to the selected agent's pane. |
 | [**yxhta/herdr-agents-picker**](https://github.com/yxhta/herdr-agents-picker) | 1 | Searches active Herdr TUI agent panes in a popup with live previews and focuses the selected pane. |
@@ -117,7 +116,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 |---|--:|---|
 | [**milkyskies/herdr-attention**](https://github.com/milkyskies/herdr-attention) | 6 | Moves focus to the next agent needing attention with one key, checking blocked agents before completed ones. |
 | [**martin-ro/herdr-next-agent**](https://github.com/martin-ro/herdr-next-agent) | 4 | Jumps to the next agent needing attention, ranked by a configurable status priority. |
-| [**to4iki/herdr-unread-jump**](https://github.com/to4iki/herdr-unread-jump) | 3 | Jumps to the next Herdr pane needing attention, prioritizing blocked agents before cycling through completed tasks. |
+| [**to4iki/herdr-unread-jump**](https://github.com/to4iki/herdr-unread-jump) | 2 | Jumps to the next Herdr pane needing attention, prioritizing blocked agents before cycling through completed tasks. |
 | [**peterwiebe/herdr-plugin-agent-attention**](https://github.com/peterwiebe/herdr-plugin-agent-attention) | 2 | Jumps to the most recent blocked or finished agent. |
 | [**choplin/herdr-next-agent**](https://github.com/choplin/herdr-next-agent) | 2 | Moves between Herdr agents in configured semantic states. |
 | [**kuwa72/herdr-focus-attention**](https://github.com/kuwa72/herdr-focus-attention) | 1 | Cycles through Herdr TUI agents needing attention, ranked by status and recent state change. |
@@ -185,9 +184,9 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**nicosuave/memex**](https://github.com/nicosuave/memex) | 312 | Indexes conversations from Claude Code, Codex, Pi, OpenCode, and Cursor with hybrid search. A Herdr TUI searches the archive and can resume a selected interaction in a fresh tab. |
+| [**nicosuave/memex**](https://github.com/nicosuave/memex) | 333 | Indexes conversations from Claude Code, Codex, Pi, OpenCode, and Cursor with hybrid search. A Herdr TUI searches the archive and can resume a selected interaction in a fresh tab. |
 | [**taxueseek/session-digger**](https://github.com/taxueseek/session-digger) | 34 | Indexes conversations from Claude Code, Codex, and other agents in SQLite FTS5. It also tracks token and cache data and creates local HTML reports for review. |
-| [**dmnkf/herdr-omnisearch**](https://github.com/dmnkf/herdr-omnisearch) | 12 | Searches live workspace metadata, pane output, and optional archived conversations across the Herdr TUI and app, then jumps to or resumes a match. |
+| [**dmnkf/herdr-omnisearch**](https://github.com/dmnkf/herdr-omnisearch) | 17 | Searches live workspace metadata, pane output, and optional archived conversations across the Herdr TUI and app, then jumps to or resumes a match. |
 | [**hxreborn/herdr-transcripts**](https://github.com/hxreborn/herdr-transcripts) | 8 | Searches past and live coding-agent sessions by title, prompt, reply, or tool call in an fzf popup, then resumes the pick in a new Herdr tab or focuses its pane when it is already running. Covers Claude Code, Codex, OpenCode, Gemini CLI, Droid, Copilot CLI, Kimi Code, and Qwen Code with a pre-warmed index in standard-library Python. |
 | [**nathnael-desta/herdr-project-sessions**](https://github.com/nathnael-desta/herdr-project-sessions) | 1 | Browses Git projects, worktrees, live agent panes, and historical OpenCode sessions in a Herdr TUI overlay on Linux. |
 | [**muscaiu/resume-globally**](https://github.com/muscaiu/resume-globally) | 0 | Searches and resumes recent Claude Code, Cursor, OpenCode, Pi, and Hermes sessions in Herdr panes. |
@@ -224,8 +223,8 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**fullerzz/herdr-plugin-sesh**](https://github.com/fullerzz/herdr-plugin-sesh) | 52 | A sesh-style Herdr workspace picker with zoxide integration for creating workspaces from frequently used directories. |
-| [**mcuste/herdr-workspacer**](https://github.com/mcuste/herdr-workspacer) | 3 | Finds open workspaces and zoxide directories in a most-recently-used picker, then focuses or creates a Herdr TUI workspace. |
+| [**fullerzz/herdr-plugin-sesh**](https://github.com/fullerzz/herdr-plugin-sesh) | 53 | A sesh-style Herdr workspace picker with zoxide integration for creating workspaces from frequently used directories. |
+| [**mcuste/herdr-workspacer**](https://github.com/mcuste/herdr-workspacer) | 4 | Finds open workspaces and zoxide directories in a most-recently-used picker, then focuses or creates a Herdr TUI workspace. |
 | [**cyperx84/herdr-sesh-bro**](https://github.com/cyperx84/herdr-sesh-bro) | 2 | Picks Herdr TUI workspaces, agents, and zoxide directories in an fzf popup with live previews. |
 | [**adriankarlen/yeet**](https://github.com/adriankarlen/yeet) | 1 | Opens a one-line-per-workspace picker in Herdr TUI that merges active workspaces, config-defined sessions and zoxide directories. Filters with gum or fzf. |
 | [**phillipahereza/herdr-ws**](https://github.com/phillipahereza/herdr-ws) | 0 | Opens a floating fuzzy finder in Herdr TUI for jumping between workspaces, tabs, agent panes, and zoxide directories. |
@@ -234,7 +233,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 ### Git repository and worktree pickers
 
-*9 projects. Pick these when the candidates are Git repositories, ghq checkouts, branches or worktrees and the pick opens as a workspace.*
+*8 projects. Pick these when the candidates are Git repositories, ghq checkouts, branches or worktrees and the pick opens as a workspace.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -242,7 +241,6 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 | [**vieitesss/contx**](https://github.com/vieitesss/contx) | 4 | Finds project directories with Git context and opens them as Herdr TUI workspaces or tmux sessions. |
 | [**sagmans/herdr-pickers**](https://github.com/sagmans/herdr-pickers) | 1 | Opens fuzzy Herdr TUI popups for switching projects, workspaces, worktrees, and agents. |
 | [**asumaran/asgoto**](https://github.com/asumaran/asgoto) | 1 | Searches repositories, worktrees, and panes in a tree-style Herdr TUI workspace switcher. |
-| [**mike-bronner/herdr-plugin-project-finder**](https://github.com/mike-bronner/herdr-plugin-project-finder) | 1 | Fuzzy-finds Git repositories and opens them as Herdr TUI workspaces. |
 | [**phin-tech/herdr-phin-util**](https://github.com/phin-tech/herdr-phin-util) | 1 | Opens a project picker in Herdr TUI that jumps to any repo, branch, pull request or issue as a Space and clones repos you do not have yet. Adds saved setups that lay out a whole Space and a command that moves a running Claude session into Herdr. |
 | [**princejoogie/herdr-repo-picker**](https://github.com/princejoogie/herdr-repo-picker) | 0 | Opens Git repositories as Herdr workspaces from an OpenTUI picker. |
 | [**utahta/herdr-hop**](https://github.com/utahta/herdr-hop) | 0 | Finds repositories, worktrees, and open Herdr TUI workspaces in a popup and can clone repositories or create worktrees. |
@@ -266,7 +264,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 | Project | Stars | What it does |
 |---|--:|---|
 | [**den-tanui/herdr-zoxide**](https://github.com/den-tanui/herdr-zoxide) | 11 | Uses zoxide's directory history when creating Herdr workspaces, tabs, and panes, making recent project paths quick to open. |
-| [**jeffarese/herdr-newtab-plus**](https://github.com/jeffarese/herdr-newtab-plus) | 5 | Replaces the normal new-tab action with a directory and project picker that includes autocomplete, recent locations, and an optional agent to start. If the directory is already open, it focuses that workspace instead. |
+| [**jeffarese/herdr-newtab-plus**](https://github.com/jeffarese/herdr-newtab-plus) | 7 | Replaces the normal new-tab action with a directory and project picker that includes autocomplete, recent locations, and an optional agent to start. If the directory is already open, it focuses that workspace instead. |
 | [**hamzahraihan/herdr-better-workspace**](https://github.com/hamzahraihan/herdr-better-workspace) | 2 | Opens an interactive folder picker with mouse, keyboard or typed path and creates a Herdr workspace from the chosen directory. |
 | [**Hon-Lu/herdr-new-workspace**](https://github.com/Hon-Lu/herdr-new-workspace) | 1 | Opens a new Herdr TUI workspace in any folder picked from a popup with fuzzy path completion or project search. |
 | [**bethanyj28/herdr-new-workspace**](https://github.com/bethanyj28/herdr-new-workspace) | 0 | Opens a popup in Herdr TUI to pick a project directory from pinned and open projects, then an agent, before it creates the workspace. |
@@ -278,8 +276,8 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**thanhdat77/herdr-picker-plus**](https://github.com/thanhdat77/herdr-picker-plus) | 188 | A Ratatui overlay that combines workspaces, project templates, directories, zoxide history, SSH hosts, agent panes, and plugin integrations. It reuses matching workspaces and can create or focus remote-host workspaces automatically. |
-| [**andrewchng/herdr-sessionizer**](https://github.com/andrewchng/herdr-sessionizer) | 53 | A tmux-sessionizer-style launcher for Herdr. Fzf selects projects or worktrees, while TOML defines tabs, splits, startup commands, repository-specific layouts, and preview panels. |
+| [**thanhdat77/herdr-picker-plus**](https://github.com/thanhdat77/herdr-picker-plus) | 190 | A Ratatui overlay that combines workspaces, project templates, directories, zoxide history, SSH hosts, agent panes, and plugin integrations. It reuses matching workspaces and can create or focus remote-host workspaces automatically. |
+| [**andrewchng/herdr-sessionizer**](https://github.com/andrewchng/herdr-sessionizer) | 54 | A tmux-sessionizer-style launcher for Herdr. Fzf selects projects or worktrees, while TOML defines tabs, splits, startup commands, repository-specific layouts, and preview panels. |
 | [**salkhalil/herdr-sessionizer**](https://github.com/salkhalil/herdr-sessionizer) | 5 | Searches open Herdr TUI workspaces and zoxide directories with fzf, then focuses or creates a workspace with template tabs. |
 | [**codingfragments/herdr-nav**](https://github.com/codingfragments/herdr-nav) | 0 | Navigates Herdr workspaces and panes with previews and workspace templates. |
 | [**favasconcelos/herdr-workspace-template**](https://github.com/favasconcelos/herdr-workspace-template) | 0 | Creates a preconfigured set of tabs automatically in every new Herdr TUI workspace, defined in a tabs.json file. |
@@ -301,7 +299,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**jorge07RD/herdr-ssh-manager**](https://github.com/jorge07RD/herdr-ssh-manager) | 5 | Saves SSH connections and opens a selected host in a Herdr TUI pane or new tab from a fuzzy popup. |
+| [**jorge07RD/herdr-ssh-manager**](https://github.com/jorge07RD/herdr-ssh-manager) | 7 | Saves SSH connections and opens a selected host in a Herdr TUI pane or new tab from a fuzzy popup. |
 | [**maayanyosef/herdr-aws-ssm**](https://github.com/maayanyosef/herdr-aws-ssm) | 4 | Selects a running EC2 instance across AWS profiles and opens `herdr --remote` through AWS SSM. It uses temporary Instance Connect keys and automatic SSH-user detection, so no bastion, public IP, or stored key is required. |
 | [**vika2603/herdr-machine-manager**](https://github.com/vika2603/herdr-machine-manager) | 3 | Manages saved SSH machines from a Herdr TUI popup, including connecting, disconnecting, and editing targets. |
 | [**webframp/shelley-herdr**](https://github.com/webframp/shelley-herdr) | 2 | Runs Shelley conversations on exe.dev VMs as native Herdr agents, each in a pane with live state, a title from the conversation slug and a resume command. Drives shelley client over SSH and reports state through herdr pane report-agent. |
@@ -323,7 +321,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 | Project | Stars | What it does |
 |---|--:|---|
 | [**j0urneyk/herdrctx**](https://github.com/j0urneyk/herdrctx) | 2 | Searches and manages local or SSH-hosted Herdr TUI sessions, including attaching, creating, stopping, and deleting sessions. |
-| [**xheisenbugx/herdr-sesh**](https://github.com/xheisenbugx/herdr-sesh) | 1 | Manages Herdr workspaces with a sesh-inspired interface. |
+| [**xheisenbugx/herdr-sesh**](https://github.com/xheisenbugx/herdr-sesh) | 2 | Manages Herdr workspaces with a sesh-inspired interface. |
 | [**ridho9/switchr**](https://github.com/ridho9/switchr) | 0 | Browses Herdr TUI sessions and their workspace, tab, and pane trees before attaching. |
 | [**nicosantux/herdr-hop**](https://github.com/nicosantux/herdr-hop) | 0 | Lists, attaches, creates, and deletes Herdr sessions from fzf popups, and opens project folders as workspaces with a git preview. |
 | [**masakirocorp/gardn**](https://github.com/masakirocorp/gardn) | 0 | Manages Herdr workspaces for AI coding agents. |
@@ -335,13 +333,13 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**milanglacier/multiplexer-sidebar**](https://github.com/milanglacier/multiplexer-sidebar) | 24 | Displays sessions and coding agents across tmux, Zellij, and Herdr in a zero-dependency Python sidebar and fullscreen dashboard. Supports live previews, one-key jumping, and creating, renaming, or killing sessions. |
 | [**lmilojevicc/seshagy**](https://github.com/lmilojevicc/seshagy) | 23 | Finds projects and tmux or Herdr TUI sessions in a dashboard and shows coding-agent states before attaching. |
-| [**0xyg3n/Daedalus**](https://github.com/0xyg3n/Daedalus) | 7 | Manages existing Herdr TUI sessions alongside native terminals and tmux in a Rust workspace manager. |
+| [**0xyg3n/Daedalus**](https://github.com/0xyg3n/Daedalus) | 6 | Manages existing Herdr TUI sessions alongside native terminals and tmux in a Rust workspace manager. |
 | [**dkarter/vellum**](https://github.com/dkarter/vellum) | 2 | Opens a customizable menu for Herdr TUI and other terminal multiplexers, with session and agent pickers. |
 | [**fedeya/herdr-sesh**](https://github.com/fedeya/herdr-sesh) | 1 | Opens an fzf picker in Herdr TUI to jump between workspaces and agents or open sesh configs, zoxide, and fd directories, with a last-workspace toggle. |
 | [**OneNoted/zeshion**](https://github.com/OneNoted/zeshion) | 1 | Manages sessions and windows across Herdr TUI, tmux, and Zellij through a common CLI. |
 | [**vieitesss/nexo**](https://github.com/vieitesss/nexo) | 0 | Jumps between Git projects, tmux or Herdr sessions and the coding agents waiting on you, locally or over SSH. Runs as a CLI and TUI on top of tmux or Herdr. |
-| [**milanglacier/multiplexer-sidebar**](https://github.com/milanglacier/multiplexer-sidebar) | 24 | Displays sessions and coding agents across tmux, Zellij, and Herdr in a zero-dependency Python sidebar and fullscreen dashboard. Supports live previews, one-key jumping, and creating, renaming, or killing sessions. |
 
 ### Multi-server sidebars that mirror remote Herdr machines
 
@@ -351,9 +349,9 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**nikok6/herdr-mirror**](https://github.com/nikok6/herdr-mirror) | 263 | Mirrors remote Herdr workspaces and agent state into a local sidebar over SSH or Docker. Remote panes can be watched and controlled alongside local ones. |
+| [**nikok6/herdr-mirror**](https://github.com/nikok6/herdr-mirror) | 265 | Mirrors remote Herdr workspaces and agent state into a local sidebar over SSH or Docker. Remote panes can be watched and controlled alongside local ones. |
 | [**2lab-ai/herdr-mx**](https://github.com/2lab-ai/herdr-mx) | 11 | Connects multiple local and SSH Herdr TUI servers in one sidebar with a downstream multi-remote client. |
-| [**abdallah/session-hub**](https://github.com/abdallah/session-hub) | 4 | Tracks Claude Code sessions across machines and shows their status and inbox in a Herdr TUI sidebar. |
+| [**abdallah/session-hub**](https://github.com/abdallah/session-hub) | 5 | Tracks Claude Code sessions across machines and shows their status and inbox in a Herdr TUI sidebar. |
 | [**joshuadavidthomas/hrd**](https://github.com/joshuadavidthomas/hrd) | 3 | Combines local and remote Herdr sessions with isolated sandboxes for discovery, inspection, and attachment across machines and containers. |
 | [**mjrusso/herdlord**](https://github.com/mjrusso/herdlord) | 1 | Monitors agents across local and remote Herdr TUI sessions and lets users inspect output or attach to a session. |
 | [**tlpinney/herdr-remuda**](https://github.com/tlpinney/herdr-remuda) | 1 | Mirrors panes from this machine or any saved SSH machine into one Herdr TUI view that you can watch or drive. Saves named views and surfaces agents that need input. |
@@ -367,7 +365,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**GiorgiTarsaidze/herdr-profiles**](https://github.com/GiorgiTarsaidze/herdr-profiles) | 12 | Groups Herdr TUI spaces and agents into named profiles and switches between them with a popup chooser. |
+| [**GiorgiTarsaidze/herdr-profiles**](https://github.com/GiorgiTarsaidze/herdr-profiles) | 14 | Groups Herdr TUI spaces and agents into named profiles and switches between them with a popup chooser. |
 | [**mrolafsson/herdr-snooze**](https://github.com/mrolafsson/herdr-snooze) | 3 | Hides Herdr TUI agents or spaces from the Agents panel until a chosen time or event. |
 | [**bonkey/herdr-keep-root**](https://github.com/bonkey/herdr-keep-root) | 1 | Keeps a repository's main-checkout workspace open while any of its worktree workspaces is open, so the Spaces panel never flattens a worktree group. |
 | [**yojahny55/herdr-space-groups**](https://github.com/yojahny55/herdr-space-groups) | 1 | Groups Herdr TUI spaces under named, colored sidebar headers and opens them from a grouped picker. |
@@ -379,19 +377,17 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 ### Workspace sorters by name, recent use or category
 
-*9 projects. Plugins that sort sidebar workspaces by label, recent use, or category, manually or automatically.*
+*7 projects. Plugins that sort sidebar workspaces by label, recent use, or category, manually or automatically.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**cesmunoz/herdr-workspace-organizer**](https://github.com/cesmunoz/herdr-workspace-organizer) | 4 | Reorders Herdr TUI workspaces manually or previews a suggested order based on configurable categories. |
-| [**tntpgh/herdr-control**](https://github.com/tntpgh/herdr-control) | 1 | Routes agents to project workspaces and sorts, colors, and names Herdr tabs by task and branch state. |
+| [**cesmunoz/herdr-workspace-organizer**](https://github.com/cesmunoz/herdr-workspace-organizer) | 5 | Reorders Herdr TUI workspaces manually or previews a suggested order based on configurable categories. |
+| [**ZingerLittleBee/herdr-agent-pins**](https://github.com/ZingerLittleBee/herdr-agent-pins) | 2 | Pins selected Herdr agent sessions to the top of the sidebar and restores their order across server restarts. |
 | [**Yggdrasill501/border-collie**](https://github.com/Yggdrasill501/border-collie) | 1 | Sorts Herdr TUI spaces by recent use, pins favorite spaces, adds an agent picker, and names tabs and agents after their work. |
 | [**MrBogomips/herdr-tools**](https://github.com/MrBogomips/herdr-tools) | 1 | Sorts the spaces sidebar into top, default and bottom groups, gives every space of one customer the same colour (Space Herder), and names tabs after their folder, repo or branch (auto-tab-name). Also ships herdr-jump, a macOS menu bar picker that lists the agents waiting for you, blocked first and oldest wait first. |
-| [**ZingerLittleBee/herdr-agent-pins**](https://github.com/ZingerLittleBee/herdr-agent-pins) | 1 | Pins selected Herdr agent sessions to the top of the sidebar and restores their order across server restarts. |
 | [**p47t/herdr-sort-workspaces**](https://github.com/p47t/herdr-sort-workspaces) | 0 | Sorts and organizes Herdr TUI workspaces through a terminal interface. |
 | [**dorzey/herdr-sort-spaces-plugin**](https://github.com/dorzey/herdr-sort-spaces-plugin) | 0 | Sorts Herdr TUI workspaces alphabetically by label from the workspace context menu, or automatically whenever a workspace is created or renamed. |
 | [**collinpeters/herdr-spaces-order**](https://github.com/collinpeters/herdr-spaces-order) | 0 | Reorders Herdr TUI workspaces to match the Spaces worktree hierarchy, so the Agents panel and workspace numbers follow the sidebar. |
-| [**mike-bronner/herdr-plugin-recent-spaces**](https://github.com/mike-bronner/herdr-plugin-recent-spaces) | 0 | Keeps the spaces sidebar in most-recently-used order. |
 
 ### Move panes and tabs between workspaces
 
@@ -420,8 +416,8 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**wenhanweime/herduck**](https://github.com/wenhanweime/herduck) | 13 | Groups related Claude Code, Codex, OpenCode, and Pi sessions into one Work and keeps its goal, blocker, and next step. Runs as a separate app derived from Herdr, with a thin plugin that opens it from Herdr. |
-| [**fru-dev3/glyph**](https://github.com/fru-dev3/glyph) | 6 | Names coding-agent sessions and rebuilds Herdr TUI workspaces across machines, with an agent-usage plugin. |
+| [**wenhanweime/herduck**](https://github.com/wenhanweime/herduck) | 17 | Groups related Claude Code, Codex, OpenCode, and Pi sessions into one Work and keeps its goal, blocker, and next step. Runs as a separate app derived from Herdr, with a thin plugin that opens it from Herdr. |
+| [**fru-dev3/glyph**](https://github.com/fru-dev3/glyph) | 7 | Names coding-agent sessions and rebuilds Herdr TUI workspaces across machines, with an agent-usage plugin. |
 | [**ariel-ps/herdr-sessions**](https://github.com/ariel-ps/herdr-sessions) | 1 | Keeps Herdr agent names and pane labels in sync and adds commands to list and link agent sessions. Adds short launcher commands such as claude-danger and codex-danger that start many agent CLIs with permission prompts bypassed. |
 | [**jovylle/herdr-session-title-name**](https://github.com/jovylle/herdr-session-title-name) | 0 | Preserves terminal titles and session names across Herdr tab closes. |
 | [**Dimon94/herdr-context-locator**](https://github.com/Dimon94/herdr-context-locator) | 0 | Copies a self-describing locator for a Herdr agent's canonical native session context. |
@@ -430,23 +426,22 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 ### Declarative workspace layouts in YAML, TOML and Lua
 
-*13 projects. Config-file layouts that build or recreate workspaces from declared tabs, panes, commands, and agents.*
+*12 projects. Config-file layouts that build or recreate workspaces from declared tabs, panes, commands, and agents.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**yuk1ty/herdr-spreader**](https://github.com/yuk1ty/herdr-spreader) | 145 | Builds complete Herdr layouts from YAML, including tabs, splits, directories, startup commands, and dependencies that wait for output patterns before launching later panes. |
+| [**ck3mp3r/laio-cli**](https://github.com/ck3mp3r/laio-cli) | 42 | Manages flexbox-inspired multi-window and multi-pane terminal layouts from YAML configurations with Tera templates and lifecycle hooks. Supports tmux natively alongside experimental Herdr, Rex, and Zellij backends. |
 | [**ropali/herdr-compose**](https://github.com/ropali/herdr-compose) | 4 | Defines Herdr workspaces, tabs, panes, and startup commands in reusable YAML layouts. |
 | [**ExLuna-rs/herdr-auto-layout**](https://github.com/ExLuna-rs/herdr-auto-layout) | 3 | Applies declarative tabs, panes, commands, and agents to new Herdr TUI workspaces. |
-| [**zackshen/herdr-workspace**](https://github.com/zackshen/herdr-workspace) | 2 | Creates a workspace and apply a layout profile from a centered popup. |
+| [**zackshen/herdr-workspace**](https://github.com/zackshen/herdr-workspace) | 3 | Creates a workspace and apply a layout profile from a centered popup. |
 | [**3mmdrew/herdr-layout**](https://github.com/3mmdrew/herdr-layout) | 2 | Defines and creates Herdr workspace layouts in plain Lua, including pane splits and startup commands, without YAML or a separate service. |
 | [**skydiver/herdr-pinned-workspaces**](https://github.com/skydiver/herdr-pinned-workspaces) | 1 | Recreates declared workspaces in Herdr TUI when they disappear, in their original sidebar position and at startup. |
 | [**timaliev/herdr-layout**](https://github.com/timaliev/herdr-layout) | 0 | Defines session-aware Herdr layouts in YAML, applies them idempotently, and can load them automatically at startup. |
 | [**CedarVerse/herdr-vergent**](https://github.com/CedarVerse/herdr-vergent) | 0 | Declares Herdr TUI workspaces, tabs, and panes in a TOML file and converges the running session to it at every server start. Re-runs are idempotent and never delete live state. |
 | [**Rocco-Gossmann/Herdr-Workspace**](https://github.com/Rocco-Gossmann/Herdr-Workspace) | 0 | Creates a Herdr workspace with multiple tabs and splits in one command. |
-| [**mike-bronner/herdr-plugin-agentic-panes-layout**](https://github.com/mike-bronner/herdr-plugin-agentic-panes-layout) | 0 | Applies a configurable TOML layout of tabs, panes, commands, and agents to Herdr TUI workspaces, including newly created worktrees. |
 | [**tipok/herdr-layouts**](https://github.com/tipok/herdr-layouts) | 0 | Builds complete Herdr workspaces from declarative TOML files defining tabs, panes, split directions, and startup commands. |
 | [**phenome/herdr-layout**](https://github.com/phenome/herdr-layout) | 0 | Creates or reuses tabs and runs commands from up to three saved Herdr layouts. |
-| [**ck3mp3r/laio-cli**](https://github.com/ck3mp3r/laio-cli) | 42 | Manages flexbox-inspired multi-window and multi-pane terminal layouts from YAML configurations with Tera templates and lifecycle hooks. Supports tmux natively alongside experimental Herdr, Rex, and Zellij backends. |
 
 ### tmuxinator-style project launchers
 
@@ -454,7 +449,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**willfish/mux**](https://github.com/willfish/mux) | 2 | Launches tmuxinator-style project configurations into tmux sessions, Herdr TUI workspaces, or Herdr desktop spaces. |
+| [**willfish/mux**](https://github.com/willfish/mux) | 3 | Launches tmuxinator-style project configurations into tmux sessions, Herdr TUI workspaces, or Herdr desktop spaces. |
 | [**mhernandezve/herdinator**](https://github.com/mhernandezve/herdinator) | 2 | Manages named Herdr workspaces from tmuxinator-style project files, mapping windows to tabs. Starts an existing matching workspace instead of creating a duplicate; early stage targeting Herdr 0.9.1. |
 | [**alon-z/herdr-devup**](https://github.com/alon-z/herdr-devup) | 2 | Reads `.herdr/dev.toml` to start a project's tabs, panes, and services, refresh an ngrok URL across configured environment files, and close only the tabs it created. |
 | [**frankwiles/hterm**](https://github.com/frankwiles/hterm) | 1 | Launches repeatable Herdr TUI workspaces from project definitions using a macOS CLI and bundled Raycast extension. |
@@ -476,18 +471,17 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 ### Full workspace save and restore after restart
 
-*10 projects. Snapshot tools that capture workspaces, tabs, panes, directories, and programs, then rebuild them after a restart or crash.*
+*9 projects. Snapshot tools that capture workspaces, tabs, panes, directories, and programs, then rebuild them after a restart or crash.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**ntindle/herdr-resurrect**](https://github.com/ntindle/herdr-resurrect) | 44 | Captures workspaces, tabs, panes, directories, and running agent processes so a complete Herdr environment can be restored after a crash or restart. |
+| [**ntindle/herdr-resurrect**](https://github.com/ntindle/herdr-resurrect) | 43 | Captures workspaces, tabs, panes, directories, and running agent processes so a complete Herdr environment can be restored after a crash or restart. |
+| [**cantona/herdr-revive**](https://github.com/cantona/herdr-revive) | 11 | Saves the programs, working directories, layouts and agent conversations in your panes, then relaunches them after a Herdr restart from retained snapshots or reusable named workspaces. Runs as a Herdr TUI plugin and as a Herdr app mod with a dialog for saving and relaunching. |
 | [**wbarakat/omarchy-session-restore**](https://github.com/wbarakat/omarchy-session-restore) | 5 | Saves Omarchy window and terminal state and restores it after login, with optional Herdr agent-session resume. |
 | [**chandrasekharan98/herdr-workspace-save**](https://github.com/chandrasekharan98/herdr-workspace-save) | 4 | Saves Herdr workspace layouts and commands for later restoration through an fzf picker. |
-| [**cantona/herdr-revive**](https://github.com/cantona/herdr-revive) | 2 | Saves the programs, working directories, layouts and agent conversations in your panes, then relaunches them after a Herdr restart from retained snapshots or reusable named workspaces. Runs as a Herdr TUI plugin and as a Herdr app mod with a dialog for saving and relaunching. |
 | [**momentohq/mo-herdr**](https://github.com/momentohq/mo-herdr) | 1 | Runs mo inside herdr panes: session restore after a herdr restart, a launch action, and SIGKILL cleanup. |
 | [**nickmaglowsch/herdr-session-restore**](https://github.com/nickmaglowsch/herdr-session-restore) | 1 | Tags Claude Code panes with session IDs, saves the workspace, tab, and directory layout during a clean server stop, and rebuilds it on the next cold start using `claude --resume`. It is intentionally Claude-only and requires a clean shutdown. |
 | [**lancodev/herdr-checkpoint**](https://github.com/lancodev/herdr-checkpoint) | 0 | Saves Herdr TUI workspace, tab, pane, directory, and program snapshots and restores them later, closing items outside the checkpoint. |
-| [**e-denny/herdr-continuum**](https://github.com/e-denny/herdr-continuum) | 0 | Snapshots every Herdr TUI pane's layout, folder and running program every five minutes and relaunches them after a restart. Restores nvim from its session file. |
 | [**Wartafak/herdr-cwd-restore**](https://github.com/Wartafak/herdr-cwd-restore) | 0 | Tracks each tab's live working directory and restores it after a Herdr server restart, keeping the workspace layout in one auto-saved project file. |
 | [**zlj-zz/herdr-harbor**](https://github.com/zlj-zz/herdr-harbor) | 0 | Captures a live Herdr TUI workspace (tabs, splits, pane commands, agent sessions) into a layout store, relaunches it later, and syncs it in the background. A single Rust binary. |
 
@@ -515,12 +509,12 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 | [**codergeek121/herdr-continue**](https://github.com/codergeek121/herdr-continue) | 1 | Tells every idle agent to continue its work after Herdr TUI restarts and restores sessions. Needs jq. |
 | [**matthewjfberry/herdr-claude-resume**](https://github.com/matthewjfberry/herdr-claude-resume) | 1 | Reopens Claude Code conversations in their Herdr terminals after a reboot. Ships as a Herdr app mod plus a Claude Code plugin with hooks. |
 | [**aliaksandr-haurylau-godel/herdr-restart-agents**](https://github.com/aliaksandr-haurylau-godel/herdr-restart-agents) | 1 | Restarts coding agents in their Herdr TUI panes and resumes the same session. Restarts one agent or a selected set, optionally updating the agent first. |
+| [**Angel-O/herdr-agent-resume**](https://github.com/Angel-O/herdr-agent-resume) | 1 | Generates the exact resume command for an interrupted Claude Code, Codex, or custom agent session and either copies it or pastes it into a Herdr pane. |
+| [**atuinsh/herdr-atuin**](https://github.com/atuinsh/herdr-atuin) | 1 | Resumes agent panes through Atuin threads after a Herdr restart, instead of each agent's own resume command. Matches each pane to its own session. |
 | [**KennethWKZ/herdr-ccs**](https://github.com/KennethWKZ/herdr-ccs) | 0 | Detects Claude Code sessions launched through `ccs claude` and restores them through the CCS launcher. |
 | [**victor-software-house/herdr-restore-notice**](https://github.com/victor-software-house/herdr-restore-notice) | 0 | Adds compact notices to restored Herdr TUI scrollback so users can click to resume selected agent sessions. |
-| [**Angel-O/herdr-agent-resume**](https://github.com/Angel-O/herdr-agent-resume) | 0 | Generates the exact resume command for an interrupted Claude Code, Codex, or custom agent session and either copies it or pastes it into a Herdr pane. |
 | [**aiki-sh/aiki-plugin-herdr**](https://github.com/aiki-sh/aiki-plugin-herdr) | 0 | Reports Aiki harness session identities to Herdr TUI panes so native sessions can be restored after a server restart. |
 | [**ninanoV/herdr-lazy-resume**](https://github.com/ninanoV/herdr-lazy-resume) | 0 | Resumes Claude Code sessions one pane at a time on first focus after a Herdr server restart, instead of starting all together. |
-| [**atuinsh/herdr-atuin**](https://github.com/atuinsh/herdr-atuin) | 0 | Resumes agent panes through Atuin threads after a Herdr restart, instead of each agent's own resume command. Matches each pane to its own session. |
 | [**Hai-Fai-Solutions/herdr-pig**](https://github.com/Hai-Fai-Solutions/herdr-pig) | 0 | Shows PiG sessions in Herdr TUI as an agent with idle, working and blocked state and reopens the same PiG session after a server restart. |
 | [**quinnjr/herdr-auto-resume**](https://github.com/quinnjr/herdr-auto-resume) | 0 | Relaunches dead agent panes such as Claude Code, opencode and kiro-cli into their previous sessions after a Herdr TUI restart. |
 | [**seankao31/herdr-autoresume**](https://github.com/seankao31/herdr-autoresume) | 0 | Continues only interrupted agents after Herdr restarts, lets idle agents restore background work, and restarts kept commands. |
@@ -538,11 +532,11 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 | [**DnzzL/herdr-idle**](https://github.com/DnzzL/herdr-idle) | 3 | Stops idle Herdr TUI agents to free memory while keeping panes available to resume their conversations. |
 | [**dalogax/herdr-agent-hibernate**](https://github.com/dalogax/herdr-agent-hibernate) | 2 | Ends idle, unfocused OpenCode, Claude Code and Codex panes to free memory and relaunches the same session with native resume flags when you focus the pane again. |
 | [**TheThoughtagen/attic**](https://github.com/TheThoughtagen/attic) | 1 | Finds idle coding-agent sessions, saves their state, and closes them to reclaim resources while keeping them restorable. A Textual dashboard and Herdr plugin support pinning, snoozing, and reviewing archived workspaces. |
+| [**common-resources/herdr-autopark**](https://github.com/common-resources/herdr-autopark) | 1 | Parks coding agents that have been idle for an hour to free their RAM, keeps the pane showing the conversation, and resumes the agent on Enter. |
 | [**rrg/herdr-park-agents**](https://github.com/rrg/herdr-park-agents) | 0 | Parks a coding-agent pane in herdr: stop the process, close the pane, and resume the session later from a workspace panel. |
 | [**xenking/herdr-omp-sleep**](https://github.com/xenking/herdr-omp-sleep) | 0 | Parks idle omp sessions in Herdr TUI panes and restores the same session when the user presses Enter. |
 | [**novarii/claude-hibernate**](https://github.com/novarii/claude-hibernate) | 0 | Puts idle Claude Code sessions to sleep to free memory and resumes them on the first keystroke. Ships a Herdr plugin hook. |
 | [**pandore/herdr-sleep**](https://github.com/pandore/herdr-sleep) | 0 | Puts idle Claude Code agents to sleep after a day and leaves a summary page in the tab; Enter resumes the same conversation. Summaries are in Ukrainian and the plugin is beta. |
-| [**common-resources/herdr-autopark**](https://github.com/common-resources/herdr-autopark) | 0 | Parks coding agents that have been idle for an hour to free their RAM, keeps the pane showing the conversation, and resumes the agent on Enter. |
 | [**haretoke/herdr-agent-parking**](https://github.com/haretoke/herdr-agent-parking) | 0 | Parks idle Claude Code sessions in Herdr TUI to free memory and resumes them in place with a note you left, grouped by workspace. |
 | [**0xArchiviste/herdr-memory-guard**](https://github.com/0xArchiviste/herdr-memory-guard) | 0 | Hibernates long-idle Herdr agent threads on Linux and WSL when memory runs low, keeping native sessions so they can resume. Starts in observation mode and logs the reason for every decision. |
 | [**MJuma/herdr-copilot-park**](https://github.com/MJuma/herdr-copilot-park) | 0 | Parks idle GitHub Copilot CLI tabs in the Herdr TUI to free memory, leaving a small placeholder. Press Enter in the tab to resume the same session. |
@@ -563,16 +557,15 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 ### Workspace stash, suspend and archive
 
-*9 projects. Tools that snapshot a workspace, tab, or parked panes, close them, and bring them back later from a picker.*
+*8 projects. Tools that snapshot a workspace, tab, or parked panes, close them, and bring them back later from a picker.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**iviaxpow3r/herdr-session-parker**](https://github.com/iviaxpow3r/herdr-session-parker) | 13 | Parks active panes and tabs outside the current working layout and restores them later with agent state and prompt progress intact. |
+| [**iviaxpow3r/herdr-session-parker**](https://github.com/iviaxpow3r/herdr-session-parker) | 14 | Parks active panes and tabs outside the current working layout and restores them later with agent state and prompt progress intact. |
 | [**victor-software-house/herdr-stash**](https://github.com/victor-software-house/herdr-stash) | 3 | Stashes Herdr TUI workspaces, stopping their processes while saving pane layouts and agent conversations for later restoration. |
-| [**asermax/herdr-suspend-workspace**](https://github.com/asermax/herdr-suspend-workspace) | 1 | Suspends a herdr workspace (snapshot layout + agents, close it, restore later from a popup picker). |
+| [**asermax/herdr-suspend-workspace**](https://github.com/asermax/herdr-suspend-workspace) | 3 | Suspends a herdr workspace (snapshot layout + agents, close it, restore later from a popup picker). |
 | [**Keepstateai/cli · herdr**](https://github.com/Keepstateai/cli/tree/main/herdr) | 1 | Shows KeepState sessions, agents, saved points and Cruise receipts in Herdr panes through the ks client. Sends a Herdr notification when a Cruise job finishes. |
 | [**shaun-agent/herder-shelving-skill**](https://github.com/shaun-agent/herder-shelving-skill) | 0 | Guides agents through discovering and safely restoring custom Herdr TUI workspace shelves. |
-| [**anilkmr-a2z/herdr-shelf**](https://github.com/anilkmr-a2z/herdr-shelf) | 0 | Archives agent tabs inactive for days and restores them later with the conversation resumed. |
 | [**yavuzhansarmaz/herdr-archive**](https://github.com/yavuzhansarmaz/herdr-archive) | 0 | Archives Herdr TUI tabs as named restore points with layout, working directories, and agent sessions to free memory, and restores them by hand or after idle days. |
 | [**frega/herdr-suspenders**](https://github.com/frega/herdr-suspenders) | 0 | Suspends a single Herdr tab by snapshotting its layout and agent sessions, closing it, and reviving it later in the same workspace. |
 | [**AndrijaSkontra/herdr-stash**](https://github.com/AndrijaSkontra/herdr-stash) | 0 | Hides a Herdr TUI workspace by saving its tabs, splits, working directories and labels, then closing it. Restores all hidden workspaces with their layout later. |
@@ -583,7 +576,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**pedroloch/herdr-undo-close**](https://github.com/pedroloch/herdr-undo-close) | 5 | Restores recently closed panes or tabs, including their split hierarchy, directories, labels, and launched agents, through a shortcut or history picker. |
+| [**pedroloch/herdr-undo-close**](https://github.com/pedroloch/herdr-undo-close) | 6 | Restores recently closed panes or tabs, including their split hierarchy, directories, labels, and launched agents, through a shortcut or history picker. |
 | [**federbenjamin/herdr-undo-close**](https://github.com/federbenjamin/herdr-undo-close) | 2 | Reopens the pane you just closed in Herdr in the same split, with its old scrollback above a fresh prompt. A Claude Code pane resumes its conversation, and a command that was running returns typed but not run. |
 | [**rchougule/herdr-pane-reopen**](https://github.com/rchougule/herdr-pane-reopen) | 1 | Reopens the last closed pane, tab or workspace in Herdr TUI with its position, directory and split layout, and resumes the coding agent that was running in it. |
 | [**postrednik/herdr-last-pane-guard**](https://github.com/postrednik/herdr-last-pane-guard) | 0 | Reopens a Herdr TUI workspace or tab with its label, folder and position when its last shell exits. Ignores workspace, tab and pane closes made on purpose through the API. |
@@ -597,8 +590,8 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 | Project | Stars | What it does |
 |---|--:|---|
 | [**dmangla3/herdr-fork-from-message**](https://github.com/dmangla3/herdr-fork-from-message) | 4 | Forks a Claude Code or Codex conversation from an earlier user message into a new tab, split pane, or workspace without modifying source transcripts. |
+| [**t4t5/herdr-forkr**](https://github.com/t4t5/herdr-forkr) | 4 | Forks a Claude Code, Codex, Pi, or OpenCode conversation into another Herdr TUI pane, tab, or workspace. |
 | [**calebcauthon/herdr-agent-copy-paste-fork**](https://github.com/calebcauthon/herdr-agent-copy-paste-fork) | 3 | Forks an agent session into a new Herdr pane by copying and pasting, either manually or through a hotkey. |
-| [**t4t5/herdr-forkr**](https://github.com/t4t5/herdr-forkr) | 3 | Forks a Claude Code, Codex, Pi, or OpenCode conversation into another Herdr TUI pane, tab, or workspace. |
 | [**potatoQi/herdr-focused-codex-fork**](https://github.com/potatoQi/herdr-focused-codex-fork) | 0 | Forks the Codex session in the focused Herdr TUI pane into a new pane to its right. |
 | [**owpac/herdr-fork**](https://github.com/owpac/herdr-fork) | 0 | Forks the Claude Code or Codex session of the focused pane into a new split or tab. The original conversation stays unchanged. |
 | [**calebcauthon/handoff**](https://github.com/calebcauthon/handoff) | 0 | Copies a Claude Code conversation from one pane and pastes it as a fork into another pane or a new split. Ships as a Herdr TUI plugin and as a Herdr app mod. |
@@ -629,22 +622,20 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-switch-and-restore-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**pattont/RexAgentRestore**](https://github.com/pattont/RexAgentRestore) | 24 | Imports Herdr workspaces into Rex with their tabs, splits, folders, and agent conversations. |
-| [**tornikegomareli/herdr2rex**](https://github.com/tornikegomareli/herdr2rex) | 14 | Migrates Herdr TUI workspaces to Rex with tabs, splits, folders, and supported agent conversations. Imports Rex sessions back into Herdr and restores Claude Code conversations. |
+| [**pattont/RexAgentRestore**](https://github.com/pattont/RexAgentRestore) | 52 | Imports Herdr workspaces into Rex with their tabs, splits, folders, and agent conversations. |
+| [**tornikegomareli/herdr2rex**](https://github.com/tornikegomareli/herdr2rex) | 21 | Migrates Herdr TUI workspaces to Rex with tabs, splits, folders, and supported agent conversations. Imports Rex sessions back into Herdr and restores Claude Code conversations. |
 | [**yansfil/herdr-remote-handoff**](https://github.com/yansfil/herdr-remote-handoff) | 1 | Transfers Claude Code sessions and workspaces between local and remote Herdr machines via a dedicated CLI. |
 | [**alex-devdone/herdr-hub**](https://github.com/alex-devdone/herdr-hub) | 1 | Describes a herdr session of remote-attach panes as a portable manifest, and rebuild it on any machine. |
 | [**virgile-men/herdr-claude-handoff**](https://github.com/virgile-men/herdr-claude-handoff) | 0 | Moves Claude Code sessions between Herdr TUI panes, Claude Code background sessions, and claude remote-control sessions. |
 
 ### Crash-proof and always-on sessions
 
-*7 projects. Tools that keep terminals and agents alive across disconnects, crashes, and closed views.*
+*5 projects. Tools that keep terminals and agents alive across disconnects, crashes, and closed views.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**mcc0x/herdr-tether**](https://github.com/mcc0x/herdr-tether) | 5 | Keeps local or SSH-backed terminal workloads running after their Herdr TUI view closes and reconnects to them later. |
+| [**emiwltz/pi-personal**](https://github.com/emiwltz/pi-personal) | 3 | Runs a persistent personal Pi coding agent inside herdr-core that restarts automatically after crashes or reboots and is managed through the pp terminal menu. Lets you steer runs, switch models, and exchange files over a built-in Telegram channel. |
 | [**jamescary/mo**](https://github.com/jamescary/mo) | 1 | Runs persistent OMP agent sessions on a remote Mac using tmux and Herdr TUI, with SSH access and optional Telegram control. |
 | [**mphaxise/omarchy-keepalive**](https://github.com/mphaxise/omarchy-keepalive) | 1 | Keeps Herdr agent sessions running on Omarchy with a bar panel, notifications, transcripts, and completion receipts. |
 | [**pasta-disaster/herdr-nook**](https://github.com/pasta-disaster/herdr-nook) | 0 | Opens a floating shell per Herdr TUI workspace and keeps its tmux session running when the popup is hidden. |
-| [**rezzminator/herdr-shield**](https://github.com/rezzminator/herdr-shield) | 0 | Keeps Herdr pane shells and coding agents alive across Herdr server crashes by running them in systemd user services. Linux only. |
 | [**terafin/herdr-restart-always**](https://github.com/terafin/herdr-restart-always) | 0 | Supervises processes running in Herdr agent panes and restarts them after a crash. It works with Claude, Hermes, Codex, Pi, OpenCode, and other pane-based agents. |
-| [**emiwltz/pi-personal**](https://github.com/emiwltz/pi-personal) | 3 | Runs a persistent personal Pi coding agent inside herdr-core that restarts automatically after crashes or reboots and is managed through the pp terminal menu. Lets you steer runs, switch models, and exchange files over a built-in Telegram channel. |

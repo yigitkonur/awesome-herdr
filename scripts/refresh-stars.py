@@ -40,7 +40,7 @@ def fetch(keys):
     return out
 
 
-files = sorted((ROOT / "catalog").glob("[0-9][0-9]-*.md"))
+files = sorted((ROOT / "catalog").glob("[0-9][0-9]-*.md")) + sorted((ROOT / "catalog" / "v1").glob("[0-9][0-9]-*.md"))
 texts = {f: f.read_text().split("\n") for f in files}
 meta = fetch({k for lines in texts.values() for l in lines if (m := ROW.match(l)) and (k := key(m.group(2)))})
 

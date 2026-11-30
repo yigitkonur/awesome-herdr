@@ -4,3 +4,4 @@ node_modules/
 scratch/
 *.json
 CLAUDE.md
+__pycache__/

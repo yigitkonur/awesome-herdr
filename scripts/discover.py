@@ -9,7 +9,7 @@ Sources, in order of signal:
 
 Skips repos already in catalog/*.md or listed in scripts/skipped.txt.
 Classifies candidates with scripts/era.py and writes .tmp/candidates.json (gitignored).
-Usage: python3 scripts/discover.py [--no-github] [--no-code] [--since YYYY-MM-DD] [--era all|new]
+Usage: python3 scripts/discover.py [--no-github] [--no-code] [--since YYYY-MM-DD] [--era all|v2]
 """
 import argparse
 import html
@@ -43,7 +43,7 @@ def get(url):
 
 
 def listed():
-    text = "\n".join(f.read_text() for f in (ROOT / "catalog").glob("*.md")).lower()
+    text = "\n".join(f.read_text() for f in (ROOT / "catalog").rglob("*.md")).lower()
     skipped = (ROOT / "scripts" / "skipped.txt").read_text().lower().split("\n")
     return set(re.findall(r"github\.com/([^/)\s]+/[^/)#\s]+)", text)) | {
         line.split()[0] for line in skipped if line.strip() and not line.startswith("#")
@@ -121,7 +121,7 @@ def main():
     ap.add_argument("--no-github", action="store_true", help="Skip GitHub topic and code searches")
     ap.add_argument("--no-code", action="store_true", help="Skip GitHub code search")
     ap.add_argument("--since", default="", help="Only keep repos pushed on/after YYYY-MM-DD")
-    ap.add_argument("--era", choices=("all", "new"), default="all", help="Filter by era (new drops legacy/missing)")
+    ap.add_argument("--era", choices=("all", "v2"), default="v2", help="Filter by era (v2 drops v1/missing)")
     args = ap.parse_args()
 
     have = listed()
@@ -161,7 +161,7 @@ def main():
             c["era"] = e
             c["era_reason"] = reason
             c["evidence"] = evidence
-            if args.era == "new" and e in ("legacy", "missing"):
+            if args.era == "v2" and e in ("v1", "missing"):
                 continue
             kept[key] = c
         found = kept

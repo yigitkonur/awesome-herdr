@@ -1,18 +1,24 @@
 #!/usr/bin/env python3
-"""Classify awesome-herdr catalog and candidate repos into new-world vs legacy-TUI eras.
+"""Classify awesome-herdr catalog and candidate repos into Herdr v2 vs Herdr v1 eras.
 
-Deterministic rule (default cutoff 2026-10-16T00:00:00Z, when herdr-core & herdr-app went public):
+Definitions:
+  Herdr v2: herdr-core (`hc`, launched 2026-10-16), the Herdr app (`herdr-app`, layouts/mods),
+            and the official mobile apps.
+  Herdr v1: Herdr TUI (`herdr` 0.9.x, last release v0.9.5 on 2026-10-14), `herdr-plugin.toml`
+            plugins, and its socket API.
+
+Deterministic rule (default cutoff 2026-10-16T00:00:00Z):
   1. Repo missing/404/private -> era = "missing"
-  2. Repo pushedAt < cutoff   -> era = "legacy", reason = "age"
-     (If new-world signals are still matched, flag as anomaly in the report; verdict stays legacy.)
+  2. Repo pushedAt < cutoff   -> era = "v1", reason = "age"
+     (If v2 signals are still matched, flag as anomaly in the report; verdict stays v1.)
   3. Otherwise score topics, tree entries, README, and subpath README/SKILL.md:
-     - both new & old signals -> "both"   (reason = "content")
-     - only new signals       -> "new"    (reason = "content")
-     - only old signals       -> "legacy" (reason = "content")
-     - neither                -> "unclear"(reason = "none")
+     - both v2 & v1 signals -> "both"    (reason = "content")
+     - only v2 signals      -> "v2"      (reason = "content")
+     - only v1 signals      -> "v1"      (reason = "content")
+     - neither              -> "unclear" (reason = "none")
 
 Usage:
-  python3 scripts/era.py [--cutoff ISO] [--only owner/repo ...]
+  python3 scripts/era.py [--cutoff ISO] [--only owner/repo ...] [--reuse] [--check-placement]
 """
 from __future__ import annotations
 
@@ -30,6 +36,7 @@ CUTOFF = "2026-10-16T00:00:00Z"
 WINDOW_START = "2026-10-16T00:00:00Z"
 WINDOW_END = "2026-10-30T23:59:59Z"
 MAX_TEXT = 200_000
+OFFICIAL_SUB = "Official Herdr projects and skill"
 
 ROW = re.compile(r"^\| \[\*\*(.+?)\*\*\]\((\S+?)\) \|(?: ([\d,]+|—) \|)? (.*) \|$")
 
@@ -152,7 +159,7 @@ def fetch(repos: set[str] | list[str], subpaths: set[tuple[str, str]] | list[tup
                     readme = blob["text"][:MAX_TEXT]
                     break
             out[k] = {
-                "repo": node.get("nameWithOwner") or k,
+                "repo": k,
                 "pushedAt": node.get("pushedAt") or "",
                 "createdAt": node.get("createdAt") or "",
                 "isArchived": bool(node.get("isArchived")),
@@ -236,7 +243,7 @@ def _score_signals(meta: dict, subpath: str = "") -> tuple[list[str], list[str]]
 def classify(meta: dict | None, cutoff: str = CUTOFF, subpath: str = "") -> tuple[str, str, list[str], bool]:
     """Return (era, reason, evidence, anomaly).
 
-    era is one of: 'new', 'both', 'legacy', 'unclear', 'missing'.
+    era is one of: 'v2', 'both', 'v1', 'unclear', 'missing'.
     """
     if meta is None:
         return "missing", "missing", [], False
@@ -246,14 +253,14 @@ def classify(meta: dict | None, cutoff: str = CUTOFF, subpath: str = "") -> tupl
     evidence = [f"+{e}" for e in new_ev] + [f"-{e}" for e in old_ev]
 
     if pushed_at and pushed_at < cutoff:
-        return "legacy", "age", evidence, bool(new_ev)
+        return "v1", "age", evidence, bool(new_ev)
 
     if new_ev and old_ev:
         return "both", "content", evidence, False
     if new_ev:
-        return "new", "content", evidence, False
+        return "v2", "content", evidence, False
     if old_ev:
-        return "legacy", "content", evidence, False
+        return "v1", "content", evidence, False
     return "unclear", "none", evidence, False
 
 
@@ -262,8 +269,11 @@ def in_window(pushed_at: str) -> bool:
 
 
 def parse_catalog_rows(only: set[str] | None = None) -> list[dict]:
+    cat_dir = ROOT / "catalog"
+    files = sorted(cat_dir.glob("[0-9][0-9]-*.md")) + sorted((cat_dir / "v1").glob("[0-9][0-9]-*.md"))
     rows = []
-    for path in sorted((ROOT / "catalog").glob("[0-9][0-9]-*.md")):
+    for path in files:
+        rel_file = str(path.relative_to(cat_dir))
         sub = ""
         for line in path.read_text().split("\n"):
             if line.startswith("### "):
@@ -276,29 +286,57 @@ def parse_catalog_rows(only: set[str] | None = None) -> list[dict]:
                 rows.append({
                     "label": m.group(1),
                     "url": url,
-                    "repo": repo_key or url,
+                    "repo": repo_key or url.lower(),
                     "repo_key": repo_key,
                     "path": subpath,
-                    "domain_file": path.name,
+                    "domain_file": rel_file,
                     "subcategory": sub,
                 })
     return rows
 
 
-def load_existing_tsv(tsv_path: Path) -> dict[tuple[str, str, str, str], list[str]]:
+def load_existing_tsv(tsv_path: Path) -> dict[tuple[str, str], dict]:
     if not tsv_path.exists():
         return {}
-    existing: dict[tuple[str, str, str, str], list[str]] = {}
+    era_map = {"new": "v2", "legacy": "v1"}
+    existing: dict[tuple[str, str], dict] = {}
     for line in tsv_path.read_text().split("\n")[1:]:
         if not line.strip():
             continue
         cols = line.split("\t")
         if len(cols) >= 9:
-            existing[(cols[0].lower(), cols[1], cols[2], cols[3])] = cols
+            era_val = era_map.get(cols[4], cols[4])
+            ev = [x for x in cols[8].split(",") if x]
+            existing[(cols[0].lower(), cols[1])] = {
+                "repo": cols[0].lower(),
+                "path": cols[1],
+                "era": era_val,
+                "reason": cols[5],
+                "pushed_at": cols[6],
+                "window": cols[7] == "true",
+                "evidence": ev,
+                "anomaly": cols[5] == "age" and any(x.startswith("+") for x in ev),
+            }
     return existing
 
 
-def write_outputs(results: list[dict], cutoff: str, tsv_path: Path, report_path: Path) -> None:
+def find_placement_drift(results: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Return (v1_in_v2, v2_in_v1) placement drift lists."""
+    v1_in_v2 = [
+        r for r in results
+        if not r["domain_file"].startswith("v1/")
+        and r["era"] == "v1"
+        and r["subcategory"] != OFFICIAL_SUB
+    ]
+    v2_in_v1 = [
+        r for r in results
+        if r["domain_file"].startswith("v1/")
+        and r["era"] in ("v2", "both")
+    ]
+    return v1_in_v2, v2_in_v1
+
+
+def write_outputs(results: list[dict], cutoff: str, tsv_path: Path, report_path: Path) -> tuple[list[dict], list[dict]]:
     tsv_lines = ["repo\tpath\tdomain_file\tsubcategory\tera\treason\tpushed_at\twindow\tevidence"]
     for r in results:
         ev = ",".join(r["evidence"])
@@ -312,22 +350,22 @@ def write_outputs(results: list[dict], cutoff: str, tsv_path: Path, report_path:
     reason_counts = Counter((r["era"], r["reason"]) for r in results)
     win_counts = Counter(r["era"] for r in results if r["window"])
     anomalies = [r for r in results if r["anomaly"]]
+    v1_in_v2, v2_in_v1 = find_placement_drift(results)
 
-    by_domain: dict[str, Counter] = defaultdict(Counter)
-    by_sub: dict[tuple[str, str], Counter] = defaultdict(Counter)
+    by_file: dict[str, Counter] = defaultdict(Counter)
     for r in results:
-        by_domain[r["domain_file"]][r["era"]] += 1
-        by_sub[(r["domain_file"], r["subcategory"])][r["era"]] += 1
+        by_file[r["domain_file"]][r["era"]] += 1
 
-    eras_order = ["new", "both", "legacy", "unclear", "missing"]
+    eras_order = ["v2", "both", "v1", "unclear", "missing"]
     rep = [
-        "# Era Classification Report",
+        "# Era Classification Report (Herdr v2 vs Herdr v1)",
         "",
         f"- Cutoff: `{cutoff}`",
         f"- Total catalog rows: **{len(results)}**",
         f"- Window (`2026-10-16` to `2026-10-30`): **{sum(win_counts.values())}** rows "
         f"({', '.join(f'{k}: {win_counts[k]}' for k in eras_order if win_counts[k])})",
-        f"- Anomalies (`age`-legacy with new signals): **{len(anomalies)}**",
+        f"- Anomalies (`age`-v1 with v2 signals): **{len(anomalies)}**",
+        f"- Placement drift: **{len(v1_in_v2)}** v1 rows in v2 files, **{len(v2_in_v1)}** v2/both rows in v1 files",
         "",
         "## Overall counts",
         "",
@@ -350,103 +388,105 @@ def write_outputs(results: list[dict], cutoff: str, tsv_path: Path, report_path:
 
     rep += [
         "",
-        "## Per domain",
+        "## Per file",
         "",
-        "| Domain | Total | new | both | legacy | unclear | missing |",
+        "| File | Total | v2 | both | v1 | unclear | missing |",
         "|---|--:|--:|--:|--:|--:|--:|",
     ]
-    for dom in sorted(by_domain):
-        c = by_domain[dom]
+    for dom in sorted(by_file):
+        c = by_file[dom]
         dt = sum(c.values())
         rep.append(
-            f"| {dom} | {dt} | {c['new']} | {c['both']} | {c['legacy']} | {c['unclear']} | {c['missing']} |"
+            f"| {dom} | {dt} | {c['v2']} | {c['both']} | {c['v1']} | {c['unclear']} | {c['missing']} |"
         )
-
-    heavy_legacy = []
-    for (dom, sub), c in sorted(by_sub.items()):
-        st = sum(c.values())
-        if st and (c["legacy"] / st) >= 0.80:
-            heavy_legacy.append((c["legacy"] / st, st, c["legacy"], dom, sub))
-    heavy_legacy.sort(key=lambda x: (-x[0], -x[1]))
 
     rep += [
         "",
-        f"## Split preview: subcategories >= 80% legacy ({len(heavy_legacy)})",
+        f"## Placement drift ({len(v1_in_v2) + len(v2_in_v1)})",
         "",
-        "| Domain | Subcategory | Legacy / Total | Legacy % |",
-        "|---|---|--:|--:|",
+        f"- `v1` rows in main v2 files (excluding `{OFFICIAL_SUB}`): **{len(v1_in_v2)}**",
+        f"- `v2`/`both` rows in `catalog/v1/`: **{len(v2_in_v1)}**",
+        "",
     ]
-    for pct, st, leg, dom, sub in heavy_legacy:
-        rep.append(f"| {dom} | {sub} | {leg} / {st} | {pct * 100:.1f}% |")
+    for r in (v1_in_v2 + v2_in_v1)[:50]:
+        rep.append(f"- `{r['repo']}` ({r['era']}, {r['domain_file']} / {r['subcategory']})")
 
     if anomalies:
-        rep += ["", "## Anomalies (pushedAt < cutoff but matched new signals)", ""]
+        rep += ["", "## Anomalies (pushedAt < cutoff but matched v2 signals)", ""]
         for r in anomalies:
             rep.append(f"- `{r['repo']}` ({r['pushed_at']}, {r['domain_file']}): {', '.join(r['evidence'])}")
 
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text("\n".join(rep) + "\n")
+    return v1_in_v2, v2_in_v1
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Classify catalog repos into new vs legacy Herdr eras.")
+    ap = argparse.ArgumentParser(description="Classify catalog repos into Herdr v2 vs Herdr v1 eras.")
     ap.add_argument("--cutoff", default=CUTOFF, help="ISO-8601 UTC cutoff timestamp")
     ap.add_argument("--only", nargs="*", help="Only reclassify specific owner/repo entries and merge into scripts/eras.tsv")
+    ap.add_argument("--reuse", action="store_true", help="Reuse existing scripts/eras.tsv entries and fetch only new rows")
+    ap.add_argument("--check-placement", action="store_true", help="Exit 1 if any placement drift exists")
     args = ap.parse_args()
-
-    only_set = {r.lower() for r in args.only} if args.only else None
-    rows = parse_catalog_rows(only=only_set)
-    repos = {r["repo_key"] for r in rows if r["repo_key"]}
-    subpaths = {(r["repo_key"], r["path"]) for r in rows if r["repo_key"] and r["path"]}
-
-    print(f"Fetching metadata for {len(repos)} repos ({len(subpaths)} subpaths)...")
-    meta_map = fetch(repos, subpaths=subpaths)
 
     tsv_path = ROOT / "scripts" / "eras.tsv"
     report_path = ROOT / ".tmp" / "eras-report.md"
+    only_set = {r.lower() for r in args.only} if args.only else None
+    all_rows = parse_catalog_rows(only=None)
+    existing = load_existing_tsv(tsv_path) if (args.reuse or only_set) else {}
 
-    classified_rows = []
-    for r in rows:
+    if args.reuse:
+        to_fetch = [r for r in all_rows if (r["repo"], r["path"]) not in existing]
+    elif only_set:
+        to_fetch = [r for r in all_rows if r["repo_key"] in only_set]
+    else:
+        to_fetch = all_rows
+
+    meta_map: dict[str, dict | None] = {}
+    if to_fetch:
+        repos = {r["repo_key"] for r in to_fetch if r["repo_key"]}
+        subpaths = {(r["repo_key"], r["path"]) for r in to_fetch if r["repo_key"] and r["path"]}
+        print(f"Fetching metadata for {len(repos)} repos ({len(subpaths)} subpaths)...")
+        meta_map = fetch(repos, subpaths=subpaths)
+
+    fetched_results: dict[tuple[str, str], dict] = {}
+    for r in to_fetch:
         meta = meta_map.get(r["repo_key"]) if r["repo_key"] else None
         era, reason, evidence, anomaly = classify(meta, cutoff=args.cutoff, subpath=r["path"])
         pushed_at = (meta or {}).get("pushedAt") or ""
-        classified_rows.append({
-            "repo": (meta or {}).get("repo") or r["repo"],
+        fetched_results[(r["repo"], r["path"])] = {
+            "repo": r["repo"],
             "path": r["path"],
-            "domain_file": r["domain_file"],
-            "subcategory": r["subcategory"],
             "era": era,
             "reason": reason,
             "pushed_at": pushed_at,
             "window": in_window(pushed_at),
             "evidence": evidence,
             "anomaly": anomaly,
+        }
+
+    final_rows = []
+    for r in all_rows:
+        k = (r["repo"], r["path"])
+        info = fetched_results.get(k) or existing.get(k)
+        if info is None:
+            info = {
+                "repo": r["repo"], "path": r["path"], "era": "unclear", "reason": "none",
+                "pushed_at": "", "window": False, "evidence": [], "anomaly": False,
+            }
+        final_rows.append({
+            **info,
+            "domain_file": r["domain_file"],
+            "subcategory": r["subcategory"],
         })
 
-    if only_set and tsv_path.exists():
-        all_rows = parse_catalog_rows(only=None)
-        existing = load_existing_tsv(tsv_path)
-        updated = {(c["repo"].lower(), c["path"], c["domain_file"], c["subcategory"]): c for c in classified_rows}
-        merged = []
-        for r in all_rows:
-            k = (r["repo_key"] or r["repo"].lower(), r["path"], r["domain_file"], r["subcategory"])
-            if k in updated:
-                merged.append(updated[k])
-            elif k in existing:
-                cols = existing[k]
-                merged.append({
-                    "repo": cols[0], "path": cols[1], "domain_file": cols[2], "subcategory": cols[3],
-                    "era": cols[4], "reason": cols[5], "pushed_at": cols[6],
-                    "window": cols[7] == "true",
-                    "evidence": [x for x in cols[8].split(",") if x],
-                    "anomaly": cols[5] == "age" and any(x.startswith("+") for x in cols[8].split(",") if x),
-                })
-        classified_rows = merged
-
-    write_outputs(classified_rows, args.cutoff, tsv_path, report_path)
-    counts = Counter(r["era"] for r in classified_rows)
-    print(f"Wrote {len(classified_rows)} rows to {tsv_path.relative_to(ROOT)} and {report_path.relative_to(ROOT)}")
+    v1_in_v2, v2_in_v1 = write_outputs(final_rows, args.cutoff, tsv_path, report_path)
+    counts = Counter(r["era"] for r in final_rows)
+    print(f"Wrote {len(final_rows)} rows to {tsv_path.relative_to(ROOT)} and {report_path.relative_to(ROOT)}")
     print("Counts:", dict(counts))
+    if args.check_placement and (v1_in_v2 or v2_in_v1):
+        print(f"Placement drift: {len(v1_in_v2)} v1 in v2, {len(v2_in_v1)} v2/both in v1")
+        sys.exit(1)
 
 
 if __name__ == "__main__":

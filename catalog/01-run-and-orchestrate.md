@@ -20,7 +20,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 - [Terminal dashboards and mission-control tabs for agent fleets (23)](#terminal-dashboards-and-mission-control-tabs-for-agent-fleets)
 - [Side panels with worktree, PR and diff cards per agent (6)](#side-panels-with-worktree-pr-and-diff-cards-per-agent)
 - [Durable mailboxes and message queues for agents (14)](#durable-mailboxes-and-message-queues-for-agents)
-- [Peer messaging, mentions and relays between agent panes (14)](#peer-messaging-mentions-and-relays-between-agent-panes)
+- [Peer messaging, mentions and relays between agent panes (15)](#peer-messaging-mentions-and-relays-between-agent-panes)
 - [Shared chat rooms and group channels for agent teams (8)](#shared-chat-rooms-and-group-channels-for-agent-teams)
 - [Agent networks and meshes across machines and people (9)](#agent-networks-and-meshes-across-machines-and-people)
 - [Human-decision queues for blocked agents (7)](#human-decision-queues-for-blocked-agents)
@@ -41,7 +41,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 - [Shared task boards for people and agents (10)](#shared-task-boards-for-people-and-agents)
 - [Task claims and ledgers that agents share (9)](#task-claims-and-ledgers-that-agents-share)
 - [Beads task tracker integrations (4)](#beads-task-tracker-integrations)
-- [Scheduled agent routines and cron jobs (16)](#scheduled-agent-routines-and-cron-jobs)
+- [Scheduled agent routines and cron jobs (18)](#scheduled-agent-routines-and-cron-jobs)
 - [Prompt queues and delayed prompt delivery (11)](#prompt-queues-and-delayed-prompt-delivery)
 - [Event triggers and agent wake-ups (8)](#event-triggers-and-agent-wake-ups)
 - [Queued task runners with review gates (8)](#queued-task-runners-with-review-gates)
@@ -59,7 +59,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ## 1. Run and orchestrate agents
 
-*637 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*640 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr projects and skill
 
@@ -492,7 +492,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Peer messaging, mentions and relays between agent panes
 
-*14 projects. Direct agent-to-agent messaging between Herdr panes through call signs, named mentions, peer discovery, relays and gateways, without a stored mailbox as the main idea.*
+*15 projects. Direct agent-to-agent messaging between Herdr panes through call signs, named mentions, peer discovery, relays and gateways, without a stored mailbox as the main idea.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -510,6 +510,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**AgentWorkforce/herdr-relay-bridge**](https://github.com/AgentWorkforce/herdr-relay-bridge) | 0 | A relay bridge intended to connect Herdr agents as a cooperating team. The source catalog gives no further protocol details. |
 | [**nicobailon/pi-intercom**](https://github.com/nicobailon/pi-intercom) | 630 | Connects Pi coding-agent sessions with direct 1:1 messaging, live status, and guided session handovers. Resolves live Herdr TUI and Herdr app locations and opens missing peer sessions in new Herdr project panes. |
 | [**mrsono0/gjc-herdr**](https://github.com/mrsono0/gjc-herdr) | 0 | Adds a Gajae Code (GJC) plugin for herdr-core (hc) terminals that provides /herdr-send prompt forwarding, /herdr-call local agent invocation, and file-based mailbox tools. Includes optional team-setup hooks for coordinating Claude Code, Antigravity CLI, and Codex panes. |
+| [**Lu7h0r/herdr-mention**](https://github.com/Lu7h0r/herdr-mention) | 0 | Adds a Herdr app popup for @-mentioning panes in the current space or @@-mentioning agents across every space and machine. Inserts an hc send reference into your prompt or delivers a message directly to the target pane via hc. |
 
 ### Shared chat rooms and group channels for agent teams
 
@@ -826,7 +827,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Scheduled agent routines and cron jobs
 
-*16 projects. Schedulers that start agent prompts or commands on cron expressions, intervals or timers in fresh Herdr panes.*
+*18 projects. Schedulers that start agent prompts or commands on cron expressions, intervals or timers in fresh Herdr panes.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -846,6 +847,8 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**aneym/herdr-routines**](https://github.com/aneym/herdr-routines) | 0 | Schedules Herdr TUI agent routines with a daemon and CLI. |
 | [**zerodice0/herdr-booking-task-plugin**](https://github.com/zerodice0/herdr-booking-task-plugin) | 0 | Schedules Herdr TUI agent prompts and local commands with one-time or recurring runs on macOS and Linux. |
 | [**kimsuhan/herdr-scheduler**](https://github.com/kimsuhan/herdr-scheduler) | 5 | Schedules recurring agent prompts and JS watcher scripts directly inside a Herdr app panel without an external daemon, cron job, or CLI. Displays a past-and-upcoming timeline, per-day run history, and runs agents in the background, a space tab, or a dedicated Git worktree. |
+| [**rianvdm/herdr-scheduled-jobs**](https://github.com/rianvdm/herdr-scheduled-jobs) | 0 | Schedules unattended recurring Claude Code runs on macOS via launchd from a Claude Code skill, sending clickable completion notifications or optional Postmark emails. Includes an optional Schedules tab mod for the Herdr app with next-run, pause, log, and run-now controls. |
+| [**tiagokriok/herdr-triggers**](https://github.com/tiagokriok/herdr-triggers) | 0 | Schedules cron, one-off, and webhook triggers that open new Herdr spaces or workspaces running Claude Code, Codex, Pi, or OpenCode. Ships as a Go background service with a TUI editor, agent skill, and Herdr app panel. |
 
 ### Prompt queues and delayed prompt delivery
 

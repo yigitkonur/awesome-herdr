@@ -20,7 +20,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 - [Self-hosted web terminals for Herdr sessions (22)](#self-hosted-web-terminals-for-herdr-sessions)
 - [Phone web dashboards that list agents and answer prompts (39)](#phone-web-dashboards-that-list-agents-and-answer-prompts)
 - [Chat-style phone web apps with transcripts, approvals and voice input (13)](#chat-style-phone-web-apps-with-transcripts-approvals-and-voice-input)
-- [Live session sharing, Cloudflare tunnels and cloud relays (10)](#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
+- [Live session sharing, Cloudflare tunnels and cloud relays (11)](#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
 - [Stream Deck, OpenDeck and Ulanzi agent key grids (15)](#stream-deck-opendeck-and-ulanzi-agent-key-grids)
 - [Macro pads, dials and programmable keyboards (14)](#macro-pads-dials-and-programmable-keyboards)
 - [MIDI controllers and pad surfaces (5)](#midi-controllers-and-pad-surfaces)
@@ -40,8 +40,8 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 - [Listening ports, dev servers and leftover processes (12)](#listening-ports-dev-servers-and-leftover-processes)
 - [Dev-service dashboards and process managers (7)](#dev-service-dashboards-and-process-managers)
 - [Docker, Kubernetes, cluster, cloud and scheduler operations panes (14)](#docker-kubernetes-cluster-cloud-and-scheduler-operations-panes)
-- [Auto-approve and auto-enter helpers for agent prompts (6)](#auto-approve-and-auto-enter-helpers-for-agent-prompts)
-- [Keep-awake and sleep control while agents work (14)](#keep-awake-and-sleep-control-while-agents-work)
+- [Auto-approve and auto-enter helpers for agent prompts (7)](#auto-approve-and-auto-enter-helpers-for-agent-prompts)
+- [Keep-awake and sleep control while agents work (18)](#keep-awake-and-sleep-control-while-agents-work)
 - [Per-tab, per-pane and per-workspace notes and scratchpads (11)](#per-tab-per-pane-and-per-workspace-notes-and-scratchpads)
 - [Markdown notebooks, outliners and searchable note managers (5)](#markdown-notebooks-outliners-and-searchable-note-managers)
 - [To-do lists and task logs in a pane or popup (9)](#to-do-lists-and-task-logs-in-a-pane-or-popup)
@@ -69,7 +69,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ## 7. Apps, companion integrations, and installation
 
-*689 projects. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.*
+*695 projects. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.*
 
 ### Native macOS terminal clients for Herdr
 
@@ -523,7 +523,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Live session sharing, Cloudflare tunnels and cloud relays
 
-*10 projects. Tools that share a live Herdr session with a teammate or expose it to phones and browsers through Cloudflare tunnels, private URLs and cloud relays.*
+*11 projects. Tools that share a live Herdr session with a teammate or expose it to phones and browsers through Cloudflare tunnels, private URLs and cloud relays.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -539,6 +539,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**4noha/herdr-drover**](https://github.com/4noha/herdr-drover) | 0 | Syncs Herdr TUI sessions across machines and connects browser or phone terminals through a cloud relay. |
 | [**sina85/herdr-mobile**](https://github.com/sina85/herdr-mobile) | 0 | Controls a local Herdr session from a mobile-first web panel through Cloudflare Tunnel and Access. |
 | [**baphuongna/herdgate**](https://github.com/baphuongna/herdgate) | 0 | Relays Herdr TUI and herdr-core sessions to browsers, a phone PWA, and Herdr Mobile over outbound WebSockets and SSH with Noise end-to-end encryption. Includes device pairing, opt-in push wake notifications, a Herdr TUI plugin, and a Herdr app mod. |
+| [**jtsang4/herdr-share**](https://github.com/jtsang4/herdr-share) | 0 | Shares a live herdr-core or Herdr app terminal session through a self-hosted relay using end-to-end encrypted browser links without resizing your terminal. Lets you toggle viewers between view-only and interactive typing from a Cmd+Shift+S Herdr app dialog, the CLI, or a bundled agent skill. |
 
 ### Stream Deck, OpenDeck and Ulanzi agent key grids
 
@@ -896,7 +897,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Auto-approve and auto-enter helpers for agent prompts
 
-*6 projects. Helpers that press Enter, approve permission prompts or plan-mode dialogs, or answer recognized prompts so agents keep working unattended.*
+*7 projects. Helpers that press Enter, approve permission prompts or plan-mode dialogs, or answer recognized prompts so agents keep working unattended.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -906,10 +907,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**jerryfane/herdr-plan-approve**](https://github.com/jerryfane/herdr-plan-approve) | 1 | Approves Claude Code plan-mode dialogs automatically in Herdr so agents can transition to execution without pauses. |
 | [**Githubwujinming/pi-guardian**](https://github.com/Githubwujinming/pi-guardian) | 0 | Monitors a Herdr TUI worker pane from Pi, responds to recognized prompts, and escalates questions or stalls. |
 | [**moonquddus/cruise-ctrl**](https://github.com/moonquddus/cruise-ctrl) | 0 | Answers Claude Code permission prompts with Yes so long tasks keep going, as a wrapper script plus a Herdr plugin and app mod. Passes your keyboard through so you can still intervene. |
+| [**iyk2h/herdr-approvals**](https://github.com/iyk2h/herdr-approvals) | 0 | Monitors local Codex permission requests in a Herdr app panel or compact bar and sends numbered replies manually or after a configurable per-agent countdown. Includes a backup-safe Python installer and a test suite. |
 
 ### Keep-awake and sleep control while agents work
 
-*14 projects. Plugins that keep a Mac, Linux or Windows machine awake while agents work and let it sleep or shut down once they finish.*
+*18 projects. Plugins that keep a Mac, Linux or Windows machine awake while agents work and let it sleep or shut down once they finish.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -927,6 +929,10 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**andymartinezot/avocado-keep-awake**](https://github.com/andymartinezot/avocado-keep-awake) | 2 | Keeps macOS awake via caffeinate while Herdr TUI or Herdr app agents are working, on a schedule, or always on. Provides a mode-picker panel, Herdr actions, an optional tab-bar badge, and a CLI. |
 | [**jrobertojunior/herdr-caffe**](https://github.com/jrobertojunior/herdr-caffe) | 1 | Adds a toggle button to the Herdr app tab bar that prevents display and idle sleep using caffeinate on macOS and gnome-session-inhibit or systemd-inhibit on Linux. Releases its own sleep lock automatically when Herdr quits or when clicked again. |
 | [**Lapis0875/herdr-caffeinate**](https://github.com/Lapis0875/herdr-caffeinate) | 1 | Keeps a Mac awake from a Herdr app toolbar chip and menu with On, Agent, and Timer modes, optional display-on support, and power-adapter triggers. Includes a guarded closed-lid mode with battery, thermal, and root fail-safe cutoffs, plus English and Korean localization. |
+| [**amuif/herdr-keep-awake**](https://github.com/amuif/herdr-keep-awake) | 0 | Adds a status-bar dropdown to the Herdr app that prevents sleep always, only while agents are running, or never. Works across macOS, Linux, and Windows without external dependencies. |
+| [**dominikwozniak/herdr-keep-awake**](https://github.com/dominikwozniak/herdr-keep-awake) | 0 | Adds a tab-bar toggle to the Herdr app on macOS that runs caffeinate through herdr-core (hc) to keep the display and Mac awake while coding agents work. Remembers the toggle across restarts and cleans up automatically when Herdr quits or crashes. |
+| [**murtuzaalisurti/herdr-keep-awake**](https://github.com/murtuzaalisurti/herdr-keep-awake) | 0 | Keeps a Windows PC awake while any Herdr agent is working and lets it sleep normally once agents finish or wait for input. Runs a PowerShell watcher in herdr-core toggled from the Herdr app command palette, with an optional start-at-login switch. |
+| [**Umupa/herdr-better-awake**](https://github.com/Umupa/herdr-better-awake) | 0 | Adds a coffee-cup toggle mod to the Herdr app status bar that prevents system or display sleep until clicked again, for a set timer, or until all agents finish. Uses caffeinate on macOS, systemd-inhibit on Linux, and PowerShell on Windows. |
 
 ### Per-tab, per-pane and per-workspace notes and scratchpads
 

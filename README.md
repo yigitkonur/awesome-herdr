@@ -30,7 +30,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ## Contents
 
-1. [Run and orchestrate agents (637)](#1-run-and-orchestrate-agents)
+1. [Run and orchestrate agents (640)](#1-run-and-orchestrate-agents)
    - [Official Herdr projects and skill (5)](catalog/01-run-and-orchestrate.md#official-herdr-projects-and-skill)
    - [Skills that teach agents to operate Herdr (13)](catalog/01-run-and-orchestrate.md#skills-that-teach-agents-to-operate-herdr)
    - [Orchestration skills for lead agents (35)](catalog/01-run-and-orchestrate.md#orchestration-skills-for-lead-agents)
@@ -49,7 +49,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Terminal dashboards and mission-control tabs for agent fleets (23)](catalog/01-run-and-orchestrate.md#terminal-dashboards-and-mission-control-tabs-for-agent-fleets)
    - [Side panels with worktree, PR and diff cards per agent (6)](catalog/01-run-and-orchestrate.md#side-panels-with-worktree-pr-and-diff-cards-per-agent)
    - [Durable mailboxes and message queues for agents (14)](catalog/01-run-and-orchestrate.md#durable-mailboxes-and-message-queues-for-agents)
-   - [Peer messaging, mentions and relays between agent panes (14)](catalog/01-run-and-orchestrate.md#peer-messaging-mentions-and-relays-between-agent-panes)
+   - [Peer messaging, mentions and relays between agent panes (15)](catalog/01-run-and-orchestrate.md#peer-messaging-mentions-and-relays-between-agent-panes)
    - [Shared chat rooms and group channels for agent teams (8)](catalog/01-run-and-orchestrate.md#shared-chat-rooms-and-group-channels-for-agent-teams)
    - [Agent networks and meshes across machines and people (9)](catalog/01-run-and-orchestrate.md#agent-networks-and-meshes-across-machines-and-people)
    - [Human-decision queues for blocked agents (7)](catalog/01-run-and-orchestrate.md#human-decision-queues-for-blocked-agents)
@@ -70,7 +70,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Shared task boards for people and agents (10)](catalog/01-run-and-orchestrate.md#shared-task-boards-for-people-and-agents)
    - [Task claims and ledgers that agents share (9)](catalog/01-run-and-orchestrate.md#task-claims-and-ledgers-that-agents-share)
    - [Beads task tracker integrations (4)](catalog/01-run-and-orchestrate.md#beads-task-tracker-integrations)
-   - [Scheduled agent routines and cron jobs (16)](catalog/01-run-and-orchestrate.md#scheduled-agent-routines-and-cron-jobs)
+   - [Scheduled agent routines and cron jobs (18)](catalog/01-run-and-orchestrate.md#scheduled-agent-routines-and-cron-jobs)
    - [Prompt queues and delayed prompt delivery (11)](catalog/01-run-and-orchestrate.md#prompt-queues-and-delayed-prompt-delivery)
    - [Event triggers and agent wake-ups (8)](catalog/01-run-and-orchestrate.md#event-triggers-and-agent-wake-ups)
    - [Queued task runners with review gates (8)](catalog/01-run-and-orchestrate.md#queued-task-runners-with-review-gates)
@@ -83,79 +83,79 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Pi extensions that control Herdr (8)](catalog/01-run-and-orchestrate.md#pi-extensions-that-control-herdr)
    - [Pi sidebars, trees and subagent viewers (5)](catalog/01-run-and-orchestrate.md#pi-sidebars-trees-and-subagent-viewers)
    - [Oh My Pi orchestration and viewers (9)](catalog/01-run-and-orchestrate.md#oh-my-pi-orchestration-and-viewers)
-2. [Herdr app layouts, mods, and themes (1067)](#2-herdr-app-layouts-mods-and-themes)
-   - [Herdr app multi-layout packs (14)](catalog/02-herdr-app.md#herdr-app-multi-layout-packs)
-   - [Herdr app multi-mod bundles and personal collections (52)](catalog/02-herdr-app.md#herdr-app-multi-mod-bundles-and-personal-collections)
-   - [Herdr app status-column boards such as Needs you, Working and Done (10)](catalog/02-herdr-app.md#herdr-app-status-column-boards-such-as-needs-you-working-and-done)
-   - [Herdr app multi-agent orchestration and supervisor panels (33)](catalog/02-herdr-app.md#herdr-app-multi-agent-orchestration-and-supervisor-panels)
-   - [Herdr app Spaces sidebars with worktrees, branches and agent status (21)](catalog/02-herdr-app.md#herdr-app-spaces-sidebars-with-worktrees-branches-and-agent-status)
-   - [Herdr app one-list sidebars merging Spaces, tabs and agents (15)](catalog/02-herdr-app.md#herdr-app-one-list-sidebars-merging-spaces-tabs-and-agents)
-   - [Herdr app sidebars grouped by machine and host (10)](catalog/02-herdr-app.md#herdr-app-sidebars-grouped-by-machine-and-host)
-   - [Herdr app compact sidebar and borderless window layouts (24)](catalog/02-herdr-app.md#herdr-app-compact-sidebar-and-borderless-window-layouts)
-   - [Herdr app layouts with built-in usage and system panels (8)](catalog/02-herdr-app.md#herdr-app-layouts-with-built-in-usage-and-system-panels)
-   - [Herdr app layouts that look like a code editor (17)](catalog/02-herdr-app.md#herdr-app-layouts-that-look-like-a-code-editor)
-   - [Herdr app layouts with Files, Changes and Git panels (28)](catalog/02-herdr-app.md#herdr-app-layouts-with-files-changes-and-git-panels)
-   - [Herdr app dark and monochrome minimal layouts (11)](catalog/02-herdr-app.md#herdr-app-dark-and-monochrome-minimal-layouts)
-   - [Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula (24)](catalog/02-herdr-app.md#herdr-app-layouts-in-named-color-palettes-such-as-catppuccin-nord-and-dracula)
-   - [Herdr app glass, islands and floating-card layouts (18)](catalog/02-herdr-app.md#herdr-app-glass-islands-and-floating-card-layouts)
-   - [Herdr app layouts that imitate other desktops, apps and devices (25)](catalog/02-herdr-app.md#herdr-app-layouts-that-imitate-other-desktops-apps-and-devices)
-   - [Herdr app cyberpunk, sci-fi and anime layouts (29)](catalog/02-herdr-app.md#herdr-app-cyberpunk-sci-fi-and-anime-layouts)
-   - [Herdr app pixel-art RPG, retro game and franchise layouts (20)](catalog/02-herdr-app.md#herdr-app-pixel-art-rpg-retro-game-and-franchise-layouts)
-   - [Herdr app pixel-art offices, buildings and coworker scenes (19)](catalog/02-herdr-app.md#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
-   - [Herdr app animated pets, creatures and farm scenes (23)](catalog/02-herdr-app.md#herdr-app-animated-pets-creatures-and-farm-scenes)
-   - [Herdr app airport, sports and ship scene layouts (10)](catalog/02-herdr-app.md#herdr-app-airport-sports-and-ship-scene-layouts)
+2. [Herdr app layouts, mods, and themes (1542)](#2-herdr-app-layouts-mods-and-themes)
+   - [Herdr app multi-layout packs (18)](catalog/02-herdr-app.md#herdr-app-multi-layout-packs)
+   - [Herdr app multi-mod bundles and personal collections (100)](catalog/02-herdr-app.md#herdr-app-multi-mod-bundles-and-personal-collections)
+   - [Herdr app status-column boards such as Needs you, Working and Done (16)](catalog/02-herdr-app.md#herdr-app-status-column-boards-such-as-needs-you-working-and-done)
+   - [Herdr app multi-agent orchestration and supervisor panels (46)](catalog/02-herdr-app.md#herdr-app-multi-agent-orchestration-and-supervisor-panels)
+   - [Herdr app Spaces sidebars with worktrees, branches and agent status (32)](catalog/02-herdr-app.md#herdr-app-spaces-sidebars-with-worktrees-branches-and-agent-status)
+   - [Herdr app one-list sidebars merging Spaces, tabs and agents (27)](catalog/02-herdr-app.md#herdr-app-one-list-sidebars-merging-spaces-tabs-and-agents)
+   - [Herdr app sidebars grouped by machine and host (12)](catalog/02-herdr-app.md#herdr-app-sidebars-grouped-by-machine-and-host)
+   - [Herdr app compact sidebar and borderless window layouts (33)](catalog/02-herdr-app.md#herdr-app-compact-sidebar-and-borderless-window-layouts)
+   - [Herdr app layouts with built-in usage and system panels (14)](catalog/02-herdr-app.md#herdr-app-layouts-with-built-in-usage-and-system-panels)
+   - [Herdr app layouts that look like a code editor (23)](catalog/02-herdr-app.md#herdr-app-layouts-that-look-like-a-code-editor)
+   - [Herdr app layouts with Files, Changes and Git panels (46)](catalog/02-herdr-app.md#herdr-app-layouts-with-files-changes-and-git-panels)
+   - [Herdr app dark and monochrome minimal layouts (17)](catalog/02-herdr-app.md#herdr-app-dark-and-monochrome-minimal-layouts)
+   - [Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula (35)](catalog/02-herdr-app.md#herdr-app-layouts-in-named-color-palettes-such-as-catppuccin-nord-and-dracula)
+   - [Herdr app glass, islands and floating-card layouts (28)](catalog/02-herdr-app.md#herdr-app-glass-islands-and-floating-card-layouts)
+   - [Herdr app layouts that imitate other desktops, apps and devices (36)](catalog/02-herdr-app.md#herdr-app-layouts-that-imitate-other-desktops-apps-and-devices)
+   - [Herdr app cyberpunk, sci-fi and anime layouts (48)](catalog/02-herdr-app.md#herdr-app-cyberpunk-sci-fi-and-anime-layouts)
+   - [Herdr app pixel-art RPG, retro game and franchise layouts (42)](catalog/02-herdr-app.md#herdr-app-pixel-art-rpg-retro-game-and-franchise-layouts)
+   - [Herdr app pixel-art offices, buildings and coworker scenes (26)](catalog/02-herdr-app.md#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
+   - [Herdr app animated pets, creatures and farm scenes (35)](catalog/02-herdr-app.md#herdr-app-animated-pets-creatures-and-farm-scenes)
+   - [Herdr app airport, sports and ship scene layouts (13)](catalog/02-herdr-app.md#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app automatic tab and space namers (15)](catalog/02-herdr-app.md#herdr-app-automatic-tab-and-space-namers)
-   - [Herdr app space folders, groups and tab groups (24)](catalog/02-herdr-app.md#herdr-app-space-folders-groups-and-tab-groups)
-   - [Herdr app space icons, avatars and sidebar branding (11)](catalog/02-herdr-app.md#herdr-app-space-icons-avatars-and-sidebar-branding)
-   - [Herdr app pane headers, terminal IDs and agent labels (11)](catalog/02-herdr-app.md#herdr-app-pane-headers-terminal-ids-and-agent-labels)
-   - [Herdr app closing, pinning and archiving spaces and tabs (12)](catalog/02-herdr-app.md#herdr-app-closing-pinning-and-archiving-spaces-and-tabs)
-   - [Herdr app interface tweaks and translations (8)](catalog/02-herdr-app.md#herdr-app-interface-tweaks-and-translations)
-   - [Herdr app inboxes of agents waiting on you (31)](catalog/02-herdr-app.md#herdr-app-inboxes-of-agents-waiting-on-you)
-   - [Herdr app desktop and phone alerts for finished agents (7)](catalog/02-herdr-app.md#herdr-app-desktop-and-phone-alerts-for-finished-agents)
-   - [Herdr app go-to popups and number shortcuts for spaces, tabs and agents (12)](catalog/02-herdr-app.md#herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents)
-   - [Herdr app pane focus, movement and resize keys (15)](catalog/02-herdr-app.md#herdr-app-pane-focus-movement-and-resize-keys)
-   - [Herdr app dialogs that open a repository or branch as a new space (13)](catalog/02-herdr-app.md#herdr-app-dialogs-that-open-a-repository-or-branch-as-a-new-space)
-   - [Herdr app docks, floating terminals and command launchers (15)](catalog/02-herdr-app.md#herdr-app-docks-floating-terminals-and-command-launchers)
-   - [Herdr app agent restart, resume and session restore (19)](catalog/02-herdr-app.md#herdr-app-agent-restart-resume-and-session-restore)
-   - [Herdr app past-session search and history browsers (14)](catalog/02-herdr-app.md#herdr-app-past-session-search-and-history-browsers)
-   - [Herdr app plan-usage gauges in the status bar (20)](catalog/02-herdr-app.md#herdr-app-plan-usage-gauges-in-the-status-bar)
-   - [Herdr app per-provider quota panels and Claude account switchers (27)](catalog/02-herdr-app.md#herdr-app-per-provider-quota-panels-and-claude-account-switchers)
-   - [Herdr app token, cost and context usage dashboards (12)](catalog/02-herdr-app.md#herdr-app-token-cost-and-context-usage-dashboards)
-   - [Herdr app machine vitals and resource monitors (11)](catalog/02-herdr-app.md#herdr-app-machine-vitals-and-resource-monitors)
-   - [Herdr app live diagrams of agents and their helpers (12)](catalog/02-herdr-app.md#herdr-app-live-diagrams-of-agents-and-their-helpers)
-   - [Herdr app chat views for agent terminals (10)](catalog/02-herdr-app.md#herdr-app-chat-views-for-agent-terminals)
+   - [Herdr app space folders, groups and tab groups (32)](catalog/02-herdr-app.md#herdr-app-space-folders-groups-and-tab-groups)
+   - [Herdr app space icons, avatars and sidebar branding (15)](catalog/02-herdr-app.md#herdr-app-space-icons-avatars-and-sidebar-branding)
+   - [Herdr app pane headers, terminal IDs and agent labels (13)](catalog/02-herdr-app.md#herdr-app-pane-headers-terminal-ids-and-agent-labels)
+   - [Herdr app closing, pinning and archiving spaces and tabs (18)](catalog/02-herdr-app.md#herdr-app-closing-pinning-and-archiving-spaces-and-tabs)
+   - [Herdr app interface tweaks and translations (12)](catalog/02-herdr-app.md#herdr-app-interface-tweaks-and-translations)
+   - [Herdr app inboxes of agents waiting on you (40)](catalog/02-herdr-app.md#herdr-app-inboxes-of-agents-waiting-on-you)
+   - [Herdr app desktop and phone alerts for finished agents (9)](catalog/02-herdr-app.md#herdr-app-desktop-and-phone-alerts-for-finished-agents)
+   - [Herdr app go-to popups and number shortcuts for spaces, tabs and agents (13)](catalog/02-herdr-app.md#herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents)
+   - [Herdr app pane focus, movement and resize keys (24)](catalog/02-herdr-app.md#herdr-app-pane-focus-movement-and-resize-keys)
+   - [Herdr app dialogs that open a repository or branch as a new space (15)](catalog/02-herdr-app.md#herdr-app-dialogs-that-open-a-repository-or-branch-as-a-new-space)
+   - [Herdr app docks, floating terminals and command launchers (19)](catalog/02-herdr-app.md#herdr-app-docks-floating-terminals-and-command-launchers)
+   - [Herdr app agent restart, resume and session restore (25)](catalog/02-herdr-app.md#herdr-app-agent-restart-resume-and-session-restore)
+   - [Herdr app past-session search and history browsers (16)](catalog/02-herdr-app.md#herdr-app-past-session-search-and-history-browsers)
+   - [Herdr app plan-usage gauges in the status bar (27)](catalog/02-herdr-app.md#herdr-app-plan-usage-gauges-in-the-status-bar)
+   - [Herdr app per-provider quota panels and Claude account switchers (36)](catalog/02-herdr-app.md#herdr-app-per-provider-quota-panels-and-claude-account-switchers)
+   - [Herdr app token, cost and context usage dashboards (22)](catalog/02-herdr-app.md#herdr-app-token-cost-and-context-usage-dashboards)
+   - [Herdr app machine vitals and resource monitors (15)](catalog/02-herdr-app.md#herdr-app-machine-vitals-and-resource-monitors)
+   - [Herdr app live diagrams of agents and their helpers (14)](catalog/02-herdr-app.md#herdr-app-live-diagrams-of-agents-and-their-helpers)
+   - [Herdr app chat views for agent terminals (14)](catalog/02-herdr-app.md#herdr-app-chat-views-for-agent-terminals)
    - [Herdr app prompt history, turn summaries and agent timelines (12)](catalog/02-herdr-app.md#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
-   - [Herdr app Git sidebar for staging, stashing and branch switching (21)](catalog/02-herdr-app.md#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
-   - [Herdr app branch-graph overlays with merge and rebase actions (6)](catalog/02-herdr-app.md#herdr-app-branch-graph-overlays-with-merge-and-rebase-actions)
-   - [Herdr app code-review panes with inline comments and threads (26)](catalog/02-herdr-app.md#herdr-app-code-review-panes-with-inline-comments-and-threads)
+   - [Herdr app Git sidebar for staging, stashing and branch switching (28)](catalog/02-herdr-app.md#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
+   - [Herdr app branch-graph overlays with merge and rebase actions (8)](catalog/02-herdr-app.md#herdr-app-branch-graph-overlays-with-merge-and-rebase-actions)
+   - [Herdr app code-review panes with inline comments and threads (29)](catalog/02-herdr-app.md#herdr-app-code-review-panes-with-inline-comments-and-threads)
    - [Herdr app Plannotator, Roborev and plan-review panes (7)](catalog/02-herdr-app.md#herdr-app-plannotator-roborev-and-plan-review-panes)
-   - [Herdr app GitHub and GitLab pull request panels (23)](catalog/02-herdr-app.md#herdr-app-github-and-gitlab-pull-request-panels)
-   - [Herdr app worktree setup and per-worktree helpers (10)](catalog/02-herdr-app.md#herdr-app-worktree-setup-and-per-worktree-helpers)
-   - [Herdr app file explorers and Files panel upgrades (17)](catalog/02-herdr-app.md#herdr-app-file-explorers-and-files-panel-upgrades)
-   - [Herdr app Markdown readers and file previewers (18)](catalog/02-herdr-app.md#herdr-app-markdown-readers-and-file-previewers)
-   - [Herdr app file and content search dialogs (4)](catalog/02-herdr-app.md#herdr-app-file-and-content-search-dialogs)
-   - [Herdr app editors and open-in-editor actions (10)](catalog/02-herdr-app.md#herdr-app-editors-and-open-in-editor-actions)
-   - [Herdr app note-taking panes and scratchpads (13)](catalog/02-herdr-app.md#herdr-app-note-taking-panes-and-scratchpads)
-   - [Herdr app embedded browsers and window viewers (9)](catalog/02-herdr-app.md#herdr-app-embedded-browsers-and-window-viewers)
-   - [Herdr app diagram, drawing and generated-UI panes (8)](catalog/02-herdr-app.md#herdr-app-diagram-drawing-and-generated-ui-panes)
-   - [Herdr app copy, quote, selection and dictation helpers (15)](catalog/02-herdr-app.md#herdr-app-copy-quote-selection-and-dictation-helpers)
-   - [Herdr app Linear issue panels (8)](catalog/02-herdr-app.md#herdr-app-linear-issue-panels)
-   - [Herdr app GitHub, Jira and self-hosted issue panels (13)](catalog/02-herdr-app.md#herdr-app-github-jira-and-self-hosted-issue-panels)
-   - [Herdr app spec, plan-file and ticket-file panels (8)](catalog/02-herdr-app.md#herdr-app-spec-plan-file-and-ticket-file-panels)
-   - [Herdr app project task boards and to-do lists (18)](catalog/02-herdr-app.md#herdr-app-project-task-boards-and-to-do-lists)
-   - [Herdr app deployment, CI and monitoring panels (7)](catalog/02-herdr-app.md#herdr-app-deployment-ci-and-monitoring-panels)
-   - [Herdr app container, database and cloud browsers (12)](catalog/02-herdr-app.md#herdr-app-container-database-and-cloud-browsers)
-   - [Herdr app task runners, simulators and device launchers (5)](catalog/02-herdr-app.md#herdr-app-task-runners-simulators-and-device-launchers)
-   - [Herdr app dialogs for connecting spaces to other machines (9)](catalog/02-herdr-app.md#herdr-app-dialogs-for-connecting-spaces-to-other-machines)
-   - [Herdr app panels for design, API and developer tools (13)](catalog/02-herdr-app.md#herdr-app-panels-for-design-api-and-developer-tools)
-   - [Herdr app listening-port viewers (4)](catalog/02-herdr-app.md#herdr-app-listening-port-viewers)
-   - [Herdr app now-playing bars and media players (7)](catalog/02-herdr-app.md#herdr-app-now-playing-bars-and-media-players)
-   - [Herdr app games, timers and break-time extras (7)](catalog/02-herdr-app.md#herdr-app-games-timers-and-break-time-extras)
+   - [Herdr app GitHub and GitLab pull request panels (32)](catalog/02-herdr-app.md#herdr-app-github-and-gitlab-pull-request-panels)
+   - [Herdr app worktree setup and per-worktree helpers (15)](catalog/02-herdr-app.md#herdr-app-worktree-setup-and-per-worktree-helpers)
+   - [Herdr app file explorers and Files panel upgrades (26)](catalog/02-herdr-app.md#herdr-app-file-explorers-and-files-panel-upgrades)
+   - [Herdr app Markdown readers and file previewers (30)](catalog/02-herdr-app.md#herdr-app-markdown-readers-and-file-previewers)
+   - [Herdr app file and content search dialogs (6)](catalog/02-herdr-app.md#herdr-app-file-and-content-search-dialogs)
+   - [Herdr app editors and open-in-editor actions (15)](catalog/02-herdr-app.md#herdr-app-editors-and-open-in-editor-actions)
+   - [Herdr app note-taking panes and scratchpads (15)](catalog/02-herdr-app.md#herdr-app-note-taking-panes-and-scratchpads)
+   - [Herdr app embedded browsers and window viewers (12)](catalog/02-herdr-app.md#herdr-app-embedded-browsers-and-window-viewers)
+   - [Herdr app diagram, drawing and generated-UI panes (13)](catalog/02-herdr-app.md#herdr-app-diagram-drawing-and-generated-ui-panes)
+   - [Herdr app copy, quote, selection and dictation helpers (22)](catalog/02-herdr-app.md#herdr-app-copy-quote-selection-and-dictation-helpers)
+   - [Herdr app Linear issue panels (9)](catalog/02-herdr-app.md#herdr-app-linear-issue-panels)
+   - [Herdr app GitHub, Jira and self-hosted issue panels (21)](catalog/02-herdr-app.md#herdr-app-github-jira-and-self-hosted-issue-panels)
+   - [Herdr app spec, plan-file and ticket-file panels (15)](catalog/02-herdr-app.md#herdr-app-spec-plan-file-and-ticket-file-panels)
+   - [Herdr app project task boards and to-do lists (33)](catalog/02-herdr-app.md#herdr-app-project-task-boards-and-to-do-lists)
+   - [Herdr app deployment, CI and monitoring panels (8)](catalog/02-herdr-app.md#herdr-app-deployment-ci-and-monitoring-panels)
+   - [Herdr app container, database and cloud browsers (16)](catalog/02-herdr-app.md#herdr-app-container-database-and-cloud-browsers)
+   - [Herdr app task runners, simulators and device launchers (7)](catalog/02-herdr-app.md#herdr-app-task-runners-simulators-and-device-launchers)
+   - [Herdr app dialogs for connecting spaces to other machines (15)](catalog/02-herdr-app.md#herdr-app-dialogs-for-connecting-spaces-to-other-machines)
+   - [Herdr app panels for design, API and developer tools (24)](catalog/02-herdr-app.md#herdr-app-panels-for-design-api-and-developer-tools)
+   - [Herdr app listening-port viewers (8)](catalog/02-herdr-app.md#herdr-app-listening-port-viewers)
+   - [Herdr app now-playing bars and media players (8)](catalog/02-herdr-app.md#herdr-app-now-playing-bars-and-media-players)
+   - [Herdr app games, timers and break-time extras (12)](catalog/02-herdr-app.md#herdr-app-games-timers-and-break-time-extras)
    - [Herdr app mail, calendar, chat and watchlist panels (13)](catalog/02-herdr-app.md#herdr-app-mail-calendar-chat-and-watchlist-panels)
-   - [Herdr app mod managers, updaters and launchers (16)](catalog/02-herdr-app.md#herdr-app-mod-managers-updaters-and-launchers)
-   - [Herdr app color themes and theme generators (13)](catalog/02-herdr-app.md#herdr-app-color-themes-and-theme-generators)
+   - [Herdr app mod managers, updaters and launchers (19)](catalog/02-herdr-app.md#herdr-app-mod-managers-updaters-and-launchers)
+   - [Herdr app color themes and theme generators (18)](catalog/02-herdr-app.md#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (5)](catalog/02-herdr-app.md#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Connect through MCP and the socket API (339)](#3-connect-through-mcp-and-the-socket-api)
+3. [Connect through MCP and the socket API (341)](#3-connect-through-mcp-and-the-socket-api)
    - [MCP servers for controlling Herdr panes and agents (10)](catalog/03-mcp-and-socket-api.md#mcp-servers-for-controlling-herdr-panes-and-agents)
    - [MCP bridges for ChatGPT, Claude Desktop and web assistants (6)](catalog/03-mcp-and-socket-api.md#mcp-bridges-for-chatgpt-claude-desktop-and-web-assistants)
    - [MCP and ACP adapters for specific agent hosts (4)](catalog/03-mcp-and-socket-api.md#mcp-and-acp-adapters-for-specific-agent-hosts)
@@ -186,7 +186,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Windows and WSL toast notifications (4)](catalog/03-mcp-and-socket-api.md#windows-and-wsl-toast-notifications)
    - [Cross-platform and remote-host desktop notifiers (4)](catalog/03-mcp-and-socket-api.md#cross-platform-and-remote-host-desktop-notifiers)
    - [Persistent popups, inboxes and screen cues for waiting agents (6)](catalog/03-mcp-and-socket-api.md#persistent-popups-inboxes-and-screen-cues-for-waiting-agents)
-   - [Agent-done sounds and sound packs (9)](catalog/03-mcp-and-socket-api.md#agent-done-sounds-and-sound-packs)
+   - [Agent-done sounds and sound packs (10)](catalog/03-mcp-and-socket-api.md#agent-done-sounds-and-sound-packs)
    - [Spoken summaries and text-to-speech alerts (7)](catalog/03-mcp-and-socket-api.md#spoken-summaries-and-text-to-speech-alerts)
    - [Phone push alerts through ntfy (6)](catalog/03-mcp-and-socket-api.md#phone-push-alerts-through-ntfy)
    - [Phone push through Gotify, Bark and iPhone companion apps (5)](catalog/03-mcp-and-socket-api.md#phone-push-through-gotify-bark-and-iphone-companion-apps)
@@ -197,7 +197,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Voice assistants and spoken commands at your desk (6)](catalog/03-mcp-and-socket-api.md#voice-assistants-and-spoken-commands-at-your-desk)
    - [Phone calls and phone-based voice control for agents (6)](catalog/03-mcp-and-socket-api.md#phone-calls-and-phone-based-voice-control-for-agents)
    - [Remote access over SSH, Tailscale and QUIC (10)](catalog/03-mcp-and-socket-api.md#remote-access-over-ssh-tailscale-and-quic)
-   - [Remote port forwarding, link opening and file transfer (10)](catalog/03-mcp-and-socket-api.md#remote-port-forwarding-link-opening-and-file-transfer)
+   - [Remote port forwarding, link opening and file transfer (11)](catalog/03-mcp-and-socket-api.md#remote-port-forwarding-link-opening-and-file-transfer)
    - [Browser selections, notes and photos sent to agents (4)](catalog/03-mcp-and-socket-api.md#browser-selections-notes-and-photos-sent-to-agents)
    - [Warp terminal integrations (4)](catalog/03-mcp-and-socket-api.md#warp-terminal-integrations)
    - [cmux integrations (5)](catalog/03-mcp-and-socket-api.md#cmux-integrations)
@@ -369,7 +369,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Project run commands and dev-service runners (7)](catalog/06-worktrees-and-terminal.md#project-run-commands-and-dev-service-runners)
    - [Plugin SDKs, libraries and project starters (7)](catalog/06-worktrees-and-terminal.md#plugin-sdks-libraries-and-project-starters)
    - [Portable Herdr TUI setups and migration notes (8)](catalog/06-worktrees-and-terminal.md#portable-herdr-tui-setups-and-migration-notes)
-7. [Apps, companion integrations, and installation (689)](#7-apps-companion-integrations-and-installation)
+7. [Apps, companion integrations, and installation (695)](#7-apps-companion-integrations-and-installation)
    - [Native macOS terminal clients for Herdr (21)](catalog/07-apps-and-installation.md#native-macos-terminal-clients-for-herdr)
    - [Windows desktop clients and workbenches (7)](catalog/07-apps-and-installation.md#windows-desktop-clients-and-workbenches)
    - [Linux and cross-platform desktop clients (16)](catalog/07-apps-and-installation.md#linux-and-cross-platform-desktop-clients)
@@ -388,7 +388,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Self-hosted web terminals for Herdr sessions (22)](catalog/07-apps-and-installation.md#self-hosted-web-terminals-for-herdr-sessions)
    - [Phone web dashboards that list agents and answer prompts (39)](catalog/07-apps-and-installation.md#phone-web-dashboards-that-list-agents-and-answer-prompts)
    - [Chat-style phone web apps with transcripts, approvals and voice input (13)](catalog/07-apps-and-installation.md#chat-style-phone-web-apps-with-transcripts-approvals-and-voice-input)
-   - [Live session sharing, Cloudflare tunnels and cloud relays (10)](catalog/07-apps-and-installation.md#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
+   - [Live session sharing, Cloudflare tunnels and cloud relays (11)](catalog/07-apps-and-installation.md#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
    - [Stream Deck, OpenDeck and Ulanzi agent key grids (15)](catalog/07-apps-and-installation.md#stream-deck-opendeck-and-ulanzi-agent-key-grids)
    - [Macro pads, dials and programmable keyboards (14)](catalog/07-apps-and-installation.md#macro-pads-dials-and-programmable-keyboards)
    - [MIDI controllers and pad surfaces (5)](catalog/07-apps-and-installation.md#midi-controllers-and-pad-surfaces)
@@ -408,8 +408,8 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Listening ports, dev servers and leftover processes (12)](catalog/07-apps-and-installation.md#listening-ports-dev-servers-and-leftover-processes)
    - [Dev-service dashboards and process managers (7)](catalog/07-apps-and-installation.md#dev-service-dashboards-and-process-managers)
    - [Docker, Kubernetes, cluster, cloud and scheduler operations panes (14)](catalog/07-apps-and-installation.md#docker-kubernetes-cluster-cloud-and-scheduler-operations-panes)
-   - [Auto-approve and auto-enter helpers for agent prompts (6)](catalog/07-apps-and-installation.md#auto-approve-and-auto-enter-helpers-for-agent-prompts)
-   - [Keep-awake and sleep control while agents work (14)](catalog/07-apps-and-installation.md#keep-awake-and-sleep-control-while-agents-work)
+   - [Auto-approve and auto-enter helpers for agent prompts (7)](catalog/07-apps-and-installation.md#auto-approve-and-auto-enter-helpers-for-agent-prompts)
+   - [Keep-awake and sleep control while agents work (18)](catalog/07-apps-and-installation.md#keep-awake-and-sleep-control-while-agents-work)
    - [Per-tab, per-pane and per-workspace notes and scratchpads (11)](catalog/07-apps-and-installation.md#per-tab-per-pane-and-per-workspace-notes-and-scratchpads)
    - [Markdown notebooks, outliners and searchable note managers (5)](catalog/07-apps-and-installation.md#markdown-notebooks-outliners-and-searchable-note-managers)
    - [To-do lists and task logs in a pane or popup (9)](catalog/07-apps-and-installation.md#to-do-lists-and-task-logs-in-a-pane-or-popup)
@@ -442,7 +442,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ## 1. Run and orchestrate agents
 
-*637 projects in 52 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* The 10 most-starred are below; browse every subcategory in [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md).
+*640 projects in 52 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* The 10 most-starred are below; browse every subcategory in [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md).
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -457,13 +457,13 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**cloudmanic/herdr-plus**](https://github.com/cloudmanic/herdr-plus) | 379 | A plugin with two launchers: TOML project templates that build complete workspaces from a fuzzy picker, and Quick Actions for running reusable scripts in the current directory. Prebuilt binaries are available. |
 | [**osolmaz/pi-workflows**](https://github.com/osolmaz/pi-workflows) | 361 | Provides a workflow engine, JSON control-flow system, and live terminal viewer for the Pi coding agent in Herdr. |
 
-**[All 637 projects in 52 subcategories →](catalog/01-run-and-orchestrate.md)**
+**[All 640 projects in 52 subcategories →](catalog/01-run-and-orchestrate.md)**
 
 ---
 
 ## 2. Herdr app layouts, mods, and themes
 
-*1067 projects in 71 subcategories. Layouts, mods, and themes for customizing the Herdr desktop app.* The 10 most-starred are below; browse every subcategory in [catalog/02-herdr-app.md](catalog/02-herdr-app.md).
+*1542 projects in 71 subcategories. Layouts, mods, and themes for customizing the Herdr desktop app.* The 10 most-starred are below; browse every subcategory in [catalog/02-herdr-app.md](catalog/02-herdr-app.md).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community extensions.
 
@@ -480,13 +480,13 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**stefanoginella/herdr-powertools**](https://github.com/stefanoginella/herdr-powertools) | 58 | Collects the herdr-powertools layout and 15 modular Herdr app mods for weekly agent usage forecasts, Spaces grouping, unread agent markers, Git diffs and history, a file editor, project search, quick actions, and Spotify playback. |
 | [**GaganSD/coding-agent-toolkit · herdr-insights**](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) | 49 | Shows local token usage and model activity for Pi, Codex, Claude Code, OpenCode and Antigravity in a Herdr app dashboard. |
 
-**[All 1067 projects in 71 subcategories →](catalog/02-herdr-app.md)**
+**[All 1542 projects in 71 subcategories →](catalog/02-herdr-app.md)**
 
 ---
 
 ## 3. Connect through MCP and the socket API
 
-*339 projects in 46 subcategories. Protocols, clients, bots, and event bridges that link Herdr to external tools, editors, and messaging apps.* The 10 most-starred are below; browse every subcategory in [catalog/03-mcp-and-socket-api.md](catalog/03-mcp-and-socket-api.md).
+*341 projects in 46 subcategories. Protocols, clients, bots, and event bridges that link Herdr to external tools, editors, and messaging apps.* The 10 most-starred are below; browse every subcategory in [catalog/03-mcp-and-socket-api.md](catalog/03-mcp-and-socket-api.md).
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -501,7 +501,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**27medkamal/tmux-agent-wizard**](https://github.com/27medkamal/tmux-agent-wizard) | 21 | Brings Herdr agent detection and compatible CLI-driven plugins to tmux. |
 | [**bubbuild/bub-contrib**](https://github.com/bubbuild/bub-contrib) | 19 | Includes the bub-herdr plugin in the Bub contrib monorepo to report bub chat working, idle, done, and error states to herdr-core via OSC 7501. |
 
-**[All 339 projects in 46 subcategories →](catalog/03-mcp-and-socket-api.md)**
+**[All 341 projects in 46 subcategories →](catalog/03-mcp-and-socket-api.md)**
 
 ---
 
@@ -570,7 +570,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ## 7. Apps, companion integrations, and installation
 
-*689 projects in 62 subcategories. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.* The 10 most-starred are below; browse every subcategory in [catalog/07-apps-and-installation.md](catalog/07-apps-and-installation.md).
+*695 projects in 62 subcategories. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.* The 10 most-starred are below; browse every subcategory in [catalog/07-apps-and-installation.md](catalog/07-apps-and-installation.md).
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -585,7 +585,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**dcolinmorgan/herdr-remote**](https://github.com/dcolinmorgan/herdr-remote) | 449 | Monitors and controls Herdr agents through a macOS menu bar, phone dashboard, and Telegram. |
 | [**0cv/herdr-mobile-relay**](https://github.com/0cv/herdr-mobile-relay) | 375 | Combines Herdr agents from multiple machines in an installable phone web app. |
 
-**[All 689 projects in 62 subcategories →](catalog/07-apps-and-installation.md)**
+**[All 695 projects in 62 subcategories →](catalog/07-apps-and-installation.md)**
 
 ---
 

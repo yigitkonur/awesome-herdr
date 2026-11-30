@@ -32,7 +32,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-connect-through-mcp
 - [Windows and WSL toast notifications (4)](#windows-and-wsl-toast-notifications)
 - [Cross-platform and remote-host desktop notifiers (4)](#cross-platform-and-remote-host-desktop-notifiers)
 - [Persistent popups, inboxes and screen cues for waiting agents (6)](#persistent-popups-inboxes-and-screen-cues-for-waiting-agents)
-- [Agent-done sounds and sound packs (9)](#agent-done-sounds-and-sound-packs)
+- [Agent-done sounds and sound packs (10)](#agent-done-sounds-and-sound-packs)
 - [Spoken summaries and text-to-speech alerts (7)](#spoken-summaries-and-text-to-speech-alerts)
 - [Phone push alerts through ntfy (6)](#phone-push-alerts-through-ntfy)
 - [Phone push through Gotify, Bark and iPhone companion apps (5)](#phone-push-through-gotify-bark-and-iphone-companion-apps)
@@ -43,7 +43,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-connect-through-mcp
 - [Voice assistants and spoken commands at your desk (6)](#voice-assistants-and-spoken-commands-at-your-desk)
 - [Phone calls and phone-based voice control for agents (6)](#phone-calls-and-phone-based-voice-control-for-agents)
 - [Remote access over SSH, Tailscale and QUIC (10)](#remote-access-over-ssh-tailscale-and-quic)
-- [Remote port forwarding, link opening and file transfer (10)](#remote-port-forwarding-link-opening-and-file-transfer)
+- [Remote port forwarding, link opening and file transfer (11)](#remote-port-forwarding-link-opening-and-file-transfer)
 - [Browser selections, notes and photos sent to agents (4)](#browser-selections-notes-and-photos-sent-to-agents)
 - [Warp terminal integrations (4)](#warp-terminal-integrations)
 - [cmux integrations (5)](#cmux-integrations)
@@ -53,7 +53,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-connect-through-mcp
 
 ## 3. Connect through MCP and the socket API
 
-*339 projects. Protocols, clients, bots, and event bridges that link Herdr to external tools, editors, and messaging apps.*
+*341 projects. Protocols, clients, bots, and event bridges that link Herdr to external tools, editors, and messaging apps.*
 
 ### MCP servers for controlling Herdr panes and agents
 
@@ -493,7 +493,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-connect-through-mcp
 
 ### Agent-done sounds and sound packs
 
-*9 projects. Plugins that play sounds, per-space tunes or whole sound packs when agents finish or get blocked.*
+*10 projects. Plugins that play sounds, per-space tunes or whole sound packs when agents finish or get blocked.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -506,6 +506,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-connect-through-mcp
 | [**RaulAlvaro/herdr-space-sounds**](https://github.com/RaulAlvaro/herdr-space-sounds) | 0 | Plays a distinct macOS sound pair per Herdr TUI space, with sounds for blocked agents and finished background spaces, so you can tell which project needs attention. |
 | [**WorksOnMyVM/herdr-sounds**](https://github.com/WorksOnMyVM/herdr-sounds) | 0 | Discovers, previews, installs, and switches Herdr notification sound packs. |
 | [**michiomochi/herdr-sound-toggle**](https://github.com/michiomochi/herdr-sound-toggle) | 0 | Adds a persistent Herdr TUI workspace pane for viewing and toggling sound notifications. |
+| [**danieluntiedt/herdr-mods**](https://github.com/danieluntiedt/herdr-mods) | 0 | Plays Age of Empires II Barracks and Siege Workshop sound effects when Herdr agents block or finish. Includes a panel to preview each sound and apply the audio paths to settings.json. |
 
 ### Spoken summaries and text-to-speech alerts
 
@@ -663,7 +664,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-connect-through-mcp
 
 ### Remote port forwarding, link opening and file transfer
 
-*10 projects. Helpers that forward ports, open links, move files or operate GUIs between a remote Herdr host and your local machine.*
+*11 projects. Helpers that forward ports, open links, move files or operate GUIs between a remote Herdr host and your local machine.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -677,6 +678,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-connect-through-mcp
 | [**jeffhuen/tether-browser**](https://github.com/jeffhuen/tether-browser) | 1 | Bridges a remote agent to the Chrome on your workstation so ctrl+click on a URL in a Herdr pane opens it in your local browser. Also works across tmux and SSH sessions. |
 | [**kujjwal02/bifrost**](https://github.com/kujjwal02/bifrost) | 0 | Opens dev servers, links and files from agents on remote machines in the local browser, using the SSH details Herdr already has. Needs no server, account or VPN. |
 | [**Gol-D-Rogger/herdr-code-server-clipboard**](https://github.com/Gol-D-Rogger/herdr-code-server-clipboard) | 0 | Forwards Herdr selections to the code-server browser clipboard on macOS. |
+| [**ovestokke/herdr-app-ssh-links**](https://github.com/ovestokke/herdr-app-ssh-links) | 0 | Opens remote localhost HTTP and HTTPS links in your local browser when Cmd-clicked on macOS or Ctrl-clicked on Linux in a remote Herdr app terminal, preserving path, query, and fragment over an SSH tunnel. Bundles a native Go tunnel helper and exposes active tunnels in the command palette. |
 
 ### Browser selections, notes and photos sent to agents
 

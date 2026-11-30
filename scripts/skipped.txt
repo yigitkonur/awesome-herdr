@@ -405,3 +405,6 @@ mazzsva/TerminalKit  # Not a Herdr project; standalone SwiftUI/AppKit terminal v
 musman550/musfira-ai-qwen4-27bs-4-way-hc-shift  # Not a Herdr project; unrelated Qwen4-27B AI trend summary tagged with topic hc
 ovftank/pi-config  # Personal Windows Pi and herdr-app configuration repo rather than a standalone Herdr plugin or shareable template
 yamadayuki/dotfiles  # Personal macOS dotfiles repository managed with mise rather than a standalone Herdr plugin or shareable template
+alex-roc/herdr-taskr  # Already in catalog/02-herdr-app.md under previous name alex-roc/herdr-tasker (repo renamed)
+kaishin/herdr-codewalker-mod  # Already in catalog/02-herdr-app.md under previous name kaishin/herdr-codewalker (repo renamed)
+mdiloreto/herdr-fleet-quota  # Repository is archived and superseded by mdiloreto/usage-insights

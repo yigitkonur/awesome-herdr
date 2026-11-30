@@ -310,6 +310,7 @@ simozampa/agent-relay		01-run-and-orchestrate.md	Peer messaging, mentions and re
 AgentWorkforce/herdr-relay-bridge		01-run-and-orchestrate.md	Peer messaging, mentions and relays between agent panes	legacy	content	2026-11-16T15:54:40Z	false	-tree:herdr-plugin.toml,-text:herdr_tui_cmd
 nicobailon/pi-intercom		01-run-and-orchestrate.md	Peer messaging, mentions and relays between agent panes	both	content	2026-11-24T03:53:15Z	false	+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app,-text:herdr_tui_env,-text:herdr_tui_cmd,-text:herdr_tui_text
 mrsono0/gjc-herdr		01-run-and-orchestrate.md	Peer messaging, mentions and relays between agent panes	both	content	2026-11-26T04:25:30Z	false	+text:hc_cmd,+text:hc_env,+text:herdr_core,-text:herdr_sock_cfg,-text:herdr_tui_env
+Lu7h0r/herdr-mention		01-run-and-orchestrate.md	Peer messaging, mentions and relays between agent panes	new	content	2026-11-23T16:51:25Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 vitalysim/herdr-synapse		01-run-and-orchestrate.md	Shared chat rooms and group channels for agent teams	legacy	age	2026-10-15T10:26:30Z	false	-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_env,-text:herdr_tui_cmd
 sting8k/pi-peer		01-run-and-orchestrate.md	Shared chat rooms and group channels for agent teams	legacy	age	2026-09-24T06:09:54Z	false	-text:herdr_sock_cfg,-text:herdr_tui_env,-text:herdr_tui_cmd
 marcvermeeren/chatter		01-run-and-orchestrate.md	Shared chat rooms and group channels for agent teams	legacy	age	2026-08-18T11:25:30Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
@@ -494,6 +495,8 @@ terry-li-hm/herdr-bots		01-run-and-orchestrate.md	Scheduled agent routines and c
 aneym/herdr-routines		01-run-and-orchestrate.md	Scheduled agent routines and cron jobs	legacy	age	2026-10-07T18:21:11Z	false	-tree:herdr-plugin.toml,-text:herdr_tui_cmd
 zerodice0/herdr-booking-task-plugin		01-run-and-orchestrate.md	Scheduled agent routines and cron jobs	legacy	age	2026-08-03T03:31:41Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_env,-text:herdr_tui_cmd
 kimsuhan/herdr-scheduler		01-run-and-orchestrate.md	Scheduled agent routines and cron jobs	new	content	2026-11-26T05:36:31Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+rianvdm/herdr-scheduled-jobs		01-run-and-orchestrate.md	Scheduled agent routines and cron jobs	new	content	2026-11-21T15:45:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+tiagokriok/herdr-triggers		01-run-and-orchestrate.md	Scheduled agent routines and cron jobs	both	content	2026-11-16T01:38:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-text:herdr_tui_cmd
 ivanarama/PromptPilot		01-run-and-orchestrate.md	Prompt queues and delayed prompt delivery	legacy	content	2026-11-30T10:11:03Z	false	-topic:herdr-plugin,-text:herdr_tui_cmd
 GNURub/herdr-prompt-bucket		01-run-and-orchestrate.md	Prompt queues and delayed prompt delivery	legacy	age	2026-08-19T14:00:47Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 pjgeutjens/omarchy-feed-the-flock		01-run-and-orchestrate.md	Prompt queues and delayed prompt delivery	legacy	age	2026-09-03T13:28:08Z	false	
@@ -638,6 +641,10 @@ carlitos/herdr-layouts		02-herdr-app.md	Herdr app multi-layout packs	new	content
 jpe0824/herdr-layouts		02-herdr-app.md	Herdr app multi-layout packs	new	content	2026-11-16T01:29:18Z	false	+topic:herdr-layout,+text:herdr_app
 maloqab/kanyerdr		02-herdr-app.md	Herdr app multi-layout packs	new	content	2026-11-20T16:50:33Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
 torisKR/herdr-toris-neon		02-herdr-app.md	Herdr app multi-layout packs	both	content	2026-11-30T07:58:57Z	false	+text:hc_cmd,-topic:herdr-plugin,-text:herdr_tui_cmd
+amr05008/herdr-layouts		02-herdr-app.md	Herdr app multi-layout packs	new	content	2026-11-21T03:45:51Z	false	+topic:herdr-layout,+text:herdr_app
+izaacdb/goat		02-herdr-app.md	Herdr app multi-layout packs	new	content	2026-11-29T23:30:59Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+oleg-koval/herdr-layouts		02-herdr-app.md	Herdr app multi-layout packs	new	content	2026-11-29T21:24:07Z	false	+topic:herdr-layout,+text:herdr_app
+sneakytowelsuit/dotfiles		02-herdr-app.md	Herdr app multi-layout packs	new	content	2026-11-24T22:45:55Z	false	+topic:herdr-layout
 cybertron288/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-03T09:45:37Z	false	+topic:herdr-mod,+text:herdr_app
 linziyanleo/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-27T10:07:05Z	false	+topic:herdr-mod,+text:herdr_app
 VladTemp27/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-16T07:23:05Z	false	+topic:herdr-mod,+text:herdr_app
@@ -689,6 +696,54 @@ tdi/herdr-app-kit		02-herdr-app.md	Herdr app multi-mod bundles and personal coll
 makefunstuff/personal-herdr-desktop		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-09T10:07:11Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app
 mike-bronner/herdr-extensions		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	both	content	2026-11-30T15:40:14Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app,-topic:herdr-plugin,-text:herdr_tui_cmd
 neelrocketbots/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T11:11:36Z	false	+topic:herdr-app,+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
+AndronovVladislav/herdr-toolbox		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-27T15:00:27Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+aqua2k1/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-21T11:37:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+ArthurWillers/JamesHerdr		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-29T00:05:17Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+carlosYoko/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-24T15:57:35Z	false	+topic:herdr-mod,+text:herdr_app
+Cerbrus/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-27T11:58:38Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+cifilaci/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-16T02:43:55Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
+crx-lc/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T12:52:08Z	false	+topic:herdr-mod,+text:herdr_app
+derangga/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	both	content	2026-11-18T05:56:23Z	false	+topic:herdr-mod,+text:herdr_app,-topic:herdr-plugin
+Dmitiry1921/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-29T05:37:18Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+dobraga/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T15:07:45Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:hc_env,+text:herdr_core,+text:herdr_app
+dtarczynski/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-13T16:36:55Z	false	+topic:herdr-mod,+text:herdr_app
+elrincondeisma/herdr-customization		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-20T10:10:18Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+EthanHosier/herdr-config		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-19T23:13:45Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+fmontes/herdr-kit		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-22T16:09:32Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+Geghi/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-28T14:10:28Z	false	+topic:herdr-mod,+text:herdr_app
+gridness/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-29T07:16:40Z	false	+topic:herdr-mod
+hilaluaan-shit-it/herdr-mod		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T04:13:18Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
+ianlkl11234s/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-17T07:14:30Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+itok01/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-20T17:06:34Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+JasonLandbridge/herdr-app-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-28T15:07:10Z	false	+topic:herdr-mod
+jeffarese/herdr-cockpit		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-28T07:30:41Z	false	+topic:herdr-mod
+klindic/herdr-board-desk		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-19T20:03:45Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+kryptology-sk/herdr-windows-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-24T21:37:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+marek-e/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-16T09:20:36Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
+matzy/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-29T07:41:00Z	false	+topic:herdr-mod,+text:herdr_app
+Merliss/herdr-layout-v1		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-23T19:52:22Z	false	+topic:herdr-mod
+michael-herwig/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-23T02:16:44Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+Morfusee/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-26T15:12:15Z	false	+topic:herdr-mod,+text:herdr_app
+msaspence/shepherdr		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T17:14:36Z	false	+topic:herdr-layout,+text:herdr_app
+mulatta/hmods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-19T13:23:17Z	false	+topic:herdr-mod,+text:herdr_app
+oleg-koval/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T16:40:34Z	false	+topic:herdr-mod,+text:herdr_app
+prakash-sr/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-24T11:33:45Z	false	+topic:herdr-mod,+text:herdr_app
+RKPinata/herdr-maroon		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-23T09:02:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+RomainBdt/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-12T20:51:42Z	false	+topic:herdr-mod
+santychuy/herdr-ui		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-11T21:01:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+sbkim/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-21T23:57:43Z	false	+topic:herdr-mod,+text:herdr_app
+scottbaggett/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-13T20:20:20Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+seng96/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-17T16:17:52Z	false	+topic:herdr-mod,+text:herdr_app
+sh9zad/herdr-quota		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T01:55:25Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+simonoff/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-20T13:04:03Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
+Spardutti/herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T17:08:48Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+Thi0x40go/herdr-thi0x40go		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-27T12:57:07Z	false	+topic:herdr-mod,+text:herdr_app
+tkhwang/tkhwang-herdr-mods		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	both	content	2026-11-30T01:43:44Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:herdr_app,-topic:herdr-plugin
+TQKNG/khanh-agent-workspace		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-26T20:26:00Z	false	+topic:herdr-layout,+text:herdr_app
+virgile-men/Herdr-Virgile		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-17T15:53:39Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
+vunamhung/herdr-toolkit		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-30T04:35:35Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app
+wahaha1024/oh-my-herdr		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-27T03:01:28Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+yoonhoGo/herdr-kit		02-herdr-app.md	Herdr app multi-mod bundles and personal collections	new	content	2026-11-26T04:28:01Z	false	+topic:herdr-mod,+text:herdr_app
 zztalker/herdr-agent-deck		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-30T14:36:40Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 martinkozle/herdr-corral		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-06T13:42:35Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 TJbarros/herdboard		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-11T16:28:29Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -699,6 +754,12 @@ Isitea/herdr-dynamic-board		02-herdr-app.md	Herdr app status-column boards such 
 JohnWom/herdr-kanban		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-20T15:02:01Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 lukevers/herdr-veroboard		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-20T20:13:58Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
 PickleHik3/herdr-nightglass		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-23T13:34:58Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+ArthurRAmaral/herdr-worktree-board		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-25T22:12:29Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+cckelly/herdr-motherboard		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-17T18:16:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+luisdamora/herdr-agent-board		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-14T20:12:41Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+romant094/corral		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-25T15:18:20Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+timjonez/herdr-side-board		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-25T05:34:14Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+vatsal191201/herdr-xgrid		02-herdr-app.md	Herdr app status-column boards such as Needs you, Working and Done	new	content	2026-11-25T07:23:51Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 eliasstravik/shepherdr		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-30T16:19:15Z	false	+topic:herdr-layout,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core
 simoncrypta/bercail		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-30T16:27:14Z	false	+topic:herdr-layout
 adamentwistle/orchi-build		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-24T14:27:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -732,6 +793,19 @@ tikhomirov/herdr-agent-ide		02-herdr-app.md	Herdr app multi-agent orchestration 
 CNife/herdr-app-plugins		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	both	content	2026-11-23T07:01:01Z	false	+topic:herdr-app,+topic:herdr-mod,+text:herdr_app,-text:herdr_plugin_toml,-text:herdr_tui_cmd
 contursofran/herdr-orchestrator		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-23T00:48:59Z	false	+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core
 syall/herdr-project-agent		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-21T20:46:59Z	false	+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+Alexrb11/rekindle		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-25T11:31:04Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+bruno-morel/bollard-herdr		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-26T22:12:15Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
+codebypanduro/herdr-shepherd		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-18T14:42:50Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+esharif20/herdr-software-factory		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-13T00:01:26Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+EYLeong/herdr-workflows		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-29T14:36:18Z	false	+topic:herdr-mod,+tree:app_mod_files
+gabrielmarcolino23z/herdr-orchestrator		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-20T16:56:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+gbrinan/herdr-team-pane		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-24T15:46:41Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+junyu-w/oncall-mc		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-11T22:36:22Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+MarcelSeremak/Hyper-View-Herdr		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-23T07:34:40Z	false	+topic:herdr-layout,+text:herdr_app
+pcas-io/moshi-cockpit		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-29T08:27:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core
+romaingrx/baton		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-30T02:53:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+ssk090/herdr-pi-superagent		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	new	content	2026-11-26T09:33:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Thurbeen/herdr-fleetlens		02-herdr-app.md	Herdr app multi-agent orchestration and supervisor panels	both	content	2026-11-26T09:35:06Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app,-text:herdr_tui_cmd
 VladTemp27/herdr-orca		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-23T01:05:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 himanhsugusain/herdr-github-spaces		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-04T15:12:36Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 maxjkfc/herdr-max		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	both	content	2026-11-23T17:04:17Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-text:herdr_tui_text
@@ -753,6 +827,17 @@ AkaraChen/2code		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branc
 felixsjoberg/herdr-mods		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-30T15:51:00Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
 A-BigTree/tree-agent-tools		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-30T13:29:56Z	false	+topic:herdr-mod,+text:herdr_app
 carlosray/herdr-task-spaces-refined		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-23T11:56:59Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+dadodimauro/herdr-spaces-pr		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-21T14:21:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+ecosquirrel-dev/e9l-herdr-sidebar		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-29T21:43:16Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+EYLeong/herdr-repo-worktrees		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-30T10:19:05Z	false	+topic:herdr-mod,+tree:app_mod_files
+gsgtzq/herdr-plus		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-21T12:01:38Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+hershey1990/herdr-orca		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-23T17:45:05Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jobenni/hc-layout		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-30T09:30:03Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+jwandekoken/herdr-space-badges		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-27T21:47:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+lrezoagli/herdr-mod		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-29T15:30:53Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+meltin/herdr-agents-by-repo		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	both	content	2026-11-12T07:20:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin
+wanderingwalrus/conductr		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-27T12:10:41Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+ytxing/herdr-custom		02-herdr-app.md	Herdr app Spaces sidebars with worktrees, branches and agent status	new	content	2026-11-27T09:47:07Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
 shellscape/herdr-whitby		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-17T03:37:34Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 pavlo-petrychenko/herdr-config		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-25T14:26:25Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 adamentwistle/herdr-space-agents		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-24T14:27:11Z	false	+topic:herdr-mod,+tree:app_mod_files
@@ -768,6 +853,18 @@ lealdacunha/herdr-compact		02-herdr-app.md	Herdr app one-list sidebars merging S
 korolr/herdr-nerd-tree		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-13T14:44:32Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 ingur/herdr-project-spaces		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-23T13:02:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 s16777216/herdr-spaces-tree		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-13T08:02:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+alhafoudh/herdr-agent-tree		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-27T14:15:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+arc-terry/herdr-workspace-tree		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-30T15:25:44Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+boyan01/herdr-project-tree		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-26T10:12:39Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+donkitchen/herdr-homebase		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-18T23:27:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+etoundi2nd/clarter-ui		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-26T14:24:52Z	false	+topic:herdr-layout,+text:herdr_app
+hiroiku/herdr-layout-ada		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-30T06:16:19Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+klinter007/herdr-spaces-tree		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-20T16:31:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+mkrus/herdr-space-patrol		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-29T19:24:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+rezonnnnn/zerdr		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-27T08:16:01Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+selan-ai/herdr-selan		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-30T17:31:51Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+wenhaiz/herdr-vertical-tabs		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-30T10:44:53Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+wolven-tech/herdr-agents-plus		02-herdr-app.md	Herdr app one-list sidebars merging Spaces, tabs and agents	new	content	2026-11-23T18:34:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 emoss08/herdr-wsl		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-01T04:00:11Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 VedangP57/herdr-tui-layout		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-03T22:31:48Z	false	+topic:herdr-app,+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 jenthous/herdr-machine-rail		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-29T01:17:55Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app
@@ -777,6 +874,8 @@ stdroniv/herdr-rex-tree		02-herdr-app.md	Herdr app sidebars grouped by machine a
 jwu/herdr-sidebar-mods		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-30T08:22:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 jeffarese/herdr-agents-sidebar		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-29T18:47:10Z	false	+topic:herdr-core,+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 HugoFMiranda/herdr-falconherd		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-17T13:32:23Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
+Omarabdul3ziz/herdr-machine-sidebar		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-24T11:34:19Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+temet-ai/herdr-raster		02-herdr-app.md	Herdr app sidebars grouped by machine and host	new	content	2026-11-20T08:02:25Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
 jlopezlira/herdr-kanso		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	both	content	2026-11-28T07:26:19Z	false	+topic:herdr-app,+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:herdr_app,-text:herdr_tui_text
 abdh01h/herdr-agentee-theme		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-07T17:42:31Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 mercy719/herdr-arc		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-12T10:24:51Z	false	+topic:herdr-layout,+text:herdr_app
@@ -801,6 +900,15 @@ AmmarArief/marherdr		02-herdr-app.md	Herdr app compact sidebar and borderless wi
 calca/herdr-c-studio		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-27T18:23:13Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 vcth4nh/herdr-layouts		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-30T15:07:40Z	false	+topic:herdr-layout,+text:herdr_app
 ktalg/herdr-app-pure-layout		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-11T10:21:13Z	false	+topic:herdr-app,+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+alexpeta/herdr-seamless		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-12T21:09:29Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+doanhthong/herdr-atd-layout		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-21T10:58:35Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+G0-0000/portrait-cards		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-15T11:42:55Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+laoshu133/herdr-xmux		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-30T02:45:41Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+Nurmaliki/herdr-dev-layout		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-20T07:53:30Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Pure-island/herdr-flow		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-17T17:58:22Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+thefascinations-pixel/loft-layout		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-27T07:39:49Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+vivainio/herdr-minimal-tweaks		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-14T07:11:33Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+zachristmas/herdr-arc-ext		02-herdr-app.md	Herdr app compact sidebar and borderless window layouts	new	content	2026-11-24T17:16:00Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 CHO-kr/frieren		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-24T04:37:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 dissimulate/bettr		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-25T01:03:43Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 ozcberkay/herdr-coban		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-09T15:04:04Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
@@ -809,6 +917,12 @@ Torbraw/herdr-setup		02-herdr-app.md	Herdr app layouts with built-in usage and s
 Piioni/herdr-dots		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-30T11:05:26Z	false	+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 hasan-furkan/herdr-control		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-27T20:25:19Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 kyujonglee/herdr-telemetry		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-12T13:48:27Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+ddr137/hegar		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-23T04:46:44Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+ido-galili/herdr-alp		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-29T12:15:05Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+jackc0re/herdr-jackc0re		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-19T20:23:37Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
+jorgeper/black-sun		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-28T07:40:41Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+Malwurf/latveria-os		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-20T10:28:53Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+Ramin7DEV/herdr-ember		02-herdr-app.md	Herdr app layouts with built-in usage and system panels	new	content	2026-11-27T16:21:34Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 h3y6e/dotfiles	dot_config/herdr-app	02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-30T15:25:18Z	false	+topic:herdr-layout,+tree:app_mod_files
 dantech99/herdr-zed-layout		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-11T20:57:48Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 mirkobozzetto/herdr-app-config		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-11T21:55:15Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -826,6 +940,12 @@ garhidiba/herdr-layout-code		02-herdr-app.md	Herdr app layouts that look like a 
 csavur/herdr-cscode		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-11T04:30:42Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
 ivansolic/herdr-workspace-studio		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-13T09:11:34Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 sardar099/herdr-vx		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-19T10:21:35Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+barnuri/herdr-vscode		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-30T13:01:44Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+elodie-dassance/bettercursor		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-27T09:20:05Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+ruchira-edirisinghe/herdr-code-review		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-26T10:05:28Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+s16777216/herdr-my-layout		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-24T07:32:54Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+shanto462/herdr-ide		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-26T00:01:18Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+siubie/dosenngoding-herdr-layout		02-herdr-app.md	Herdr app layouts that look like a code editor	new	content	2026-11-25T06:23:10Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 munza/herdr-mods		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-25T22:51:42Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
 carstenlucke/herdr-roundup		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-24T23:46:24Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 bborrero14/herdr-file-preview		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-06T17:21:42Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -854,6 +974,24 @@ wilfredinni/herdr-noodle		02-herdr-app.md	Herdr app layouts with Files, Changes 
 chaofanma/herdr-enhanced		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	both	content	2026-11-16T05:51:55Z	false	+topic:herdr-app,+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:herdr_app,-topic:herdr-plugin
 Layouwen/herdr-nest		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-11T14:05:56Z	false	+topic:herdr-app,+topic:herdr-layout,+text:herdr_app
 MOSconfig/herdr-config		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-25T02:25:41Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+BanTanger/herdr-bantanger-agent		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-25T06:37:05Z	false	+topic:herdr-layout,+text:herdr_app
+chcaru/herdr-layout		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-16T21:43:50Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+dariocast/herdr-extensions		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-18T17:11:38Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+dias-oblivion/herdr-devflow		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-23T13:00:09Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+E1psycongr00/lazyherd		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-22T08:25:03Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+erickmenezes/herdr-bench		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-23T19:09:29Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+GustavoGJesus/herdr-cockpit		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-18T12:54:37Z	false	+topic:herdr-layout,+text:herdr_app
+HoruxDeEdfu/herdr-mods		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-24T18:38:56Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+JJJau03/herdr-agents		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-16T20:18:05Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jocrau/herdr-layout		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-27T17:32:51Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+mayurdluffy/herdr-workstation		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-30T17:23:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Mieluoxxx/herdr-mayonaka		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-25T01:41:23Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+MJbae/herdr-orca-essentials		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-17T10:36:10Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+namsejo56/herdr-sidebar		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-25T10:49:26Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+OiAnthony/oh-my-herdr		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	both	content	2026-11-12T08:20:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_text
+oselcukk/herdr-panels-plus		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-30T14:38:36Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+yakovlevfa/herdr-beacon		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-29T23:13:14Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+ziyht/herdr-hanfang		02-herdr-app.md	Herdr app layouts with Files, Changes and Git panels	new	content	2026-11-30T15:20:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 othavi0/noctua-layout		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-01T04:24:16Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 0OZ/coss-design		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-17T07:45:30Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 cybertron288/herdr-nightfall		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-03T11:44:26Z	false	+topic:herdr-layout,+text:herdr_app
@@ -865,6 +1003,12 @@ axgiroud312-byte/herdr-glass-workspace		02-herdr-app.md	Herdr app dark and monoc
 Fred-Edwin/black-precision		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-10-31T08:06:11Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 realtonypark/herdr-factory		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-23T10:46:36Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
 iampedii/afterhours		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-18T01:50:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+dopplerDistortion/herdr-goksen		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-16T16:17:52Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+gridness/herdr-layouts		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-29T07:15:45Z	false	+topic:herdr-layout,+text:herdr_app
+Jok8675/herdr-minimal		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-11T11:24:02Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+luqastw/herdrtw		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-30T14:03:08Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+nicolasgarnil/herdr-baarack		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-30T01:24:51Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
+olafvisker/herdr-clean-layout		02-herdr-app.md	Herdr app dark and monochrome minimal layouts	new	content	2026-11-26T14:32:38Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 MarcozVD/herdr-layout-catppuccin		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-10-31T18:02:53Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 kyle-avrett/herdr-square-dracula		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-10-30T16:32:20Z	true	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 Mayloparra24/gentle-herdr		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-05T08:45:43Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -888,6 +1032,17 @@ drinktee/herdr-cyber-dos		02-herdr-app.md	Herdr app layouts in named color palet
 JZhouSaclay/herdr-ink		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-17T03:28:38Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 kryptamine/herdr-tui-mode		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-29T21:00:13Z	false	+topic:herdr-app,+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 Ol11veira/herdr-layout-jepa		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-22T17:05:43Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+crstian19/herdr-glow		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-28T18:00:00Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+dataguyofprocol/herdr-tokyo-tui		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-15T19:02:25Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+DerDjamel/herdr-sodium		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-18T12:46:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+mi2428/herdr-omarchy-catppuccin		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-29T12:46:46Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+nmichel/herdr-yozakura		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-27T11:11:30Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+rquellh/sumi		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-11T12:34:39Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+sandornaut/herdr-themes		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-12T17:56:41Z	false	+topic:herdr-layout,+text:herdr_app
+ShouZhuo0413/latte-deck		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-17T03:03:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+tamaugo/herdr-xmas		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-28T18:04:54Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+viraj-s15/oxocarbon-grey		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	both	content	2026-11-30T05:24:15Z	false	+topic:herdr-layout,+text:herdr_app,-text:herdr_sock_cfg
+yuriyward/herdr-gruvbox		02-herdr-app.md	Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula	new	content	2026-11-11T10:30:17Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 CodeyPacker/herdr-mods		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-30T06:13:14Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
 Calonca/herdr-orbit-look		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-29T10:26:56Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 dtellz/dtellz-dark-islands		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-19T08:14:40Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -906,6 +1061,16 @@ dragonguy888/herdr-holiday-layout		02-herdr-app.md	Herdr app glass, islands and 
 camerontredoux/herdr-cam		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-16T20:53:24Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 melik-droid/Merdr		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-26T17:53:33Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 zzjcool/herdr-artemis		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-23T13:08:29Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+AamiRobin/cove		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-15T14:58:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+CarlosHugoRodriguezC/herdr-chrc-layout		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-23T16:19:34Z	false	+topic:herdr-layout
+denizeroglu/herdr-minimal-frost		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-25T10:14:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+enslaver/Morph-layout-herdr		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-19T06:10:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jacksonpires/herdr-vice-sunset		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-19T17:46:16Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+KiyarashFarahani/herdr-nocturne		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-29T07:59:10Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+matthewishandsome/herdr-starship		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-22T12:52:56Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+onemotre/herdr-islands		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-23T01:39:28Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+PsyChaos/herdr-quantum		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-18T18:16:48Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+szxypi/herdr-neon-glass		02-herdr-app.md	Herdr app glass, islands and floating-card layouts	new	content	2026-11-27T03:08:54Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 shafiqimtiaz/herdr-omarchy		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-24T22:13:01Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 attractify-logan/herdr-snowleopard		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-20T04:37:28Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 evanhickman/herdr-layouts		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-10-30T15:59:38Z	true	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
@@ -931,6 +1096,17 @@ yurseria/herdr-slack		02-herdr-app.md	Herdr app layouts that imitate other deskt
 HaiFongPan/herdr-mavericks		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-14T12:04:48Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 JeromeSolis/herdr-daw		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-14T03:05:53Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 masahosono/herdr-ibm-as400		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-26T03:53:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+arthurian/herdr-plato		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-25T22:30:50Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
+CR0CKER/adwaita-for-herdr		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-30T06:43:07Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+CR0CKER/herdr-macos-theme		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-30T06:42:59Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+darkwebber/herdr-tui-layout		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-15T11:12:12Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+frostbun/herdr-discord		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-20T08:22:52Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+hoon95/herdr-discord		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-23T14:57:34Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+leonsp/herdr-platinum		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-30T14:16:26Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+rmandevs/mootion		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-12T18:25:25Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+shafiqimtiaz/herdr-omarchy-mobile		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-11T00:20:33Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+wilbeibi/herdr-qq2000		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-30T04:57:38Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+yud1z/herdr-kde3		02-herdr-app.md	Herdr app layouts that imitate other desktops, apps and devices	new	content	2026-11-11T11:40:03Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 TwoD97/neon-borough		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-09T22:09:27Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 Jiqize/herdr-maid-adv		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-03T13:55:13Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 Dylan0203/herdr-layout-eva		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-30T13:44:24Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -960,6 +1136,25 @@ migzepeda/herdr-shelter-v2		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anim
 gara501/herdrmatrix		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-11T18:20:54Z	false	+topic:herdr-layout,+text:herdr_app
 jesperls/Orrery		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-30T15:05:06Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 randyellis-wealthberry/r5-sigcom		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-24T22:04:31Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+00xnova/holo-waifu		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-15T18:00:39Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+bvbnz/herdr-matrix		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-29T22:58:41Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+dawid-walter/herdr-layouts		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-22T08:51:58Z	false	+topic:herdr-layout,+text:herdr_app
+hujanpanada/herdr-starship		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-26T16:04:52Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jpisgeek/neon-custom		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-28T12:23:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Kaiz404/herdr-endfield		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-30T16:54:23Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+khsn0w/thousand-sunny		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-30T13:03:58Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+lcalmsky/herdr-night-city-downtown		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-23T10:55:47Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+mctosima/mct_herdr_theme		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-30T16:34:48Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Metamunchkin/herdr-neuromancer-theme		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	both	content	2026-11-11T21:15:36Z	false	+topic:herdr-layout,+text:herdr_app,-text:herdr_sock_cfg
+mistrysiddh/herdr-scp-foundation		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-14T06:16:10Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+miyago9267/herdr-layout-prts		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-30T08:52:31Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+no-complect/herdr-vectron		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-22T03:44:21Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+oniricosistemas/herdr-neon-dashboard		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-27T18:26:04Z	false	+topic:herdr-layout,+text:herdr_app
+orescek/herdr-fallout2		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-24T09:55:58Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+p988744/cyber-neon		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-17T09:10:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+pradyb/herdr-fireteam		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-27T18:51:29Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+satoshikanda/herdr-make-it-so		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-26T09:06:13Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+wakaru44/herdr-layout-lcars		02-herdr-app.md	Herdr app cyberpunk, sci-fi and anime layouts	new	content	2026-11-24T15:25:24Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 franky5440-afk/herdr-traveler		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-16T06:10:59Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
 kevinpardo/world-of-codecraft		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-08T18:39:54Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 FunnyQ/herdr-layout-p5		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-08T04:32:41Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -980,6 +1175,28 @@ JhonZBM/herdr-twice		02-herdr-app.md	Herdr app pixel-art RPG, retro game and fra
 PsyChaos/herdr-arcade		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-18T18:17:42Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 Tentikewl/Goblin-king		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-11T13:08:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 thanoslabs/herdr-idle		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-24T03:55:31Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+admSla99/herdr-gta6-layout		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-30T10:37:26Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Ahmed-AlOnaizi/Test-Chamber		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-19T12:44:08Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+darkness184/pixel-mine		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-30T12:41:15Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+isaackwok/herdr-themes		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-23T10:22:02Z	false	+topic:herdr-layout,+text:herdr_app
+itthinker1/herdr-traveler		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-23T11:01:01Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+Janis-not/Borahae_		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-21T18:40:21Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jstitch/herdr-dungeon		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T05:49:18Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+kevbost/herdr-dwarf-fortress		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-30T16:45:41Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+lcalmsky/herdr-arcade		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-18T06:21:32Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_env,+text:herdr_app
+lcalmsky/herdr-regent		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T13:00:01Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+ltpie123/factorio-layout		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	both	content	2026-11-19T22:55:55Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app,-text:herdr_sock_cfg
+MoBBsKiLLz/herdr-homestead		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-14T17:20:59Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Nerqs/guildhall		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-16T17:14:11Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+PupsXD/herdr-vesper		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T13:31:28Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+Rae1206/navidalex		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-22T02:26:11Z	false	+topic:herdr-layout
+rafaremo/herdr-twilight-fellowship		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-13T22:28:35Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+ruivalente99/herdr-doomsday-heroes		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T15:52:14Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+ruivalente99/herdr-harry-potter		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T15:52:17Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+ruivalente99/herdr-star-wars		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T15:52:20Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Skilldus/oaklabs-ht		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T15:45:29Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+ThomasR1997/herdr-duskwood		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-12T13:12:32Z	false	+topic:herdr-layout
+tyevco/down-the-stack		02-herdr-app.md	Herdr app pixel-art RPG, retro game and franchise layouts	new	content	2026-11-27T06:26:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 DustyPolk/herdr-office		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-14T02:39:20Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 funny-it-worked-last-time-gsv/herdr-sit-and-watch		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-07T20:44:51Z	false	+topic:herdr-mod,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app
 s3kzk/herdr-rooms		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-12T16:36:30Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -999,6 +1216,13 @@ Alejandrom199/herdr-gengars		02-herdr-app.md	Herdr app pixel-art offices, buildi
 Emrelushig/herdr-istanbul-lofi		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-29T11:50:29Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 LexingtonStanley/herdr-mainframe		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-30T05:57:48Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 thundermiracle/herdr-ai-office		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-30T09:17:34Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+idoelogy/herdr-town		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-30T16:44:27Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+jefersondeoliveira/herdr-ai-office		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-30T13:01:38Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+Kaubes/frituur-herdr		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-25T07:13:28Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+lcalmsky/herdr-cozy-office		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-23T10:55:10Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+lcalmsky/herdr-x-mas-paper		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-29T11:24:55Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+SashimiEthan/herdr-silicon-valley		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-22T23:43:39Z	false	+topic:herdr-layout
+stardino2lab/herdr-office		02-herdr-app.md	Herdr app pixel-art offices, buildings and coworker scenes	new	content	2026-11-29T13:34:31Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 mathieucroset/herdr-pokemon-agents		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-07T16:33:38Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 mukiwu/herdr-crew-rpg		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-04T14:03:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 lntvan166/herdr-pokemon		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-30T10:22:35Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1022,6 +1246,18 @@ anson-no-bug/herdr-pokemon-party		02-herdr-app.md	Herdr app animated pets, creat
 BoldRobb/pocket-herd		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-17T16:00:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 Pacoaldev/gentle-agent-cards		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-20T20:31:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 sayeemabdullah/herdr-ranch		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-30T01:09:39Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+barisgunduz/tmnt-agents		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-16T19:27:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+dohaelsawy/herdr-vscode-pets		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-14T03:46:16Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+hastella/herdr-christmas		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-23T08:15:49Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+higorhgon/retropet		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-11T20:03:51Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+jerichosiahaya/tinydust		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-17T15:20:36Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jpmmatias/herdr-ember-companion		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-17T18:03:13Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+lcalmsky/herdr-inkpaw-hollow		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-23T10:53:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+limbov8/herdr-layout-niuma		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-17T18:38:49Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
+Reidouleidoi/layout-gugugaga		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-21T05:00:01Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+svadr/herdgarden		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-14T19:22:22Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+techkwon/herdr-meadow-friends		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-24T22:31:50Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+ZaneH/herdr-aquarium-theme		02-herdr-app.md	Herdr app animated pets, creatures and farm scenes	new	content	2026-11-22T01:31:59Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 adamentwistle/herdr-departures		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-06T07:16:54Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
 lcalmsky/herdr-control-tower		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-27T12:59:54Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 ondrapopik/herdr-galley-layout		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-04T18:17:38Z	false	+topic:herdr-layout,+text:herdr_app
@@ -1032,6 +1268,9 @@ eduardafa/herdr-soccer-linear		02-herdr-app.md	Herdr app airport, sports and shi
 eduardafa/herdr-tennis		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-08T22:25:49Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 eduardafa/herdr-tennis-linear		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-11T18:41:36Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 OrenTheRed/herdr-themes		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-22T02:49:58Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
+lcalmsky/herdr-fm27		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-27T12:59:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+oniricosistemas/herdr-punk-venue		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-27T18:21:24Z	false	+topic:herdr-layout,+text:herdr_app
+Rominou34/herdr-cockpit		02-herdr-app.md	Herdr app airport, sports and ship scene layouts	new	content	2026-11-27T16:58:11Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 SaifHarding/herdr-space-names		02-herdr-app.md	Herdr app automatic tab and space namers	new	content	2026-11-05T09:57:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 longwave/herdr-auto-tabs		02-herdr-app.md	Herdr app automatic tab and space namers	new	content	2026-11-02T19:19:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jenthous/herdr-app-auto-tab-titles		02-herdr-app.md	Herdr app automatic tab and space namers	new	content	2026-11-03T07:27:28Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1070,6 +1309,14 @@ cofoundy/herdr-spacebar		02-herdr-app.md	Herdr app space folders, groups and tab
 Jia0029/herdr-space-groups		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-19T23:03:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 olaidigitalstudios/spaces-filter		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-15T08:36:22Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 zylbeyondlimits/herdr-herdbook		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-24T08:10:51Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+andsigno82/herdr-cmux		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-24T11:35:20Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
+Arya-3021/herdr-foldering-workspace		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-30T06:52:02Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+boianmihailov/herdr-mod-spaces-powerusers		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-26T17:44:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+diepsang13z/herdr-grouped-spaces		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-16T07:25:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+Dmitry-Borodin/herdr-grouped-spaces		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-30T16:27:23Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+fabianmelendezb/herdr-cards		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-17T15:18:53Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+NishanthShankar/herdr-spaces-fold		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-30T13:50:54Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+samarkundal/super-herdr		02-herdr-app.md	Herdr app space folders, groups and tab groups	new	content	2026-11-24T15:11:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 pilmokim/herdr-pixel-spaces		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-02T07:26:20Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 juliorr/herdr-space-avatars		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-04T16:07:13Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 balcsida/herdr-profile-pictures		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-03T00:43:03Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1081,6 +1328,10 @@ kennyg/herdr-mods	main-emoji	02-herdr-app.md	Herdr app space icons, avatars and 
 sockiplastsmurfen/herdr-space-icons		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-20T16:21:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 jmcarry/pixel-sessions		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-30T06:30:09Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 Umupa/herdr-better-icons		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-13T02:25:45Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+abhijit-s/herdr-icon-picker		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-17T11:17:00Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Agmat/herdr-clawd-icons		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-13T13:41:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+kjlibsol/herdr-colors		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-16T18:35:35Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+Tim-van-Oudheusden/herdr-icon-mod		02-herdr-app.md	Herdr app space icons, avatars and sidebar branding	new	content	2026-11-25T22:37:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 choam2426/herdr-session-titles		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-28T02:47:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 dendenlarin/herdr-terminal-ids		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-13T18:55:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 juliorr/herdr-cursor-status		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-01T03:17:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_env,+text:herdr_core,+text:herdr_app
@@ -1092,6 +1343,8 @@ kiote/herdr-pane-labels		02-herdr-app.md	Herdr app pane headers, terminal IDs an
 guillaume86/herdr-tab-numbers		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-05T17:57:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 ceaksan/herdr-tab-details		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-09T23:58:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 smartycoder/herdr-pane-names		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-14T12:16:26Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+lucindo/herdr-app-pane-header		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-17T21:27:01Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
+m-interwebb/herdr-glyph-badges		02-herdr-app.md	Herdr app pane headers, terminal IDs and agent labels	new	content	2026-11-15T17:10:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 werlang/herdr-space-actions		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-26T01:27:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 Hariketsu/herdr-confirm-close		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-06T12:37:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 dmazlum/herdr-doubletap		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-01T15:17:07Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1104,6 +1357,12 @@ EthanCaol/herdr-mods		02-herdr-app.md	Herdr app closing, pinning and archiving s
 cesartevisual/herdr-archive		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-09T17:23:49Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 yigitkonur/herdr-archive		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-14T15:04:33Z	false	+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 re757575/herdr-pinned-spaces		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-04T02:42:53Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+B0llieball/herdr-confirm-close		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-11T02:23:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+malitov/herdr-tab-pin		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-18T14:27:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Martodox/herdr-mods		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-17T18:44:01Z	false	+topic:herdr-mod
+o101k/herdr-snooze		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-18T02:00:45Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+reeeeeee-dev/herdr-close-guard		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-16T03:34:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+XicuM/agents-plus		02-herdr-app.md	Herdr app closing, pinning and archiving spaces and tabs	new	content	2026-11-25T14:02:45Z	false	+topic:herdr-mod,+tree:app_mod_files
 funny-it-worked-last-time-gsv/herdr-screenshot-mode		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-07T15:24:41Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
 mdrmono/herdr-ui-scroll-tweaks		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-04T19:08:35Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 akhilnalliboina/herdr-sidebar-show-hide		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-03T14:02:19Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1112,6 +1371,10 @@ AlanWanco/herdr-app-mod-tabs-panel		02-herdr-app.md	Herdr app interface tweaks a
 yzj160212/herdr-zh		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-10-31T07:39:24Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 felixfisher/herdr-layout-zh		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-10-30T07:33:05Z	true	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 hungnguyen1503/herdr-dpi-zoom		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-30T05:46:28Z	false	+topic:herdr-app,+tree:app_mod_files,+text:herdr_app
+DoHyuk-Centric/herdr-agents-scope		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-29T09:51:08Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+leoho0722/herdr-app-zh-layout		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-23T15:15:19Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+shimaMatz/herdr-ja		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-24T16:12:20Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+ssdiwu/herdr-zh		02-herdr-app.md	Herdr app interface tweaks and translations	new	content	2026-11-13T03:54:44Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 JinJieBeWater/herdr-t3		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-28T03:54:06Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 quaresc/cockpit		02-herdr-app.md	Herdr app inboxes of agents waiting on you	both	content	2026-11-30T16:23:01Z	false	+topic:herdr-app,+topic:herdr-layout,-text:herdr_tui_text
 mrolafsson/herdr-recap		02-herdr-app.md	Herdr app inboxes of agents waiting on you	both	content	2026-11-04T11:32:53Z	false	+topic:herdr-mod,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
@@ -1143,6 +1406,15 @@ pbleisch/herdr-trough		02-herdr-app.md	Herdr app inboxes of agents waiting on yo
 petertornstrand/herdr-app-human		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-25T08:44:14Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
 shoaibkhanz/emergence		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-29T12:44:37Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 DawidRoszman/herdr-general-config		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-29T21:51:36Z	false	+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+asantos00/herdr-orchestrator-inbox		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-25T13:03:24Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+Demogorgon314/herdr-settings		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-13T02:47:13Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+iceinvein/herdr-livewire		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-30T10:25:23Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Jlosev/herdr-inbox-compact		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-29T19:46:05Z	false	+topic:herdr-layout,+text:herdr_app
+n-px/herdr-mod-agents-unread		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-17T15:00:39Z	false	+topic:herdr-mod,+tree:app_mod_files
+savaf/horde		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-27T23:13:14Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+selan-ai/herdr-reactor		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-22T15:48:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+stardino2lab/herdr-control-tower		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-13T14:33:13Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+zlingbo/herdr-restore-done		02-herdr-app.md	Herdr app inboxes of agents waiting on you	new	content	2026-11-21T18:44:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 benjaminsicard/herdr-mods		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-06T16:39:22Z	false	+topic:herdr-mod,+text:herdr_app
 adamentwistle/herdr-pageme		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-07T15:35:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 AlekseyBeketov/herdr-app-notifier		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-03T08:04:56Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1150,6 +1422,8 @@ CharonRyui/herdr-desktop-notifications		02-herdr-app.md	Herdr app desktop and ph
 curfew-herdr/quiet-hours		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-11T02:40:24Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core
 0omin/herdr-agent-toast		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-29T11:24:17Z	false	+topic:herdr-mod,+text:herdr_app
 Pacoaldev/gentle-telegram		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-26T11:12:30Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+adamwangxx/herdr-macos-notify		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-29T13:52:03Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+UreMySunshine/herdr-dock-badge		02-herdr-app.md	Herdr app desktop and phone alerts for finished agents	new	content	2026-11-16T14:53:27Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 shihyuho/herdr-recall		02-herdr-app.md	Herdr app go-to popups and number shortcuts for spaces, tabs and agents	new	content	2026-11-22T03:18:11Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 edgarsgogolevs/herdr-harpoon		02-herdr-app.md	Herdr app go-to popups and number shortcuts for spaces, tabs and agents	new	content	2026-11-07T22:35:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jorgeorejas/herdr-jump		02-herdr-app.md	Herdr app go-to popups and number shortcuts for spaces, tabs and agents	new	content	2026-10-30T07:16:28Z	true	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1162,6 +1436,7 @@ ibrahimawadhamid/herdr-tab-finder		02-herdr-app.md	Herdr app go-to popups and nu
 younesehb/agent-key-modifier		02-herdr-app.md	Herdr app go-to popups and number shortcuts for spaces, tabs and agents	new	content	2026-11-14T12:15:59Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
 ksajan/herdr-fleet		02-herdr-app.md	Herdr app go-to popups and number shortcuts for spaces, tabs and agents	new	content	2026-11-15T18:46:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 ryanthedev/herdr-harpoon		02-herdr-app.md	Herdr app go-to popups and number shortcuts for spaces, tabs and agents	new	content	2026-11-11T04:38:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+bp2070/herdr-indexed-nav		02-herdr-app.md	Herdr app go-to popups and number shortcuts for spaces, tabs and agents	new	content	2026-11-18T15:29:27Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 jankeesvw/herdr-focus-to-hover		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-03T15:16:25Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 monorkin/herdr-app-hoverfocus		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-01T14:50:01Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 TaterDoge/herdr-mods		02-herdr-app.md	Herdr app pane focus, movement and resize keys	both	content	2026-11-26T02:39:56Z	false	+topic:herdr-mod,+text:herdr_app,-text:herdr_tui_cmd
@@ -1177,6 +1452,15 @@ fpopa/herdr-mods		02-herdr-app.md	Herdr app pane focus, movement and resize keys
 Tuuxic/herdr-whistle		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-26T21:28:01Z	false	+topic:herdr-mod,+tree:app_mod_files
 sahksas/herdr-pane-equalize		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-28T11:33:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 hungnguyen1503/herdr-hover-focus		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-30T06:07:55Z	false	+topic:herdr-app,+tree:app_mod_files,+text:herdr_app
+agentic-tool-labs/herdr-pane-move		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-18T03:23:21Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+cuzic/herdr-tile		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-27T09:48:20Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+denizeroglu/herdr-join-tabs		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-20T16:18:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+denizeroglu/herdr-move-to-space		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-18T16:12:55Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Gwynbleid85/herdr-tmux-prefix		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-16T00:03:14Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+MrBullet/herdr-pane-snap		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-30T00:50:37Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+pastaghost/herdr-tab-split		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-24T19:37:15Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+Shyrogan/herdr-vim		02-herdr-app.md	Herdr app pane focus, movement and resize keys	new	content	2026-11-25T09:51:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+smatheusblu/herdr-scroll-strip		02-herdr-app.md	Herdr app pane focus, movement and resize keys	both	content	2026-11-27T04:36:33Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_text
 thomasschafer/kiosk		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	new	content	2026-11-30T13:44:51Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Izzy2024/More-Agent-Mod		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	new	content	2026-11-24T16:45:01Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 cgill27/project-presets		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	new	content	2026-11-25T21:35:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
@@ -1190,6 +1474,8 @@ FunnyQ/herdr-q-saddle		02-herdr-app.md	Herdr app dialogs that open a repository 
 bishwad/herdr-space-builder		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	new	content	2026-11-09T14:24:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 iqthink/herdr-space-picker		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	new	content	2026-11-10T22:46:43Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jeremyhiggs/worktree-launcher		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	both	content	2026-11-30T08:21:38Z	false	+topic:herdr-app,+topic:herdr-core,+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app,-topic:herdr-plugin
+vndv/herdr-project-tiles		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	new	content	2026-11-21T00:36:17Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+zxjte9411/space-folder-picker		02-herdr-app.md	Herdr app dialogs that open a repository or branch as a new space	new	content	2026-11-18T05:25:00Z	false	+topic:herdr-mod,+tree:app_mod_files
 thuanlm215/herdr-float-space		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-25T10:31:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 ernestjsf/herdr-pins		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-02T23:49:00Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 riyhs/herdr-tool-rail		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-02T19:00:27Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1205,6 +1491,10 @@ pastaghost/herdr-terminal-panel		02-herdr-app.md	Herdr app docks, floating termi
 doanhthong/herdr-atd-launcher		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-27T08:03:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 dendenlarin/herdr-quick-terminal		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-20T17:44:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 iurysza/herdr-pilot		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-30T12:48:49Z	false	+text:hc_cmd,+text:herdr_app
+ernestjsf/herdr-popup-tools		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-11T01:19:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+h0ru5/herdr-split-picker		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-20T12:32:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+lforato/herdr-workspaces		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-25T17:40:49Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Raquelle97/herdr-xsplit		02-herdr-app.md	Herdr app docks, floating terminals and command launchers	new	content	2026-11-20T03:12:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 dmazlum/herdr-revive		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-30T13:55:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app
 CiprianSpiridon/herdr-migration		02-herdr-app.md	Herdr app agent restart, resume and session restore	both	content	2026-11-02T20:36:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-text:herdr_tui_text
 thuanlm215/herdr-agent-resume		02-herdr-app.md	Herdr app agent restart, resume and session restore	both	content	2026-11-20T09:24:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app,-text:herdr_tui_text
@@ -1224,6 +1514,12 @@ jankeesvw/herdr-resume		02-herdr-app.md	Herdr app agent restart, resume and sess
 lukeed/hcm		02-herdr-app.md	Herdr app agent restart, resume and session restore	both	content	2026-11-12T19:00:39Z	false	+topic:hc,+text:hc_cmd,+text:hc_env,+text:herdr_core,-text:herdr_tui_text
 saefty/herdr-corgi-resume		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-25T14:38:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app
 hungnguyen1503/herdr-session-restore		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-30T16:39:24Z	false	+topic:herdr-app,+tree:app_mod_files,+text:herdr_app
+Dirvann/herdr-session-restore		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-18T21:30:53Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+harshcurious/herdr-agent-revive		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-16T12:44:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+jim19950427/herdr-agent-resume		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-24T15:35:25Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+LeoKenny/idle-agent-manager		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-21T04:48:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+paflopes/herdr-omp-restore		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-30T16:29:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+RAF1337/herdr-revive-win		02-herdr-app.md	Herdr app agent restart, resume and session restore	new	content	2026-11-25T15:17:30Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 atuinsh/herdr-atuin-threads		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-10-30T00:20:10Z	true	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 chetan/herdr-opencode-panel		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-11-12T15:50:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 cunderw/herdr-sessions		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-11-04T23:56:55Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -1238,6 +1534,8 @@ dltmdrbtjd/herdr-session-spotlight		02-herdr-app.md	Herdr app past-session searc
 lucasmen9527/herdr-session-search		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-11-13T05:35:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Skynettheone/herdr-session-hub		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-11-12T15:58:01Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 todouu/herdr-omp-sessions		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-11-30T07:26:57Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+bytrustu/near-control-kr		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-11-30T11:24:45Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files
+Verlaire/station-search		02-herdr-app.md	Herdr app past-session search and history browsers	new	content	2026-11-24T16:35:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 nozikov/herdr-usage-limits		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-29T06:33:45Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 dev-gvs/herdr-claude-usage		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-02T16:13:45Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 werlang/herdr-usage-status		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-27T01:45:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1257,6 +1555,13 @@ goul4rt/herdr-costusage		02-herdr-app.md	Herdr app plan-usage gauges in the stat
 shentry/herdr-line		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-25T11:12:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 ecylmz/herdr-agent-usage		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-21T10:29:05Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 insightflo/herdr-usage-bar		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-13T08:43:18Z	false	+topic:herdr-app,+topic:herdr-mod,+text:herdr_app
+as-ajitsingh/herdr-antigravity-status		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	both	content	2026-11-28T15:54:41Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin
+asantos00/herdr-account-usage		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-30T15:53:07Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
+jibone/herdr-limits		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-20T10:34:03Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+mahirsn/herdr-claude-limits		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-11T16:43:23Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Phoobobo/herdr-provider-token-status		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-19T07:28:23Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+s0undt3ch/herdr-claude-statusline		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-29T01:54:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+zylbeyondlimits/herdr-usage-meter		02-herdr-app.md	Herdr app plan-usage gauges in the status bar	new	content	2026-11-21T13:26:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 adamentwistle/limit-runway	herdr	02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-07T16:56:11Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 0xRowdy/herdr-cliproxy		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-10-31T16:44:01Z	false	+topic:herdr-mod,+text:herdr_app
 cunderw/herdr-claude-usage		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-04T23:49:22Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -1284,6 +1589,15 @@ geekz-reno/herdr-mod-codexbar		02-herdr-app.md	Herdr app per-provider quota pane
 GeorgeMangoCoffee/herdr-plan-usage		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-21T19:01:21Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 hdoria/herdr-cc-accounts		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-24T01:21:38Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 SteinX/herdr-magpie-route		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-25T09:31:43Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+ahmtcn34/herdr-agent-usage		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-30T12:38:45Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+dstanek/herdr-quota		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-23T20:20:11Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+firhanram/herdr-commandcode-usage		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-11T03:14:08Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+guilhermebussidias/herdr-claude-usage		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-11T15:40:57Z	false	+topic:herdr-layout,+text:herdr_app
+hoshinotsuyoshi/herdr-agent-rate		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-23T03:47:14Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+IamGroooooot/herdr-app-gallery		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-18T07:20:06Z	false	+topic:herdr-layout,+topic:herdr-mod
+mattsandovalb/herdr-mod-claude-usage		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-27T17:10:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+MrBullet/herdr-accounts		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-30T00:50:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+vincent97277/herdr-codexbar		02-herdr-app.md	Herdr app per-provider quota panels and Claude account switchers	new	content	2026-11-11T08:36:27Z	false	+topic:herdr-layout
 GaganSD/coding-agent-toolkit	herdr-insights	02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-30T09:14:27Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 adamentwistle/herdr-wrapped		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-07T17:04:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 e-kotov/herdr-cache-hit		02-herdr-app.md	Herdr app token, cost and context usage dashboards	both	content	2026-11-24T00:44:20Z	false	+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd,-text:herdr_tui_text
@@ -1296,6 +1610,16 @@ jorma16/herdr-claude-usage		02-herdr-app.md	Herdr app token, cost and context us
 lalitk06110/herdr-insights		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-06T05:12:10Z	false	+tree:app_mod_files,+text:herdr_app
 coldtatooine/brutal-metrics		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-15T20:47:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
 namastex888/worthit		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-30T16:28:12Z	false	+topic:herdr-mod
+artur-faizov/AI-sessions-dashboard		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-26T13:46:32Z	false	+topic:herdr-mod
+gfunc/herdr-magpie-stats		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-17T09:24:35Z	false	+topic:herdr-mod,+tree:app_mod_files
+gio1612/herdr-mod-pitwall		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-28T22:40:08Z	false	+topic:herdr-mod,+tree:app_mod_files
+goul4rt/herdr-usage-meter		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-26T02:45:37Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+harshcurious/usage-insights		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-17T10:11:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+kenji4569/herdr-agents-cache		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-28T11:30:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+MrBullet/herdr-usage		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-30T00:51:14Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+n-px/herdr-mod-omp-usage		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-18T14:04:12Z	false	+topic:herdr-mod,+tree:app_mod_files
+quddlr9015/herdr-bellwether		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-30T12:39:14Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+theosementa/herdr-subagents-panel		02-herdr-app.md	Herdr app token, cost and context usage dashboards	new	content	2026-11-17T18:41:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 mrolafsson/herdr-vitals		02-herdr-app.md	Herdr app machine vitals and resource monitors	both	content	2026-11-04T14:27:25Z	false	+topic:herdr-mod,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_plugin_toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 riyhs/herdr-bottom-bar-stats		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-06T18:09:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 FoxCreate/herdr-vitals-windows		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-04T12:48:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1307,6 +1631,10 @@ ananjaemin/herdr-health-watch		02-herdr-app.md	Herdr app machine vitals and reso
 bryan-duarte/herdwatch		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-25T21:06:41Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jeffarese/herdr-stats-mod		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-25T07:28:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 sling86/herdr-resources		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-30T00:23:28Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+JulioLeonPhd/herdr-workspace-status		02-herdr-app.md	Herdr app machine vitals and resource monitors	both	content	2026-11-28T10:13:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_text
+MrBullet/herdr-servers		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-30T00:50:55Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+prakash-sr/herdr-machine-pulse		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-24T11:33:43Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Umupa/herdr-better-status		02-herdr-app.md	Herdr app machine vitals and resource monitors	new	content	2026-11-18T09:06:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 MarcozVD/herdr-agent-flow		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	new	content	2026-11-20T06:50:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 LeaveMyYard/herdr-panorama		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	both	content	2026-11-12T07:49:03Z	false	+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 adamentwistle/herdr-herd		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	new	content	2026-11-05T23:29:54Z	false	+topic:herdr-mod,+tree:app_mod_files
@@ -1319,6 +1647,8 @@ filipores/herdr-spaces-helpers		02-herdr-app.md	Herdr app live diagrams of agent
 vedovato/herdr-subagent-accordion		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	new	content	2026-11-05T00:35:55Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
 sanshansss/herdr-routing-layout		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	new	content	2026-11-16T10:34:05Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 universalmind303/herdr-network		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	new	content	2026-11-18T19:04:15Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+evgenyt1/herdr-agents		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	new	content	2026-11-23T17:15:05Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+mikedepo/herdr-agents-drag-n-drop		02-herdr-app.md	Herdr app live diagrams of agents and their helpers	new	content	2026-11-18T02:24:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 ChmaraX/herdr-chat		02-herdr-app.md	Herdr app chat views for agent terminals	both	content	2026-11-29T21:43:21Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-topic:herdr-plugin
 tackcrypto1031/tackbear-herdr-mod		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-25T09:08:02Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
 naruse/herdr-chat		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-11T03:07:55Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -1329,6 +1659,10 @@ azaeldrm/herdr-chat		02-herdr-app.md	Herdr app chat views for agent terminals	mi
 AIPIXZ/herdr-chat-plus		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-20T03:55:00Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 tdl338/chatdeck		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-30T16:28:31Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 YouAI-Liu/herdr-chatdesk		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-14T07:33:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+CR0CKER/herdr-chat		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-30T17:12:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+j3hn/herdr-mods		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-28T01:46:07Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+ldangelo/herdr-bot-mod		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-25T22:20:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+noxire-dev/kodr-herdr		02-herdr-app.md	Herdr app chat views for agent terminals	new	content	2026-11-25T23:55:37Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 sodiumsun/agenttrail	herdr/agenttrail	02-herdr-app.md	Herdr app prompt history, turn summaries and agent timelines	new	content	2026-11-06T18:03:25Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_env
 adamentwistle/herdr-timelapse		02-herdr-app.md	Herdr app prompt history, turn summaries and agent timelines	new	content	2026-11-07T15:35:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 dendenlarin/herdr-agent-plans		02-herdr-app.md	Herdr app prompt history, turn summaries and agent timelines	new	content	2026-11-20T18:17:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -1362,12 +1696,21 @@ arvi/herdr-mod-git-in-changes		02-herdr-app.md	Herdr app Git sidebar for staging
 ausema/herdr-changes-diff		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-27T11:47:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 lunzueta/herdr-git-changes-ai		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-16T13:23:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 ukkiee/herdr-git		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-26T06:43:06Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+hershey1990/herdr-git-changes-ai		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	both	content	2026-11-17T13:44:16Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_plugin_toml,-text:herdr_tui_cmd,-text:herdr_tui_text
+iraklisg/herdr-git-workbench		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-24T10:37:36Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+kevinpita/herdr-lazygit		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-13T14:41:51Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+mkrus/herdr-git-loom		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-29T14:02:51Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+photojupi/herdr-source-control		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-14T13:57:05Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+shadownrx/herdr-changes-stage		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-12T12:58:09Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+torchsmith/herdr-mod-gitbutler		02-herdr-app.md	Herdr app Git sidebar for staging, stashing and branch switching	new	content	2026-11-13T15:26:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 rabeeh-ta/herdr-git-graph		02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-21T11:01:43Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_env,+text:herdr_app
 kaishin/herdr-git-mod		02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-22T01:20:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 werlang/herdr-git-graph		02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-24T15:36:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 dhoaibao/herdr-mods	git-panel	02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-15T17:10:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 TomiXRM/git-grapher		02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-12T16:52:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 pipisasa/herdr-git-graph		02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-18T12:39:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+andreabedini/herdr-jj		02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-16T06:05:11Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+HTHstudy/herdr-git-graph		02-herdr-app.md	Herdr app branch-graph overlays with merge and rebase actions	new	content	2026-11-27T08:14:27Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 iampedii/herdr-redline		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	new	content	2026-11-30T10:57:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 vytasgavelis/herdr-reviewer		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	new	content	2026-11-09T11:03:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 jakub-tucek/herdr-annotator		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	new	content	2026-11-27T10:14:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
@@ -1393,6 +1736,9 @@ dadodimauro/herdr-review		02-herdr-app.md	Herdr app code-review panes with inlin
 gfronza/herdr-app-reviewer		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	both	content	2026-11-18T11:56:27Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_text
 nichstoneking/herdr-review-pane		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	new	content	2026-11-20T19:49:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 takak2166/herdr-pr-review		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	new	content	2026-11-30T08:24:47Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jacksonpires/herdr-app-reviewr		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	both	content	2026-11-19T16:59:57Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_text
+jacobk/herdr-kurtzmann		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	new	content	2026-11-26T07:25:37Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+ubaid-18/herdr-tuicr		02-herdr-app.md	Herdr app code-review panes with inline comments and threads	new	content	2026-11-16T11:19:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 atayarani/herdr-plannotator-inbox		02-herdr-app.md	Herdr app Plannotator, Roborev and plan-review panes	new	content	2026-11-04T20:56:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 gadenbuie/herdr-mod-plannotator		02-herdr-app.md	Herdr app Plannotator, Roborev and plan-review panes	new	content	2026-11-20T16:45:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 iuliansafta/herdr-plannotator		02-herdr-app.md	Herdr app Plannotator, Roborev and plan-review panes	both	content	2026-11-02T14:20:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_cmd
@@ -1423,6 +1769,15 @@ afk-ankit/herdr-pr-board		02-herdr-app.md	Herdr app GitHub and GitLab pull reque
 geiratli/herdr-github-prs		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-20T13:14:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 moldabekov/herdr-prs		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-17T10:51:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Srv-02/herdr-ghchecker		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-26T12:12:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+astoltzfus/herdr-ado		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-24T20:33:26Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+charlesvien/herdr-pull-requests		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-25T03:19:28Z	false	+topic:herdr-mod,+tree:app_mod_files
+Doeye1997/herdr-t3-links		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-30T12:22:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+eniskastrati/herdr-prs		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-27T12:48:19Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+jnhooper/herdr-pr-comments		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-23T23:23:58Z	false	+topic:herdr-mod,+tree:app_mod_files
+linder3hs/herdr-por-mergear		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-16T19:08:46Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_app
+lucasprag/herdr-github-prs		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-13T15:27:09Z	false	+topic:herdr-mod,+text:herdr_app
+nikpopesku/herdr-gh-status		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-28T04:52:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+yuriti/herdr-ci-watch		02-herdr-app.md	Herdr app GitHub and GitLab pull request panels	new	content	2026-11-27T22:03:23Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 BowgartField/herdr-layout-worktree-bootstrap		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	both	content	2026-11-03T19:11:51Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-text:herdr_tui_env
 radiosilence/grove		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-01T12:01:16Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 geooff/herdr-one-agent-one-worktree		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-03T19:20:44Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
@@ -1433,6 +1788,11 @@ antoine-sh/herdr-project-worktrees		02-herdr-app.md	Herdr app worktree setup and
 saefty/herdr-corgi-worktrees		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-25T14:36:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 SentioLabs/herdr-wt		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-26T17:32:51Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 svenluijten/wool		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-18T20:06:06Z	false	+topic:herdr-app,+topic:herdr-core,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+bp2070/herdr-worktrees		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-24T16:26:41Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+cgill27/worktree-sprawl		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-24T23:39:23Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+meltin/herdr-issue-worktree		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	both	content	2026-11-13T03:03:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin
+shah21/herdr-worktrees		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-19T06:09:52Z	false	+topic:herdr-mod,+tree:app_mod_files
+sszakal/x86cc.Herdr.WorktreeGroups		02-herdr-app.md	Herdr app worktree setup and per-worktree helpers	new	content	2026-11-23T09:30:48Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 Srv-02/herdr-filerpro		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-26T12:08:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 vladimiryakimenko/herdr-files-transfer		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-01T18:24:49Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 jjongkwann/herdr-files-plus		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-10T04:14:45Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -1449,6 +1809,15 @@ bersimao/herdr-agent-files		02-herdr-app.md	Herdr app file explorers and Files p
 kos-369/herdr-files		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-27T02:45:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 mikkokam/herdr-ide		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-30T15:07:04Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 samucars/herdr-files-plus		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-18T21:36:38Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+ahmed-zhran/herdr-z-files		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-16T23:22:30Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+AshMcConnell/herdr-files-extras		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-18T17:10:51Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+cmarin/herdr-better-files		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-20T23:18:55Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+crazyCrabs/filetree-pro		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-30T16:45:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+hpeng526/herdr-file-jump		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-27T04:13:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+kilbertert/herdr-files-plus		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-26T18:57:03Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+ondrapopik/herdr-files-plus		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-26T11:15:30Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
+Raquelle97/herdr-files-open		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-25T07:21:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+wiraperdana/herdr-personalos		02-herdr-app.md	Herdr app file explorers and Files panel upgrades	new	content	2026-11-27T15:06:14Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 ryanthedev/herdr-md		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-21T18:19:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 ohneda/herdr-markdown-browser		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-01T01:46:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 kissmikijr/herdr-markdown-reader		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-02T08:41:51Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1467,10 +1836,24 @@ daneb/herdr-markdown		02-herdr-app.md	Herdr app Markdown readers and file previe
 dotoridot/herdr-markdown		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-26T03:19:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 sahksas/herdr-image-view		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-28T11:33:49Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 TanviirDev/herdr-preview		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-11T17:41:36Z	false	+topic:herdr-layout,+text:herdr_app
+afk-ankit/herdr-markdown		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-26T06:51:39Z	false	+topic:herdr-mod,+tree:app_mod_files
+ahmed-zhran/herdr-md-previewer		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-16T23:22:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Bucknalla/herdr-model-view		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-23T13:35:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_env,+text:herdr_app
+derekhsu/herdr-csv-viewer		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-17T03:49:05Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+haowjy/herdr-file-viewer		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-28T03:11:48Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
+jenthous/herdr-app-file-view		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-29T01:09:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+mbutcher/herdr-markdown-editor		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-23T17:28:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+RodolfoFerro/herdr-file-view		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-28T01:57:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+salmpc/herdr-imgview		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-24T04:30:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+saYmd-moe/herdr-document-reader		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-24T09:42:07Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+temet-ai/herdr-md-view		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-24T17:05:27Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+wiraperdana/herdr-file-viewer		02-herdr-app.md	Herdr app Markdown readers and file previewers	new	content	2026-11-27T15:06:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 napalmpapalam/herdr-find-in-files		02-herdr-app.md	Herdr app file and content search dialogs	new	content	2026-11-04T08:27:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Mantiq-com/herdr-telescope		02-herdr-app.md	Herdr app file and content search dialogs	new	content	2026-11-08T21:35:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 arjunmahishi/herdr-file-picker		02-herdr-app.md	Herdr app file and content search dialogs	new	content	2026-11-06T08:39:49Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 andre0xFF/herdr-mods		02-herdr-app.md	Herdr app file and content search dialogs	new	content	2026-11-02T10:04:38Z	false	+topic:herdr-app,+topic:herdr-mod,+text:herdr_app
+JohnMunozR/herdr-files-search		02-herdr-app.md	Herdr app file and content search dialogs	new	content	2026-11-12T01:59:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Shyrogan/herdr-fff		02-herdr-app.md	Herdr app file and content search dialogs	new	content	2026-11-23T10:34:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 CacaoRick/herdr-open-vscode		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-03T01:30:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 tomislavpet/herdr-files-open-with		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-01T12:39:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 edalicioh/herdr-lazyvim-files		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-09T15:12:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1481,6 +1864,11 @@ nsudhanva/herdr-zed		02-herdr-app.md	Herdr app editors and open-in-editor action
 cha2maru/herdr-ttt		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-07T16:07:33Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 ReidenXerx/herdr-editor		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-16T19:16:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 XEric7/herdr-vscode-bridge		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-26T13:20:55Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+dadodimauro/herdr-files-nvim		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-21T14:21:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+dashi296/herdr-app-editor		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-23T14:09:23Z	false	+topic:herdr-mod,+text:herdr_app
+debug-null/herdr-open-in-editor		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-19T03:56:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+EYLeong/herdr-open-in-editor		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-29T14:39:23Z	false	+topic:herdr-mod,+tree:app_mod_files
+lypsoty112/herdr-notebook		02-herdr-app.md	Herdr app editors and open-in-editor actions	new	content	2026-11-30T10:17:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 anderssonq/herdsidian		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	content	2026-11-27T01:03:01Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 cunderw/herdr-obsidian		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	content	2026-11-19T14:43:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 mattsandovalb/herdr-markdown-notes		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	content	2026-11-09T08:27:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1494,6 +1882,8 @@ Artunn/notepad		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	
 ExLuna-rs/herdr-obsidian		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	content	2026-11-12T15:12:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jveldboom/herdr-mods		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	content	2026-11-28T14:58:57Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 xingjun1015/herdr-mod-note-list		02-herdr-app.md	Herdr app note-taking panes and scratchpads	both	content	2026-11-26T07:03:35Z	false	+topic:herdr-mod,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_plugin_toml,-text:herdr_tui_cmd,-text:herdr_tui_text
+demirelio/potion		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	content	2026-11-21T09:59:41Z	false	+topic:herdr-mod,+tree:app_mod_files
+jibone/herdr-jot		02-herdr-app.md	Herdr app note-taking panes and scratchpads	new	content	2026-11-22T07:33:57Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Abrahamism/herdr-browser		02-herdr-app.md	Herdr app embedded browsers and window viewers	both	content	2026-11-12T05:37:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin,-text:herdr_plugin_toml,-text:herdr_tui_cmd
 DeevsDeevs/deevs-herdr-kit		02-herdr-app.md	Herdr app embedded browsers and window viewers	new	content	2026-11-30T08:27:09Z	false	+topic:herdr-mod,+text:herdr_app
 vedovato/terminal-browser-qa-walk		02-herdr-app.md	Herdr app embedded browsers and window viewers	new	content	2026-11-04T03:25:32Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
@@ -1503,6 +1893,9 @@ Stormxftw/herdr-webtab		02-herdr-app.md	Herdr app embedded browsers and window v
 jeffarese/chrome-pane		02-herdr-app.md	Herdr app embedded browsers and window viewers	new	content	2026-11-30T09:44:35Z	false	+topic:herdr-mod,+text:hc_cmd,+text:hc_env,+text:herdr_core
 JohnWom/herdr-link-peek		02-herdr-app.md	Herdr app embedded browsers and window viewers	new	content	2026-11-19T15:48:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 stardino2lab/herdr-kb-browser		02-herdr-app.md	Herdr app embedded browsers and window viewers	new	content	2026-11-13T14:21:51Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+GratefulDave/herdr-browser		02-herdr-app.md	Herdr app embedded browsers and window viewers	both	content	2026-11-27T01:02:10Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-text:herdr_tui_text
+kaishin/herdr-terminal-browser-mod		02-herdr-app.md	Herdr app embedded browsers and window viewers	both	content	2026-11-26T22:12:09Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app,-text:herdr_sock_cfg,-text:herdr_tui_env,-text:herdr_tui_cmd,-text:herdr_tui_text
+noxire-dev/herdr-browser		02-herdr-app.md	Herdr app embedded browsers and window viewers	new	content	2026-11-25T23:54:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 chappse6/herdr-blueprint-app		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	both	content	2026-11-12T00:19:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app,-text:herdr_tui_text
 lukachi/openGPUI		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-07T21:50:50Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
 PieterLuypaert/chartroom		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-09T14:22:21Z	false	+tree:app_mod_files,+text:herdr_app
@@ -1511,6 +1904,11 @@ klinter007/herdr-scribble		02-herdr-app.md	Herdr app diagram, drawing and genera
 MarcozVD/herdr-pizarra		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	both	content	2026-11-24T17:18:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_cmd
 petertornstrand/herdr-app-diagrams		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-21T18:51:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 zengjie/herdr-floorplan		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-23T05:13:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+iankressin/herdr-flow		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-14T18:50:16Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+jotafurtado/herdr-huddle		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-28T20:25:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
+klinter007/herdr-blueprint-follow		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-17T18:32:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+ryanthedev/herdr-draw		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-11T13:35:13Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+sjh354/herdr-files-diagrams		02-herdr-app.md	Herdr app diagram, drawing and generated-UI panes	new	content	2026-11-29T06:09:16Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 jspoynor/herdr-copy-on-select		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-10-31T22:05:43Z	false	+topic:herdr-mod,+tree:app_mod_files
 ohneda/herdr-sync-panes		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-07T01:12:14Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
 RoverWillemars/Herdr-Voice-Agent		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-02T20:04:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -1526,6 +1924,13 @@ hugo-clemente/herdr-figxit		02-herdr-app.md	Herdr app copy, quote, selection and
 korolr/herdr-prompt-editor		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-13T16:39:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 willfish/herdr-copy-mode		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	both	content	2026-11-19T15:33:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_text
 yuexiahu/herdr-mods		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-11T12:20:07Z	false	+topic:herdr-app,+topic:herdr-mod,+text:herdr_app
+apkaisaw/herdr-rich-input		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-30T10:48:24Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+B0llieball/herdr-copy-pane		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-11T02:38:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+ecosquirrel-dev/e9l-herdr-screenshots		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-29T17:51:10Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+georgeaf18/herdr-dictate		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-12T20:46:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+nao23/herdr-send-to-agent		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-20T07:13:29Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+shreshthkapai/herdr-copy-mode		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-24T22:53:50Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
+zztalker/herdr-link-actions-mod		02-herdr-app.md	Herdr app copy, quote, selection and dictation helpers	new	content	2026-11-20T10:14:14Z	false	+topic:herdr-mod,+text:herdr_app
 dantech99/herdr-linear		02-herdr-app.md	Herdr app Linear issue panels	new	content	2026-10-31T07:32:35Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jenthous/herdr-app-linear		02-herdr-app.md	Herdr app Linear issue panels	new	content	2026-11-27T23:52:08Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 neilforest7/herdr-linear		02-herdr-app.md	Herdr app Linear issue panels	new	content	2026-11-04T19:16:10Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1534,6 +1939,7 @@ nu0ma/herdr-linear-board		02-herdr-app.md	Herdr app Linear issue panels	new	cont
 benbugraer/lineardr		02-herdr-app.md	Herdr app Linear issue panels	new	content	2026-11-04T09:01:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 lucasprag/herdr-linear-panel		02-herdr-app.md	Herdr app Linear issue panels	new	content	2026-11-12T19:41:43Z	false	+topic:herdr-mod,+text:herdr_app
 anthonycirc/herdr-linear		02-herdr-app.md	Herdr app Linear issue panels	new	content	2026-11-15T13:32:44Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+bcar-dev/herdr-linear-panel		02-herdr-app.md	Herdr app Linear issue panels	new	content	2026-11-29T14:21:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jankeesvw/herdr-issues		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-03T21:15:25Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 greenflagged/herdr-forge		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-09T17:22:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 nozikov/herdr-issues		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-10T07:18:28Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1547,6 +1953,14 @@ meviusisback/herdr-gh-board		02-herdr-app.md	Herdr app GitHub, Jira and self-hos
 demirelio/herdr-fizzy		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-26T00:08:00Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 sockiplastsmurfen/herdr-codebasehq		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-27T11:37:36Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 shoobah/herdr-issues		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	both	content	2026-11-17T22:42:46Z	false	+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_plugin_toml,-text:herdr_tui_cmd
+allidevelop/herdr-mewboard		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-16T22:12:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+BenGlasser/herdr-clickup		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-12T20:13:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+danielcopper/herdr-lasso		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-30T15:50:38Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Easy-Monday/herdr-plugins		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-26T09:35:01Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+fripig/herdr-mod-issue-launcher		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-15T13:01:56Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+JellyPuddingPie/Herdr-Azure-Devops-Integration		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-18T14:22:19Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+saiyerniakhil/herdr-ado		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-18T21:28:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Xotor/herdr-forgejo		02-herdr-app.md	Herdr app GitHub, Jira and self-hosted issue panels	new	content	2026-11-16T14:13:05Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 yacoubb/herdr-app-mods		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-04T11:19:51Z	false	+topic:herdr-mod,+text:herdr_app
 AshMcConnell/herdr-openspec		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-24T11:57:21Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 CorrectRoadH/Concord	concord	02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	both	content	2026-11-27T13:58:39Z	false	+topic:herdr-mod,+tree:app_mod_files,-topic:herdr-plugin
@@ -1555,6 +1969,13 @@ josedugu/sdd-focused		02-herdr-app.md	Herdr app spec, plan-file and ticket-file 
 FBisca/herdr-app-mods		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-12T13:51:43Z	false	+topic:herdr-layout,+text:herdr_app
 lgranie/herdr-pocock-layout		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-03T17:20:37Z	false	+topic:herdr-layout,+text:herdr_app
 yunuskorkmaz/bd-board		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-07T17:11:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+ank-corp/ank-herdr		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-24T15:58:51Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+fripig/herdr-mod-spectra-viewer		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-30T03:59:05Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+Maestro157/herdr-gsd		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-19T01:39:29Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+MrBullet/herdr-stages		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-30T00:51:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+Nikospy/herdr-roadmap-preview		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-12T10:26:59Z	false	+topic:herdr-mod,+text:herdr_app
+shaiu/herdr-plan-progress		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-20T20:00:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+sudashannon/workflow		02-herdr-app.md	Herdr app spec, plan-file and ticket-file panels	new	content	2026-11-30T09:59:17Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 mjanjic01/herdr-kelpie		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-30T13:09:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 imaknas/brunna	integrations/herdr	02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-30T12:34:20Z	false	+topic:herdr-mod,+tree:app_mod_files
 digi4care/herdr-beads-desktop		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-06T14:15:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
@@ -1571,6 +1992,21 @@ anakafeel/herdr-nightshift		02-herdr-app.md	Herdr app project task boards and to
 domasHka-mods/kanban		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-25T14:28:29Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 lealdacunha/herdr-md-tasks		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-28T05:07:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Srv-02/herdr-hermeskanban		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-28T16:20:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+335g/pi-timeline-herdr-view		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-21T17:18:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+anthonycirc/herdr-things		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-15T13:32:23Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+anthonycirc/herdr-todoist		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-15T13:32:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+antoine-sh/herdr-git-todo		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-11T13:34:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+fearenales/agent-maestro		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-20T12:53:20Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+janlink/herdr-beads-dashboard		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-12T21:56:19Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+karun012/herdr-mod-kata-todo		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-17T16:33:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+lingfromSh/herdr-tsk-panel		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-15T15:11:10Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+lucasprag/herdr-tick-tick		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-19T14:10:21Z	false	+topic:herdr-mod,+text:herdr_app
+mostlyfine/herdr-issue		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-20T04:10:15Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+mrcsxsiq/herdr-checklist		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-19T10:43:31Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+RomainBdt/herdr-board		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-17T09:29:36Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+travisat/herdr-backlog		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-29T05:25:14Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+v1studios-mnellis/hermes-kanban		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-14T19:21:19Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+willhyper/herdr-kanban		02-herdr-app.md	Herdr app project task boards and to-do lists	new	content	2026-11-14T01:20:26Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files
 SaifHarding/herdr-cloudflare		02-herdr-app.md	Herdr app deployment, CI and monitoring panels	both	content	2026-11-05T09:29:24Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_cmd
 SaifHarding/herdr-flowdeck		02-herdr-app.md	Herdr app deployment, CI and monitoring panels	new	content	2026-11-07T18:04:01Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Applelo/herdr-pipelines		02-herdr-app.md	Herdr app deployment, CI and monitoring panels	new	content	2026-11-16T09:27:13Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1578,6 +2014,7 @@ shoobah/herdr-sentry		02-herdr-app.md	Herdr app deployment, CI and monitoring pa
 antonyjaen/herdr-supabase-vercel-insights		02-herdr-app.md	Herdr app deployment, CI and monitoring panels	new	content	2026-11-01T14:50:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 shoobah/herdr-vercel		02-herdr-app.md	Herdr app deployment, CI and monitoring panels	both	content	2026-11-17T22:44:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_plugin_toml,-text:herdr_tui_cmd
 BenGlasser/herdr-posthog		02-herdr-app.md	Herdr app deployment, CI and monitoring panels	new	content	2026-11-12T20:13:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+donkitchen/herdr-vercel-panel		02-herdr-app.md	Herdr app deployment, CI and monitoring panels	new	content	2026-11-11T02:22:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 iml885203/orbit	integrations/herdr-app	02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-29T14:36:52Z	false	+topic:herdr-mod,+tree:app_mod_files
 aviv-baruch/herdr-containers		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-27T01:44:51Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 tedeling/herdr-postgres		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-24T09:51:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
@@ -1590,11 +2027,17 @@ iankressin/herdr-postgres-notebook		02-herdr-app.md	Herdr app container, databas
 gaspb/furet		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-30T15:38:47Z	false	+topic:herdr-mod,+text:herdr_app
 matthisk/herdr-sbx		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-16T14:13:06Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_app
 petertornstrand/herdr-app-ddev		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-21T18:51:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+AlexJoom/herdr-db-explorer		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-28T21:01:00Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+antoine-sh/herdr-coder		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-11T18:54:38Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+mattbv/herdr-sandboxes		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-16T16:48:36Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+moicheabraham-ui/herdr-services		02-herdr-app.md	Herdr app container, database and cloud browsers	new	content	2026-11-24T22:50:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 wobsoriano/herdr-sim		02-herdr-app.md	Herdr app task runners, simulators and device launchers	new	content	2026-11-05T23:26:07Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 ernestjsf/herdr-devices		02-herdr-app.md	Herdr app task runners, simulators and device launchers	new	content	2026-11-15T21:51:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 zayser99/herdr-mods	launch	02-herdr-app.md	Herdr app task runners, simulators and device launchers	new	content	2026-11-07T19:51:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 dev-gvs/herdr-android-run		02-herdr-app.md	Herdr app task runners, simulators and device launchers	new	content	2026-11-03T13:14:45Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 rgonek/Ciupaga		02-herdr-app.md	Herdr app task runners, simulators and device launchers	new	content	2026-11-14T17:48:43Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+alok-debnath/herdr-simulator		02-herdr-app.md	Herdr app task runners, simulators and device launchers	new	content	2026-11-21T18:25:52Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+rgtstha/herdr-flutter-run		02-herdr-app.md	Herdr app task runners, simulators and device launchers	new	content	2026-11-27T18:42:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd
 thebends2k/herdr-ssh-hosts		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-20T19:45:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 mrolafsson/herdr-teleport		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-01T19:43:19Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 brmkit/shepherd		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-10-31T19:18:11Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -1604,6 +2047,12 @@ plopoyop/herdr-wake-on-lan		02-herdr-app.md	Herdr app dialogs for connecting spa
 edalicioh/herdr-wsl-spaces		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-08T11:24:45Z	false	+topic:herdr-mod,+text:herdr_app
 bugrax/herdr-roam		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-21T20:15:04Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 MayouiY/herdr-ssh-sidebar		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-15T07:16:45Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+ckwcfm/herdr-machine-connections		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-28T03:32:50Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+dhruvsaxena1998/herdr-remote		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-26T18:39:49Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+heromantf/herdr-gate		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-12T12:59:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+iammerlijn/herdr-reconnect		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	both	content	2026-11-25T13:54:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app,-text:herdr_sock_cfg,-text:herdr_tui_text
+ksajan/herdr-machine-auth		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-15T18:46:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+Umupa/herdr-tailscale-machines		02-herdr-app.md	Herdr app dialogs for connecting spaces to other machines	new	content	2026-11-13T02:25:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 runkids/skillshare	herdr/skillshare	02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-30T14:40:17Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 runkids/figlens	herdr	02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-25T07:23:59Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:hc_cmd,+text:hc_env,+text:herdr_app
 greenflagged/herdr-greenflagged		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-02T17:34:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1617,10 +2066,25 @@ yourconscience/tackroom		02-herdr-app.md	Herdr app panels for design, API and de
 Squantomas/herdr-macos-automation		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-16T13:42:43Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 o101k/herdr-hc-templates		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-18T01:35:43Z	false	+topic:hc,+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 AlexJoom/herdr-skills-manager		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-28T20:42:53Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+BenGlasser/herdr-standup		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-12T20:13:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+chengyixu/herdr-learn		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-23T10:07:25Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+ChrisThompsonTLDR/herdr-hero		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-25T10:00:45Z	false	+topic:herdr-mod,+tree:app_mod_files
+eliot488995568/herdr-claude-mcp		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-26T10:00:18Z	false	+topic:herdr-mod,+tree:app_mod_files
+fgiova/herdr-jsexec		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-13T11:57:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+getmurmur/spellbook-herdr		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-19T21:29:59Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_env,+text:herdr_app
+MrBullet/herdr-opencode-providers		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-30T00:50:28Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+reeeeeee-dev/herdr-mcps-pane		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-16T03:29:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+reeeeeee-dev/herdr-skills-modal		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-16T03:29:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+tinh2/herdr-skills-hub		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-25T01:42:40Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+yuriti/herdr-agent-manager		02-herdr-app.md	Herdr app panels for design, API and developer tools	new	content	2026-11-29T22:30:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 teknologist/herdr-space-ports		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-03T11:26:33Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 sherlockliu/herdr-berth		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-14T19:23:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 djf1982/herdr-port-chips		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-10T14:42:30Z	false	+topic:herdr-mod,+tree:app_mod_files
 unickhow/herdr-port-manager		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-06T02:29:55Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+liltom-eth/herdr-port-forward		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-18T20:20:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+ohblue/herdr-port-forwarder		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-19T07:15:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+ship-it-mind/herdr-ports		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-12T17:30:11Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+SmileMachine/herdr-mods		02-herdr-app.md	Herdr app listening-port viewers	new	content	2026-11-21T10:24:12Z	false	+topic:herdr-mod
 alfonsoHR98/herdr-apple-music		02-herdr-app.md	Herdr app now-playing bars and media players	new	content	2026-11-04T23:13:54Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 dogebonker/herdr-player		02-herdr-app.md	Herdr app now-playing bars and media players	new	content	2026-11-03T03:52:13Z	false	+topic:herdr-mod,+tree:app_mod_files
 slashpot/herdr-mods		02-herdr-app.md	Herdr app now-playing bars and media players	new	content	2026-11-13T08:48:22Z	false	+topic:herdr-mod,+text:herdr_app
@@ -1628,6 +2092,7 @@ a88as/herdify		02-herdr-app.md	Herdr app now-playing bars and media players	new	
 felixfisher/herdr-cliamp		02-herdr-app.md	Herdr app now-playing bars and media players	new	content	2026-11-11T05:06:31Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 arixpsy/herdr-arix		02-herdr-app.md	Herdr app now-playing bars and media players	new	content	2026-11-30T09:29:05Z	false	+topic:herdr-layout,+text:herdr_app
 craigday/retrowave-herdr		02-herdr-app.md	Herdr app now-playing bars and media players	new	content	2026-11-15T00:59:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+dheerajiiitv/herdr-player		02-herdr-app.md	Herdr app now-playing bars and media players	new	content	2026-11-27T10:38:13Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Ghamza-Jd/herdr-lichess		02-herdr-app.md	Herdr app games, timers and break-time extras	both	content	2026-11-10T09:03:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-topic:herdr-plugin
 adamentwistle/herdr-crawlspace		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-07T17:04:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 adamentwistle/herdr-jumpy-critter		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-07T17:03:56Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1635,6 +2100,11 @@ jsainthilaire/herdr-pomodoro		02-herdr-app.md	Herdr app games, timers and break-
 dmazlum/herdr-feed		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-05T14:20:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 javergara/herdr-dojo		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-09T16:39:03Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 ryanthedev/herdr-time		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-14T05:27:55Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_env,+text:herdr_core,+text:herdr_app
+b12o/herdr-pomodoro		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-29T15:05:42Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+DaPaleta/herdr-blinky		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-25T10:27:26Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+dariuszparys/herdr-pomodoro		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-16T13:45:28Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+jpp000/doomscroll-driven-development		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-12T21:53:35Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files
+noah4520/herdr-snake		02-herdr-app.md	Herdr app games, timers and break-time extras	new	content	2026-11-20T10:08:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 fatwang2/Pulse	herdr	02-herdr-app.md	Herdr app mail, calendar, chat and watchlist panels	new	content	2026-11-26T13:46:12Z	false	+topic:herdr-layout,+topic:herdr-mod,+text:herdr_app
 jordan13p/wickline		02-herdr-app.md	Herdr app mail, calendar, chat and watchlist panels	new	content	2026-11-26T00:26:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 dev-gvs/herdr-mattermost		02-herdr-app.md	Herdr app mail, calendar, chat and watchlist panels	new	content	2026-11-25T13:18:49Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1664,6 +2134,9 @@ unickhow/herdr-mod-hub		02-herdr-app.md	Herdr app mod managers, updaters and lau
 Calonca/herdr-wasm-mods		02-herdr-app.md	Herdr app mod managers, updaters and launchers	new	content	2026-11-07T16:39:32Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 s16777216/herdr-mod-manager		02-herdr-app.md	Herdr app mod managers, updaters and launchers	new	content	2026-11-20T02:53:35Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 asakin/herdr-layout-rotation		02-herdr-app.md	Herdr app mod managers, updaters and launchers	new	content	2026-11-16T00:18:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+abuabdillatief/herdr-keybinds		02-herdr-app.md	Herdr app mod managers, updaters and launchers	new	content	2026-11-25T15:22:35Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+BWrong/herdr-workshop		02-herdr-app.md	Herdr app mod managers, updaters and launchers	new	content	2026-11-18T02:52:26Z	false	+topic:herdr-mod,+tree:app_mod_files
+gabrielalmir/herdr-vault		02-herdr-app.md	Herdr app mod managers, updaters and launchers	new	content	2026-11-20T17:43:28Z	false	+topic:herdr-mod
 Codesmith28/gruvbox-herdr-app		02-herdr-app.md	Herdr app color themes and theme generators	new	content	2026-11-03T11:29:25Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 alvaroroco/herdr-omarchy-theme		02-herdr-app.md	Herdr app color themes and theme generators	new	content	2026-10-30T12:44:37Z	true	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 pedroparra/herdr-monokai		02-herdr-app.md	Herdr app color themes and theme generators	new	content	2026-11-10T16:48:13Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
@@ -1677,6 +2150,11 @@ s3rgiosan/herdr-app-theme-catppuccin-mocha		02-herdr-app.md	Herdr app color them
 sodam-ai/SoDam-Herdr-Settings-Custom		02-herdr-app.md	Herdr app color themes and theme generators	both	content	2026-11-29T18:08:53Z	false	+text:herdr_core,+text:herdr_app,-text:herdr_tui_text
 MattJColes/herdr-themes		02-herdr-app.md	Herdr app color themes and theme generators	both	content	2026-11-30T01:38:16Z	false	+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_cmd
 minitelle/herdr-calm		02-herdr-app.md	Herdr app color themes and theme generators	both	content	2026-11-30T13:00:50Z	false	+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
+captainswinga/herdr-sundial		02-herdr-app.md	Herdr app color themes and theme generators	new	content	2026-11-26T13:49:25Z	false	+topic:herdr-layout,+text:herdr_app
+GlennMm/herdr-dms-theme		02-herdr-app.md	Herdr app color themes and theme generators	new	content	2026-11-26T20:47:14Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+hasuwini77/herdr-lagom		02-herdr-app.md	Herdr app color themes and theme generators	new	content	2026-11-27T16:05:54Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
+jessebacon/herdr-colr		02-herdr-app.md	Herdr app color themes and theme generators	new	content	2026-11-13T02:09:20Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+jpmmatias/herdr-violet-ember		02-herdr-app.md	Herdr app color themes and theme generators	both	content	2026-11-17T18:03:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_text
 amster93/herdr-file-icons		02-herdr-app.md	Herdr app file-icon themes for the Files panel	new	content	2026-10-30T14:45:29Z	true	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jmoren2/herdr-files-icons		02-herdr-app.md	Herdr app file-icon themes for the Files panel	new	content	2026-11-04T18:40:44Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 atleugim/herdr-symbols-icons		02-herdr-app.md	Herdr app file-icon themes for the Files panel	new	content	2026-11-03T20:38:12Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
@@ -1913,6 +2391,7 @@ joehahndev/herdfxr		03-mcp-and-socket-api.md	Agent-done sounds and sound packs	l
 RaulAlvaro/herdr-space-sounds		03-mcp-and-socket-api.md	Agent-done sounds and sound packs	legacy	age	2026-10-06T16:18:10Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 WorksOnMyVM/herdr-sounds		03-mcp-and-socket-api.md	Agent-done sounds and sound packs	legacy	age	2026-08-28T06:59:59Z	false	-text:herdr_sock_cfg
 michiomochi/herdr-sound-toggle		03-mcp-and-socket-api.md	Agent-done sounds and sound packs	legacy	age	2026-07-06T16:44:49Z	false	-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
+danieluntiedt/herdr-mods		03-mcp-and-socket-api.md	Agent-done sounds and sound packs	new	content	2026-11-29T15:50:21Z	false	+topic:herdr-mod,+tree:app_mod_files
 nhclink16/herdr-announcer		03-mcp-and-socket-api.md	Spoken summaries and text-to-speech alerts	legacy	age	2026-09-09T19:21:54Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 Aktrov/herdr-tts		03-mcp-and-socket-api.md	Spoken summaries and text-to-speech alerts	legacy	age	2026-09-07T15:32:38Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_plugin_toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 HikaruEgashira/say-hook		03-mcp-and-socket-api.md	Spoken summaries and text-to-speech alerts	legacy	content	2026-11-19T00:55:19Z	false	-topic:herdr-plugin,-text:herdr_tui_cmd
@@ -2000,6 +2479,7 @@ bhoov/herdr-port-forwarder		03-mcp-and-socket-api.md	Remote port forwarding, lin
 jeffhuen/tether-browser		03-mcp-and-socket-api.md	Remote port forwarding, link opening and file transfer	legacy	age	2026-10-06T04:06:54Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml
 kujjwal02/bifrost		03-mcp-and-socket-api.md	Remote port forwarding, link opening and file transfer	legacy	content	2026-10-27T14:19:17Z	true	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 Gol-D-Rogger/herdr-code-server-clipboard		03-mcp-and-socket-api.md	Remote port forwarding, link opening and file transfer	legacy	age	2026-08-22T10:05:55Z	false	-text:herdr_sock_cfg,-text:herdr_tui_cmd
+ovestokke/herdr-app-ssh-links		03-mcp-and-socket-api.md	Remote port forwarding, link opening and file transfer	both	content	2026-11-28T16:06:36Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app,-text:herdr_tui_text
 rchougule/herdr-cam		03-mcp-and-socket-api.md	Browser selections, notes and photos sent to agents	legacy	age	2026-10-09T07:22:27Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 scaccogatto/vite-plugin-herdr		03-mcp-and-socket-api.md	Browser selections, notes and photos sent to agents	legacy	content	2026-11-30T11:50:20Z	false	-text:herdr_sock_cfg,-text:herdr_tui_env,-text:herdr_tui_cmd
 genexk/anynotate	integrations/herdr	03-mcp-and-socket-api.md	Browser selections, notes and photos sent to agents	legacy	content	2026-10-30T05:55:12Z	true	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
@@ -3895,6 +4375,7 @@ tobi404/herdr-share-session		07-apps-and-installation.md	Live session sharing, C
 4noha/herdr-drover		07-apps-and-installation.md	Live session sharing, Cloudflare tunnels and cloud relays	legacy	content	2026-11-21T12:13:04Z	false	-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 sina85/herdr-mobile		07-apps-and-installation.md	Live session sharing, Cloudflare tunnels and cloud relays	legacy	age	2026-07-29T00:37:59Z	false	
 baphuongna/herdgate		07-apps-and-installation.md	Live session sharing, Cloudflare tunnels and cloud relays	both	content	2026-11-26T03:17:09Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app,-topic:herdr-plugin,-text:herdr_plugin_toml,-text:herdr_tui_env,-text:herdr_tui_cmd,-text:herdr_tui_text
+jtsang4/herdr-share		07-apps-and-installation.md	Live session sharing, Cloudflare tunnels and cloud relays	new	content	2026-11-23T18:09:26Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core
 timvdhoorn/stream-deck-herdr-plugin		07-apps-and-installation.md	Stream Deck, OpenDeck and Ulanzi agent key grids	legacy	age	2026-10-11T19:01:12Z	false	-text:herdr_sock_cfg,-text:herdr_tui_env
 mrshu/muxboard		07-apps-and-installation.md	Stream Deck, OpenDeck and Ulanzi agent key grids	legacy	content	2026-11-29T00:34:42Z	false	-text:herdr_tui_cmd
 niklasberglund/herdr-logi-plugin		07-apps-and-installation.md	Stream Deck, OpenDeck and Ulanzi agent key grids	unclear	none	2026-11-02T20:36:26Z	false	
@@ -4107,6 +4588,7 @@ RenKoya1/herdr-approve-all		07-apps-and-installation.md	Auto-approve and auto-en
 jerryfane/herdr-plan-approve		07-apps-and-installation.md	Auto-approve and auto-enter helpers for agent prompts	legacy	age	2026-08-25T11:56:21Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_env,-text:herdr_tui_cmd
 Githubwujinming/pi-guardian		07-apps-and-installation.md	Auto-approve and auto-enter helpers for agent prompts	legacy	age	2026-07-10T14:19:47Z	false	
 moonquddus/cruise-ctrl		07-apps-and-installation.md	Auto-approve and auto-enter helpers for agent prompts	both	content	2026-11-10T14:13:25Z	false	+text:hc_cmd,+text:herdr_app,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_cmd,-text:herdr_tui_text
+iyk2h/herdr-approvals		07-apps-and-installation.md	Auto-approve and auto-enter helpers for agent prompts	new	content	2026-11-18T02:14:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 Hanyang-Li/herdr-espresso		07-apps-and-installation.md	Keep-awake and sleep control while agents work	legacy	age	2026-10-10T04:15:16Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_cmd
 usrivastava92/herdr-wakeup		07-apps-and-installation.md	Keep-awake and sleep control while agents work	legacy	age	2026-07-17T11:50:22Z	false	-topic:herdr-plugin,-text:herdr_tui_cmd
 nwarwick/herdr-caffeinate		07-apps-and-installation.md	Keep-awake and sleep control while agents work	legacy	age	2026-07-29T12:08:24Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_cmd
@@ -4121,6 +4603,10 @@ moosingin3space/herdr-sleep-inhibit		07-apps-and-installation.md	Keep-awake and 
 andymartinezot/avocado-keep-awake		07-apps-and-installation.md	Keep-awake and sleep control while agents work	both	content	2026-11-30T13:26:20Z	false	+text:hc_cmd,+text:herdr_core,-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 jrobertojunior/herdr-caffe		07-apps-and-installation.md	Keep-awake and sleep control while agents work	new	content	2026-11-13T11:33:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 Lapis0875/herdr-caffeinate		07-apps-and-installation.md	Keep-awake and sleep control while agents work	new	content	2026-11-21T03:36:29Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+amuif/herdr-keep-awake		07-apps-and-installation.md	Keep-awake and sleep control while agents work	new	content	2026-11-12T11:24:16Z	false	+topic:herdr-mod,+text:herdr_app
+dominikwozniak/herdr-keep-awake		07-apps-and-installation.md	Keep-awake and sleep control while agents work	new	content	2026-11-18T07:21:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+murtuzaalisurti/herdr-keep-awake		07-apps-and-installation.md	Keep-awake and sleep control while agents work	new	content	2026-11-25T09:39:14Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+Umupa/herdr-better-awake		07-apps-and-installation.md	Keep-awake and sleep control while agents work	new	content	2026-11-18T09:06:25Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 alexarthurs/herdr-notes		07-apps-and-installation.md	Per-tab, per-pane and per-workspace notes and scratchpads	legacy	content	2026-10-17T14:12:39Z	true	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_env,-text:herdr_tui_cmd
 vjeantet/herdr-scratchpad		07-apps-and-installation.md	Per-tab, per-pane and per-workspace notes and scratchpads	legacy	age	2026-08-31T19:40:18Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_plugin_toml,-text:herdr_sock_cfg,-text:herdr_tui_env,-text:herdr_tui_cmd
 cyperx84/herdr-notes		07-apps-and-installation.md	Per-tab, per-pane and per-workspace notes and scratchpads	legacy	age	2026-08-16T00:36:53Z	false	-topic:herdr-plugin,-tree:herdr-plugin.toml,-text:herdr_tui_env,-text:herdr_tui_cmd

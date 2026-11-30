@@ -291,3 +291,117 @@ nklmilojevic/herdr-flake  # repository is archived
 aodhanhayter/herdr-nix  # repository is archived
 yigitkonur/herdr-wezterm-setup  # repository is archived
 ogulcancelik/herdr-browser  # README title is 'Herdr Browser (Deprecated)' and states 'This project is no longer maintained. Use t
+NixOS/nixpkgs  # general project; mentions herdr-core only in code, not a Herdr tool
+gnachman/iTerm2  # general project; mentions herdr-core only in code, not a Herdr tool
+raycast/extensions  # general project; mentions herdr-core only in code, not a Herdr tool
+nicobailon/pi-subagents  # general project; mentions herdr-core only in code, not a Herdr tool
+evalstate/fast-agent  # general project; mentions herdr-core only in code, not a Herdr tool
+deepcoldy/botmux  # general project; mentions herdr-core only in code, not a Herdr tool
+awslabs/cli-agent-orchestrator  # general project; mentions herdr-core only in code, not a Herdr tool
+MadAppGang/claudish  # general project; mentions herdr-core only in code, not a Herdr tool
+sorrycc/Mayoi  # general project; mentions herdr-core only in code, not a Herdr tool
+onevcat/Prowl  # general project; mentions herdr-core only in code, not a Herdr tool
+bjarneo/flux  # general project; mentions herdr-core only in code, not a Herdr tool
+duzyn/scoop-cn  # general project; mentions herdr-core only in code, not a Herdr tool
+fabric-runtime/pi-fabric  # general project; mentions herdr-core only in code, not a Herdr tool
+dualface/kander  # general project; mentions herdr-core only in code, not a Herdr tool
+huggingface/hf-mcp-server  # general project; mentions herdr-core only in code, not a Herdr tool
+iamumeransari/claude-show-your-work  # general project; mentions herdr-core only in code, not a Herdr tool
+Vaultite/vaultite  # general project; mentions herdr-core only in code, not a Herdr tool
+mitaku/andon  # general project; mentions herdr-core only in code, not a Herdr tool
+Thurbeen/thurbox  # general project; mentions herdr-core only in code, not a Herdr tool
+haksolot/ank  # general project; mentions herdr-core only in code, not a Herdr tool
+bushblade/nvim  # general project; mentions herdr-core only in code, not a Herdr tool
+lrstanley/steep  # general project; mentions herdr-core only in code, not a Herdr tool
+lewis6991/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+mtxmiller/LyrPlay  # general project; mentions herdr-core only in code, not a Herdr tool
+posquit0/zshrc  # general project; mentions herdr-core only in code, not a Herdr tool
+0xmachos/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+asafofer/perch  # general project; mentions herdr-core only in code, not a Herdr tool
+kriswill/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+rty813/nexterm  # general project; mentions herdr-core only in code, not a Herdr tool
+mirkobozzetto/arsenal  # general project; mentions herdr-core only in code, not a Herdr tool
+kenchan/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+cuter74-dev/wowTerminal  # general project; mentions herdr-core only in code, not a Herdr tool
+GregHilston/toolbox  # general project; mentions herdr-core only in code, not a Herdr tool
+caudra/caudra  # general project; mentions herdr-core only in code, not a Herdr tool
+cheapsteak/tbd  # general project; mentions herdr-core only in code, not a Herdr tool
+mickeyyaya/evolve-loop  # general project; mentions herdr-core only in code, not a Herdr tool
+sxhmilyoyo/sundayhao-plugins  # general project; mentions herdr-core only in code, not a Herdr tool
+wormhole-terminal/wormhole  # general project; mentions herdr-core only in code, not a Herdr tool
+beorn/terminfo.dev  # general project; mentions herdr-core only in code, not a Herdr tool
+tjwallace/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+Awea/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+DayuanJiang/TechRSS  # general project; mentions herdr-core only in code, not a Herdr tool
+iurysza/pi-extensions  # general project; mentions herdr-core only in code, not a Herdr tool
+rmarganti/.dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+Amitgb14/conch  # general project; mentions herdr-core only in code, not a Herdr tool
+docbobo/rex-gascity  # general project; mentions herdr-core only in code, not a Herdr tool
+deadeye636/switchboard  # general project; mentions herdr-core only in code, not a Herdr tool
+graveland/rafiki  # general project; mentions herdr-core only in code, not a Herdr tool
+going-haywire/haywire  # general project; mentions herdr-core only in code, not a Herdr tool
+McFalljb/deckhand  # general project; mentions herdr-core only in code, not a Herdr tool
+misaalanshori/lca  # general project; mentions herdr-core only in code, not a Herdr tool
+seletz/total-recall  # general project; mentions herdr-core only in code, not a Herdr tool
+Amdkn/Aspace_OS_V5  # general project; mentions herdr-core only in code, not a Herdr tool
+dPeluChe/exegol  # general project; mentions herdr-core only in code, not a Herdr tool
+manaflow-ai/ghostty-next  # general project; mentions herdr-core only in code, not a Herdr tool
+pagopa/as-help-center  # general project; mentions herdr-core only in code, not a Herdr tool
+patrick91/cherry  # general project; mentions herdr-core only in code, not a Herdr tool
+pollenjp/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+rett/ataniq  # general project; mentions herdr-core only in code, not a Herdr tool
+SeriousJul/my-little-software-factory  # general project; mentions herdr-core only in code, not a Herdr tool
+tatsat3mutee/devpulse  # general project; mentions herdr-core only in code, not a Herdr tool
+albancreton/archipel  # general project; mentions herdr-core only in code, not a Herdr tool
+ansidev/skills  # general project; mentions herdr-core only in code, not a Herdr tool
+arik-sadman313/atlas  # general project; mentions herdr-core only in code, not a Herdr tool
+charliek/roost  # general project; mentions herdr-core only in code, not a Herdr tool
+DeathSy/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+eirvandelden/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+felipecm-br/.dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+fiopans1/F-Terminal  # general project; mentions herdr-core only in code, not a Herdr tool
+hugosol/herdr-bot  # general project; mentions herdr-core only in code, not a Herdr tool
+hyoseo837/hn-scroller  # general project; mentions herdr-core only in code, not a Herdr tool
+jai/feedbackkit  # general project; mentions herdr-core only in code, not a Herdr tool
+kingepic84/imux  # general project; mentions herdr-core only in code, not a Herdr tool
+KitsuneKode/kittymux  # general project; mentions herdr-core only in code, not a Herdr tool
+langri-sha/skills  # general project; mentions herdr-core only in code, not a Herdr tool
+mshiyaf/dotfiles  # general project; mentions herdr-core only in code, not a Herdr tool
+rektide/term-preserver  # general project; mentions herdr-core only in code, not a Herdr tool
+robbydrop13/kova  # general project; mentions herdr-core only in code, not a Herdr tool
+tianvan/synapse  # general project; mentions herdr-core only in code, not a Herdr tool
+vatsalsaglani/rafu  # general project; mentions herdr-core only in code, not a Herdr tool
+watchthelight/C4  # general project; mentions herdr-core only in code, not a Herdr tool
+xaro93/WordStreak  # general project; mentions herdr-core only in code, not a Herdr tool
+polyipseity/obsidian-terminal  # General Obsidian terminal plugin; implements Rex OSC 7501 with no Herdr integration
+PraveenGongada/dotfiles  # Personal macOS dotfiles managed with GNU Stow; not a packaged plugin or shareable template
+Relrin/dotfiles  # Personal dotfiles with no Herdr plugin or reusable configuration
+hekmon/edfbleu  # Unrelated French EDF electricity tariff calculator; topic hc means heures creuses
+ChengSoon/belfry-desktop  # Standalone Tauri AI coding terminal implementing Rex OSC 7501; no Herdr integration
+Ziy1-Tan/dotfiles  # Personal chezmoi dotfiles repository
+giljae/herdr-mesh  # Duplicate of already listed rmngl/herdr-mesh and runchr-works/herdr-mesh after owner rename
+kralonur/multi-vpn-decryptor-rs  # Unrelated VPN configuration decryptor matched on topic hc
+vnStrawHat/OneTerm  # Standalone Windows terminal emulator with no Herdr integration (only parses generic OSC 7501)
+benjuntilla/areweosc7501yet  # OSC 7501 compatibility tracker website; Herdr is only one of many cataloged terminals
+diffplug/dormouse  # Standalone Tauri and VS Code terminal supporting OSC 7501 with no Herdr integration
+matthewalunni/dotfiles  # Personal chezmoi dotfiles repository
+pierre-charles/remora  # Duplicate of already listed pierre-charles/herdr-menu after repo rename
+sorrellabs/brgr  # Duplicate of already listed justn-hyeok/brgr after owner rename
+indrasvat/shux  # Unrelated standalone terminal multiplexer matched on topic herdr
+astrofork/scribblr  # Standalone Tauri study and notes app copying Herdr's UI look; only reads Herdr theme and settings files with no Herdr integration
+azaeldrm/harns-layout  # Renamed from already listed azaeldrm/herdr-harness (also absorbs deleted azaeldrm/herdr-chat)
+conscientiousness/herdr-rex-pstack-orchestrator  # Renamed from already listed conscientiousness/herdr-pstack-orchestrator
+lamngockhuong/termote-plugins  # Generated mirror of termote skill with no direct Herdr integration (duplicate of lamngockhuong/termote)
+steferic/workbench  # Standalone agent TUI unrelated to Herdr; mentions herdr only in one code comment and parses OSC 7501
+HiCodeHC/HiCodeHC.github.io  # Unrelated to Herdr; HiCode (SimpleLang) programming language site matched only by the hc topic.
+jon-devlapaz/tink-pi-config  # Personal Pi configuration repo rather than a standalone Herdr plugin or shareable template
+jotafurtado/herdr-usage-limits  # Already listed in catalog/02-herdr-app.md under previous name jotafurtado/herdr-quota
+kokogo100/CKD-Architecture  # Design-only whitepaper with no code or working Herdr implementation
+narumiruna/herdr-mods  # Repository is archived (description: AI Slops)
+oocr/Hmux  # Already in catalog as cuqe/Hmux (owner renamed GitHub handle to oocr)
+contursofran/herdr-contr  # Deprecated; backend moved to contr-core and README states repository will be archived
+garbanhh/garbo  # Standalone GPU terminal emulator implementing OSC 7501 with no Herdr integration
+mazzsva/TerminalKit  # Not a Herdr project; standalone SwiftUI/AppKit terminal view implementing OSC 7501 directly for Claude Code with no Herdr integration
+musman550/musfira-ai-qwen4-27bs-4-way-hc-shift  # Not a Herdr project; unrelated Qwen4-27B AI trend summary tagged with topic hc
+ovftank/pi-config  # Personal Windows Pi and herdr-app configuration repo rather than a standalone Herdr plugin or shareable template
+yamadayuki/dotfiles  # Personal macOS dotfiles repository managed with mise rather than a standalone Herdr plugin or shareable template

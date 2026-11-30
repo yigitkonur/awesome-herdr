@@ -2,7 +2,7 @@
 
 The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-terminal-experience), ordered by GitHub stars.
 
-- [Plugin collections you install one by one (37)](#plugin-collections-you-install-one-by-one)
+- [Plugin collections you install one by one (38)](#plugin-collections-you-install-one-by-one)
 - [Fuzzy command palettes for Herdr actions and plugins (25)](#fuzzy-command-palettes-for-herdr-actions-and-plugins)
 - [Custom command and script launchers (12)](#custom-command-and-script-launchers)
 - [One-command worktree and agent session starters (10)](#one-command-worktree-and-agent-session-starters)
@@ -10,30 +10,30 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 - [Worktree manager CLIs and TUIs wired into Herdr (14)](#worktree-manager-clis-and-tuis-wired-into-herdr)
 - [Worktrunk integrations (9)](#worktrunk-integrations)
 - [Browsers and listers for existing worktrees (9)](#browsers-and-listers-for-existing-worktrees)
-- [Worktree setup scripts and lifecycle hooks (19)](#worktree-setup-scripts-and-lifecycle-hooks)
+- [Worktree setup scripts and lifecycle hooks (20)](#worktree-setup-scripts-and-lifecycle-hooks)
 - [Worktreeinclude and ignored-file copiers (23)](#worktreeinclude-and-ignored-file-copiers)
 - [Layouts applied to new worktrees (4)](#layouts-applied-to-new-worktrees)
 - [Worktree locations and repository layouts (4)](#worktree-locations-and-repository-layouts)
 - [Per-worktree ports, containers and databases (6)](#per-worktree-ports-containers-and-databases)
 - [Worktree merge, cleanup and safe removal (8)](#worktree-merge-cleanup-and-safe-removal)
-- [Multi-repository workspaces and worktrees (7)](#multi-repository-workspaces-and-worktrees)
+- [Multi-repository workspaces and worktrees (8)](#multi-repository-workspaces-and-worktrees)
 - [Jujutsu, Mercurial, copy-on-write and copied workspaces (9)](#jujutsu-mercurial-copy-on-write-and-copied-workspaces)
 - [Background Git fetch and repository sync (4)](#background-git-fetch-and-repository-sync)
 - [Defaults for new tabs and spaces: directory, agent and startup command (5)](#defaults-for-new-tabs-and-spaces-directory-agent-and-startup-command)
-- [Live diff viewers for agent changes (21)](#live-diff-viewers-for-agent-changes)
+- [Live diff viewers for agent changes (22)](#live-diff-viewers-for-agent-changes)
 - [Hunk diff launchers (11)](#hunk-diff-launchers)
 - [tuicr, revdiff and lumen review launchers (7)](#tuicr-revdiff-and-lumen-review-launchers)
 - [Pull request, stacked-diff and plan review sessions (10)](#pull-request-stacked-diff-and-plan-review-sessions)
-- [Source-control panels with staging and commits (10)](#source-control-panels-with-staging-and-commits)
+- [Source-control panels with staging and commits (11)](#source-control-panels-with-staging-and-commits)
 - [lazygit, gitui and other Git TUI launchers (8)](#lazygit-gitui-and-other-git-tui-launchers)
 - [Git graph and commit history panes (4)](#git-graph-and-commit-history-panes)
 - [Git branch and dirty-file counts in the sidebar (10)](#git-branch-and-dirty-file-counts-in-the-sidebar)
 - [Pull request and CI status tokens on workspaces (26)](#pull-request-and-ci-status-tokens-on-workspaces)
-- [Pull request, issue and spec boards (17)](#pull-request-issue-and-spec-boards)
+- [Pull request, issue and spec boards (18)](#pull-request-issue-and-spec-boards)
 - [CI check and build run panes (4)](#ci-check-and-build-run-panes)
 - [Test and build runners that report back to agents (5)](#test-and-build-runners-that-report-back-to-agents)
 - [File-tree sidebars with previews and Git status (14)](#file-tree-sidebars-with-previews-and-git-status)
-- [Yazi, nnn and other terminal file managers (9)](#yazi-nnn-and-other-terminal-file-managers)
+- [Yazi, nnn and other terminal file managers (10)](#yazi-nnn-and-other-terminal-file-managers)
 - [Path hints that preview files agents mention (9)](#path-hints-that-preview-files-agents-mention)
 - [Fuzzy file pickers that insert or open paths (5)](#fuzzy-file-pickers-that-insert-or-open-paths)
 - [URL pickers and link openers (14)](#url-pickers-and-link-openers)
@@ -60,7 +60,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 - [Keymap presets that mimic tmux, Chrome and Hyprland (7)](#keymap-presets-that-mimic-tmux-chrome-and-hyprland)
 - [Repeatable keys, key modes and extra keybindable actions (7)](#repeatable-keys-key-modes-and-extra-keybindable-actions)
 - [Touchpad, scrolling, cursor and input-source helpers (8)](#touchpad-scrolling-cursor-and-input-source-helpers)
-- [Keybinding trainers and tutorials (7)](#keybinding-trainers-and-tutorials)
+- [Keybinding trainers and tutorials (8)](#keybinding-trainers-and-tutorials)
 - [All-in-one status bars and footers (6)](#all-in-one-status-bars-and-footers)
 - [Agent logos, kind and model badges in the sidebar (11)](#agent-logos-kind-and-model-badges-in-the-sidebar)
 - [Animated state icons, counts and spinners on rows (10)](#animated-state-icons-counts-and-spinners-on-rows)
@@ -73,7 +73,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 - [Long-running command and build progress (5)](#long-running-command-and-build-progress)
 - [Agent activity timelines, event logs and sparklines (7)](#agent-activity-timelines-event-logs-and-sparklines)
 - [Prompt-cache countdown timers and warmers (7)](#prompt-cache-countdown-timers-and-warmers)
-- [Agents grouped by repository or project (7)](#agents-grouped-by-repository-or-project)
+- [Agents grouped by repository or project (9)](#agents-grouped-by-repository-or-project)
 - [Agents sorted by attention and priority (9)](#agents-sorted-by-attention-and-priority)
 - [Filters that limit the agent list (7)](#filters-that-limit-the-agent-list)
 - [Alternative tab lists and compact sidebars (14)](#alternative-tab-lists-and-compact-sidebars)
@@ -81,7 +81,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 - [Workspace and repository status boards (5)](#workspace-and-repository-status-boards)
 - [Herdr TUI tab names written by an AI from prompts and pane activity (21)](#herdr-tui-tab-names-written-by-an-ai-from-prompts-and-pane-activity)
 - [Herdr TUI tab names copied from Claude Code and Codex session titles (29)](#herdr-tui-tab-names-copied-from-claude-code-and-codex-session-titles)
-- [Herdr TUI tab names synced from Pi, OpenCode, Hermes, Copilot and other agent sessions (14)](#herdr-tui-tab-names-synced-from-pi-opencode-hermes-copilot-and-other-agent-sessions)
+- [Herdr TUI tab names synced from Pi, OpenCode, Hermes, Copilot and other agent sessions (15)](#herdr-tui-tab-names-synced-from-pi-opencode-hermes-copilot-and-other-agent-sessions)
 - [Herdr TUI tab names from the foreground process (13)](#herdr-tui-tab-names-from-the-foreground-process)
 - [Herdr TUI tab names from the working directory and Git branch (11)](#herdr-tui-tab-names-from-the-working-directory-and-git-branch)
 - [Tab icons, emoji and codename labels (7)](#tab-icons-emoji-and-codename-labels)
@@ -89,7 +89,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 - [Outer terminal and window title sync (11)](#outer-terminal-and-window-title-sync)
 - [Herdr TUI subscription quota gauges in the sidebar (23)](#herdr-tui-subscription-quota-gauges-in-the-sidebar)
 - [Herdr TUI subscription quota in the tab bar (13)](#herdr-tui-subscription-quota-in-the-tab-bar)
-- [Herdr TUI quota popups and dashboard panes (18)](#herdr-tui-quota-popups-and-dashboard-panes)
+- [Herdr TUI quota popups and dashboard panes (20)](#herdr-tui-quota-popups-and-dashboard-panes)
 - [Herdr TUI quota trackers that compare several accounts and profiles (7)](#herdr-tui-quota-trackers-that-compare-several-accounts-and-profiles)
 - [Herdr TUI API credit and provider balance meters (5)](#herdr-tui-api-credit-and-provider-balance-meters)
 - [Herdr TUI token spend and cost meters for agents (17)](#herdr-tui-token-spend-and-cost-meters-for-agents)
@@ -108,7 +108,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 - [Herdr TUI palettes such as Modus, Flexoki and Synthwave (10)](#herdr-tui-palettes-such-as-modus-flexoki-and-synthwave)
 - [Theme pickers, font choosers and color tools (5)](#theme-pickers-font-choosers-and-color-tools)
 - [Theme sync with Ghostty, kitty, Omarchy and other apps (8)](#theme-sync-with-ghostty-kitty-omarchy-and-other-apps)
-- [Command policies and approval gates (9)](#command-policies-and-approval-gates)
+- [Command policies and approval gates (10)](#command-policies-and-approval-gates)
 - [Collision, secret and plugin-safety warnings (4)](#collision-secret-and-plugin-safety-warnings)
 - [Agent detection inside SSH sessions and dev containers (7)](#agent-detection-inside-ssh-sessions-and-dev-containers)
 - [Project run commands and dev-service runners (7)](#project-run-commands-and-dev-service-runners)
@@ -119,11 +119,11 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ## 6. Worktrees and terminal experience
 
-*1120 projects. Git worktree automation, terminal navigation, status displays, HUDs, and developer environment tools.*
+*1134 projects. Git worktree automation, terminal navigation, status displays, HUDs, and developer environment tools.*
 
 ### Plugin collections you install one by one
 
-*37 projects. Repositories that bundle several independently installable Herdr plugins or all-in-one toolkits.*
+*38 projects. Repositories that bundle several independently installable Herdr plugins or all-in-one toolkits.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -164,6 +164,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**therealhieu/herdr-plugins**](https://github.com/therealhieu/herdr-plugins) | 0 | Collects two Herdr TUI plugins: stacked panes where the focused pane expands and siblings collapse to strips, and Git worktree sidebar tokens for repo, dirty count, branch, and sync. |
 | [**tomaszhanc/herdr-plugins**](https://github.com/tomaszhanc/herdr-plugins) | 0 | Collects independently packaged Herdr TUI plugins in one repository. |
 | [**GroepOnline/herdr-plugins**](https://github.com/GroepOnline/herdr-plugins) | 0 | A mirrored Herdr plugin collection migrated from OnlineChefGroep/herdr-plugins. |
+| [**programmarchy/herdr-config**](https://github.com/programmarchy/herdr-config) | 0 | Collects two standalone Herdr TUI plugins, Ambient Sound for macOS Claude Code and Codex audio cues and Email Bridge for routing AgentMail messages into panes. Also includes shareable Herdr app program icons for Claude and Codex. |
 
 ### Fuzzy command palettes for Herdr actions and plugins
 
@@ -310,7 +311,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Worktree setup scripts and lifecycle hooks
 
-*19 projects. Hooks and bootstrap scripts that run when Herdr creates, opens or removes a worktree, such as installing dependencies or per-repo setup.*
+*20 projects. Hooks and bootstrap scripts that run when Herdr creates, opens or removes a worktree, such as installing dependencies or per-repo setup.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -333,6 +334,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**mopeneko/herdr-worktree-hook-plugin**](https://github.com/mopeneko/herdr-worktree-hook-plugin) | 0 | Runs user-defined shell commands immediately after a new worktree is created, providing a simple post-create hook for Herdr. |
 | [**r-mulder/herdr-workspace-scripts-plugin**](https://github.com/r-mulder/herdr-workspace-scripts-plugin) | 0 | Runs repository-specific bootstrap scripts after Herdr TUI creates a worktree. |
 | [**ruttydm/herdr-espalier**](https://github.com/ruttydm/herdr-espalier) | 0 | Runs repo-owned setup and archive scripts when Herdr TUI worktrees are created or removed, read from worktree.yaml or orca.yaml at the repo root. |
+| [**kimsuhan/herdr-worktree-hook**](https://github.com/kimsuhan/herdr-worktree-hook) | 3 | Installs a global git post-checkout hook and companion Herdr app panel to copy ignored files like .env and run per-repository setup commands on every new worktree. |
 
 ### Worktreeinclude and ignored-file copiers
 
@@ -416,7 +418,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Multi-repository workspaces and worktrees
 
-*7 projects. Plugins that open one workspace spanning several repositories or matching feature branches across them.*
+*8 projects. Plugins that open one workspace spanning several repositories or matching feature branches across them.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -427,6 +429,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**klukacin/herdr-hub-worktrees**](https://github.com/klukacin/herdr-hub-worktrees) | 0 | Mirrors a Herdr hub worktree into nested repository clones and removes the matching worktrees when the lane closes. |
 | [**alexgnq/herdr-workspaces**](https://github.com/alexgnq/herdr-workspaces) | 0 | Saves groups of Git repositories as Herdr TUI workspaces and launches Codex, Claude Code, Copilot or Pi with access to all of them. Switches agents in a workspace without repeating the setup. |
 | [**echeble/herdr-wayfindr**](https://github.com/echeble/herdr-wayfindr) | 0 | Groups scattered repository checkouts, ticket branches, and agent statuses by feature in a sidebar pane, as a list or card grid. |
+| [**multiversectl/herdr-plugin**](https://github.com/multiversectl/herdr-plugin) | 1 | Connects `multiversectl` multi-repository universes to both the Herdr app (a Universes side panel with gem rings and service controls) and Herdr TUI (universe picker, status popup, and sidebar tokens). Opens each universe as a workspace and individual repositories as tabs. |
 
 ### Jujutsu, Mercurial, copy-on-write and copied workspaces
 
@@ -469,7 +472,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Live diff viewers for agent changes
 
-*21 projects. Panes that show what an agent just changed, with live refresh, syntax highlighting and often line comments sent back.*
+*22 projects. Panes that show what an agent just changed, with live refresh, syntax highlighting and often line comments sent back.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -494,6 +497,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**spoj/pi-show-herdr**](https://github.com/spoj/pi-show-herdr) | 0 | Opens a copy of a text file in an editor inside a Herdr TUI tab and returns the resulting diff to Pi. |
 | [**zenodea/graphdiff**](https://github.com/zenodea/graphdiff) | 0 | Opens a live browser map of a repository's changes from a Herdr TUI pane, showing touched folders, change size, and dependencies between them. |
 | [**maromocooo/patchreplay**](https://github.com/maromocooo/patchreplay) | 0 | Records before and after browser runs of an agent's change and produces a replay GIF and a Markdown block for a PR. Runs automatically when a Herdr agent finishes a turn. |
+| [**umputun/revdiff**](https://github.com/umputun/revdiff) | 974 | Reviews code diffs, files, and plans in a terminal UI with inline line annotations that pipe back to coding agents. Ships Claude Code, Codex, OpenCode, and Pi plugins that launch revdiff as a Herdr TUI tab or split or a Herdr app overlay. |
 
 ### Hunk diff launchers
 
@@ -546,7 +550,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Source-control panels with staging and commits
 
-*10 projects. Sidebars and panels for staging hunks, committing and browsing changes without leaving Herdr.*
+*11 projects. Sidebars and panels for staging hunks, committing and browsing changes without leaving Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -560,6 +564,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**rodeyseijkens/codey**](https://github.com/rodeyseijkens/codey) | 1 | Reviews staged and unstaged git diffs with transient line comments, real staging, and a commit log sidebar, beside your agent. Runs standalone or as a Herdr TUI plugin pane. |
 | [**Zeppelinpp/herdr-git-panel**](https://github.com/Zeppelinpp/herdr-git-panel) | 0 | Adds a Git sidebar to Herdr with searchable branches, working-tree diffs, a commit graph, and GitHub or GitLab merge requests. Sends selected diff lines to an agent pane. |
 | [**mariotmc/herdr-source-control**](https://github.com/mariotmc/herdr-source-control) | 0 | Shows changed files, the current branch, and upstream state in a Herdr TUI source-control pane. |
+| [**affromero/gitpane**](https://github.com/affromero/gitpane) | 144 | Monitors branches, worktrees, diffs, stashes, and commits across multiple Git repositories from a terminal dashboard and VS Code extension. Detects live Herdr TUI, Herdr app, and herdr-core agent sessions and opens or focuses their panes and tabs. |
 
 ### lazygit, gitui and other Git TUI launchers
 
@@ -639,7 +644,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Pull request, issue and spec boards
 
-*17 projects. Panes that list your pull requests, CI runs, issues or specs with review state and jump straight to the right workspace.*
+*18 projects. Panes that list your pull requests, CI runs, issues or specs with review state and jump straight to the right workspace.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -660,6 +665,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**optioni/herdr-openspec**](https://github.com/optioni/herdr-openspec) | 0 | Shows a read-only OpenSpec dashboard in a Herdr TUI pane with changes, their artifacts and task progress. Sits beside your agents. |
 | [**luongnv89/herdr-github**](https://github.com/luongnv89/herdr-github) | 0 | Lists the open pull requests and issues of the current repo in a Herdr side pane, with review state, checks, and labels. Works with GitHub, GitLab, and self-hosted instances. |
 | [**cupsadarius/herdr-pr-glance**](https://github.com/cupsadarius/herdr-pr-glance) | 0 | Provides the current branch's pull request, CI checks, reviews and stack at a glance. |
+| [**ldangelo/herdr-dash**](https://github.com/ldangelo/herdr-dash) | 0 | Opens gh-dash in a popup dialog scoped to the focused pane's repository in both Herdr TUI and the Herdr app. Reuses the running gh-dash session on repeat presses and closes cleanly when exited. |
 
 ### CI check and build run panes
 
@@ -707,7 +713,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Yazi, nnn and other terminal file managers
 
-*9 projects. Launchers that open a terminal file manager such as Yazi or nnn beside the current pane.*
+*10 projects. Launchers that open a terminal file manager such as Yazi or nnn beside the current pane.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -720,6 +726,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**kamil-pociot/herdr-vista**](https://github.com/kamil-pociot/herdr-vista) | 1 | Opens the vista terminal file viewer and editor on the current git repo with one key in Herdr TUI. Another key reviews what an agent changed on its branch. |
 | [**pjs-0457/herdr-yazi-explorer**](https://github.com/pjs-0457/herdr-yazi-explorer) | 1 | Opens Yazi in a labelled Herdr tab or split at the workspace directory and relaunches it automatically after exit. |
 | [**linuxing3/herdr-nnn**](https://github.com/linuxing3/herdr-nnn) | 0 | Opens the nnn file manager in a Herdr split or tab at the focused pane's current directory. |
+| [**hanafsky/Kura**](https://github.com/hanafsky/Kura) | 0 | Opens a Rust two-pane terminal file manager with Vim keybindings, file previews, and SFTP browsing in a Herdr TUI split or popup. Also detects Herdr TUI sockets and herdr-core terminals to integrate with adjacent coding agents. |
 
 ### Path hints that preview files agents mention
 
@@ -1133,7 +1140,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Keybinding trainers and tutorials
 
-*7 projects. Drills, games and coaching that teach Herdr shortcuts.*
+*8 projects. Drills, games and coaching that teach Herdr shortcuts.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1144,6 +1151,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**mikedyan/herdrill**](https://github.com/mikedyan/herdrill) | 0 | Provides an aim trainer for your Herdr keybindings. 60 seconds to find out if they're muscle memory or wishful thinking. |
 | [**susumutomita/annai.term**](https://github.com/susumutomita/annai.term) | 0 | Answers questions about local Ghostty and Herdr TUI keybindings using Apple on-device models on macOS. |
 | [**alexanderop/prefix-dojo**](https://github.com/alexanderop/prefix-dojo) | 0 | Teaches tmux and Herdr TUI workflows through interactive lessons and timed drills in a simulated terminal. |
+| [**floAr/herdr-hotkeys**](https://github.com/floAr/herdr-hotkeys) | 1 | Coaches Herdr app keyboard shortcuts by toasting the missed hotkey whenever you navigate spaces, tabs, or panes with the mouse. Tracks key-versus-mouse counts, ranks shortcuts to learn, and lets you bind unused actions from one panel. |
 
 ### All-in-one status bars and footers
 
@@ -1319,7 +1327,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Agents grouped by repository or project
 
-*7 projects. Plugins that group sidebar agents under a repository, project or customer heading.*
+*9 projects. Plugins that group sidebar agents under a repository, project or customer heading.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1330,6 +1338,8 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**Sighthesia/herdr-parallel-sessions-display**](https://github.com/Sighthesia/herdr-parallel-sessions-display) | 0 | Lists parallel OpenCode, Codex, and Claude Code sessions in the Herdr TUI Agents sidebar, grouped by working directory. |
 | [**TheMoMatthias/herdr-navigator**](https://github.com/TheMoMatthias/herdr-navigator) | 0 | Adds a clickable navigator to the Herdr TUI that names workspaces after their Git repo, folds worktrees under them and groups agents and sub-agents by project. Resumes sessions in one click. |
 | [**ayumu-1212/herdr-pasture**](https://github.com/ayumu-1212/herdr-pasture) | 0 | Groups agents by repository and docks them on the left of every Herdr tab. |
+| [**bahadiraraz/herdr-groups**](https://github.com/bahadiraraz/herdr-groups) | 1 | Groups the Herdr TUI sidebar agent list under collapsible workspace headers with status sorting and per-workspace agent counts. Includes an optional settings popup in English and Turkish, workspace icons, and active-workspace filtering. |
+| [**Nepiii/herdr-radar-continuity**](https://github.com/Nepiii/herdr-radar-continuity) | 0 | Continues hhdebb/herdr-radar for Herdr TUI by grouping agent rows under project and worktree trees with sticky done and waiting indicators, idle fading, and second-level activity timers. Adds an animated running state for background checks and jobs and migrates existing herdr-radar settings automatically. |
 
 ### Agents sorted by attention and priority
 
@@ -1472,7 +1482,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Herdr TUI tab names synced from Pi, OpenCode, Hermes, Copilot and other agent sessions
 
-*14 projects. Plugins that copy session names from Pi, OpenCode, Hermes, Copilot, Oh My Pi and similar agents onto Herdr tabs, panes and labels.*
+*15 projects. Plugins that copy session names from Pi, OpenCode, Hermes, Copilot, Oh My Pi and similar agents onto Herdr tabs, panes and labels.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1490,6 +1500,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**walidsi/pi-herdr-tab-namer**](https://github.com/walidsi/pi-herdr-tab-namer) | 0 | Adds a Pi extension that renames the current Herdr tab from a short summary of your first prompt in the session. |
 | [**cokekitten/pi-recap**](https://github.com/cokekitten/pi-recap) | 0 | Summarizes recent activity and can synchronize session titles with Herdr or tmux. |
 | [**pxdl/omp-herdr-auto-name**](https://github.com/pxdl/omp-herdr-auto-name) | 0 | Synchronizes Oh My Pi session titles to Herdr TUI pane labels and agent names. |
+| [**rstacruz/omp-rename-workspace**](https://github.com/rstacruz/omp-rename-workspace) | 0 | Renames unnamed Oh My Pi workspaces and tabs automatically after the first conversation turn across Paseo, the Herdr app, and Herdr TUI. Also adds a `/rename-workspace` slash command for on-demand renaming. |
 
 ### Herdr TUI tab names from the foreground process
 
@@ -1627,7 +1638,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Herdr TUI quota popups and dashboard panes
 
-*18 projects. Popups, panes and dashboards that list every quota window, reset time and provider in one place.*
+*20 projects. Popups, panes and dashboards that list every quota window, reset time and provider in one place.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1649,6 +1660,8 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**tomys22/herdr-agent-usage-plugin**](https://github.com/tomys22/herdr-agent-usage-plugin) | 0 | Displays Claude, Codex, and Gemini API usage, including session and weekly percentages and reset times, in a Herdr split. |
 | [**tunaunuvar/herdr_usage_plugin**](https://github.com/tunaunuvar/herdr_usage_plugin) | 0 | Opens a Herdr TUI popup that detects 19 AI CLIs and shows live quota bars for Codex, Claude Code, OMP, and OpenRouter, plus reset times. |
 | [**w784415/pi-agent-usage**](https://github.com/w784415/pi-agent-usage) | 0 | Shows OpenAI Codex quota usage and reset times in Pi, with a Herdr TUI plugin for opening the extension. |
+| [**CarlosPlasencia/agent-limits**](https://github.com/CarlosPlasencia/agent-limits) | 0 | Tracks Claude Code and Codex 5-hour and 7-day subscription limits and reset countdowns across a CLI, Herdr TUI plugin, Herdr app window mod, and macOS menu bar app. Sends macOS notifications when windows cross thresholds or reset. |
+| [**gio1612/herdr-pitwall**](https://github.com/gio1612/herdr-pitwall) | 0 | Displays live Claude Code telemetry styled as an F1 pit-wall timing screen in a Herdr TUI plugin pane or Herdr app mod. Tracks context usage, prompt-cache warmth, 5-hour and weekly limits, token cost, subagents, and tool timings from local transcripts. |
 
 ### Herdr TUI quota trackers that compare several accounts and profiles
 
@@ -1943,7 +1956,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 
 ### Command policies and approval gates
 
-*9 projects. Plugins that hold risky or irreversible agent steps until a person approves, or enforce command policies.*
+*10 projects. Plugins that hold risky or irreversible agent steps until a person approves, or enforce command policies.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1956,6 +1969,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-worktrees-and-termi
 | [**pauljohnchamberlain/herdr-guard**](https://github.com/pauljohnchamberlain/herdr-guard) | 0 | Lets coding agents inspect Herdr TUI sessions and make guarded workspace renames or close eligible inactive work. |
 | [**stanlee7/lastclick**](https://github.com/stanlee7/lastclick) | 0 | Holds irreversible agent steps such as post, send, or pay in a queue with a screenshot and the effect, and shows an approval overlay in Herdr. Approve or reject with a key. |
 | [**utahta/herdr-codex-confirm**](https://github.com/utahta/herdr-codex-confirm) | 0 | Opens a Herdr TUI popup to approve once, deny, or deny with feedback for Codex shell commands that match your patterns, through a Codex PreToolUse hook. |
+| [**aron98/omac-herdr**](https://github.com/aron98/omac-herdr) | 0 | Runs omac-sandboxed Claude Code and OpenCode agents in Herdr TUI, herdr-core, and the Herdr app while surfacing sandbox approval prompts inside Herdr, including over SSH. Keeps restored sessions inside the sandbox and marks sandboxed agents in the sidebar. |
 
 ### Collision, secret and plugin-safety warnings
 

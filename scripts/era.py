@@ -294,7 +294,7 @@ def load_existing_tsv(tsv_path: Path) -> dict[tuple[str, str, str, str], list[st
             continue
         cols = line.split("\t")
         if len(cols) >= 9:
-            existing[(cols[0], cols[1], cols[2], cols[3])] = cols
+            existing[(cols[0].lower(), cols[1], cols[2], cols[3])] = cols
     return existing
 
 

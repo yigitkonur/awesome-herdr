@@ -3,53 +3,53 @@
 The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate-agents), ordered by GitHub stars.
 
 - [Official Herdr projects and skill (5)](#official-herdr-projects-and-skill)
-- [Skills that teach agents to operate Herdr (10)](#skills-that-teach-agents-to-operate-herdr)
-- [Orchestration skills for lead agents (26)](#orchestration-skills-for-lead-agents)
-- [Lead-agent coordinators with worker tabs (30)](#lead-agent-coordinators-with-worker-tabs)
-- [Fleet control planes and CLI harnesses (40)](#fleet-control-planes-and-cli-harnesses)
-- [Role-based agent teams with planners and reviewers (28)](#role-based-agent-teams-with-planners-and-reviewers)
-- [Agent team definitions and role profiles (10)](#agent-team-definitions-and-role-profiles)
+- [Skills that teach agents to operate Herdr (13)](#skills-that-teach-agents-to-operate-herdr)
+- [Orchestration skills for lead agents (35)](#orchestration-skills-for-lead-agents)
+- [Lead-agent coordinators with worker tabs (32)](#lead-agent-coordinators-with-worker-tabs)
+- [Fleet control planes and CLI harnesses (43)](#fleet-control-planes-and-cli-harnesses)
+- [Role-based agent teams with planners and reviewers (35)](#role-based-agent-teams-with-planners-and-reviewers)
+- [Agent team definitions and role profiles (11)](#agent-team-definitions-and-role-profiles)
 - [Swarm orchestrators for parallel agent waves (8)](#swarm-orchestrators-for-parallel-agent-waves)
 - [Live panes for native Claude Code, Codex and OpenCode subagents (10)](#live-panes-for-native-claude-code-codex-and-opencode-subagents)
-- [Task delegation to other coding agents (24)](#task-delegation-to-other-coding-agents)
+- [Task delegation to other coding agents (25)](#task-delegation-to-other-coding-agents)
 - [Task routers that pick the agent and model (8)](#task-routers-that-pick-the-agent-and-model)
 - [Popup pickers that launch a coding agent in a new tab (16)](#popup-pickers-that-launch-a-coding-agent-in-a-new-tab)
 - [Scripts that spawn grids of agents in worktrees (7)](#scripts-that-spawn-grids-of-agents-in-worktrees)
-- [Sending agent tasks to other machines and clusters (4)](#sending-agent-tasks-to-other-machines-and-clusters)
-- [Handoffs of work and context between agent panes (6)](#handoffs-of-work-and-context-between-agent-panes)
+- [Sending agent tasks to other machines and clusters (5)](#sending-agent-tasks-to-other-machines-and-clusters)
+- [Handoffs of work and context between agent panes (7)](#handoffs-of-work-and-context-between-agent-panes)
 - [Terminal dashboards and mission-control tabs for agent fleets (23)](#terminal-dashboards-and-mission-control-tabs-for-agent-fleets)
 - [Side panels with worktree, PR and diff cards per agent (6)](#side-panels-with-worktree-pr-and-diff-cards-per-agent)
-- [Durable mailboxes and message queues for agents (13)](#durable-mailboxes-and-message-queues-for-agents)
-- [Peer messaging, mentions and relays between agent panes (12)](#peer-messaging-mentions-and-relays-between-agent-panes)
+- [Durable mailboxes and message queues for agents (14)](#durable-mailboxes-and-message-queues-for-agents)
+- [Peer messaging, mentions and relays between agent panes (14)](#peer-messaging-mentions-and-relays-between-agent-panes)
 - [Shared chat rooms and group channels for agent teams (8)](#shared-chat-rooms-and-group-channels-for-agent-teams)
 - [Agent networks and meshes across machines and people (9)](#agent-networks-and-meshes-across-machines-and-people)
-- [Human-decision queues for blocked agents (6)](#human-decision-queues-for-blocked-agents)
-- [Second-opinion reviewers in a split pane (9)](#second-opinion-reviewers-in-a-split-pane)
-- [Writer and reviewer agent pairs (7)](#writer-and-reviewer-agent-pairs)
+- [Human-decision queues for blocked agents (7)](#human-decision-queues-for-blocked-agents)
+- [Second-opinion reviewers in a split pane (10)](#second-opinion-reviewers-in-a-split-pane)
+- [Writer and reviewer agent pairs (8)](#writer-and-reviewer-agent-pairs)
 - [Consensus and judge panels of several agents (4)](#consensus-and-judge-panels-of-several-agents)
-- [Pull-request review dispatchers (4)](#pull-request-review-dispatchers)
+- [Pull-request review dispatchers (5)](#pull-request-review-dispatchers)
 - [Agent races and side-by-side comparisons (5)](#agent-races-and-side-by-side-comparisons)
 - [Workflow engines and scripted agent pipelines (12)](#workflow-engines-and-scripted-agent-pipelines)
-- [Spec-driven and SDLC process frameworks (6)](#spec-driven-and-sdlc-process-frameworks)
+- [Spec-driven and SDLC process frameworks (8)](#spec-driven-and-sdlc-process-frameworks)
 - [Autonomous coding loops that end in pull requests (11)](#autonomous-coding-loops-that-end-in-pull-requests)
-- [Tracker-driven agent factories (14)](#tracker-driven-agent-factories)
+- [Tracker-driven agent factories (16)](#tracker-driven-agent-factories)
 - [Herdr TUI plugins that turn Linear issues into agent runs (7)](#herdr-tui-plugins-that-turn-linear-issues-into-agent-runs)
 - [Herdr TUI Jira boards and ticket launchers (9)](#herdr-tui-jira-boards-and-ticket-launchers)
-- [Herdr TUI GitHub issue and pull-request browsers that start agents (7)](#herdr-tui-github-issue-and-pull-request-browsers-that-start-agents)
+- [Herdr TUI GitHub issue and pull-request browsers that start agents (8)](#herdr-tui-github-issue-and-pull-request-browsers-that-start-agents)
 - [GitLab, ClickUp, Shortcut, Notion and other tracker clients (11)](#gitlab-clickup-shortcut-notion-and-other-tracker-clients)
-- [Kanban boards that dispatch agents (11)](#kanban-boards-that-dispatch-agents)
+- [Kanban boards that dispatch agents (12)](#kanban-boards-that-dispatch-agents)
 - [Shared task boards for people and agents (10)](#shared-task-boards-for-people-and-agents)
 - [Task claims and ledgers that agents share (9)](#task-claims-and-ledgers-that-agents-share)
 - [Beads task tracker integrations (4)](#beads-task-tracker-integrations)
-- [Scheduled agent routines and cron jobs (15)](#scheduled-agent-routines-and-cron-jobs)
+- [Scheduled agent routines and cron jobs (16)](#scheduled-agent-routines-and-cron-jobs)
 - [Prompt queues and delayed prompt delivery (11)](#prompt-queues-and-delayed-prompt-delivery)
-- [Event triggers and agent wake-ups (7)](#event-triggers-and-agent-wake-ups)
-- [Queued task runners with review gates (7)](#queued-task-runners-with-review-gates)
+- [Event triggers and agent wake-ups (8)](#event-triggers-and-agent-wake-ups)
+- [Queued task runners with review gates (8)](#queued-task-runners-with-review-gates)
 - [Usage-limit auto-resume and retry (9)](#usage-limit-auto-resume-and-retry)
 - [Claude Code and Codex login switchers and auth monitors (9)](#claude-code-and-codex-login-switchers-and-auth-monitors)
 - [Context compaction and agent memory (4)](#context-compaction-and-agent-memory)
 - [Pi subagent tools that return results to the parent session (24)](#pi-subagent-tools-that-return-results-to-the-parent-session)
-- [Pi foremen and crews that coordinate and supervise several workers (24)](#pi-foremen-and-crews-that-coordinate-and-supervise-several-workers)
+- [Pi foremen and crews that coordinate and supervise several workers (25)](#pi-foremen-and-crews-that-coordinate-and-supervise-several-workers)
 - [Pi planner, coder and reviewer teams (11)](#pi-planner-coder-and-reviewer-teams)
 - [Pi extensions that control Herdr (8)](#pi-extensions-that-control-herdr)
 - [Pi sidebars, trees and subagent viewers (5)](#pi-sidebars-trees-and-subagent-viewers)
@@ -59,7 +59,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ## 1. Run and orchestrate agents
 
-*592 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*637 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr projects and skill
 
@@ -75,7 +75,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Skills that teach agents to operate Herdr
 
-*10 projects. Skills and CLI references that show an agent how to split panes, spawn agents, send input, read output and wait for state changes.*
+*13 projects. Skills and CLI references that show an agent how to split panes, spawn agents, send input, read output and wait for state changes.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -89,10 +89,13 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**kanwhile/herdr-skill**](https://github.com/kanwhile/herdr-skill) | 0 | Teaches Claude Code to drive Herdr TUI panes and agents using a CLI reference checked against the binary. |
 | [**luweiCN/herdr-ops**](https://github.com/luweiCN/herdr-ops) | 0 | Adds natural-language workspace commands to Herdr's official skill. Requests such as creating a feature worktree are translated into CLI operations, including worktree actions not covered by the upstream skill, with detailed documentation loaded only when needed. |
 | [**hisetu/herdr-agent-skill**](https://github.com/hisetu/herdr-agent-skill) | 0 | Adds integration support and dedicated helpers for using an agent skill inside Herdr sessions. |
+| [**bext1998/herdr-core-skills**](https://github.com/bext1998/herdr-core-skills) | 9 | Provides an Agent Skill, specification, and drop-in rule set teaching coding agents how to run persistent terminals and manage layouts with hc and herdr-app across macOS, Linux, Windows, and WSL. |
+| [**promovaweb/herdrfy**](https://github.com/promovaweb/herdrfy) | 3 | Teaches Claude Code, Codex, and OpenCode agents to detect their active surface and orchestrate panes, tabs, and sibling agents across both Herdr TUI and the Herdr app via hc. Includes reference guides, installation prompts, and automated skill tests in Portuguese. |
+| [**ksachdeva/agent-skills**](https://github.com/ksachdeva/agent-skills) | 1 | Provides an Agent Skill (`herdr-mod-search`) that searches GitHub for Herdr app mods, downloads their `RECIPE.md` files without cloning, and evaluates candidates against user criteria. Includes a Python helper script for matching and saving mod recipes alongside other reusable skills. |
 
 ### Orchestration skills for lead agents
 
-*26 projects. Skills and prompt packs you install into a lead agent such as Claude Code, Codex or Pi so it plans work and runs Herdr workers itself; the deliverable is instructions, not a separate program.*
+*35 projects. Skills and prompt packs you install into a lead agent such as Claude Code, Codex or Pi so it plans work and runs Herdr workers itself; the deliverable is instructions, not a separate program.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -122,10 +125,19 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**mithyer/ry-skill**](https://github.com/mithyer/ry-skill) | 0 | Collects Pi skills for Herdr-based workflows. |
 | [**nativestrider/agent-control-skills**](https://github.com/nativestrider/agent-control-skills) | 0 | Coordinates Codex and Herdr workers with reusable skills for dispatch, lane ownership, reporting, and session recovery. |
 | [**nmogil/agent-skill-patterns · herdr-claude-pr-lane**](https://github.com/nmogil/agent-skill-patterns/tree/main/skills/herdr-claude-pr-lane) | 0 | Teaches Claude Code to run pull-request-sized work in a Herdr TUI lane. |
+| [**luongnv89/skills**](https://github.com/luongnv89/skills) | 149 | Provides reusable Agent Skills including hc-agent and herdr-agent for managing AI coding-agent worker fleets in the Herdr app and Herdr TUI. Keeps a root orchestrator pane while spawning, prompting, monitoring, and tearing down split workers. |
+| [**digitaltracer/agent-skills**](https://github.com/digitaltracer/agent-skills) | 6 | Provides Claude Code skills including council, which coordinates planning, implementation, and cross-review across Claude, Codex, and OpenCode tabs in Herdr or herdr-core. Also includes skills for commits, pull requests, review triage, and CI failure diagnosis. |
+| [**xphiwork-dot/herdr-skills**](https://github.com/xphiwork-dot/herdr-skills) | 4 | Provides orchestrator and worker skills for both herdr-core/herdr-app and Herdr TUI across Claude Code, Oh My Pi, Codex, and Antigravity CLI. Scopes worktrees, writes handoff specs, spawns and steers workers, and verifies diffs and pull requests. |
+| [**Hariketsu/herdr-orch**](https://github.com/Hariketsu/herdr-orch) | 1 | Teaches coordinator agents to orchestrate external Codex and Antigravity CLI workers through herdr-core (hc) with bounded delegation, worktree isolation, and independent verification. Includes modular model-profile reference cards. |
+| [**Slone123c/herdr-improve-skill**](https://github.com/Slone123c/herdr-improve-skill) | 1 | Provides the improve-hc Agent Skill for running multi-agent codebase audits, self-contained plans, parallel Git worktree execution, and code review through persistent herdr-core (hc) terminals. Adapts shadcn/improve so an advisor agent dispatches executors and verification subagents while supporting human takeover via hc attach. |
+| [**ceragon/matt-loop**](https://github.com/ceragon/matt-loop) | 0 | Provides a dispatch-loop skill and Python relay that send approved prompts to named herdr-core and Herdr app sessions ticket by ticket. Waits for turns to settle, strips command echoes, and returns verbatim agent replies. |
+| [**drillan/herdr-hub**](https://github.com/drillan/herdr-hub) | 0 | Distributes hub-and-spoke runbook skills and a bundled Python CLI for coordinating mixed Claude Code, Codex, and Devin worker lanes across herdr-core and Herdr TUI. Also includes companion skills to record and restore agent sessions across restarts. |
+| [**infiquetra/infiquetra-agent-plugins**](https://github.com/infiquetra/infiquetra-agent-plugins) | 0 | Provides portable agent workflow plugins, role prompts, and a session launcher built on herdr-core (hc) and the Herdr app. Supports Claude Code, Codex, OpenCode, and Hermes across planning, investigation, code review, and headless sandboxed review workflows. |
+| [**komputa-io/komputa-practice**](https://github.com/komputa-io/komputa-practice) | 0 | Provides an agent engineering practice with rules, PreToolUse guards, and a Herdr worker skill for running visible owner, implementer, fixer, and reviewer roles via herdr-core (hc). Built for Antigravity, Pi, and Claude Code with stall-watching and report contracts. |
 
 ### Lead-agent coordinators with worker tabs
 
-*30 projects. Runnable coordinators where one lead agent session or chief plans the work and starts worker agents in their own Herdr tabs and worktrees; the lead agent is the brain.*
+*32 projects. Runnable coordinators where one lead agent session or chief plans the work and starts worker agents in their own Herdr tabs and worktrees; the lead agent is the brain.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -159,10 +171,12 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**Sakib75/herdr-hq**](https://github.com/Sakib75/herdr-hq) | 0 | Opens one Claude Code agent in a Herdr TUI popup that hands your requests to the agents already working in your tabs and follows up on them. |
 | [**heywji/aiboard**](https://github.com/heywji/aiboard) | 0 | Splits a task into lanes that Claude Code hands to Codex, Grok, Kimi, Gemini and Claude, each running headless in a Herdr pane you can take over. Passes work between models as files and sends security findings to another vendor for review. |
 | [**zenodea/lodestar**](https://github.com/zenodea/lodestar) | 0 | Lets one leader agent split a request into tasks, start crewmate agents, and merge their results, inside Herdr, tmux, or Rex. Mixes Claude Code, Codex, and pi. |
+| [**petekp/coordinator**](https://github.com/petekp/coordinator) | 55 | Turns one Claude Code session into a coordinator that dispatches, monitors, and cleans up up to three parallel worker sessions in separate Git worktrees and Herdr app tabs. Includes a background fleet watcher, backlog tracking, a cleanup skill, and a companion Herdr layout. |
+| [**selimdizer/lonca**](https://github.com/selimdizer/lonca) | 6 | Runs a lead-and-lane multi-agent workflow where one planner dispatches Claude Code, Codex, OpenCode, and other agents into visible Herdr tabs and isolated Git worktrees. Enforces command shims, cross-model reviews, security checks, and risk-tiered pull-request merge gates with optional night mode. |
 
 ### Fleet control planes and CLI harnesses
 
-*40 projects. Standalone CLIs, daemons, SDKs and harnesses outside any agent session that start, track and supervise whole fleets of coding agents through Herdr; the program, not an agent, is in charge.*
+*43 projects. Standalone CLIs, daemons, SDKs and harnesses outside any agent session that start, track and supervise whole fleets of coding agents through Herdr; the program, not an agent, is in charge.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -206,10 +220,13 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**ykawase1011/hanchou**](https://github.com/ykawase1011/hanchou) | 0 | Provides a durable multi-agent control plane built on Herdr, Beads, Codex, and Claude Code. |
 | [**suleymanozkeskin/sheppard**](https://github.com/suleymanozkeskin/sheppard) | 0 | Controls plane with collab & communication tools for agents from multiple harnesses, built on herdr api. |
 | [**lucasdeprit/Puppy**](https://github.com/lucasdeprit/Puppy) | 0 | A basic multi-agent system built around Claude Code sessions running in the Herdr terminal. |
+| [**cineraria01/herdr-tools-public**](https://github.com/cineraria01/herdr-tools-public) | 0 | Provides a Go operational toolkit for running parallel Claude Code agent lanes across multiple macOS machines with herdr-core (hc). Includes worktree lane lifecycles, queue filling, pane balancing, safety hooks, and cross-machine binary and config sync. |
+| [**shakefu/herdr-swarm**](https://github.com/shakefu/herdr-swarm) | 0 | Runs Claude Code, Codex, Antigravity CLI, OpenCode, MiMo Code, OpenClaw, Hermes Agent, and Kimi Code CLI under ACP adapters in herdr-core terminals with MCP interlink tools and an A2A gateway. Includes shepherd supervision modes and Herdr app mods for agent transcripts, spawning, and swarm boards. |
+| [**Yttehs-HDX/agentctl**](https://github.com/Yttehs-HDX/agentctl) | 0 | Provides a Python CLI and bundled leader skill over herdr-core for managing a workspace-scoped pool of named worker agents in SQLite. Tracks leader bindings, launches shared or worktree workers, forwards prompts and keys, waits on worker groups, and recovers lost sessions. |
 
 ### Role-based agent teams with planners and reviewers
 
-*28 projects. Fixed teams where each agent has a named role such as planner, coder, tester or reviewer, with handoffs between roles; the roles, not a lead agent or a program, are the point.*
+*35 projects. Fixed teams where each agent has a named role such as planner, coder, tester or reviewer, with handoffs between roles; the roles, not a lead agent or a program, are the point.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -241,10 +258,17 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**Phoobobo/herdr-bot**](https://github.com/Phoobobo/herdr-bot) | 0 | Runs a team of named Grok or pi bots, such as a lead, engineer and researcher, from an overlay in the Herdr TUI with DMs and channels. Ties each team to one Herdr session and resumes it. |
 | [**GustavoGomez092/herdr-dots**](https://github.com/GustavoGomez092/herdr-dots) | 0 | Attaches specialist agents called dots, such as security or frontend reviewers, to Claude Code or Codex sessions in Herdr TUI. Each dot checks every turn and speaks up only when needed, and dots can convene as a council. |
 | [**wasamin0130/TeamNestReferenceFlow**](https://github.com/wasamin0130/TeamNestReferenceFlow) | 0 | Runs a six-role team of Claude Code agents in Herdr TUI panes with parallel planning and review waves, handoff files, and an Orchestrator skill. Needs TeamNest and a Team Pack with matching role ids. |
+| [**GenaroSalomone/foreman**](https://github.com/GenaroSalomone/foreman) | 3 | Runs coding agents in two separated roles on Herdr TUI or the Herdr app: a read-only planner that writes task briefs and isolated worktree executors that build and report back without polling. Supports Claude Code, Pi, and Antigravity with automated reviews, secret guards, and a cockpit mod. |
+| [**Taimoorkhan1122/herdr-crew**](https://github.com/Taimoorkhan1122/herdr-crew) | 3 | Coordinates role-based coding agent teams in Herdr app tabs using a Lead agent, a Manager agent, isolated Git worktrees, and a shared tsk board. Supports Claude Code, OpenCode, and Command Code with declarative agent profiles and review-gated workflows. |
+| [**agirahman/righthand**](https://github.com/agirahman/righthand) | 2 | Orchestrates six specialist engineering personas across Herdr tabs and isolated Git worktrees using ticket contracts and permission guards. Ships native harness extensions and skills for Command Code, Pi, OpenCode, and Oh My Pi. |
+| [**WeightForge/herdr-agent-org**](https://github.com/WeightForge/herdr-agent-org) | 2 | Runs a PM, reviewer, and worker engineering team in Herdr App and herdr-core terminals across Claude Code, Codex, Antigravity, and OpenCode. Uses a Python CLI and agent skills to isolate workers in Git worktrees, track state under .ai/, and resume teams after restarts. |
+| [**contursofran/contr-core**](https://github.com/contursofran/contr-core) | 0 | Runs planner, builder, and reviewer coding-agent teams on herdr-core with a Rust session feed helper, profile-driven orchestration CLI, and Claude Code plugin. Also embeds a web view for monitoring sessions from a phone. |
+| [**followcat/backlot**](https://github.com/followcat/backlot) | 0 | Runs a multi-agent film-studio orchestrator over herdr-core (hc) and a forked hc-tui terminal client where producer, writer, director, and actor roles collaborate in separate worktrees. Tracks deliveries, checks, and reviews in a ledger while surfacing permission prompts in a Call Sheet. |
+| [**RichardstGG/rw-ai-workflow**](https://github.com/RichardstGG/rw-ai-workflow) | 0 | Orchestrates a three-agent GitHub issue workflow in herdr-core terminals through a Claude Code plugin, keeping all state and logs outside the project repository. Claude plans, verifies, and opens draft pull requests while Antigravity or Codex implements in per-issue worktrees and Antigravity reviews each pull request. |
 
 ### Agent team definitions and role profiles
 
-*10 projects. Config files, presets and persona profiles that only describe which agents make up a team and how each one behaves, for another tool to launch.*
+*11 projects. Config files, presets and persona profiles that only describe which agents make up a team and how each one behaves, for another tool to launch.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -258,6 +282,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**clawsouls/clawsouls-herdr-plugin**](https://github.com/clawsouls/clawsouls-herdr-plugin) | 0 | Applies ClawSouls persona definitions to agents running in Herdr. It sets role-specific environments and behavioral rules for Claude Code and other supported agents across multiple panes. |
 | [**nakamori-naoya/agent-fleet-plugins**](https://github.com/nakamori-naoya/agent-fleet-plugins) | 0 | Controls multi-agent roles, task routing, and Herdr execution using declarative fleet specifications. |
 | [**parkbeomsub/herdr_orch**](https://github.com/parkbeomsub/herdr_orch) | 0 | Launches AI agent teams in Herdr with team presets, inter-pane messaging, and worktree isolation. |
+| [**sodam-ai/SoDam-Herdr-Orchestration-Kit**](https://github.com/sodam-ai/SoDam-Herdr-Orchestration-Kit) | 5 | Manages Markdown role definitions for multiple Claude Code windows in Herdr on Windows, generating role cards, tab plans, and portable export bundles with automatic backups. Includes a PowerShell management tool and an optional Herdr app panel. |
 
 ### Swarm orchestrators for parallel agent waves
 
@@ -293,7 +318,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Task delegation to other coding agents
 
-*24 projects. Tools and skills that let one agent hand a single task to a separate agent in another pane or tab and get the result back, without a standing lead, fleet or team.*
+*25 projects. Tools and skills that let one agent hand a single task to a separate agent in another pane or tab and get the result back, without a standing lead, fleet or team.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -321,6 +346,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**vivainio/cop-pilot**](https://github.com/vivainio/cop-pilot) | 0 | Delegates coding tasks to GitHub Copilot CLI agents in Herdr panes and collects their results asynchronously. |
 | [**shimo4228/herdr-toolkit**](https://github.com/shimo4228/herdr-toolkit) | 0 | Starts detached Claude Code sessions in Herdr panes and sends prompts to agents with delivery and completion checks. |
 | [**ViSHNUPrABU/herdr-codex**](https://github.com/ViSHNUPrABU/herdr-codex) | 0 | An unofficial Herdr-related Codex project. The source catalog contains only version, license, and non-affiliation notices, with no feature description. |
+| [**buurzx/hc-a**](https://github.com/buurzx/hc-a) | 0 | Provides an agent-friendly CLI wrapper over herdr-core (hc) that prints compact TOON status tables and delegates tasks to child agents with report-back lines. Supports Claude Code, Codex, OpenCode, Pi, and omp without polling. |
 
 ### Task routers that pick the agent and model
 
@@ -376,7 +402,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Sending agent tasks to other machines and clusters
 
-*4 projects. Tools that send agent tasks to agents on other machines, SSH hosts or Slurm compute clusters and bring back the results.*
+*5 projects. Tools that send agent tasks to agents on other machines, SSH hosts or Slurm compute clusters and bring back the results.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -384,10 +410,11 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**quan-meng/herdr-slurm**](https://github.com/quan-meng/herdr-slurm) | 3 | Connects Slurm allocations to Herdr by creating dedicated workspaces and monitored agent tabs for compute jobs. It tracks queue state and reports job and agent progress in the terminal. |
 | [**Jiaofeisiling/herdr-task-bridge**](https://github.com/Jiaofeisiling/herdr-task-bridge) | 1 | Bridges Windows and NeSI Herdr Sentinel tasks with asynchronous delegation, an SQLite queue, and a PowerShell CLI. |
 | [**flotob/herdr-peer**](https://github.com/flotob/herdr-peer) | 1 | Sends tasks to existing Herdr agents on other machines over SSH and retrieves explicit replies. |
+| [**quangdang46/herdr_cluster**](https://github.com/quangdang46/herdr_cluster) | 2 | Spawns, prompts, and monitors coding agents across macOS, Linux, Windows, and WSL2 workers from one controller CLI over mutual TLS using Herdr's NDJSON socket API. Supports zero-config pairing, resource-aware worker selection, and JSON output for agent orchestration. |
 
 ### Handoffs of work and context between agent panes
 
-*6 projects. Tools that pass a conversation, plan or last answer from one agent pane to another agent, or to a different agent CLI, with context.*
+*7 projects. Tools that pass a conversation, plan or last answer from one agent pane to another agent, or to a different agent CLI, with context.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -397,6 +424,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**doggyfish/herdr-tuple-plugin**](https://github.com/doggyfish/herdr-tuple-plugin) | 0 | Provides a herdr plugin that pairs two coding agents side by side in one tab and moves text between them. |
 | [**TeXmeijin/herdr-codex-handoff**](https://github.com/TeXmeijin/herdr-codex-handoff) | 0 | Transfers active sessions directly to Codex in adjacent panes when Claude hits usage limits. |
 | [**abroller666/agent-relay**](https://github.com/abroller666/agent-relay) | 0 | Sends the last finished answer of the agent in one Herdr TUI pane, plus your instruction, to the agent in another pane. Supports Claude Code, Codex and Devin CLI on either side. |
+| [**shentry/herdr-context-bridge**](https://github.com/shentry/herdr-context-bridge) | 1 | Transfers the active branch's effective Pi session context, including compaction summaries and native images, into another Pi, Claude Code, or Antigravity session inside the same Herdr workspace without LLM summarization. Ships as a Herdr app mod, Pi extension, and optional receiver hooks. |
 
 ### Terminal dashboards and mission-control tabs for agent fleets
 
@@ -443,7 +471,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Durable mailboxes and message queues for agents
 
-*13 projects. Persistent mailboxes, queues and message buses that store messages for agents in different Herdr panes and wake the recipient when one arrives.*
+*14 projects. Persistent mailboxes, queues and message buses that store messages for agents in different Herdr panes and wake the recipient when one arrives.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -460,10 +488,11 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**husniadil/herdr-mail**](https://github.com/husniadil/herdr-mail) | 0 | Sends asynchronous messages between agents in Herdr TUI panes, with tracked asks and replies and pane delivery markers. |
 | [**feelautom/herdr-reliable-messaging**](https://github.com/feelautom/herdr-reliable-messaging) | 0 | Delivers long messages to named Herdr panes with verification that the terminal actually submitted them, so a Codex composer does not keep staged text. Windows only and ships an agent skill. |
 | [**adihex/herdr-ipc**](https://github.com/adihex/herdr-ipc) | 0 | Adds workspace-scoped Unix-socket messaging for pane workers, carrying blocker reasons, artifacts, and handoffs beyond Herdr's lifecycle states. Also ships an Agent Plugin manifest with hooks. |
+| [**quangdang46/herdr_cross_session_messaging**](https://github.com/quangdang46/herdr_cross_session_messaging) | 2 | Gives coding agents in the same Herdr project a SQLite-backed message pool for peer discovery, threaded messages, and automatic delivery retries via a local router daemon. Ships as a Rust CLI, Unix-socket client, Herdr TUI plugin, and agent skill. |
 
 ### Peer messaging, mentions and relays between agent panes
 
-*12 projects. Direct agent-to-agent messaging between Herdr panes through call signs, named mentions, peer discovery, relays and gateways, without a stored mailbox as the main idea.*
+*14 projects. Direct agent-to-agent messaging between Herdr panes through call signs, named mentions, peer discovery, relays and gateways, without a stored mailbox as the main idea.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -479,6 +508,8 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**nativestrider/herdr-mesh-safe**](https://github.com/nativestrider/herdr-mesh-safe) | 0 | Exposes lease-scoped Herdr agent coordination through MCP while restricting arbitrary commands and unscoped deletion. |
 | [**simozampa/agent-relay**](https://github.com/simozampa/agent-relay) | 0 | Provides a secure, asynchronous MCP gateway for persistent coding agents. |
 | [**AgentWorkforce/herdr-relay-bridge**](https://github.com/AgentWorkforce/herdr-relay-bridge) | 0 | A relay bridge intended to connect Herdr agents as a cooperating team. The source catalog gives no further protocol details. |
+| [**nicobailon/pi-intercom**](https://github.com/nicobailon/pi-intercom) | 630 | Connects Pi coding-agent sessions with direct 1:1 messaging, live status, and guided session handovers. Resolves live Herdr TUI and Herdr app locations and opens missing peer sessions in new Herdr project panes. |
+| [**mrsono0/gjc-herdr**](https://github.com/mrsono0/gjc-herdr) | 0 | Adds a Gajae Code (GJC) plugin for herdr-core (hc) terminals that provides /herdr-send prompt forwarding, /herdr-call local agent invocation, and file-based mailbox tools. Includes optional team-setup hooks for coordinating Claude Code, Antigravity CLI, and Codex panes. |
 
 ### Shared chat rooms and group channels for agent teams
 
@@ -513,7 +544,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Human-decision queues for blocked agents
 
-*6 projects. Queues and popups that collect the questions and decisions agents need from you so they ask once and keep working, not markers on rows or keys that jump to the blocked agent.*
+*7 projects. Queues and popups that collect the questions and decisions agents need from you so they ask once and keep working, not markers on rows or keys that jump to the blocked agent.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -523,10 +554,11 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**navishachiku/herdr-mailbox**](https://github.com/navishachiku/herdr-mailbox) | 2 | Gives each receiving agent a mailbox in Herdr so worker reports merge into one stream and decision questions are answered in a side pane instead of interrupting the leader. Ships a send skill and a CLI for claiming, delivering and withdrawing letters. |
 | [**aneym/unblock**](https://github.com/aneym/unblock) | 1 | Collects agent requests for human actions in a local queue, with a Herdr TUI launcher and secret handling outside model context. |
 | [**timjonez/herd-orchestrator-cli**](https://github.com/timjonez/herd-orchestrator-cli) | 0 | Watches Herdr TUI agents, queues attention events, and notifies you when a human decision is needed. Launches Claude in a new workspace and submits an initial prompt. |
+| [**simlf/captain-cards**](https://github.com/simlf/captain-cards) | 0 | Splits long firstmate replies into answerable decision cards, TL;DR summaries, and user-run shell commands inside a Herdr TUI or Herdr app popup before sending consolidated answers back. Also includes an interactive Herdr shortcut cheat sheet and flashcard trainer. |
 
 ### Second-opinion reviewers in a split pane
 
-*9 projects. A second coding agent opens in a split pane to review the work, diff or comments of the one you are using, and only the findings you adopt go back.*
+*10 projects. A second coding agent opens in a split pane to review the work, diff or comments of the one you are using, and only the findings you adopt go back.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -539,10 +571,11 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**wazum/herdr-kibitzr**](https://github.com/wazum/herdr-kibitzr) | 0 | Asks your coding agent to review the comments it just wrote, so what explains something stays and the noise goes. A herdr plugin for Claude Code, Codex and any other agent, with no human in the loop. |
 | [**mev15/claude-config · skills/codex-review-loop**](https://github.com/mev15/claude-config/tree/HEAD/skills/codex-review-loop) | 0 | Runs external Codex CLI reviews from Claude Code with an interactive Herdr TUI pane or headless `codex exec` and a fix loop. |
 | [**loopkeep/herdr-plugin-loopreview**](https://github.com/loopkeep/herdr-plugin-loopreview) | 0 | Integrates the loopreview workflow with Herdr as a plugin. |
+| [**amoniacou/agent-skills**](https://github.com/amoniacou/agent-skills) | 0 | Provides a Claude Code and Codex plugin whose /amoniac:review workflow runs multi-round diff and plan debates between Claude and Codex in herdr-core panes. Also includes session-spawning, planning, and Go or Helm skills alongside PreToolUse guard hooks. |
 
 ### Writer and reviewer agent pairs
 
-*7 projects. Fixed writer-and-reviewer or planner-coder-reviewer pipelines where one agent writes and another reviews in bounded rounds.*
+*8 projects. Fixed writer-and-reviewer or planner-coder-reviewer pipelines where one agent writes and another reviews in bounded rounds.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -553,6 +586,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**Idan-Levin/herdr-implement-review**](https://github.com/Idan-Levin/herdr-implement-review) | 0 | A Herdr workflow in which Codex implements changes, a security scan checks them, and a parent agent performs the final review. |
 | [**weirdry/crew**](https://github.com/weirdry/crew) | 0 | Coordinates a lead agent and a different-model worker in sibling Herdr panes across bounded review rounds. |
 | [**HarryZus/herdr-dynamic-agent-workspace**](https://github.com/HarryZus/herdr-dynamic-agent-workspace) | 0 | Creates agent tabs when a Herdr workspace opens and coordinates a marker-based Claude and Codex review handoff. |
+| [**JlassiRafet/IGRIS**](https://github.com/JlassiRafet/IGRIS) | 4 | Coordinates a builder agent and a separate reviewer agent in Herdr panes and isolated git worktrees, gating completion on a user-chosen test command. Walks through setup, tool checks, and config review in a six-step terminal UI. |
 
 ### Consensus and judge panels of several agents
 
@@ -567,7 +601,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Pull-request review dispatchers
 
-*4 projects. Tools that take a pull request and hand it to review agents in Herdr panes, then collect or post the findings.*
+*5 projects. Tools that take a pull request and hand it to review agents in Herdr panes, then collect or post the findings.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -575,6 +609,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**zhuravel/magnum**](https://github.com/zhuravel/magnum) | 4 | Runs Claude Code, Codex and other agents in Herdr TUI panes to review pull requests, then uses a judge agent to verify findings and post a consolidated GitHub review. |
 | [**Siregar/herdr-review-relay**](https://github.com/Siregar/herdr-review-relay) | 0 | Sends an Engineering agent's PR to every QA agent in a Herdr TUI tab, waits for their reviews and returns them to Engineering in one prompt. Supports Claude Code and OpenCode. |
 | [**korvyashka/herdr-pr-relay**](https://github.com/korvyashka/herdr-pr-relay) | 0 | Picks pull requests and dispatches them to active agent sessions as review prompts. |
+| [**captjt/rex-reviewer**](https://github.com/captjt/rex-reviewer) | 11 | Automates multi-agent GitHub pull-request reviews on top of herdr-core or Rex when a review is requested. Checks out each PR into isolated worktrees for parallel Codex or Claude Code reviewers, verifies findings with a checker agent, and queues checked reviews via a macOS menu bar app. |
 
 ### Agent races and side-by-side comparisons
 
@@ -609,7 +644,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Spec-driven and SDLC process frameworks
 
-*6 projects. Software-lifecycle frameworks that move work through specs, plans, gates and reviews with agents running in Herdr.*
+*8 projects. Software-lifecycle frameworks that move work through specs, plans, gates and reviews with agents running in Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -619,6 +654,8 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**voodootikigod/adlc-herdr**](https://github.com/voodootikigod/adlc-herdr) | 3 | Adds Agentic Development Lifecycle gates into Herdr. It shows ticket states, per-pane phases, and backlog boards, and provides actions for unblocking controlled milestones. |
 | [**lutian/herdr-sdd-harness**](https://github.com/lutian/herdr-sdd-harness) | 2 | Provides a Spec-Driven Development harness using Herdr for orchestration. |
 | [**evancetesha/mini-code-factory**](https://github.com/evancetesha/mini-code-factory) | 0 | Provides a deliberately small three-role SDLC software factory: OpenCode agents orchestrated through Herdr for persistent panes, agent state, and file-based handoffs. |
+| [**aimpact-inc/repo-harness**](https://github.com/aimpact-inc/repo-harness) | 435 | Wraps repositories with a file-backed workflow harness, typed guard hooks, and CodeGraph context for long-running Claude Code, Codex, and Pi tasks. Uses herdr-core (hc) as its peer-terminal runtime for agent dispatch, collaboration, and acceptance reviews. |
+| [**romiluz13/mifal**](https://github.com/romiluz13/mifal) | 49 | Enforces an evidence-gated engineering workflow across Claude Code, Codex, Droid, Pi, and OpenCode with phase skills, task briefs, and a contract validator. Includes a Herdr socket adapter with guarded prompt delivery and a turn-based lead loop. |
 
 ### Autonomous coding loops that end in pull requests
 
@@ -640,7 +677,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Tracker-driven agent factories
 
-*14 projects. Pipelines that watch an issue tracker or project board, run agents on each ticket in its own worktree and report the pull request back.*
+*16 projects. Pipelines that watch an issue tracker or project board, run agents on each ticket in its own worktree and report the pull request back.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -658,6 +695,8 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**YuSa0-6/herdr-issue-flow**](https://github.com/YuSa0-6/herdr-issue-flow) | 0 | Creates Herdr workspaces and Git worktrees for GitHub issues, with Pi conductor and worker sessions and Hunk review handoff. |
 | [**jeremN/herdr-dispatch-plugin**](https://github.com/jeremN/herdr-dispatch-plugin) | 0 | Dispatches tickets through an AI-agent pipeline, one git worktree per ticket, each phase in a named pane, fail-closed, with a human approval gate. |
 | [**Mamprim-go/sdlc-herdr**](https://github.com/Mamprim-go/sdlc-herdr) | 0 | Runs a GitHub issue workflow with Pi agents in Herdr TUI panes for triage, planning, implementation, review, and QA. |
+| [**eeshdarthvader/kiln**](https://github.com/eeshdarthvader/kiln) | 2 | Watches labeled GitHub issues and Jira tickets to run a multi-stage Claude Code pipeline through planning, implementation, review, and pull requests inside Dockerized Herdr terminals. Enforces configurable autonomy policies with a web dashboard for approvals and live stage tracking. |
+| [**elboletaire/octopilot**](https://github.com/elboletaire/octopilot) | 0 | Polls GitHub issues and pull requests, spawns Claude Code workers in isolated git worktrees inside Herdr TUI or Herdr app spaces, and runs review-fix loops until merge. Ships a Rich terminal dashboard, Claude plugin, Herdr TUI plugin, and three Herdr app mods. |
 
 ### Herdr TUI plugins that turn Linear issues into agent runs
 
@@ -691,7 +730,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Herdr TUI GitHub issue and pull-request browsers that start agents
 
-*7 projects. Plugins that browse GitHub issues, pull requests and discussions and turn one into a prepared agent tab or worktree.*
+*8 projects. Plugins that browse GitHub issues, pull requests and discussions and turn one into a prepared agent tab or worktree.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -702,6 +741,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**NightingaleMedia/herdr-github-orobo**](https://github.com/NightingaleMedia/herdr-github-orobo) | 0 | Runs in a Herdr TUI split or tab and sends work to an existing agent or starts a new one. Its pull-request dashboard is being migrated. |
 | [**U5K492/herdr-new-workspace-extended**](https://github.com/U5K492/herdr-new-workspace-extended) | 0 | Extends new workspace in the Herdr TUI so you can start from a GitHub issue or pull request with gh and fzf, from a branch name, or from a plain name. |
 | [**manoel-freitas/herdr-kanban**](https://github.com/manoel-freitas/herdr-kanban) | 0 | Opens a Kanban board of the current workspace's GitHub issues in Herdr TUI, showing the live agent or human assignee on each card and letting you move cards between columns. |
+| [**juanakajuan/dispatch**](https://github.com/juanakajuan/dispatch) | 1 | Browses a repository's open GitHub issues, pull requests, and running sessions in a Rust terminal UI and launches Claude Code, Codex, OpenCode, Antigravity, or Pi in per-issue Git worktrees. Supports Herdr TUI, herdr-app (hc), and tmux backends with live agent status detection. |
 
 ### GitLab, ClickUp, Shortcut, Notion and other tracker clients
 
@@ -723,7 +763,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Kanban boards that dispatch agents
 
-*11 projects. Kanban boards in a Herdr pane where moving or dispatching a card starts or feeds a coding agent.*
+*12 projects. Kanban boards in a Herdr pane where moving or dispatching a card starts or feeds a coding agent.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -738,6 +778,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**GumbyEnder/herdr-devboards**](https://github.com/GumbyEnder/herdr-devboards) | 0 | Shows Dev Boards missions in a Herdr pane across all lanes and binds running missions to agent panes. Claims, delivers, escalates, and dispatches missions to idle agents. |
 | [**federbenjamin/herdr-desk**](https://github.com/federbenjamin/herdr-desk) | 0 | Adds a task board pane to the Herdr TUI where you and your agents track tasks. Includes a coordinator, a runner that starts tasks and a session journal. |
 | [**acrucetta/herdr-kanban**](https://github.com/acrucetta/herdr-kanban) | 0 | Organizes live Herdr agent sessions on a kanban board and opens the selected session beside Neovim. |
+| [**jellespijker/herdr-kanban**](https://github.com/jellespijker/herdr-kanban) | 1 | Coordinates multi-colleague and multi-agent work on a shared GitHub branch through a GitHub Projects v2 Kanban board in both the Herdr desktop app and Herdr TUI. Creates per-ticket worktrees, enforces conflict-free issue claims, warns on overlapping file edits, and supports Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI, and Antigravity. |
 
 ### Shared task boards for people and agents
 
@@ -785,7 +826,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Scheduled agent routines and cron jobs
 
-*15 projects. Schedulers that start agent prompts or commands on cron expressions, intervals or timers in fresh Herdr panes.*
+*16 projects. Schedulers that start agent prompts or commands on cron expressions, intervals or timers in fresh Herdr panes.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -804,6 +845,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**terry-li-hm/herdr-bots**](https://github.com/terry-li-hm/herdr-bots) | 0 | Runs scheduled Claude Code or Pi jobs in fresh Herdr worktrees and collects their output in an evidence inbox. |
 | [**aneym/herdr-routines**](https://github.com/aneym/herdr-routines) | 0 | Schedules Herdr TUI agent routines with a daemon and CLI. |
 | [**zerodice0/herdr-booking-task-plugin**](https://github.com/zerodice0/herdr-booking-task-plugin) | 0 | Schedules Herdr TUI agent prompts and local commands with one-time or recurring runs on macOS and Linux. |
+| [**kimsuhan/herdr-scheduler**](https://github.com/kimsuhan/herdr-scheduler) | 5 | Schedules recurring agent prompts and JS watcher scripts directly inside a Herdr app panel without an external daemon, cron job, or CLI. Displays a past-and-upcoming timeline, per-day run history, and runs agents in the background, a space tab, or a dedicated Git worktree. |
 
 ### Prompt queues and delayed prompt delivery
 
@@ -825,7 +867,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Event triggers and agent wake-ups
 
-*7 projects. Hooks that watch pane output, background jobs or events and wake an agent or run an action when something happens.*
+*8 projects. Hooks that watch pane output, background jobs or events and wake an agent or run an action when something happens.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -836,10 +878,11 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**thientrile/herdr-hjob**](https://github.com/thientrile/herdr-hjob) | 0 | Runs a long command in the background so an agent need not poll it. When it ends, hjob wakes the agent pane with the result through herdr-wake. |
 | [**Operator-create/herdr-kitchen-brigade**](https://github.com/Operator-create/herdr-kitchen-brigade) | 0 | Runs your repository checks when a Herdr TUI coding agent finishes, writes a local report, and sends the agent a short failure message. Needs no Python dependencies. |
 | [**thientrile/herdr-wake**](https://github.com/thientrile/herdr-wake) | 0 | Queues wake-up events on disk and delivers them to an idle Herdr agent pane through herdr agent prompt, retrying until the agent is free. Installs as a Herdr TUI plugin with a systemd user worker on Linux. |
+| [**myxaluch/herdr-agent-watch**](https://github.com/myxaluch/herdr-agent-watch) | 1 | Polls user-defined shell rules from a Herdr app mod and starts Claude Code or Codex agents in isolated Git worktrees when events occur. Ships with GitHub pull-request rules for requested reviews, PR comments, merges, and conflicts, displaying active runs in a bottom strip. |
 
 ### Queued task runners with review gates
 
-*7 projects. Runners that take ready tasks from a backlog, execute them with worker agents in worktrees and stop at review or merge gates.*
+*8 projects. Runners that take ready tasks from a backlog, execute them with worker agents in worktrees and stop at review or merge gates.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -850,6 +893,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**schemaitat/herdr-aven-plugin**](https://github.com/schemaitat/herdr-aven-plugin) | 1 | Dispatches Aven tasks to OpenCode agents in Git worktrees through herdr-core and supervises them from your terminal. Adds optional Herdr app mods with a task panel and a kanban board. |
 | [**DanielFGray/foreman**](https://github.com/DanielFGray/foreman) | 1 | Dispatches coding agents across a task backlog through a pipeline you draw: author, review, and land, with approval gates. Includes a Herdr app pane that shows the pipeline and tasks. |
 | [**DerekStride/agent-orchestrator**](https://github.com/DerekStride/agent-orchestrator) | 0 | Dispatches a dependency-scoped SQ task graph to OMP workers in Herdr sessions and isolated Git worktrees. |
+| [**ZanzyTHEbar/ocq**](https://github.com/ZanzyTHEbar/ocq) | 0 | Runs a local-first SQLite execution queue and project control plane on Linux for idempotent commands, OpenCode agent jobs in Workmux worktrees, and an optional Herdr app panel. Separates execution, validation, review, and integration lanes under admission limits and explicit user confirmation. |
 
 ### Usage-limit auto-resume and retry
 
@@ -927,7 +971,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Pi foremen and crews that coordinate and supervise several workers
 
-*24 projects. Pi extensions where a lead, foreman or supervisor runs several workers as a crew, with run boards, shared task state, parallel scheduling, model routing, watchdogs or fleet supervision, rather than handing off one task.*
+*25 projects. Pi extensions where a lead, foreman or supervisor runs several workers as a crew, with run boards, shared task state, parallel scheduling, model routing, watchdogs or fleet supervision, rather than handing off one task.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -955,6 +999,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**geniusgordon/pi-herdr-crew**](https://github.com/geniusgordon/pi-herdr-crew) | 0 | Dispatches and manage pi subagents as a Herdr crew. Each member answers through a markdown file, not the terminal. |
 | [**duskoide/pi-herdr-worker**](https://github.com/duskoide/pi-herdr-worker) | 0 | Spawns Pi workers in Herdr TUI tabs or split panes and schedules parallel tasks by their declared file paths. |
 | [**itc-steve/pi-herdr**](https://github.com/itc-steve/pi-herdr) | 0 | Delegates Pi tasks to named, model-configured workers in Herdr TUI panes, with concurrency and file-ownership controls. |
+| [**nekomorph-woo/hapilon**](https://github.com/nekomorph-woo/hapilon) | 0 | Runs a Pi-based terminal coding agent with model tiers, project rules, safety gates, and Herdr worker and reviewer role panes. Reports semantic agent status to Herdr TUI and herdr-core via OSC 7501, auto-names session tabs, and registers a launcher in the Herdr app. |
 
 ### Pi planner, coder and reviewer teams
 

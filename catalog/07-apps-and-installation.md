@@ -2,37 +2,37 @@
 
 The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-integrations-and-installation), ordered by GitHub stars.
 
-- [Native macOS terminal clients for Herdr (19)](#native-macos-terminal-clients-for-herdr)
-- [Windows desktop clients and workbenches (6)](#windows-desktop-clients-and-workbenches)
-- [Linux and cross-platform desktop clients (11)](#linux-and-cross-platform-desktop-clients)
-- [Desktop apps with chat views and agent-team workspaces (8)](#desktop-apps-with-chat-views-and-agent-team-workspaces)
-- [Launchers, Dock icons and desktop entry points (6)](#launchers-dock-icons-and-desktop-entry-points)
-- [iPhone and iPad apps for Herdr (20)](#iphone-and-ipad-apps-for-herdr)
-- [Android apps for Herdr (11)](#android-apps-for-herdr)
-- [Cross-platform mobile clients, relays and gateways (14)](#cross-platform-mobile-clients-relays-and-gateways)
-- [macOS menu bar agent trackers (22)](#macos-menu-bar-agent-trackers)
-- [Notch panels and floating macOS widgets (6)](#notch-panels-and-floating-macos-widgets)
-- [Omarchy bar widgets for agent status (22)](#omarchy-bar-widgets-for-agent-status)
+- [Native macOS terminal clients for Herdr (21)](#native-macos-terminal-clients-for-herdr)
+- [Windows desktop clients and workbenches (7)](#windows-desktop-clients-and-workbenches)
+- [Linux and cross-platform desktop clients (16)](#linux-and-cross-platform-desktop-clients)
+- [Desktop apps with chat views and agent-team workspaces (9)](#desktop-apps-with-chat-views-and-agent-team-workspaces)
+- [Launchers, Dock icons and desktop entry points (7)](#launchers-dock-icons-and-desktop-entry-points)
+- [iPhone and iPad apps for Herdr (24)](#iphone-and-ipad-apps-for-herdr)
+- [Android apps for Herdr (15)](#android-apps-for-herdr)
+- [Cross-platform mobile clients, relays and gateways (16)](#cross-platform-mobile-clients-relays-and-gateways)
+- [macOS menu bar agent trackers (23)](#macos-menu-bar-agent-trackers)
+- [Notch panels and floating macOS widgets (7)](#notch-panels-and-floating-macos-widgets)
+- [Omarchy bar widgets for agent status (23)](#omarchy-bar-widgets-for-agent-status)
 - [Omarchy overlays, consoles and remote dashboards (8)](#omarchy-overlays-consoles-and-remote-dashboards)
 - [KDE Plasma, Cinnamon and DankMaterialShell widgets (5)](#kde-plasma-cinnamon-and-dankmaterialshell-widgets)
 - [Browser workbenches and control panels for desktop (17)](#browser-workbenches-and-control-panels-for-desktop)
-- [Web boards showing every agent's state across sessions and machines (15)](#web-boards-showing-every-agents-state-across-sessions-and-machines)
+- [Web boards showing every agent's state across sessions and machines (16)](#web-boards-showing-every-agents-state-across-sessions-and-machines)
 - [Self-hosted web terminals for Herdr sessions (22)](#self-hosted-web-terminals-for-herdr-sessions)
 - [Phone web dashboards that list agents and answer prompts (39)](#phone-web-dashboards-that-list-agents-and-answer-prompts)
-- [Chat-style phone web apps with transcripts, approvals and voice input (11)](#chat-style-phone-web-apps-with-transcripts-approvals-and-voice-input)
-- [Live session sharing, Cloudflare tunnels and cloud relays (9)](#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
-- [Stream Deck, OpenDeck and Ulanzi agent key grids (13)](#stream-deck-opendeck-and-ulanzi-agent-key-grids)
-- [Macro pads, dials and programmable keyboards (13)](#macro-pads-dials-and-programmable-keyboards)
+- [Chat-style phone web apps with transcripts, approvals and voice input (13)](#chat-style-phone-web-apps-with-transcripts-approvals-and-voice-input)
+- [Live session sharing, Cloudflare tunnels and cloud relays (10)](#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
+- [Stream Deck, OpenDeck and Ulanzi agent key grids (15)](#stream-deck-opendeck-and-ulanzi-agent-key-grids)
+- [Macro pads, dials and programmable keyboards (14)](#macro-pads-dials-and-programmable-keyboards)
 - [MIDI controllers and pad surfaces (5)](#midi-controllers-and-pad-surfaces)
-- [Game controllers as Herdr remotes (4)](#game-controllers-as-herdr-remotes)
+- [Game controllers as Herdr remotes (5)](#game-controllers-as-herdr-remotes)
 - [LED lights and microcontroller status beacons (8)](#led-lights-and-microcontroller-status-beacons)
-- [Smartwatches, glasses, touchscreens and other secondary displays (11)](#smartwatches-glasses-touchscreens-and-other-secondary-displays)
+- [Smartwatches, glasses, touchscreens and other secondary displays (12)](#smartwatches-glasses-touchscreens-and-other-secondary-displays)
 - [Pixel-art and 3D office views outside the Herdr app (13)](#pixel-art-and-3d-office-views-outside-the-herdr-app)
-- [Pets, farms, races and other game worlds outside the Herdr app (27)](#pets-farms-races-and-other-game-worlds-outside-the-herdr-app)
+- [Pets, farms, races and other game worlds outside the Herdr app (28)](#pets-farms-races-and-other-game-worlds-outside-the-herdr-app)
 - [Terminal arcade games, video, drawing and daily cards for idle time (7)](#terminal-arcade-games-video-drawing-and-daily-cards-for-idle-time)
 - [Docker Sandboxes and container sandboxes for agents (10)](#docker-sandboxes-and-container-sandboxes-for-agents)
-- [Local microVMs and virtual machines for agents (9)](#local-microvms-and-virtual-machines-for-agents)
-- [Cloud sandboxes and microVM boxes for agents (13)](#cloud-sandboxes-and-microvm-boxes-for-agents)
+- [Local microVMs and virtual machines for agents (11)](#local-microvms-and-virtual-machines-for-agents)
+- [Cloud sandboxes and microVM boxes for agents (14)](#cloud-sandboxes-and-microvm-boxes-for-agents)
 - [Hosted agent runtimes and cloud agent sessions (6)](#hosted-agent-runtimes-and-cloud-agent-sessions)
 - [SSH helpers, Wake-on-LAN, WSL tabs and phone-sized SSH views (7)](#ssh-helpers-wake-on-lan-wsl-tabs-and-phone-sized-ssh-views)
 - [Server and VM provisioning for always-on remote agents (10)](#server-and-vm-provisioning-for-always-on-remote-agents)
@@ -41,16 +41,16 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 - [Dev-service dashboards and process managers (7)](#dev-service-dashboards-and-process-managers)
 - [Docker, Kubernetes, cluster, cloud and scheduler operations panes (14)](#docker-kubernetes-cluster-cloud-and-scheduler-operations-panes)
 - [Auto-approve and auto-enter helpers for agent prompts (6)](#auto-approve-and-auto-enter-helpers-for-agent-prompts)
-- [Keep-awake and sleep control while agents work (11)](#keep-awake-and-sleep-control-while-agents-work)
+- [Keep-awake and sleep control while agents work (14)](#keep-awake-and-sleep-control-while-agents-work)
 - [Per-tab, per-pane and per-workspace notes and scratchpads (11)](#per-tab-per-pane-and-per-workspace-notes-and-scratchpads)
 - [Markdown notebooks, outliners and searchable note managers (5)](#markdown-notebooks-outliners-and-searchable-note-managers)
 - [To-do lists and task logs in a pane or popup (9)](#to-do-lists-and-task-logs-in-a-pane-or-popup)
-- [Prompt libraries, composers and snippets (10)](#prompt-libraries-composers-and-snippets)
+- [Prompt libraries, composers and snippets (11)](#prompt-libraries-composers-and-snippets)
 - [Clipboard history, paste buffers and file or image attachments (9)](#clipboard-history-paste-buffers-and-file-or-image-attachments)
-- [Password, secret and credential pickers (4)](#password-secret-and-credential-pickers)
+- [Password, secret and credential pickers (5)](#password-secret-and-credential-pickers)
 - [Finder and file-manager openers (5)](#finder-and-file-manager-openers)
 - [Translation and text-explanation popups (6)](#translation-and-text-explanation-popups)
-- [Agent skill, MCP and instruction-file tooling (7)](#agent-skill-mcp-and-instruction-file-tooling)
+- [Agent skill, MCP and instruction-file tooling (8)](#agent-skill-mcp-and-instruction-file-tooling)
 - [Git clients, activity heatmaps and GitHub Actions panes (7)](#git-clients-activity-heatmaps-and-github-actions-panes)
 - [Database and API client panes (6)](#database-and-api-client-panes)
 - [Mobile app simulators, emulators and build panes (4)](#mobile-app-simulators-emulators-and-build-panes)
@@ -60,20 +60,20 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 - [Clocks, Pomodoro and countdown timers in Herdr TUI panes (5)](#clocks-pomodoro-and-countdown-timers-in-herdr-tui-panes)
 - [Feeds, stock tickers, chat and widget dashboards in Herdr TUI panes (6)](#feeds-stock-tickers-chat-and-widget-dashboards-in-herdr-tui-panes)
 - [Shell, history and config-reload helpers (6)](#shell-history-and-config-reload-helpers)
-- [Package-manager installs and distro packages (10)](#package-manager-installs-and-distro-packages)
-- [Setup wizards, config syncing and getting-started guides (10)](#setup-wizards-config-syncing-and-getting-started-guides)
+- [Package-manager installs and distro packages (11)](#package-manager-installs-and-distro-packages)
+- [Setup wizards, config syncing and getting-started guides (11)](#setup-wizards-config-syncing-and-getting-started-guides)
 - [Herdr TUI plugin managers and marketplaces (9)](#herdr-tui-plugin-managers-and-marketplaces)
-- [Automatic updaters for Herdr, plugins and agent CLIs (6)](#automatic-updaters-for-herdr-plugins-and-agent-clis)
+- [Automatic updaters for Herdr, plugins and agent CLIs (7)](#automatic-updaters-for-herdr-plugins-and-agent-clis)
 
 ---
 
 ## 7. Apps, companion integrations, and installation
 
-*644 projects. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.*
+*689 projects. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.*
 
 ### Native macOS terminal clients for Herdr
 
-*19 projects. Native macOS apps that render Herdr sessions in full terminal windows with spaces, panes, and agent status.*
+*21 projects. Native macOS apps that render Herdr sessions in full terminal windows with spaces, panes, and agent status.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -98,10 +98,12 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**Tresnanda/mustr**](https://github.com/Tresnanda/mustr) | 1 | Opens local and remote Herdr TUI sessions in a native macOS client with pane grids and agent status. |
 | [**wio-apps/shepi**](https://github.com/wio-apps/shepi) | 1 | Offers a native Mac client for Herdr that shows every agent in a real terminal and highlights the one that needs you. Paid app with a 14-day trial; this repo holds release notes and feedback. |
 | [**pistelak/Paddock**](https://github.com/pistelak/Paddock) | 0 | Wraps Herdr sessions in a native macOS window with a Ghostty tab per session. |
+| [**contursofran/contr**](https://github.com/contursofran/contr) | 2 | Provides a native macOS client for herdr-core built in Go and MyGo with a project and agent-hierarchy sidebar. Collects blocked prompts and questions in a top notch while showing a worktree file tree and Claude or Codex plan usage. |
+| [**PerIPan/herdr-core-GUI**](https://github.com/PerIPan/herdr-core-GUI) | 0 | Adds a Ghostty and tmux frontend for herdr-core on macOS with a project sidebar, tab bar, live agent status indicators, a Needs-you queue, and right-click menus. Supports multi-host hc servers, per-account Claude 5-hour usage lines, dev server links, drag-and-drop file uploads, and split-right child shells. |
 
 ### Windows desktop clients and workbenches
 
-*6 projects. Desktop clients and workbenches that run or attach to Herdr sessions on Windows.*
+*7 projects. Desktop clients and workbenches that run or attach to Herdr sessions on Windows.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -113,10 +115,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**zxbdzh/herdr-workbench**](https://github.com/zxbdzh/herdr-workbench) | 1 | Maps the terminal Herdr onto a Windows desktop window and, over the local network with a pairing code, onto another computer or a phone. Ships a Tauri installer for Windows. |
 | [**huahaimaker/herdr-mac**](https://github.com/huahaimaker/herdr-mac) | 0 | Runs the Herdr TUI in unofficial native macOS and Windows clients. |
 | [**MarceloEmilioRiveraC/pitwall**](https://github.com/MarceloEmilioRiveraC/pitwall) | 0 | Opens a portable Windows terminal workspace with a Herdr TUI agent sidebar and a Git-aware file viewer with live diffs. |
+| [**ruchira-edirisinghe/zendr**](https://github.com/ruchira-edirisinghe/zendr) | 3 | Packages a downstream desktop app, core daemon, and terminal UI derived from Herdr with native Windows x64 and ARM64 builds plus macOS ARM64 support. Adds custom notification controls, agent status summaries, and a built-in code reviewer alongside Herdr-compatible mods and layouts. |
 
 ### Linux and cross-platform desktop clients
 
-*11 projects. Native, Tauri, and GPUI desktop clients for Linux and several platforms that attach to Herdr workspaces and agents.*
+*16 projects. Native, Tauri, and GPUI desktop clients for Linux and several platforms that attach to Herdr workspaces and agents.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -133,10 +136,15 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**fabiojansenbr/herdr-desktop**](https://github.com/fabiojansenbr/herdr-desktop) | 2 | Connects a Tauri desktop window to a Herdr server over the endpoint protocol, locally or via saved SSH hosts. Shows workspaces, tabs and agent status with a built-in editor and remote file browser. |
 | [**re2zero/mudi**](https://github.com/re2zero/mudi) | 1 | Adds a desktop companion for Herdr with agent notifications and navigation. |
 | [**kingbywork-ui/issh-plugin-herdr**](https://github.com/kingbywork-ui/issh-plugin-herdr) | 0 | Adds workspace creation, session binding, and runtime health to the issh desktop client for Herdr workspaces. |
+| [**moonframehq/moonframe**](https://github.com/moonframehq/moonframe) | 137 | Builds malleable native desktop apps in Rust, GPUI, and Luau that you or coding agents can reshape live without restarting. Uses herdr-core as its preferred persistent terminal backend and offers one-click herdr-core installation inside the app. |
+| [**lukeed/rodeo**](https://github.com/lukeed/rodeo) | 14 | Provides a Rust terminal UI client for herdr-core on Linux and macOS using Herdr TUI keybindings and styling. Shares spaces, tabs, and split panes live with the Herdr app while supporting remote machines, worktrees, popups, copy mode, and Kitty graphics. |
+| [**moonframehq/moonmux**](https://github.com/moonframehq/moonmux) | 7 | Runs a native Rust and GPUI desktop client on macOS, Linux, and Windows that keeps terminal and coding-agent sessions persistent in herdr-core or tmux. Provides spaces, split panes, an attention-grouped agents sidebar, Files and Changes panels, and live Luau customization. |
+| [**Krishnapthm/canopy**](https://github.com/Krishnapthm/canopy) | 4 | Puts coding agents, persistent herdr-core terminals, a browser, and an iOS simulator on a Figma-like canvas for macOS and Linux. Connects agents to browsers and simulators, surfaces waiting agents, and keeps sessions running when the window closes. |
+| [**wlingze/muxterm**](https://github.com/wlingze/muxterm) | 3 | Runs a cross-platform Rust and GPUI terminal workbench that integrates Herdr workspaces alongside tmux and local shells over local or SSH connections. Preserves tab and pane layouts while adding attention tracking, Git worktree templates, and remote port forwarding. |
 
 ### Desktop apps with chat views and agent-team workspaces
 
-*8 projects. Desktop apps that present Herdr agents as chat conversations or team workspaces with task boards and role-specific panes.*
+*9 projects. Desktop apps that present Herdr agents as chat conversations or team workspaces with task boards and role-specific panes.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -150,10 +158,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**mariotgb/drover**](https://github.com/mariotgb/drover) | 1 | Turns Herdr agents into a desktop chat app for Claude Code and Codex, with pasted screenshots, history, statuses, usage limits, and a site preview. Manages Herdr workspaces, tabs, and panes from the window. |
 | [**adarshzpatel/paca**](https://github.com/adarshzpatel/paca) | 1 | Offers a native macOS client for Herdr with a Slack-style window, a live terminal, and a menu bar panel that tracks coding agents. Builds from source and is early. |
 | [**jellyfishmobile/herdup**](https://github.com/jellyfishmobile/herdup) | 0 | Launches template-based Herdr TUI agent teams in desktop workspaces with role-specific panes. |
+| [**captjt/wheelhouse**](https://github.com/captjt/wheelhouse) | 3 | Tracks Claude Code, Codex, Antigravity, and Pi sessions across Herdr and Rex as signed dockets in a macOS SwiftUI app and mobile web UI. Includes an attention inbox, phone chat, blind pull-request reviews, Linear-triggered build runs, and annotated image prompts. |
 
 ### Launchers, Dock icons and desktop entry points
 
-*6 projects. Dock icons, Explorer actions, and link handlers that open or focus Herdr from the desktop instead of a terminal window.*
+*7 projects. Dock icons, Explorer actions, and link handlers that open or focus Herdr from the desktop instead of a terminal window.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -165,10 +174,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**gustavocaiano/herdr-desktop-switcher**](https://github.com/gustavocaiano/herdr-desktop-switcher) | 0 | Launches or focuses configured local and SSH Herdr TUI desktops using a macOS Ghostty companion and plugin. |
 | [**ccyisafool/herdr-terminal**](https://github.com/ccyisafool/herdr-terminal) | 0 | Provides a thin, branded Ghostty client that starts Herdr by default. |
 | [**gdarmont/herdr-claude-links**](https://github.com/gdarmont/herdr-claude-links) | 0 | Opens claude-cli:// links from a browser, Slack or a document in a new Herdr TUI workspace instead of a new terminal window on macOS and Linux. |
+| [**ndom91/open-text-in-vim**](https://github.com/ndom91/open-text-in-vim) | 1 | Opens text and code files from macOS Finder in Neovim inside a new Herdr TUI tab and brings Ghostty or the configured terminal to the front. Includes a macOS app bundle builder, YAML configuration, and a duti script to register default file associations. |
 
 ### iPhone and iPad apps for Herdr
 
-*20 projects. iOS apps that supervise Herdr agents, answer prompts, and open terminals from an iPhone or iPad, mostly over SSH.*
+*24 projects. iOS apps that supervise Herdr agents, answer prompts, and open terminals from an iPhone or iPad, mostly over SSH.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -194,10 +204,14 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**Codem0nky87/multi-session-ai-manager**](https://github.com/Codem0nky87/multi-session-ai-manager) | 1 | Runs the Herdr TUI on an iPad over SSH, with host tabs, file transfers, and port forwarding. |
 | [**nourhelmi/herdr-mobile**](https://github.com/nourhelmi/herdr-mobile) | 0 | Controls Herdr agents and terminal panes from an iPhone app through a Bun sidecar. |
 | [**3loc/herden**](https://github.com/3loc/herden) | 0 | Connects an iPhone console to a persistent Herdr-derived agent host using SSH pairing. |
+| [**forsakesoul/palmhelm**](https://github.com/forsakesoul/palmhelm) | 2 | Syncs coding-agent conversations running in Herdr panes to an iPhone and Mac companion app for reading replies, queuing prompts, and handling approvals over LAN or Tailscale. Hosts releases, a privacy policy, and an MIT-licensed handoff skill. |
+| [**waycar/waycar-app**](https://github.com/waycar/waycar-app) | 2 | Connects iPhone and iPad users to Herdr, herdr-core, tmux, and Zellij coding agents over SSH and Mosh in a native SwiftUI app. Displays a status-sorted agent console, live terminals, chat view with approval cards, voice dictation, and AI quota gauges. |
+| [**raychiutw/purrdr.ios**](https://github.com/raychiutw/purrdr.ios) | 1 | Monitors, answers, and steers coding agents running under Herdr from a native iPhone and iPad app over Tailscale SSH, OpenSSH, or an optional HTTPS host service. Includes a chat view for agent questions and permission prompts, full terminal access, and a built-in demo host. |
+| [**thorsten/Kelpie**](https://github.com/thorsten/Kelpie) | 1 | Controls Herdr spaces from an iPad or iPhone over a USB cable alongside a macOS menu-bar app and desktop widget. Shows space states with color-coded buttons, starts or stops agents, and sends alerts when a space needs attention. |
 
 ### Android apps for Herdr
 
-*11 projects. Android apps that watch Herdr agents, answer blocked prompts, and open terminals from an Android phone.*
+*15 projects. Android apps that watch Herdr agents, answer blocked prompts, and open terminals from an Android phone.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -214,10 +228,14 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**bradydibble/herdi**](https://github.com/bradydibble/herdi) | 0 | A private remote client and relay for Herdr; development moved away from its former public fork. |
 | [**WoodardDigital/herdr-remote**](https://github.com/WoodardDigital/herdr-remote) | 0 | Streams Herdr TUI sessions to an Android client with touch controls and agent push notifications. |
 | [**XicuM/herdr-mobile**](https://github.com/XicuM/herdr-mobile) | 0 | Monitors Herdr agents from several machines in an Android and Linux client, streams interactive terminals, and sends background alerts when an agent needs input. Talks to the herdr-bridge daemon over Tailscale or SSH. |
+| [**nimrc/bellterm**](https://github.com/nimrc/bellterm) | 9 | Connects Android devices over SSH to Herdr daemons using libghostty-vt, supporting jump hosts, SSH config import, and Keystore-encrypted keys and passwords. Displays workspaces, tabs, split panes, and agent states while forwarding needs-input and done alerts as Android notifications. |
+| [**HoneyPaptan/simple**](https://github.com/HoneyPaptan/simple) | 2 | Runs and steers coding agents in Herdr panes from an Android app over Tailscale or LAN using a Go daemon with pinned TLS. Supports starting Claude Code, OpenCode, and Cursor sessions, answering permission prompts from notifications, reviewing diffs, and queuing messages offline. |
+| [**BillJr99/HerdrDroid**](https://github.com/BillJr99/HerdrDroid) | 0 | Monitors and controls Herdr coding agents from an Android device over SSH or SSH over WebSocket. Displays agent transcripts, board status, and usage limits while letting users answer prompts, approve commands, and send tasks from a phone. |
+| [**Osc100/zagal**](https://github.com/Osc100/zagal) | 0 | Connects Android phones and tablets to herdr-core machines over SSH with a native layout modeled after the Herdr app and a Ghostty VT terminal. Groups agents across multiple hosts by attention state, manages spaces, tabs, and worktrees, and forwards notifications and pasted files or photos. |
 
 ### Cross-platform mobile clients, relays and gateways
 
-*14 projects. Mobile clients, relays and gateways that serve both iOS and Android, or the official Herdr mobile apps, through a relay or peer-to-peer link.*
+*16 projects. Mobile clients, relays and gateways that serve both iOS and Android, or the official Herdr mobile apps, through a relay or peer-to-peer link.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -237,10 +255,12 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**sbulav/herdr-relay**](https://github.com/sbulav/herdr-relay) | 0 | Relays Herdr TUI agent state to phone, web, and Telegram clients, letting users approve prompts and send terminal input. |
 | [**zenodea/shepherd**](https://github.com/zenodea/shepherd) | 0 | Adds a phone app and a Herdr TUI plugin host that let you see which agents need input, read their output and send instructions. Pairs over Tailscale and runs on Android or in Expo Go on iPhone. |
 | [**kyokosawada/viu**](https://github.com/kyokosawada/viu) | 0 | Lets developers monitor Herdr agent fleets and respond to workers by voice or keyboard from a mobile phone. |
+| [**nwverse/persona**](https://github.com/nwverse/persona) | 467 | Monitors and drives Claude Code, Codex, OpenCode, Pi, DSH, and Antigravity CLI sessions across Herdr TUI and Herdr app hosts from iPhone, iPad, Android, Mac, Apple Watch, Vision Pro, and web clients. Supports live progress tracking, prompt approvals, and cross-device handoffs. |
+| [**Crosery/herdr-pocket**](https://github.com/Crosery/herdr-pocket) | 8 | Connects Herdr terminals and coding agents across macOS, Windows, and Linux to iOS, Android, HarmonyOS NEXT, desktop, and web clients through a host daemon and self-hosted relay. Supports encrypted peer-to-peer links, worktree isolation, terminal previews, and real-time voice control. |
 
 ### macOS menu bar agent trackers
 
-*22 projects. Menu bar apps that show which Herdr agents are blocked, working, or done and jump to the right pane.*
+*23 projects. Menu bar apps that show which Herdr agents are blocked, working, or done and jump to the right pane.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -268,10 +288,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**Jrecos/HerdrBar**](https://github.com/Jrecos/HerdrBar) | 0 | Adds a macOS menu bar app that shows which Herdr agents are blocked, working, or finished, and opens an agent in Herdr with a click. |
 | [**voodootikigod/herdr-bartender**](https://github.com/voodootikigod/herdr-bartender) | 0 | Mirrors Herdr TUI agent status into the Top Shelf of Bartender 6 Pro on macOS, covering Claude Code, Codex, Gemini CLI, Cursor, OpenCode, and others. |
 | [**Nikospy/tsk-viewer**](https://github.com/Nikospy/tsk-viewer) | 0 | Adds a macOS menu bar app for the tsk task board that lists tasks waiting on you. Sends your answers to the agent's Herdr pane and installs as a Herdr TUI plugin. |
+| [**nedzib/herdr-corner**](https://github.com/nedzib/herdr-corner) | 0 | Monitors herdr-core coding agents from the macOS menu bar with a color-coded status dot and agent count. Opens a popover listing each agent's task, project, state, and recent terminal output with quick copy and folder actions. |
 
 ### Notch panels and floating macOS widgets
 
-*6 projects. MacBook notch panels and always-on-top widgets that surface the most urgent Herdr agent and let you answer or jump to it.*
+*7 projects. MacBook notch panels and always-on-top widgets that surface the most urgent Herdr agent and let you answer or jump to it.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -283,10 +304,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**Hariketsu/herdr-perch**](https://github.com/Hariketsu/herdr-perch) | 0 | Shows Herdr agents in the MacBook notch, colored by the most urgent one, with a hover list grouped by Needs you, Done, Working, and Idle. Click a row to focus the agent's pane. |
 | [**cagriy/herdr-notch-releases**](https://github.com/cagriy/herdr-notch-releases) | 0 | Distributes macOS Herdr Notch release downloads and its update feed. |
 | [**8-BitRhyon/bantay-tui**](https://github.com/8-BitRhyon/bantay-tui) | 0 | A macOS notch HUD that combines Herdr approvals, live usage and cost data, a file shelf, task tracking, Apple Reminders sync, and session controls. |
+| [**ixjosemi/Moonglade**](https://github.com/ixjosemi/Moonglade) | 31 | Displays running, waiting, and blocked Claude Code, OpenCode, Codex CLI, Pi, and Convoy sessions in a native macOS notch drop or pill. Focuses the exact Herdr pane via Herdr's CLI with one click alongside Ghostty, iTerm2, tmux, and Orca. |
 
 ### Omarchy bar widgets for agent status
 
-*22 projects. Omarchy and Waybar bar modules that show which Herdr agents or workspaces are working, blocked or done and focus or switch to the right one on click.*
+*23 projects. Omarchy and Waybar bar modules that show which Herdr agents or workspaces are working, blocked or done and focus or switch to the right one on click.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -314,6 +336,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**jeremylongshore/omarchy-crew-chief-entry**](https://github.com/jeremylongshore/omarchy-crew-chief-entry) | 0 | Shows Herdr TUI agent states in the Omarchy bar and highlights sessions waiting for attention. |
 | [**otavioschwanck/omarchy-quick-herdr**](https://github.com/otavioschwanck/omarchy-quick-herdr) | 0 | Shows local and SSH-connected Herdr TUI agent statuses in the Omarchy bar and lets users inspect or jump to agents. |
 | [**tjcelaya/omarchy-modelctl**](https://github.com/tjcelaya/omarchy-modelctl) | 0 | Lists coding agents in an Omarchy bar and focuses their Herdr TUI panes. Also controls local llama.cpp and stable-diffusion.cpp servers. |
+| [**jmmaranan/omarchy-herdr-core**](https://github.com/jmmaranan/omarchy-herdr-core) | 0 | Adds an Omarchy shell bar widget that monitors live coding agents and persistent terminals from herdr-core (hc) and the Herdr app. Supports status filtering, attention badges, and one-click jumping to any space, tab, or pane in Hyprland. |
 
 ### Omarchy overlays, consoles and remote dashboards
 
@@ -374,7 +397,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Web boards showing every agent's state across sessions and machines
 
-*15 projects. Browser dashboards and kanban boards that summarize Herdr agent status across sessions or machines, mostly read-only views rather than a way to drive the session.*
+*16 projects. Browser dashboards and kanban boards that summarize Herdr agent status across sessions or machines, mostly read-only views rather than a way to drive the session.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -395,6 +418,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**suzuki-junya108/dopadopa**](https://github.com/suzuki-junya108/dopadopa) | 0 | Shows all Claude Code sessions in a live browser board with their Herdr TUI location, state, subagents, and background commands. Lets you approve or deny permission requests from the board. |
 | [**jt-wang/herdr-report**](https://github.com/jt-wang/herdr-report) | 0 | Shows each agent's goal, progress, blockers, and what needs you as a phone-friendly page, an API, and an event stream. Works with any agent Herdr TUI recognizes. |
 | [**kody-w/nerf-herdr-control-tower**](https://github.com/kody-w/nerf-herdr-control-tower) | 0 | Opens a local browser dashboard for a Herdr fleet and exports context or sends manual Horn broadcasts. |
+| [**jan5o7o/hc-watchtower**](https://github.com/jan5o7o/hc-watchtower) | 0 | Runs a self-hosted Bun web board that tracks projects, worktree cards, and Pi coding agents across every machine connected to herdr-core (hc). Lets you watch runs and attach to live terminals from a desktop or phone browser. |
 
 ### Self-hosted web terminals for Herdr sessions
 
@@ -477,7 +501,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Chat-style phone web apps with transcripts, approvals and voice input
 
-*11 projects. Phone web apps whose main screen is the agent conversation: transcripts, approval cards and voice or image input, usually over Tailscale or a bridge.*
+*13 projects. Phone web apps whose main screen is the agent conversation: transcripts, approval cards and voice or image input, usually over Tailscale or a bridge.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -494,10 +518,12 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**fangwangme/Pigeon**](https://github.com/fangwangme/Pigeon) | 1 | Puts Herdr agents on your phone as a web app for Claude Code, Codex, OpenCode, Antigravity, and pi. Shows which agent is working or waiting, reads transcripts, answers prompts, and queues messages. |
 | [**ashrodan/herdr-monitor**](https://github.com/ashrodan/herdr-monitor) | 1 | Serves a phone-first web app that lists Herdr agents by state, renders Claude Code, omp, and pi chats, and lets you answer agent questions. Sends push notifications as a PWA and shows open pull requests per space. |
 | [**YannickHerrero/kelpie**](https://github.com/YannickHerrero/kelpie) | 0 | Opens a messaging-style PWA for Pi agents running in Herdr. |
+| [**spacecodee/spacee-herdr-bridge**](https://github.com/spacecodee/spacee-herdr-bridge) | 1 | Serves a Go WebSocket bridge and embedded mobile PWA over Tailscale to access herdr-core terminals and coding agents from a phone. Supports Claude Code, Codex, OpenCode, and Pi chat transcripts, permission prompts, git diffs, image attachments, and Web Push alerts. |
+| [**spacecodee/spacee-herdr-frontend**](https://github.com/spacecodee/spacee-herdr-frontend) | 1 | Provides the Angular and xterm.js installable phone PWA served by spacee-herdr-bridge for interacting with herdr-core terminals and coding agents. Renders Claude Code, Pi, Codex, and OpenCode sessions as chats with approval buttons, git diff views, and a touch terminal. |
 
 ### Live session sharing, Cloudflare tunnels and cloud relays
 
-*9 projects. Tools that share a live Herdr session with a teammate or expose it to phones and browsers through Cloudflare tunnels, private URLs and cloud relays.*
+*10 projects. Tools that share a live Herdr session with a teammate or expose it to phones and browsers through Cloudflare tunnels, private URLs and cloud relays.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -512,10 +538,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**tobi404/herdr-share-session**](https://github.com/tobi404/herdr-share-session) | 0 | Provides one-click view-only tmux session sharing between Macs (Mac 2 shares read-only, Mac 1 drives over SSH). |
 | [**4noha/herdr-drover**](https://github.com/4noha/herdr-drover) | 0 | Syncs Herdr TUI sessions across machines and connects browser or phone terminals through a cloud relay. |
 | [**sina85/herdr-mobile**](https://github.com/sina85/herdr-mobile) | 0 | Controls a local Herdr session from a mobile-first web panel through Cloudflare Tunnel and Access. |
+| [**baphuongna/herdgate**](https://github.com/baphuongna/herdgate) | 0 | Relays Herdr TUI and herdr-core sessions to browsers, a phone PWA, and Herdr Mobile over outbound WebSockets and SSH with Noise end-to-end encryption. Includes device pairing, opt-in push wake notifications, a Herdr TUI plugin, and a Herdr app mod. |
 
 ### Stream Deck, OpenDeck and Ulanzi agent key grids
 
-*13 projects. Stream Deck, OpenDeck, Ulanzi, and Logitech key displays that show each agent as a live key and focus its pane on press.*
+*15 projects. Stream Deck, OpenDeck, Ulanzi, and Logitech key displays that show each agent as a live key and focus its pane on press.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -534,10 +561,12 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**sigma/sd-mux**](https://github.com/sigma/sd-mux) | 0 | Shows agents needing attention on a Stream Deck button and cycles through them when pressed. |
 | [**zhongpei/herdr-ulanzi-deck**](https://github.com/zhongpei/herdr-ulanzi-deck) | 0 | A Ulanzi D200X keypad integration that shows live, priority-sorted Herdr agent states on LCD keys and can monitor several Herdr machines over SSH. |
 | [**sneakytowelsuit/herdr-deck**](https://github.com/sneakytowelsuit/herdr-deck) | 0 | Shows each Herdr agent on an Elgato Stream Deck key that turns red when the agent needs input, and focuses that agent on press. Pages also drive panes, tabs, workspaces, layouts, and worktrees. |
+| [**matmolni/herdr-deck**](https://github.com/matmolni/herdr-deck) | 0 | Displays Herdr coding agents on Elgato Stream Deck keys using herdr-core (hc) and the Herdr app, color-coded by permission, error, working, subagent, and unread states. Pressing a key jumps to that agent, and a summary key tracks counts and jumps to the most urgent worker. |
+| [**tkhwang/tkhwang-ulanzi-herdr-deck**](https://github.com/tkhwang/tkhwang-ulanzi-herdr-deck) | 0 | Maps Herdr desktop app coding agents onto Ulanzi D200 keys with status colors, agent badges, and focused-agent prompts on the deck's wide LCD. Lets you focus any agent, jump to the next waiting session, and approve or deny permission prompts directly from hardware keys. |
 
 ### Macro pads, dials and programmable keyboards
 
-*13 projects. Macro pads, dials, mouse buttons and programmable keyboards that switch between Herdr agents, answer prompts and show agent state with keys and LEDs.*
+*14 projects. Macro pads, dials, mouse buttons and programmable keyboards that switch between Herdr agents, answer prompts and show agent state with keys and LEDs.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -556,6 +585,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**tmcinerney/beckon**](https://github.com/tmcinerney/beckon) | 0 | Binds Herdr TUI agent panes to navigation keys and displays agent states on a wired Glove80. |
 | [**zanellig/keyblink**](https://github.com/zanellig/keyblink) | 0 | Blinks the HyperX Alloy Origins Core Game Mode indicator on Herdr TUI agent status changes on Linux. |
 | [**AlexBSoD/qubeherd**](https://github.com/AlexBSoD/qubeherd) | 0 | A hardware integration that shows Herdr agent state, the host clock, and keyboard layout on an Ergohaven Qube dongle display. |
+| [**royosherove/mouse-herdr**](https://github.com/royosherove/mouse-herdr) | 5 | Remaps Logitech MX Master 4 and other mouse buttons on macOS and opens a radial Herdr agent wheel around the pointer with haptic alerts. Jumps to agents and answers questions or permission prompts directly from the wheel. |
 
 ### MIDI controllers and pad surfaces
 
@@ -571,7 +601,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Game controllers as Herdr remotes
 
-*4 projects. Plugins that map Xbox, PlayStation and other game controllers to Herdr navigation and agent actions.*
+*5 projects. Plugins that map Xbox, PlayStation and other game controllers to Herdr navigation and agent actions.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -581,6 +611,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**trentwadams/cc-controller**](https://github.com/trentwadams/cc-controller) | 0 | Maps SDL game controllers to Herdr socket commands for navigation, scrolling, and voice mode. The controller may be local or connected from another machine over SSH. |
 | [**PatrickPriestley/herdr-gamepad**](https://github.com/PatrickPriestley/herdr-gamepad) | 0 | Controls Herdr from a game controller to move between panes, tabs and spaces, answer agents and dictate prompts with local whisper.cpp. Tested on macOS with a DualSense. |
 | [**vgreg/herdr-padio**](https://github.com/vgreg/herdr-padio) | 0 | Switches PadIO controller modes automatically based on the app running in herdr's focused pane. |
+| [**phucledien/vibe-pad**](https://github.com/phucledien/vibe-pad) | 5 | Drives the Herdr app with a DualShock 4 controller and on-device Whisper speech-to-text, pairing a macOS menu-bar HUD with an arcade sidebar panel and layout. Maps D-pad, triggers, rumble, and lightbar feedback to pane navigation, approvals, and agent status. |
 
 ### LED lights and microcontroller status beacons
 
@@ -601,7 +632,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Smartwatches, glasses, touchscreens and other secondary displays
 
-*11 projects. Apple Watch, Wear OS, smart glasses, touchscreens, Touch Bar, a haptic mouse and in-game displays that surface Herdr agent state away from the main screen.*
+*12 projects. Apple Watch, Wear OS, smart glasses, touchscreens, Touch Bar, a haptic mouse and in-game displays that surface Herdr agent state away from the main screen.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -618,6 +649,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**gabrielmarcano/agent-watch**](https://github.com/gabrielmarcano/agent-watch) | 1 | Sends coding-agent permission prompts and questions from Herdr to a Wear OS watch, phone, or macOS menu bar, where you can allow, deny, or reply. Uses a Go host bridge and a self-hosted relay with no open ports. |
 | [**omerturhan/herdr-touchbar**](https://github.com/omerturhan/herdr-touchbar) | 1 | Shows working and blocked Herdr agents and jumps to a selected agent's tab when tapped. |
 | [**lfsmoura/herdr-haptic-alert**](https://github.com/lfsmoura/herdr-haptic-alert) | 0 | Sends a haptic pulse to a Bluetooth Logitech MX Master 4 when a Herdr TUI agent needs attention. Runs on macOS with Node.js 22 or newer. |
+| [**reeeeeee-dev/even-herdr**](https://github.com/reeeeeee-dev/even-herdr) | 1 | Streams active herdr-core agent screens to Even Realities G2 smart glasses over the Even app API and sends voice, tap, and yes/no ring responses back to their terminals. Includes a Herdr app settings dialog and sidebar row for starting the bridge and generating pairing QR codes on macOS. |
 
 ### Pixel-art and 3D office views outside the Herdr app
 
@@ -643,7 +675,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Pets, farms, races and other game worlds outside the Herdr app
 
-*27 projects. Animated pets, sheep, farms, Formula 1 races, RPG parties, kitchens, camps and screensavers that map Herdr agent states onto characters, in a browser, a desktop window or a terminal pane.*
+*28 projects. Animated pets, sheep, farms, Formula 1 races, RPG parties, kitchens, camps and screensavers that map Herdr agent states onto characters, in a browser, a desktop window or a terminal pane.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
@@ -676,6 +708,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**vandemaelefelix/herdr-herd**](https://github.com/vandemaelefelix/herdr-herd) | 0 | Displays a pixel-art animal for each Herdr TUI agent, changing its animation with the agent lifecycle state. |
 | [**snowkiss13/herdr-habitat**](https://github.com/snowkiss13/herdr-habitat) | 0 | Shows Herdr TUI agent states and recent terminal activity in a local animated browser view. |
 | [**WindyWin/herdr-agent-pet**](https://github.com/WindyWin/herdr-agent-pet) | 0 | Starts the Agent Pet desktop companion with the Herdr server and installs or updates it from inside Herdr TUI. |
+| [**jsyrovy/buddr**](https://github.com/jsyrovy/buddr) | 1 | Shows a pixel-art macOS desktop buddy (sheep, corgi, dino, UFO, and more) that animates live blocked, done, working, and idle agent states across local and remote Herdr, herdr-core, and Rex sessions. Includes a menu-bar list of agents grouped by machine and workspace. |
 
 ### Terminal arcade games, video, drawing and daily cards for idle time
 
@@ -710,7 +743,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Local microVMs and virtual machines for agents
 
-*9 projects. Plugins that run Herdr agents inside local microVMs, Kata or KVM virtual machines, OrbStack, Tart or NixOS VMs and Windows Sandbox, isolated from the host.*
+*11 projects. Plugins that run Herdr agents inside local microVMs, Kata or KVM virtual machines, OrbStack, Tart or NixOS VMs and Windows Sandbox, isolated from the host.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -723,10 +756,12 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**nizarfadlan/herdr-kata-plugin**](https://github.com/nizarfadlan/herdr-kata-plugin) | 0 | Runs each Herdr agent pane's coding agent, Codex by default, inside its own Kata Containers microVM instead of on the host. Linux only. |
 | [**spr-networks/spr-herdr**](https://github.com/spr-networks/spr-herdr) | 0 | Runs a Herdr TUI inside an SPR-managed KVM microVM. |
 | [**AsgardMuninn/herdr-plugin-orbstack**](https://github.com/AsgardMuninn/herdr-plugin-orbstack) | 0 | Creates and manages OrbStack Linux virtual machines as Herdr workspaces, using native shell attachment with SSH fallback and synchronized state. |
+| [**jeremyhiggs/agent-sandbox**](https://github.com/jeremyhiggs/agent-sandbox) | 0 | Creates persistent Linux sandboxes on Apple Silicon Macs using Apple's container runtime for running Codex, Claude Code, OpenCode, or shells with selective Git worktree mounts. Bundles herdr-core (hc) inside each image and opens sandboxed agents in their own Herdr space. |
+| [**leszek-niewiadomski/herdr-openshell**](https://github.com/leszek-niewiadomski/herdr-openshell) | 0 | Runs Herdr worktrees or spaces inside isolated NVIDIA OpenShell microVM sandboxes with per-space credential boundaries. Syncs repositories into and out of each VM with git bundles instead of mounting host directories. |
 
 ### Cloud sandboxes and microVM boxes for agents
 
-*13 projects. Plugins that run Claude Code, Codex or OpenCode in hosted sandboxes such as E2B, Vercel, Blaxel, Upstash, Fly.io Sprites and Cloudflare Containers while the session shows up as a Herdr pane.*
+*14 projects. Plugins that run Claude Code, Codex or OpenCode in hosted sandboxes such as E2B, Vercel, Blaxel, Upstash, Fly.io Sprites and Cloudflare Containers while the session shows up as a Herdr pane.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -743,6 +778,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**joshka0/pi-vm**](https://github.com/joshka0/pi-vm) | 0 | Runs the pi coding agent in a Cloudflare Containers or local VM sandbox where API keys stay outside, and wakes, sleeps and removes those agents as Herdr machines. Targets macOS. |
 | [**Runzivo/rzv-herdr-plugin**](https://github.com/Runzivo/rzv-herdr-plugin) | 0 | Creates Runzivo cloud sandboxes and adds them to Herdr as machines. Checks status and cost, and sleeps, wakes, or deletes them from Herdr. |
 | [**prized-dev/integrations · herdr**](https://github.com/prized-dev/integrations/tree/main/herdr) | 0 | Runs Claude Code or Codex from a Herdr worktree on a Prized sandbox or box, and pauses the sandbox when the pane closes. Needs the prized CLI and a Prized login. |
+| [**beachside-compute/beachside**](https://github.com/beachside-compute/beachside) | 2 | Provides a TypeScript SDK and CLI for cloud sandbox providers with a --with herdr add-on that registers sandboxes as remote Herdr machines over Tailscale SSH. Emits OSC 7501 status inside herdr-core terminals and cleans up registered machines on teardown. |
 
 ### Hosted agent runtimes and cloud agent sessions
 
@@ -873,7 +909,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Keep-awake and sleep control while agents work
 
-*11 projects. Plugins that keep a Mac, Linux or Windows machine awake while agents work and let it sleep or shut down once they finish.*
+*14 projects. Plugins that keep a Mac, Linux or Windows machine awake while agents work and let it sleep or shut down once they finish.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -888,6 +924,9 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**tgdn/herdr-caffeinated**](https://github.com/tgdn/herdr-caffeinated) | 0 | Shows a Herdr TUI sidebar indicator when macOS or Linux keep-awake utilities are active. |
 | [**scheron/herdr-want-to-sleep**](https://github.com/scheron/herdr-want-to-sleep) | 0 | Adds a herdr plugin that puts your Mac to sleep once no coding agent is working any more. Arm it before bed and it waits for every agent to settle, then journals what each one was doing, including the ones that ended up blocked. |
 | [**moosingin3space/herdr-sleep-inhibit**](https://github.com/moosingin3space/herdr-sleep-inhibit) | 0 | Prevents idle sleep and suspend on a Linux desktop while any Herdr TUI agent is working, through the XDG Inhibit portal. A popup shows which agents hold the lock. |
+| [**andymartinezot/avocado-keep-awake**](https://github.com/andymartinezot/avocado-keep-awake) | 2 | Keeps macOS awake via caffeinate while Herdr TUI or Herdr app agents are working, on a schedule, or always on. Provides a mode-picker panel, Herdr actions, an optional tab-bar badge, and a CLI. |
+| [**jrobertojunior/herdr-caffe**](https://github.com/jrobertojunior/herdr-caffe) | 1 | Adds a toggle button to the Herdr app tab bar that prevents display and idle sleep using caffeinate on macOS and gnome-session-inhibit or systemd-inhibit on Linux. Releases its own sleep lock automatically when Herdr quits or when clicked again. |
+| [**Lapis0875/herdr-caffeinate**](https://github.com/Lapis0875/herdr-caffeinate) | 1 | Keeps a Mac awake from a Herdr app toolbar chip and menu with On, Agent, and Timer modes, optional display-on support, and power-adapter triggers. Includes a guarded closed-lid mode with battery, thermal, and root fail-safe cutoffs, plus English and Korean localization. |
 
 ### Per-tab, per-pane and per-workspace notes and scratchpads
 
@@ -937,7 +976,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Prompt libraries, composers and snippets
 
-*10 projects. Prompt bars, saved prompt libraries, snippets and IME composers that insert text into the focused agent pane.*
+*11 projects. Prompt bars, saved prompt libraries, snippets and IME composers that insert text into the focused agent pane.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -951,6 +990,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**oppenheimor/herdr-prompts**](https://github.com/oppenheimor/herdr-prompts) | 0 | Saves and searches reusable prompt templates, fills variables, and inserts the result into the focused agent input. |
 | [**phine-apps/mux-prompter**](https://github.com/phine-apps/mux-prompter) | 0 | Searches local prompt libraries with fzf and inserts a context-aware template into the active Herdr pane. |
 | [**huluhuluu/herdr-prompt**](https://github.com/huluhuluu/herdr-prompt) | 0 | Opens a popup in Herdr TUI to search, edit and reuse saved prompts and to pick one or more file paths for the current pane. Runs on Windows and Linux and builds from source with Cargo. |
+| [**EMRahman/herdr-prompts**](https://github.com/EMRahman/herdr-prompts) | 1 | Saves recurring prompts in a Herdr app sidebar mod and pastes them into the active pane on click for review. Supports drag-and-drop reordering, full-text hover tooltips, and direct submission through hc send. |
 
 ### Clipboard history, paste buffers and file or image attachments
 
@@ -970,7 +1010,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Password, secret and credential pickers
 
-*4 projects. Popups that search a Bitwarden vault, reveal .env values, or collect sudo passwords for agents without leaking them.*
+*5 projects. Popups that search a Bitwarden vault, reveal .env values, or collect sudo passwords for agents without leaking them.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -978,6 +1018,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**patdx/sido-askpass**](https://github.com/patdx/sido-askpass) | 1 | Opens a temporary Herdr TUI pane for sudo password prompts when an agent lacks an interactive TTY. |
 | [**ibanks42/herdr-rbw**](https://github.com/ibanks42/herdr-rbw) | 0 | Fuzzy-searches a Bitwarden vault through rbw inside Herdr TUI and pastes or copies credentials into the focused pane. Ports tmux-bitwarden to the Herdr plugin format. |
 | [**rapha4lx/herdr-secrets**](https://github.com/rapha4lx/herdr-secrets) | 0 | Shows a workspace project's .env files in a Herdr TUI modal with values masked by default. Reveals values on a key press and copies them to the clipboard over OSC52. |
+| [**mazemaker/herdr-secret**](https://github.com/mazemaker/herdr-secret) | 0 | Opens a popup or Herdr app dialog when a coding agent requests credentials, saving values directly to the OS credential store without exposing them in the chat transcript. Works across macOS, Linux, and Windows and includes a CLI and agent setup helpers. |
 
 ### Finder and file-manager openers
 
@@ -1006,7 +1047,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Agent skill, MCP and instruction-file tooling
 
-*7 projects. Tools for managing agent skills, MCP servers, memories, and instruction files from Herdr.*
+*8 projects. Tools for managing agent skills, MCP servers, memories, and instruction files from Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1017,6 +1058,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**tunaunuvar/herdr_skills_plugin**](https://github.com/tunaunuvar/herdr_skills_plugin) | 0 | Opens a Herdr TUI popup listing installed AI skills, observed skill usage, tools, and git status for each session, on Windows, macOS, and Linux. |
 | [**baeroe/herdr-lazy1mcp**](https://github.com/baeroe/herdr-lazy1mcp) | 0 | Runs the lazy1mcp terminal UI for 1MCP servers in a Herdr TUI split, its own tab, or a popup. |
 | [**baeroe/herdr-skilltri**](https://github.com/baeroe/herdr-skilltri) | 0 | Opens skilltri, an MCP gateway and agent skill manager with per-folder rules, in a Herdr TUI split, tab or popup. |
+| [**Emrelushig/herdr-md**](https://github.com/Emrelushig/herdr-md) | 1 | Keeps Claude Code, Codex, Antigravity/Gemini, and Grok aligned on one shared herdr.md instruction file and activity log. Includes a Herdr app editor panel with file-locked saving and automatic sync to each CLI's global config. |
 
 ### Git clients, activity heatmaps and GitHub Actions panes
 
@@ -1140,7 +1182,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Package-manager installs and distro packages
 
-*10 projects. Homebrew, Nix, asdf, mise, conda-forge, and Debian packages and builds that install Herdr.*
+*11 projects. Homebrew, Nix, asdf, mise, conda-forge, and Debian packages and builds that install Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1154,10 +1196,11 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**RobLoach/asdf-herdr**](https://github.com/RobLoach/asdf-herdr) | 0 | Installs Herdr TUI releases with asdf, including explicitly selected preview builds. |
 | [**2lab-ai/homebrew-tap · Formula**](https://github.com/2lab-ai/homebrew-tap/tree/main/Formula) | 0 | Installs the Herdr-derived herdr-mx distribution through Homebrew stable and preview formulae. |
 | [**harveyfullstack/herdr-dist**](https://github.com/harveyfullstack/herdr-dist) | 0 | Distributes a pinned Herdr TUI Linux binary for the Box runtime. |
+| [**numtide/llm-agents.nix**](https://github.com/numtide/llm-agents.nix) | 2,345 | Packages the Herdr app, herdr-core, and Herdr TUI as daily-updated Nix flake derivations alongside other AI coding agent tools. Supports running or installing each binary on macOS and Linux via Nix. |
 
 ### Setup wizards, config syncing and getting-started guides
 
-*10 projects. One-command setup scripts, config sync, tmux conversion, and guides that get a Herdr workspace running.*
+*11 projects. One-command setup scripts, config sync, tmux conversion, and guides that get a Herdr workspace running.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1171,6 +1214,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**Production-Grade/herdr-setup**](https://github.com/Production-Grade/herdr-setup) | 0 | Offers a reusable Herdr TUI starter configuration, team workspace conventions, and a first-session walkthrough. |
 | [**DavidTWhitlatch/dotfiles-template**](https://github.com/DavidTWhitlatch/dotfiles-template) | 0 | A shareable macOS dotfiles template with zsh, Oh My Zsh, Oh My Posh, Herdr, Git template hooks, and a symlink-based setup. |
 | [**YiannisDermitzakis/herdr-setup**](https://github.com/YiannisDermitzakis/herdr-setup) | 0 | Copies and synchronizes Herdr TUI configuration across machines and prepares coding agents for session restoration. |
+| [**TH571/herdr-project-toolkit**](https://github.com/TH571/herdr-project-toolkit) | 1 | Separates AI coding agent scratch work areas from machine-partitioned deliverable store areas and creates or trashes matching Herdr app spaces with CLI commands and agent skills. Also syncs skills across agent directories and pre-configures project AGENTS.md and Claude Code permissions. |
 
 ### Herdr TUI plugin managers and marketplaces
 
@@ -1190,7 +1234,7 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 
 ### Automatic updaters for Herdr, plugins and agent CLIs
 
-*6 projects. Tools that keep Herdr, its plugins, and agent CLIs up to date and restart idle panes onto new versions.*
+*7 projects. Tools that keep Herdr, its plugins, and agent CLIs up to date and restart idle panes onto new versions.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1200,3 +1244,4 @@ The full list for domain 7 of [Awesome Herdr](../README.md#7-apps-companion-inte
 | [**barnuri/herdr-auto-update**](https://github.com/barnuri/herdr-auto-update) | 0 | Keeps herdr always up to date, auto patch/minor/major updates with live handoff. |
 | [**azyu/herdr-fleet-update**](https://github.com/azyu/herdr-fleet-update) | 0 | Updates brew, Claude Code and Codex on every machine Herdr is connected to, then restarts Herdr only where a running agent's CLI changed so agents resume on the new binaries. |
 | [**justinbarry/herdr-omp-autoupdate**](https://github.com/justinbarry/herdr-omp-autoupdate) | 0 | Keeps omp up to date by running its update on Herdr events, then restarts idle OMP panes with /restart when their composer is empty. |
+| [**mkelk/skills**](https://github.com/mkelk/skills) | 0 | Provides the herdr-reload skill and Python CLI to restart stale idle Claude Code sessions onto the newest installed claude binary across local and remote herdr-core (hc) or Herdr TUI terminals. Preserves conversations via claude --resume and leaves busy sessions untouched. |

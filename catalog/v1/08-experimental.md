@@ -1,19 +1,19 @@
-# Awesome Herdr: Experimental projects
+# Awesome Herdr v1 (TUI): Experimental projects
 
-The full list for domain 8 of [Awesome Herdr](../README.md#8-experimental-projects), ordered by GitHub stars.
+Herdr v1 (TUI) projects for domain 8, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the README](../../README.md#herdr-v1-tui-plugins).
 
-- [Plugin labs and alternative interface experiments (7)](#plugin-labs-and-alternative-interface-experiments)
+- [Plugin labs and alternative interface experiments (6)](#plugin-labs-and-alternative-interface-experiments)
 - [Courses, maps and side projects built around Herdr (6)](#courses-maps-and-side-projects-built-around-herdr)
 
 ---
 
 ## 8. Experimental projects
 
-*13 projects. Experimental Herdr projects and prototypes.*
+*12 projects. Experimental Herdr projects and prototypes.*
 
 ### Plugin labs and alternative interface experiments
 
-*7 projects. Plugin laboratories and prototypes that try new ways to drive or view Herdr, such as voice commands, agent-friendly CLIs, and web frames.*
+*6 projects. Plugin laboratories and prototypes that try new ways to drive or view Herdr, such as voice commands, agent-friendly CLIs, and web frames.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -23,7 +23,6 @@ The full list for domain 8 of [Awesome Herdr](../README.md#8-experimental-projec
 | [**speardragon/herdr-labs**](https://github.com/speardragon/herdr-labs) | 1 | Provides herdr plugin lab, AI-agent plugin idea contests: 9 agents compete, AI judges score. |
 | [**5qln/5qln-herdr-plugin**](https://github.com/5qln/5qln-herdr-plugin) | 0 | Provides the 4+1 cell as a Herdr instrument, sealed podium for human questions, and four agent desks. |
 | [**robinbraemer/herdr-axi**](https://github.com/robinbraemer/herdr-axi) | 0 | An early command-line interface designed to make Herdr workspace operations easier for coding agents to use. |
-| [**contursofran/contr-rune**](https://github.com/contursofran/contr-rune) | 0 | Experiments with a GPU-rendered Rust UI client built on Rune for projects, tabs, split terminals, file diffs, and herdr-core agent rows. Integrates contr session hooks while omitting features such as text selection and interactive split actions. |
 
 ### Courses, maps and side projects built around Herdr
 

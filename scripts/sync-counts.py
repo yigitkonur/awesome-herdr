@@ -4,25 +4,90 @@
 catalog/NN-*.md hold the Herdr v2 tables; catalog/v1/NN-*.md hold the frozen Herdr v1 (TUI)
 tables. Edit those files, never the README tables. This script recounts every table, rewrites
 each catalog file's index and counts, regenerates the README between "## Contents" and
-"## Resources" plus the collapsed Herdr v1 block at the bottom, and checks file sizes (< 500 KB)
-and duplicate repo links.
+"## Resources" (showing 3-20 top deduplicated Herdr v2 rows per domain and subcategory) plus
+the collapsed Herdr v1 block at the bottom, and checks file sizes and duplicate repo links.
 
 Usage: python3 scripts/sync-counts.py [--check]
---check exits 1 if anything is stale, duplicated, or over 500 KB, without writing.
+--check exits 1 if anything is stale, duplicated, or oversized, without writing.
 """
+import math
 import re
 import sys
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TOP = 10
-MAX_BYTES = 500 * 1024
-ROW = re.compile(r"^\| \[\*\*.+?\*\*\]\((\S+?)\) \| .* \|$")
+DENSITY = 1.5
+SIMILAR = 0.5
+MAX_FILE_BYTES = 500 * 1024
+MAX_README_BYTES = 450 * 1024
+OFFICIAL_SUB = "Official Herdr projects and skill"
+ROW = re.compile(r"^\| \[\*\*(.+?)\*\*\]\((\S+?)\) \| ([\d,]+|—) \| (.*) \|$")
 V1_START = "<!-- herdr-v1:start -->"
 V1_END = "<!-- herdr-v1:end -->"
+STOP = {
+    "the", "and", "for", "with", "that", "this", "from", "into", "each",
+    "herdr", "app", "agent", "agents", "adds", "shows", "lets", "your",
+    "you", "its", "their", "one", "all",
+}
 slug = lambda t: re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
 plural = lambda n: f"{n} project" if n == 1 else f"{n} projects"
+
+
+def shown(n: int) -> int:
+    return n if n <= 3 else min(20, max(3, int(DENSITY * math.sqrt(n) + 0.5)))
+
+
+def _norm_name(url: str) -> str:
+    m = re.match(r"https://github\.com/[^/\s)]+/([^/\s)#?]+)", url)
+    s = (m.group(1) if m else url).lower().removesuffix(".git")
+    for p in ("herdr-", "herdr_"):
+        if s.startswith(p):
+            s = s[len(p):]
+    for suf in ("-herdr", "-mod", "-layout"):
+        if s.endswith(suf):
+            s = s[: -len(suf)]
+    return s
+
+
+def _tokens(desc: str) -> set[str]:
+    return {t for t in re.findall(r"[a-z0-9]+", desc.lower()) if len(t) >= 3 and t not in STOP}
+
+
+def _row_info(line: str) -> dict:
+    m = ROW.match(line)
+    if not m:
+        return {"line": line, "stars": 0, "name": "", "toks": set()}
+    _, url, stars_str, desc = m.groups()
+    stars = int(stars_str.replace(",", "")) if stars_str != "—" else 0
+    return {"line": line, "stars": stars, "name": _norm_name(url), "toks": _tokens(desc)}
+
+
+def similar(a: dict, b: dict) -> bool:
+    if a["name"] and a["name"] == b["name"]:
+        return True
+    ta, tb = a["toks"], b["toks"]
+    if not ta or not tb:
+        return False
+    return (len(ta & tb) / len(ta | tb)) >= SIMILAR
+
+
+def pick(rows: list[str], n: int, keep_order: bool = False) -> tuple[list[str], int]:
+    """Select up to n rows, skipping near-duplicates when keep_order is False."""
+    if keep_order:
+        return rows[:n], 0
+    infos = [_row_info(r) for r in rows]
+    infos.sort(key=lambda x: -x["stars"])
+    picked: list[dict] = []
+    skipped = 0
+    for item in infos:
+        if len(picked) >= n:
+            break
+        if any(similar(item, prev) for prev in picked):
+            skipped += 1
+            continue
+        picked.append(item)
+    return [p["line"] for p in picked], skipped
 
 
 def parse(path):
@@ -141,25 +206,53 @@ for f, d in zip(v1_files, v1_domains):
 readme = (ROOT / "README.md").read_text()
 head, foot = readme[: readme.index("## Contents")], readme[readme.index("## Resources"):]
 toc, body = ["## Contents", ""], []
-stars_of = lambda r: int(m.group(1).replace(",", "")) if (m := re.search(r"\) \| ([\d,]+) \| ", r)) else 0
+readme_rows_shown = 0
+readme_dups_skipped = 0
 
 for d in v2_domains:
-    total = sum(len(s["rows"]) for s in d["subs"])
+    all_dom_rows = [r for s in d["subs"] for r in s["rows"]]
+    total = len(all_dom_rows)
     cat = f"catalog/{d['file']}"
     toc.append(f"{d['n']}. [{d['title']} ({total})](#{slug(str(d['n']) + '. ' + d['title'])})")
-    toc += [f"   - [{s['title']} ({len(s['rows'])})]({cat}#{slug(s['title'])})" for s in d["subs"]]
-    top = sorted((r for s in d["subs"] for r in s["rows"]), key=lambda r: -stars_of(r))[:TOP]
+    toc += [f"   - [{s['title']} ({len(s['rows'])})](#{slug(s['title'])})" for s in d["subs"]]
+
+    top_dom, skip_dom = pick(all_dom_rows, shown(total), keep_order=False)
+    readme_rows_shown += len(top_dom)
+    readme_dups_skipped += skip_dom
+
     body += [
         "---",
         "",
         f"## {d['n']}. {d['title']}",
         "",
-        f"*{plural(total)} in {len(d['subs'])} subcategories. {d['blurb']}.* The {TOP} most-starred are below; browse every subcategory in [{cat}]({cat}).",
+        f"*{plural(total)} in {len(d['subs'])} subcategories. {d['blurb']}.* Full list: [{cat}]({cat}).",
         "",
     ]
     if d["note"]:
         body += [f"> {d['note']}", ""]
-    body += ["| Project | Stars | What it does |", "|---|--:|---|"] + top + ["", f"**[All {total} projects in {len(d['subs'])} subcategories →]({cat})**", ""]
+    body += [
+        f"**Top {len(top_dom)} in this domain**:",
+        "",
+        "| Project | Stars | What it does |",
+        "|---|--:|---|",
+        *top_dom,
+        "",
+    ]
+
+    for s in d["subs"]:
+        sn = len(s["rows"])
+        is_official = s["title"] == OFFICIAL_SUB
+        target_n = sn if is_official else shown(sn)
+        picked_sub, skip_sub = pick(s["rows"], target_n, keep_order=is_official)
+        readme_rows_shown += len(picked_sub)
+        readme_dups_skipped += skip_sub
+
+        body += [f"### {s['title']}", "", f"*{plural(sn)}. {s['blurb']}.*", ""]
+        if s["note"]:
+            body += [f"> {s['note']}", ""]
+        body += ["| Project | Stars | What it does |", "|---|--:|---|", *picked_sub, ""]
+        if sn > len(picked_sub):
+            body += [f"**[All {sn} projects →]({cat}#{slug(s['title'])})**", ""]
 
 v1_total = sum(len(s["rows"]) for d in v1_domains for s in d["subs"])
 n_idx = len(v2_domains) + 1
@@ -182,13 +275,20 @@ dups = [u for u, c in Counter(links).items() if c > 1]
 for u in dups:
     print(f"duplicate: {u}")
 
-oversized = [str(f.relative_to(ROOT)) for f, t in new_files.items() if len(t.encode()) > MAX_BYTES]
+oversized = [str(f.relative_to(ROOT)) for f, t in new_files.items() if len(t.encode()) > MAX_FILE_BYTES]
+readme_bytes = len(new_readme.encode())
+if readme_bytes > MAX_README_BYTES:
+    oversized.append(f"README.md ({readme_bytes // 1024} KB > 450 KB)")
 for o in oversized:
-    print(f"oversized (>500 KB): {o}")
+    print(f"oversized: {o}")
 
 stale = [str(f.relative_to(ROOT)) for f, t in new_files.items() if f.read_text() != t] + (["README.md"] if readme != new_readme else [])
 v2_total = sum(len(s["rows"]) for d in v2_domains for s in d["subs"])
-print(f"v2: {v2_total} projects in {sum(len(d['subs']) for d in v2_domains)} subcategories across {len(v2_domains)} files; v1: {v1_total} projects across {len(v1_domains)} files; README {len(new_readme.encode()) // 1024} KB")
+print(
+    f"v2: {v2_total} projects in {sum(len(d['subs']) for d in v2_domains)} subcategories across {len(v2_domains)} files; "
+    f"v1: {v1_total} projects across {len(v1_domains)} files; "
+    f"README {readme_bytes // 1024} KB ({readme_rows_shown} rows shown, {readme_dups_skipped} near-dups skipped)"
+)
 
 if "--check" in sys.argv:
     print("stale: " + ", ".join(stale) if stale else "counts ok")

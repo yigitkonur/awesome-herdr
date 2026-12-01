@@ -1,0 +1,726 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T22:56:00Z",
+  "title": "Design System: Awesome Herdr",
+  "seededFrom": {
+    "world": "japanese-high-density-web",
+    "seed": "4f5ff80fdcca5e9e"
+  },
+  "extensions": {
+    "colorMeta": {
+      "signal-red": {
+        "role": "primary",
+        "displayName": "Signal Red",
+        "canonical": "#d40011",
+        "tonalRamp": [
+          "oklch(20% 0.08 26)",
+          "oklch(31% 0.14 26)",
+          "oklch(43% 0.19 26)",
+          "oklch(53% 0.22 26)",
+          "oklch(62% 0.21 26)",
+          "oklch(74% 0.15 26)",
+          "oklch(86% 0.08 26)",
+          "oklch(96% 0.02 26)"
+        ]
+      },
+      "signal-red-hover": {
+        "role": "primary",
+        "displayName": "Signal Red Hover",
+        "canonical": "#b0000e",
+        "tonalRamp": [
+          "oklch(18% 0.07 26)",
+          "oklch(28% 0.13 26)",
+          "oklch(39% 0.17 26)",
+          "oklch(47% 0.20 26)",
+          "oklch(58% 0.19 26)",
+          "oklch(71% 0.14 26)",
+          "oklch(84% 0.07 26)",
+          "oklch(95% 0.02 26)"
+        ]
+      },
+      "signal-red-text": {
+        "role": "primary",
+        "displayName": "Signal Red Text",
+        "canonical": "#c90010",
+        "tonalRamp": [
+          "oklch(19% 0.08 26)",
+          "oklch(30% 0.14 26)",
+          "oklch(41% 0.18 26)",
+          "oklch(51% 0.21 26)",
+          "oklch(61% 0.20 26)",
+          "oklch(73% 0.14 26)",
+          "oklch(85% 0.07 26)",
+          "oklch(95% 0.02 26)"
+        ]
+      },
+      "signal-red-tint": {
+        "role": "primary",
+        "displayName": "Signal Red Tint",
+        "canonical": "#fff1f2",
+        "tonalRamp": [
+          "oklch(20% 0.04 18)",
+          "oklch(32% 0.06 18)",
+          "oklch(45% 0.08 18)",
+          "oklch(58% 0.08 18)",
+          "oklch(70% 0.06 18)",
+          "oklch(82% 0.04 18)",
+          "oklch(91% 0.02 18)",
+          "oklch(97% 0.015 18)"
+        ]
+      },
+      "signal-red-border": {
+        "role": "primary",
+        "displayName": "Signal Red Border",
+        "canonical": "#f0adb3",
+        "tonalRamp": [
+          "oklch(20% 0.05 15)",
+          "oklch(32% 0.08 15)",
+          "oklch(45% 0.10 15)",
+          "oklch(58% 0.11 15)",
+          "oklch(70% 0.10 15)",
+          "oklch(80% 0.08 15)",
+          "oklch(89% 0.05 15)",
+          "oklch(96% 0.02 15)"
+        ]
+      },
+      "signal-red-dark": {
+        "role": "primary",
+        "displayName": "Signal Red (Dark)",
+        "canonical": "#c81422",
+        "tonalRamp": [
+          "oklch(19% 0.07 24)",
+          "oklch(30% 0.13 24)",
+          "oklch(41% 0.17 24)",
+          "oklch(51% 0.20 24)",
+          "oklch(62% 0.19 24)",
+          "oklch(74% 0.14 24)",
+          "oklch(86% 0.07 24)",
+          "oklch(96% 0.02 24)"
+        ]
+      },
+      "signal-red-dark-hover": {
+        "role": "primary",
+        "displayName": "Signal Red Hover (Dark)",
+        "canonical": "#e01a2a",
+        "tonalRamp": [
+          "oklch(20% 0.08 25)",
+          "oklch(32% 0.14 25)",
+          "oklch(44% 0.19 25)",
+          "oklch(56% 0.22 25)",
+          "oklch(66% 0.20 25)",
+          "oklch(77% 0.14 25)",
+          "oklch(87% 0.07 25)",
+          "oklch(96% 0.02 25)"
+        ]
+      },
+      "signal-red-dark-text": {
+        "role": "primary",
+        "displayName": "Signal Red Text (Dark)",
+        "canonical": "#ff5c66",
+        "tonalRamp": [
+          "oklch(21% 0.07 20)",
+          "oklch(33% 0.12 20)",
+          "oklch(46% 0.17 20)",
+          "oklch(58% 0.20 20)",
+          "oklch(69% 0.20 20)",
+          "oklch(79% 0.14 20)",
+          "oklch(89% 0.07 20)",
+          "oklch(96% 0.02 20)"
+        ]
+      },
+      "signal-red-dark-tint": {
+        "role": "primary",
+        "displayName": "Signal Red Tint (Dark)",
+        "canonical": "#2b1315",
+        "tonalRamp": [
+          "oklch(17% 0.03 18)",
+          "oklch(23% 0.045 18)",
+          "oklch(34% 0.06 18)",
+          "oklch(47% 0.07 18)",
+          "oklch(60% 0.07 18)",
+          "oklch(74% 0.05 18)",
+          "oklch(86% 0.03 18)",
+          "oklch(96% 0.01 18)"
+        ]
+      },
+      "signal-red-dark-border": {
+        "role": "primary",
+        "displayName": "Signal Red Border (Dark)",
+        "canonical": "#7a262d",
+        "tonalRamp": [
+          "oklch(19% 0.05 19)",
+          "oklch(29% 0.08 19)",
+          "oklch(39% 0.11 19)",
+          "oklch(51% 0.12 19)",
+          "oklch(63% 0.11 19)",
+          "oklch(75% 0.08 19)",
+          "oklch(86% 0.04 19)",
+          "oklch(95% 0.015 19)"
+        ]
+      },
+      "copy-confirm": {
+        "role": "secondary",
+        "displayName": "Copy Confirm Green",
+        "canonical": "#0e763e",
+        "tonalRamp": [
+          "oklch(20% 0.06 152)",
+          "oklch(31% 0.09 152)",
+          "oklch(42% 0.12 152)",
+          "oklch(51% 0.13 152)",
+          "oklch(63% 0.13 152)",
+          "oklch(75% 0.10 152)",
+          "oklch(87% 0.05 152)",
+          "oklch(96% 0.02 152)"
+        ]
+      },
+      "copy-confirm-dark": {
+        "role": "secondary",
+        "displayName": "Copy Confirm Green (Dark)",
+        "canonical": "#22b573",
+        "tonalRamp": [
+          "oklch(21% 0.06 156)",
+          "oklch(33% 0.10 156)",
+          "oklch(46% 0.13 156)",
+          "oklch(58% 0.15 156)",
+          "oklch(69% 0.15 156)",
+          "oklch(79% 0.11 156)",
+          "oklch(89% 0.05 156)",
+          "oklch(96% 0.02 156)"
+        ]
+      },
+      "canvas-light": {
+        "role": "neutral",
+        "displayName": "Structural Canvas (Light)",
+        "canonical": "#f2f2f2",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(29% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(69% 0 0)",
+          "oklch(82% 0 0)",
+          "oklch(92% 0 0)",
+          "oklch(96% 0 0)"
+        ]
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(30% 0 0)",
+          "oklch(44% 0 0)",
+          "oklch(58% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(94% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "paper-subtle": {
+        "role": "neutral",
+        "displayName": "Subtle Paper",
+        "canonical": "#f9f9f9",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(30% 0 0)",
+          "oklch(43% 0 0)",
+          "oklch(57% 0 0)",
+          "oklch(71% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(93% 0 0)",
+          "oklch(98% 0 0)"
+        ]
+      },
+      "paper-hover": {
+        "role": "neutral",
+        "displayName": "Hover Paper",
+        "canonical": "#f3f3f3",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(29% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(69% 0 0)",
+          "oklch(82% 0 0)",
+          "oklch(92% 0 0)",
+          "oklch(96.5% 0 0)"
+        ]
+      },
+      "hairline-soft": {
+        "role": "neutral",
+        "displayName": "Soft Hairline (Light)",
+        "canonical": "#e6e6e6",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(29% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(68% 0 0)",
+          "oklch(80% 0 0)",
+          "oklch(92% 0 0)",
+          "oklch(96% 0 0)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Structural Hairline (Light)",
+        "canonical": "#d4d4d4",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(41% 0 0)",
+          "oklch(54% 0 0)",
+          "oklch(67% 0 0)",
+          "oklch(79% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink (Light)",
+        "canonical": "#5e5e5e",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink (Light)",
+        "canonical": "#3d3d3d",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(36% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Dense Ink",
+        "canonical": "#111111",
+        "tonalRamp": [
+          "oklch(17% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(52% 0 0)",
+          "oklch(65% 0 0)",
+          "oklch(78% 0 0)",
+          "oklch(89% 0 0)",
+          "oklch(96% 0 0)"
+        ]
+      },
+      "canvas-dark": {
+        "role": "neutral",
+        "displayName": "Structural Canvas (Dark)",
+        "canonical": "#0e0e0e",
+        "tonalRamp": [
+          "oklch(16% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(64% 0 0)",
+          "oklch(77% 0 0)",
+          "oklch(88% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sumi-surface": {
+        "role": "neutral",
+        "displayName": "Sumi Surface",
+        "canonical": "#161616",
+        "tonalRamp": [
+          "oklch(19% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(40% 0 0)",
+          "oklch(53% 0 0)",
+          "oklch(66% 0 0)",
+          "oklch(78% 0 0)",
+          "oklch(89% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sumi-subtle": {
+        "role": "neutral",
+        "displayName": "Sumi Subtle",
+        "canonical": "#1d1d1d",
+        "tonalRamp": [
+          "oklch(22% 0 0)",
+          "oklch(31% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(67% 0 0)",
+          "oklch(79% 0 0)",
+          "oklch(89% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sumi-hover": {
+        "role": "neutral",
+        "displayName": "Sumi Hover",
+        "canonical": "#242424",
+        "tonalRamp": [
+          "oklch(24% 0 0)",
+          "oklch(33% 0 0)",
+          "oklch(44% 0 0)",
+          "oklch(56% 0 0)",
+          "oklch(68% 0 0)",
+          "oklch(80% 0 0)",
+          "oklch(89% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sumi-slab": {
+        "role": "neutral",
+        "displayName": "Sumi Active Slab",
+        "canonical": "#262626",
+        "tonalRamp": [
+          "oklch(25% 0 0)",
+          "oklch(34% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(57% 0 0)",
+          "oklch(69% 0 0)",
+          "oklch(80% 0 0)",
+          "oklch(89% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sumi-hairline-soft": {
+        "role": "neutral",
+        "displayName": "Soft Hairline (Dark)",
+        "canonical": "#232323",
+        "tonalRamp": [
+          "oklch(24% 0 0)",
+          "oklch(33% 0 0)",
+          "oklch(44% 0 0)",
+          "oklch(56% 0 0)",
+          "oklch(68% 0 0)",
+          "oklch(80% 0 0)",
+          "oklch(89% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sumi-hairline": {
+        "role": "neutral",
+        "displayName": "Structural Hairline (Dark)",
+        "canonical": "#2e2e2e",
+        "tonalRamp": [
+          "oklch(21% 0 0)",
+          "oklch(30% 0 0)",
+          "oklch(41% 0 0)",
+          "oklch(54% 0 0)",
+          "oklch(66% 0 0)",
+          "oklch(78% 0 0)",
+          "oklch(88% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sumi-line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Anchor Rule (Dark)",
+        "canonical": "#4e4e4e",
+        "tonalRamp": [
+          "oklch(20% 0 0)",
+          "oklch(31% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(54% 0 0)",
+          "oklch(67% 0 0)",
+          "oklch(79% 0 0)",
+          "oklch(89% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ash-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ash (Dark)",
+        "canonical": "#969694",
+        "tonalRamp": [
+          "oklch(18% 0.002 106)",
+          "oklch(30% 0.003 106)",
+          "oklch(43% 0.003 106)",
+          "oklch(56% 0.003 106)",
+          "oklch(67% 0.003 106)",
+          "oklch(79% 0.003 106)",
+          "oklch(89% 0.002 106)",
+          "oklch(96% 0.001 106)"
+        ]
+      },
+      "ash-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ash (Dark)",
+        "canonical": "#c6c6c4",
+        "tonalRamp": [
+          "oklch(18% 0.002 106)",
+          "oklch(30% 0.003 106)",
+          "oklch(43% 0.003 106)",
+          "oklch(56% 0.003 106)",
+          "oklch(69% 0.003 106)",
+          "oklch(82% 0.003 106)",
+          "oklch(90% 0.002 106)",
+          "oklch(96% 0.001 106)"
+        ]
+      },
+      "washi-ink": {
+        "role": "neutral",
+        "displayName": "Washi Off-White Ink (Dark)",
+        "canonical": "#f0f0ee",
+        "tonalRamp": [
+          "oklch(18% 0.002 106)",
+          "oklch(30% 0.003 106)",
+          "oklch(43% 0.003 106)",
+          "oklch(57% 0.003 106)",
+          "oklch(70% 0.003 106)",
+          "oklch(83% 0.003 106)",
+          "oklch(92% 0.002 106)",
+          "oklch(95.5% 0.002 106)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Heading",
+        "purpose": "Uppercase condensed active domain/subcategory heading in the context band (27px desktop, 22px mobile <=640px)."
+      },
+      "brand": {
+        "displayName": "Masthead Brand Wordmark",
+        "purpose": "Top-left AWESOME HERDR wordmark in Archivo Black (20px desktop, 18px mobile <=640px)."
+      },
+      "headline": {
+        "displayName": "Condensed Telemetry & Section Header",
+        "purpose": "Tabular star counts (15.5px), inspector metrics (17px), V2 system badge (15px), footer headings (15px), and rail/table headers (12px-14px)."
+      },
+      "repo-title": {
+        "displayName": "Repository Slug Title",
+        "purpose": "Monospace owner/repo identifiers on cards (13px), index rows (12.5px), and Prompt Inspector header (15px) with subdued owner/ prefix."
+      },
+      "body": {
+        "displayName": "Body Copy",
+        "purpose": "Compact plain-English descriptions (14px root, 12.5px card/table/blurb copy, 13.5px inspector body)."
+      },
+      "label": {
+        "displayName": "Control & Taxonomy Label",
+        "purpose": "Domain tab titles, utility nav links, segmented controls, selects, buttons, and subcategory rail entries."
+      },
+      "mono-meta": {
+        "displayName": "Monospace Metadata & Prompt Tag",
+        "purpose": "Era tags, evidence chips, domain numbers, push ages, filter chips, keyboard hints, and copy-prompt controls (11px floor)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "drawer-light",
+        "value": "-12px 0 36px rgba(17, 17, 17, 0.16)",
+        "purpose": "Left-cast ambient shadow separating the right-docked Prompt Inspector modal in light mode."
+      },
+      {
+        "name": "drawer-dark",
+        "value": "-16px 0 42px rgba(0, 0, 0, 0.65)",
+        "purpose": "Deeper ambient shadow separating the right-docked Prompt Inspector modal in dark mode."
+      },
+      {
+        "name": "toast-light",
+        "value": "0 8px 24px rgba(17, 17, 17, 0.2)",
+        "purpose": "Floating elevation beneath the fixed bottom-right clipboard status toast in light mode."
+      },
+      {
+        "name": "toast-dark",
+        "value": "0 10px 28px rgba(0, 0, 0, 0.6)",
+        "purpose": "Floating elevation beneath the fixed bottom-right clipboard status toast in dark mode."
+      },
+      {
+        "name": "mobile-rail",
+        "value": "16px 0 40px rgba(0, 0, 0, 0.35)",
+        "purpose": "Right-cast shadow for the off-canvas mobile subcategory rail at <=960px."
+      }
+    ],
+    "motion": [
+      {
+        "name": "micro-fast",
+        "value": "90ms ease",
+        "purpose": "Background and ink hover feedback on module cards and subcategory rail rows."
+      },
+      {
+        "name": "control-snap",
+        "value": "100ms ease",
+        "purpose": "State transitions on domain tabs, segmented controls, quick chips, and split card actions."
+      },
+      {
+        "name": "nav-hover",
+        "value": "110ms ease",
+        "purpose": "Header utility link and theme switcher hover feedback."
+      },
+      {
+        "name": "toast-fade",
+        "value": "140ms ease",
+        "purpose": "Opacity and 8px vertical entrance/exit on the clipboard confirmation toast."
+      },
+      {
+        "name": "drawer-enter",
+        "value": "160ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Right-side 28px slide-in keyframe for dialog.inspector when prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "rail-slide",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Off-canvas horizontal transform for the mobile subcategory drawer at <=960px."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Global animation-duration and transition-duration collapse under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1180px"
+      },
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Sharp signal-red CTA used for empty/error recovery actions and the Prompt Inspector clipboard copy button.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><svg class=\"ds-icon-sm\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"9\" height=\"9\"/><path d=\"M3 11H2V2h9v1\"/></svg><span>Copy Prompt to Clipboard</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 1px solid var(--red-fill, #d40011); border-radius: 0; background: var(--red-fill, #d40011); color: #ffffff; padding: 9px 14px; font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 12px; font-weight: 700; cursor: pointer; transition: background-color 100ms ease, border-color 100ms ease; } .ds-btn-primary:hover { background: var(--red-fill-hover, #b0000e); border-color: var(--red-fill-hover, #b0000e); } .ds-btn-primary:focus-visible { outline: 2px solid var(--focus, #d40011); outline-offset: 2px; } .ds-icon-sm { width: 13px; height: 13px; stroke: currentColor; stroke-width: 1.5; fill: none; stroke-linecap: square; stroke-linejoin: miter; flex-shrink: 0; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ink-bordered sharp button for secondary recovery actions and outbound GitHub repository links.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><span>GitHub</span><svg class=\"ds-icon-sm\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M6 3h7v7M13 3 6 10\"/></svg></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line-strong, #111111); border-radius: 0; background: var(--surface, #ffffff); color: var(--ink, #111111); padding: 7px 14px; font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 12px; font-weight: 700; cursor: pointer; transition: background-color 100ms ease; } .ds-btn-secondary:hover { background: var(--surface-hover, #f3f3f3); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--focus, #d40011); outline-offset: 2px; } .ds-icon-sm { width: 13px; height: 13px; stroke: currentColor; stroke-width: 1.5; fill: none; stroke-linecap: square; stroke-linejoin: miter; flex-shrink: 0; }"
+    },
+    {
+      "name": "Split Card Action Footer",
+      "kind": "button",
+      "refersTo": "card-action-copy",
+      "description": "Two-zone hairline footer pairing Inspect trigger with 1-click Copy Prompt button that flashes signal red on hover and confirm green when copied.",
+      "html": "<div class=\"ds-card-foot\"><button type=\"button\" class=\"ds-act-inspect\"><svg class=\"ds-icon-sm\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M2.5 4.5 6 8l-3.5 3.5M7.5 11.5h6\"/></svg><span>Inspect</span></button><button type=\"button\" class=\"ds-act-copy\"><svg class=\"ds-icon-sm\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"9\" height=\"9\"/><path d=\"M3 11H2V2h9v1\"/></svg><span>Copy prompt</span></button></div>",
+      "css": ".ds-card-foot { display: grid; grid-template-columns: 1fr 1.35fr; border: 1px solid var(--line, #d4d4d4); background: var(--surface-subtle, #f9f9f9); max-width: 300px; } .ds-act-inspect, .ds-act-copy { height: 32px; padding: 0 10px; border: 0; border-radius: 0; background: transparent; display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; cursor: pointer; } .ds-act-inspect { border-right: 1px solid var(--line, #d4d4d4); color: var(--ink-2, #3d3d3d); font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 11.5px; font-weight: 600; transition: color 100ms ease, background-color 100ms ease; } .ds-act-inspect:hover { color: var(--ink, #111111); background: var(--surface-hover, #f3f3f3); } .ds-act-copy { color: var(--ink, #111111); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 700; transition: background-color 100ms ease, color 100ms ease; } .ds-act-copy .ds-icon-sm { color: var(--red-text, #c90010); } .ds-act-copy:hover { background: var(--red-fill, #d40011); color: #ffffff; } .ds-act-copy:hover .ds-icon-sm { color: #ffffff; } .ds-act-copy:active { background: var(--ok, #0e763e); color: #ffffff; } .ds-act-inspect:focus-visible, .ds-act-copy:focus-visible { outline: 2px solid var(--focus, #d40011); outline-offset: -2px; } .ds-icon-sm { width: 13px; height: 13px; stroke: currentColor; stroke-width: 1.5; fill: none; stroke-linecap: square; stroke-linejoin: miter; }"
+    },
+    {
+      "name": "Command Search Field",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Sharp 1.5px ink-bordered command search bar with leading 1.5px SVG magnifier, red caret, and trailing / shortcut keycap.",
+      "html": "<div class=\"ds-search-wrap\"><svg class=\"ds-search-icon\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"7\" r=\"4.5\"/><path d=\"M10.5 10.5 14 14\"/></svg><input class=\"ds-search-input\" type=\"search\" placeholder=\"Search repos, descriptions, mods, layouts, hc skills...\" aria-label=\"Search projects\"><span class=\"ds-search-kbd\" aria-hidden=\"true\">/</span></div>",
+      "css": ".ds-search-wrap { position: relative; display: flex; align-items: center; max-width: 440px; } .ds-search-icon { position: absolute; left: 11px; width: 15px; height: 15px; stroke: var(--ink-3, #5e5e5e); stroke-width: 1.5; fill: none; stroke-linecap: square; stroke-linejoin: miter; pointer-events: none; } .ds-search-input { width: 100%; height: 36px; padding: 0 42px 0 34px; border: 1.5px solid var(--line-strong, #111111); border-radius: 0; background: var(--surface, #ffffff); color: var(--ink, #111111); caret-color: var(--red-text, #c90010); font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 13px; } .ds-search-input::placeholder { color: var(--ink-3, #5e5e5e); } .ds-search-input:focus-visible { outline: 2px solid var(--focus, #d40011); outline-offset: 2px; } .ds-search-kbd { position: absolute; right: 9px; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 600; color: var(--ink-3, #5e5e5e); border: 1px solid var(--line, #d4d4d4); background: var(--surface-subtle, #f9f9f9); padding: 0 5px; line-height: 18px; pointer-events: none; }"
+    },
+    {
+      "name": "Numbered Domain Strip Tab",
+      "kind": "nav",
+      "refersTo": "domain-tab",
+      "description": "Edge-to-edge numbered domain strip pairing a signal-red 01-06 stamp, bold label, tabular count, and inverted active slab with 3px red rule.",
+      "html": "<nav class=\"ds-domain-strip\" aria-label=\"Domains\"><button type=\"button\" class=\"ds-dom-tab\" aria-pressed=\"true\"><span class=\"ds-dom-left\"><span class=\"ds-dom-num\">01</span><span class=\"ds-dom-label\">Orchestrate</span></span><span class=\"ds-dom-count\">412</span></button><button type=\"button\" class=\"ds-dom-tab\" aria-pressed=\"false\"><span class=\"ds-dom-left\"><span class=\"ds-dom-num\">02</span><span class=\"ds-dom-label\">Layouts &amp; Themes</span></span><span class=\"ds-dom-count\">388</span></button></nav>",
+      "css": ".ds-domain-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--surface-subtle, #f9f9f9); border: 1px solid var(--line, #d4d4d4); max-width: 440px; } .ds-dom-tab { position: relative; border: 0; border-right: 1px solid var(--line, #d4d4d4); border-radius: 0; background: transparent; padding: 9px 11px; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--ink, #111111); cursor: pointer; transition: background-color 100ms ease, color 100ms ease; } .ds-dom-tab:last-child { border-right: 0; } .ds-dom-tab:hover { background: var(--surface-hover, #f3f3f3); } .ds-dom-tab[aria-pressed=\"true\"] { background: var(--active-slab-bg, #111111); color: var(--active-slab-fg, #ffffff); } .ds-dom-tab[aria-pressed=\"true\"]::after { content: \"\"; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--red-fill, #d40011); } .ds-dom-tab:focus-visible { outline: 2px solid var(--focus, #d40011); outline-offset: -2px; } .ds-dom-left { display: flex; align-items: center; gap: 7px; min-width: 0; } .ds-dom-num { background: var(--red-fill, #d40011); color: #ffffff; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 700; padding: 1px 5px; line-height: 1.35; font-variant-numeric: tabular-nums; } .ds-dom-label { font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 12px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ds-dom-count { font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 13.5px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink-3, #5e5e5e); } .ds-dom-tab[aria-pressed=\"true\"] .ds-dom-count { color: var(--active-slab-fg, #ffffff); opacity: 0.9; }"
+    },
+    {
+      "name": "Active Filter Chip",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Removable red-tinted monospace chip shown in the context band alongside the ink-bordered Reset button.",
+      "html": "<div class=\"ds-chip-row\"><button type=\"button\" class=\"ds-filter-chip\"><span>01 Orchestrate</span><span aria-hidden=\"true\">&times;</span></button><button type=\"button\" class=\"ds-reset-btn\">Reset</button></div>",
+      "css": ".ds-chip-row { display: inline-flex; align-items: center; gap: 6px; } .ds-filter-chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border: 1px solid var(--red-border, #f0adb3); border-radius: 0; background: var(--red-tint, #fff1f2); color: var(--red-text, #c90010); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 600; cursor: pointer; } .ds-filter-chip:hover { border-color: var(--red-text, #c90010); } .ds-reset-btn { border: 1px solid var(--line-strong, #111111); border-radius: 0; background: var(--surface, #ffffff); color: var(--ink, #111111); padding: 3px 9px; font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 11.5px; font-weight: 700; cursor: pointer; } .ds-reset-btn:hover { background: var(--active-slab-bg, #111111); color: var(--active-slab-fg, #ffffff); } .ds-filter-chip:focus-visible, .ds-reset-btn:focus-visible { outline: 2px solid var(--focus, #d40011); outline-offset: 2px; }"
+    },
+    {
+      "name": "Hairline Project Module Card",
+      "kind": "card",
+      "refersTo": "module-card",
+      "description": "Flat 0px-radius catalog module showing era/evidence tags, red tabular star count, split owner/repo slug, 3-line description, dotted subcategory row, and flush action footer.",
+      "html": "<article class=\"ds-module-card\"><div class=\"ds-card-main\"><div class=\"ds-card-top\"><div class=\"ds-card-badges\"><span class=\"ds-era-v2\">v2</span><span class=\"ds-ev-tag\">hc</span></div><div class=\"ds-card-metrics\"><span class=\"ds-age-val\">4d</span><span class=\"ds-star-val\"><svg class=\"ds-icon-sm\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" fill-opacity=\"0.2\" d=\"M8 2l1.8 3.7 4.1.6-3 2.9.7 4.1L8 11.4 4.4 13.3l.7-4.1-3-2.9 4.1-.6L8 2z\"/></svg> 1,240</span></div></div><a class=\"ds-card-repo\" href=\"#\"><span class=\"ds-repo-owner\">herdr-dev/</span>herdr-core</a><p class=\"ds-card-desc\">Official workspace runtime and hc CLI for scripting layouts, panes, and coding agent loops.</p></div><div class=\"ds-card-lower\"><div class=\"ds-card-sub-row\"><button type=\"button\" class=\"ds-card-sub-btn\">Official Herdr Projects &amp; Skill</button></div><div class=\"ds-card-foot-inner\"><button type=\"button\" class=\"ds-foot-inspect\">Inspect</button><button type=\"button\" class=\"ds-foot-copy\">Copy prompt</button></div></div></article>",
+      "css": ".ds-module-card { max-width: 310px; padding: 12px 14px 0; display: flex; flex-direction: column; justify-content: space-between; background: var(--surface, #ffffff); border: 1px solid var(--line, #d4d4d4); border-radius: 0; transition: background-color 90ms ease; } .ds-module-card:hover { background: var(--surface-subtle, #f9f9f9); } .ds-module-card:hover .ds-card-repo { color: var(--red-text, #c90010); } .ds-card-main { padding-bottom: 10px; } .ds-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 7px; } .ds-card-badges { display: flex; align-items: center; gap: 4px; } .ds-era-v2 { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 1px 6px; line-height: 1.35; letter-spacing: 0.03em; background: var(--v2-bg, #d40011); color: #ffffff; } .ds-ev-tag { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 500; padding: 1px 6px; line-height: 1.35; border: 1px solid var(--line, #d4d4d4); color: var(--ink-2, #3d3d3d); background: var(--surface-subtle, #f9f9f9); } .ds-card-metrics { display: inline-flex; align-items: center; gap: 8px; } .ds-age-val { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; color: var(--ink-3, #5e5e5e); font-variant-numeric: tabular-nums; } .ds-star-val { display: inline-flex; align-items: center; gap: 3px; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 15.5px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; color: var(--red-text, #c90010); } .ds-card-repo { display: inline-block; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 13px; font-weight: 700; color: var(--ink, #111111); text-decoration: none; line-height: 1.35; margin-bottom: 5px; } .ds-card-repo:hover { text-decoration: underline; } .ds-repo-owner { font-weight: 400; color: var(--ink-3, #5e5e5e); } .ds-card-desc { margin: 0; font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 12.5px; line-height: 1.48; color: var(--ink-2, #3d3d3d); } .ds-card-lower { margin: 0 -14px; } .ds-card-sub-row { padding: 6px 14px; border-top: 1px dotted var(--line, #d4d4d4); } .ds-card-sub-btn { border: 0; background: transparent; padding: 0; font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 11px; color: var(--ink-3, #5e5e5e); cursor: pointer; } .ds-card-sub-btn:hover { color: var(--ink, #111111); text-decoration: underline; } .ds-card-foot-inner { display: grid; grid-template-columns: 1fr 1.35fr; border-top: 1px solid var(--line, #d4d4d4); background: var(--surface-subtle, #f9f9f9); } .ds-foot-inspect, .ds-foot-copy { height: 32px; border: 0; background: transparent; cursor: pointer; } .ds-foot-inspect { border-right: 1px solid var(--line, #d4d4d4); font-family: var(--font-body, 'Noto Sans', sans-serif); font-size: 11.5px; font-weight: 600; color: var(--ink-2, #3d3d3d); } .ds-foot-inspect:hover { background: var(--surface-hover, #f3f3f3); color: var(--ink, #111111); } .ds-foot-copy { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 700; color: var(--ink, #111111); } .ds-foot-copy:hover { background: var(--red-fill, #d40011); color: #ffffff; } .ds-icon-sm { width: 13px; height: 13px; stroke: currentColor; stroke-width: 1.5; fill: none; stroke-linecap: square; stroke-linejoin: miter; }"
+    },
+    {
+      "name": "Prompt Inspector Block",
+      "kind": "custom",
+      "refersTo": "inspector-drawer",
+      "description": "Agent prompt inspection module with herdr-app / hc CLI mode switch above a 1.5px ink-bordered monospace prompt preview.",
+      "html": "<div class=\"ds-insp-panel\"><div class=\"ds-insp-sec-h\"><span>Agent Install Prompt</span><div class=\"ds-prompt-tabs\" role=\"group\" aria-label=\"Prompt mode\"><button type=\"button\" class=\"ds-prompt-tab\" aria-pressed=\"true\">herdr-app</button><button type=\"button\" class=\"ds-prompt-tab\" aria-pressed=\"false\">hc CLI</button></div></div><pre class=\"ds-prompt-pre\">Read ~/.config/herdr-app/AGENTS.md, inspect https://github.com/herdr-dev/herdr-app, and install it if safe.</pre></div>",
+      "css": ".ds-insp-panel { max-width: 440px; padding: 14px; background: var(--surface, #ffffff); border: 1px solid var(--line, #d4d4d4); border-left: 2px solid var(--line-strong, #111111); } .ds-insp-sec-h { margin: 0 0 8px; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink, #111111); display: flex; justify-content: space-between; align-items: center; gap: 10px; } .ds-prompt-tabs { display: inline-flex; align-items: center; gap: 3px; padding: 3px; border: 1px solid var(--line, #d4d4d4); background: var(--surface-subtle, #f9f9f9); } .ds-prompt-tab { border: 0; border-radius: 0; background: transparent; color: var(--ink-2, #3d3d3d); padding: 4px 9px; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 11px; font-weight: 600; cursor: pointer; } .ds-prompt-tab:hover { background: var(--surface-hover, #f3f3f3); color: var(--ink, #111111); } .ds-prompt-tab[aria-pressed=\"true\"] { background: var(--active-slab-bg, #111111); color: var(--active-slab-fg, #ffffff); } .ds-prompt-tab:focus-visible { outline: 2px solid var(--focus, #d40011); outline-offset: 2px; } .ds-prompt-pre { margin: 0; padding: 12px; border: 1.5px solid var(--line-strong, #111111); background: var(--surface-subtle, #f9f9f9); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 12px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; color: var(--ink, #111111); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Tokyo Technical Parts Index",
+    "overview": "Awesome Herdr treats a 2,122-project developer directory like a printed Japanese engineering catalog and station timetable translated to the browser. Instead of rounded cards floating in dark space, white paper panels sit cleanly framed over a cool neutral structural canvas (`#f2f2f2`) in light mode and a neutral sumi-charcoal canvas (`#0e0e0e`) in dark mode, subdivided by `1px` hairlines, `1px` dotted index rules, and `2px` structural ink anchors. Every pixel above the fold works to orient, filter, compare, and hand a verified install prompt directly to a coding agent.\n\nColor and geometry stay severely disciplined so information density remains effortless to scan. Signal utility red is reserved strictly for taxonomy markers (`01`–`06` domain stamps, `V2` system badge), tabular star metrics, active states, focus rings, and primary copy actions. All surfaces share `0px` sharp corners, `1.5px` square-cap miter-join SVG iconography, and a three-voice typographic system pairing condensed grotesque display headers, compact humanist body copy, and tabular monospace telemetry.",
+    "keyCharacteristics": [
+      "Hairline-ruled modularity: Project cards fuse into a 1px-gapped matrix inside a single framed results panel rather than scattering as detached rounded boxes.",
+      "Numbered taxonomy chrome: A 7-slot domain strip (ALL plus 01–06) and a persistent 264px subcategory index rail keep location and counts visible at all times.",
+      "Surgical signal red: One chromatic accent drives orientation, star counts, and copy-prompt actions; green appears exclusively as a transient clipboard-copied confirmation.",
+      "Keyboard-native dual density: Instant switching between grid modules and dense table rows (V), search focus (/), domain jumps (0–6), and full light/dark parity.",
+      "Zero-build static craft: All tokens, custom SVG icons, and interactions live cleanly in vanilla CSS custom properties and semantic HTML with no external runtime dependencies."
+    ],
+    "rules": [
+      {
+        "name": "The Split Red Token Rule",
+        "body": "Never use the same red hex for both solid fills and text on paper across themes. Use `--red-fill` (`#d40011` / `#c81422`) exclusively for solid fills carrying white text, and `--red-text` (`#c90010` / `#ff5c66`) for red foreground ink on light or dark surfaces to maintain contrast in both themes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single-Chroma Discipline Rule",
+        "body": "Keep at least 90% of every viewport monochrome ink, paper, and hairline rules. Red marks taxonomy, telemetry, active controls, and primary copy actions; green appears solely during the transient clipboard-copied confirmation state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numerals Rule",
+        "body": "Every live count, star figure, rank index, domain number, page indicator, and timestamp sets `font-variant-numeric: tabular-nums` so columns align vertically and numbers never jitter during filtering or pagination.",
+        "section": "typography"
+      },
+      {
+        "name": "The Repo-First Split Rule",
+        "body": "Always render `owner/repo` identifiers in `JetBrains Mono` with `owner/` subdued in regular weight (`400`) and muted ink (`--ink-3`), leaving the repository name bold (`700`) in primary ink so developers scan tool names first.",
+        "section": "typography"
+      },
+      {
+        "name": "The 11px Floor Rule",
+        "body": "Never set visible UI text below `11px`; reserve `11px` strictly for compact monospace badges, timestamps, keyboard hints, and secondary chip labels, keeping prose at `12.5px`–`14px`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-Workspace Rule",
+        "body": "Workspace panels, project module cards, inputs, and buttons carry zero drop shadow at rest or on hover. Convey containment with `1px` hairlines (`--line`) and `2px` structural anchors (`--line-strong`), reserving ambient box-shadow exclusively for overlay layers (drawer, mobile rail, toast).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep corners strictly sharp (`0px` radius) across every surface, input, button, badge, drawer, and toast, explicitly setting `border-radius: 0` on native form controls.",
+      "Do separate workspace modules with `1px` hairlines (`--line`), `1px` dotted secondary rules, and `2px` structural ink borders (`--line-strong`) instead of card drop shadows.",
+      "Do pair `Archivo Narrow` (`tabular-nums`) for counts/headings, `Noto Sans` for compact prose, and `JetBrains Mono` for repo slugs, evidence tags, timestamps, and agent prompts.",
+      "Do use `--red-fill` for solid red backgrounds with white text and `--red-text` for red ink on paper/sumi surfaces so both light and dark modes maintain accessible contrast.",
+      "Do preserve full keyboard operability (`/` search, `0`–`6` domain jump, `V` view toggle, `Escape` clear/close, visible `2px solid var(--focus)` outlines) and `@media (prefers-reduced-motion: reduce)` motion collapse.",
+      "Do draw all icons as `1.5px`-stroke square-cap miter-join inline SVGs inheriting `currentColor`."
+    ],
+    "donts": [
+      "Don't introduce rounded corners (`border-radius > 0`), glassmorphic blur panels, or floating card drop shadows inside the main workspace.",
+      "Don't spread signal red across decorative backgrounds, long body copy, or inactive containers; keep it restricted to taxonomy stamps, active states, star counts, focus outlines, and primary copy actions.",
+      "Don't reuse the green confirmation token (`--ok`) for badges, links, or status chrome outside transient clipboard-copied feedback.",
+      "Don't use emoji, icon fonts, or rounded-cap icon sets in place of `1.5px` square-cap inline SVGs.",
+      "Don't drop readable prose below `12.5px` or metadata labels below `11px`, and never omit `tabular-nums` on dynamic counters or star columns.",
+      "Don't add inline `style=\"\"` overrides or un-tokenized shadow values when extending components; promote recurring styling to CSS classes and `:root` / `[data-theme=\"dark\"]` custom properties."
+    ]
+  }
+}

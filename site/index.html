@@ -1,273 +1,2756 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Awesome Herdr — Herdr v2 Ecosystem Explorer</title>
+<title>Awesome Herdr · Herdr v2 Ecosystem Explorer</title>
 <meta name="description" content="Search and filter verified Herdr v2 projects: herdr-core (hc) orchestrators, Herdr desktop app layouts and mods, MCP bridges, mobile clients, and SDKs.">
 <link rel="canonical" href="https://yigitkonur.github.io/awesome-herdr/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+(function(){
+  try {
+    var qp = new URLSearchParams(window.location.search).get('theme');
+    var saved = qp === 'dark' || qp === 'light' ? qp : localStorage.getItem('awesome-herdr-theme');
+    if (saved === 'dark' || saved === 'light') {
+      document.documentElement.setAttribute('data-theme', saved);
+    }
+  } catch (_) {}
+})();
+</script>
 <style>
 :root {
-  --bg:#0d1117; --surface:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e;
-  --accent:#58a6ff; --v2:#2ea043; --both:#d29922; --unclear:#8b949e;
+  --bg: #f2f2f2;
+  --surface: #ffffff;
+  --surface-subtle: #f9f9f9;
+  --surface-rail: #ffffff;
+  --surface-hover: #f3f3f3;
+  --ink: #111111;
+  --ink-2: #3d3d3d;
+  --ink-3: #5e5e5e;
+  --line: #d4d4d4;
+  --line-soft: #e6e6e6;
+  --line-strong: #111111;
+  --red-fill: #d40011;
+  --red-fill-hover: #b0000e;
+  --red-text: #c90010;
+  --red-tint: #fff1f2;
+  --red-border: #f0adb3;
+  --active-slab-bg: #111111;
+  --active-slab-fg: #ffffff;
+  --rail-head-bg: #111111;
+  --rail-head-fg: #ffffff;
+  --mark-bg: #111111;
+  --mark-fg: #ffffff;
+  --v2-bg: #d40011;
+  --v2-fg: #ffffff;
+  --both-bg: #111111;
+  --both-fg: #ffffff;
+  --both-border: #111111;
+  --unclear-bg: #ececec;
+  --unclear-fg: #444444;
+  --ok: #0e763e;
+  --focus: #d40011;
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%234a4a4a' stroke-width='1.6'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E");
+  --shadow-drawer: -12px 0 36px rgba(17, 17, 17, 0.16);
+  --shadow-toast: 0 8px 24px rgba(17, 17, 17, 0.2);
+  --font-brand: 'Archivo Black', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Archivo Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
-[data-theme="light"] {
-  --bg:#f6f8fa; --surface:#ffffff; --border:#d0d7de; --text:#1f2328; --muted:#57606a;
-  --accent:#0969da; --v2:#1a7f37; --both:#9a6700; --unclear:#57606a;
+
+[data-theme="dark"] {
+  --bg: #0e0e0e;
+  --surface: #161616;
+  --surface-subtle: #1d1d1d;
+  --surface-rail: #161616;
+  --surface-hover: #242424;
+  --ink: #f0f0ee;
+  --ink-2: #c6c6c4;
+  --ink-3: #969694;
+  --line: #2e2e2e;
+  --line-soft: #232323;
+  --line-strong: #4e4e4e;
+  --red-fill: #c81422;
+  --red-fill-hover: #e01a2a;
+  --red-text: #ff5c66;
+  --red-tint: #2b1315;
+  --red-border: #7a262d;
+  --active-slab-bg: #262626;
+  --active-slab-fg: #ffffff;
+  --rail-head-bg: #212121;
+  --rail-head-fg: #f0f0ee;
+  --mark-bg: #c81422;
+  --mark-fg: #ffffff;
+  --v2-bg: #c81422;
+  --v2-fg: #ffffff;
+  --both-bg: #2a2a2a;
+  --both-fg: #f0f0ee;
+  --both-border: #555555;
+  --unclear-bg: #262626;
+  --unclear-fg: #c6c6c4;
+  --ok: #22b573;
+  --focus: #ff5c66;
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%23b8b8b6' stroke-width='1.6'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E");
+  --shadow-drawer: -16px 0 42px rgba(0, 0, 0, 0.65);
+  --shadow-toast: 0 10px 28px rgba(0, 0, 0, 0.6);
 }
-* { box-sizing:border-box; }
-body { margin:0; padding:24px; background:var(--bg); color:var(--text); font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
-.wrap { max-width:1180px; margin:0 auto; }
-header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:18px; }
-h1 { margin:0; font-size:22px; }
-.sub { color:var(--muted); font-size:13px; margin-top:4px; }
-.controls { display:grid; grid-template-columns:1.6fr 1.1fr 1.3fr .8fr .7fr; gap:10px; margin-bottom:16px; }
-.controls > * { min-width:0; width:100%; }
-@media (max-width:860px){ .controls{ grid-template-columns:1fr 1fr; } }
-input, select, button {
-  background:var(--surface); color:var(--text); border:1px solid var(--border);
-  border-radius:6px; padding:8px 10px; font-size:13px;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  color-scheme: light;
 }
-button { cursor:pointer; }
-button:hover { border-color:var(--accent); }
-.stats { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; color:var(--muted); font-size:13px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:12px; }
-.card {
-  background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:14px;
-  display:flex; flex-direction:column; justify-content:space-between; gap:10px;
+
+[data-theme="dark"] { color-scheme: dark; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
 }
-.card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
-.card-title { font-weight:600; color:var(--accent); text-decoration:none; word-break:break-word; }
-.card-title:hover { text-decoration:underline; }
-.badges { display:flex; gap:6px; flex-shrink:0; align-items:center; }
-.badge { font-size:11px; padding:1px 7px; border-radius:999px; border:1px solid currentColor; font-weight:600; }
-.era-v2 { color:var(--v2); }
-.era-both { color:var(--both); }
-.era-unclear { color:var(--unclear); }
-.desc { margin:0; font-size:13px; color:var(--text); }
-.card-foot { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12px; color:var(--muted); }
-.copy-btn { padding:4px 8px; font-size:11px; white-space:nowrap; flex-shrink:0; }
-.pager { display:flex; justify-content:center; align-items:center; gap:12px; margin-top:20px; }
-a { color:var(--accent); }
+
+::selection {
+  background: var(--red-fill);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+}
+
+button { cursor: pointer; }
+input, textarea { caret-color: var(--red-text); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--line); border: 2px solid var(--bg); }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-3); }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--red-fill);
+  color: #ffffff;
+  padding: 10px 16px;
+  font-weight: 700;
+  z-index: 200;
+  text-decoration: none;
+}
+.skip-link:focus { left: 0; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.icon {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.icon-sm { width: 13px; height: 13px; }
+
+/* Header Bar */
+.site-header {
+  background: var(--surface);
+  border-bottom: 2px solid var(--line-strong);
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  min-height: 54px;
+  gap: 12px;
+}
+
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 18px;
+  min-width: 0;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 24px;
+  height: 24px;
+  background: var(--mark-bg);
+  color: var(--mark-fg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  margin: 0;
+  font-family: var(--font-brand);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.brand-sub {
+  color: var(--ink-3);
+  font-size: 12px;
+  border-left: 1px solid var(--line);
+  padding-left: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-right {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+}
+
+.utility-nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 12px;
+}
+
+.utility-nav a {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+  text-decoration: none;
+  padding: 6px 9px;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: border-color 110ms ease, color 110ms ease, background-color 110ms ease;
+}
+
+.utility-nav a:hover {
+  color: var(--ink);
+  background: var(--surface-hover);
+  border-color: var(--line);
+}
+
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 14px;
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 110ms ease;
+}
+
+.theme-btn:hover { background: var(--surface-hover); }
+
+.sys-badge {
+  background: var(--red-fill);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  letter-spacing: 0.03em;
+}
+
+/* 7-Slot Numbered Domain Strip */
+.domain-strip-wrap {
+  position: relative;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--line);
+}
+
+.domain-strip {
+  display: grid;
+  grid-template-columns: 138px repeat(6, minmax(0, 1fr));
+}
+
+.dom-tab {
+  position: relative;
+  appearance: none;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: transparent;
+  padding: 9px 11px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--ink);
+  min-width: 0;
+  transition: background-color 100ms ease, color 100ms ease;
+}
+
+.dom-tab:last-child { border-right: 0; }
+.dom-tab:hover { background: var(--surface-hover); }
+
+.dom-tab[aria-pressed="true"] {
+  background: var(--active-slab-bg);
+  color: var(--active-slab-fg);
+}
+
+.dom-tab[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--red-fill);
+}
+
+.dom-left {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.dom-num {
+  background: var(--red-fill);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 5px;
+  line-height: 1.35;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.dom-tab[data-dom=""] .dom-num {
+  background: var(--rail-head-bg);
+  color: var(--rail-head-fg);
+}
+
+.dom-tab[data-dom=""][aria-pressed="true"] .dom-num {
+  background: var(--red-fill);
+  color: #ffffff;
+}
+
+.dom-label {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dom-count {
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+
+.dom-tab[aria-pressed="true"] .dom-count { color: var(--active-slab-fg); opacity: 0.9; }
+
+/* Sticky Command & Filter Bar */
+.control-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  padding: 8px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-rail-btn {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 11px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.search-wrap {
+  position: relative;
+  flex: 1 1 320px;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 11px;
+  color: var(--ink-3);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  height: 36px;
+  padding: 0 64px 0 34px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.search-input::placeholder { color: var(--ink-3); }
+
+.search-clear {
+  position: absolute;
+  right: 32px;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-3);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.search-clear.visible { display: inline-flex; }
+.search-clear:hover { color: var(--ink); }
+
+.search-kbd {
+  position: absolute;
+  right: 9px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-3);
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+  padding: 0 5px;
+  line-height: 18px;
+  pointer-events: none;
+}
+
+.seg-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+  min-height: 36px;
+  flex-shrink: 0;
+}
+
+.seg-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition: background-color 100ms ease, color 100ms ease;
+}
+
+.seg-btn:hover { background: var(--surface-hover); color: var(--ink); }
+
+.seg-btn[aria-pressed="true"] {
+  background: var(--red-fill);
+  color: #ffffff;
+}
+
+.seg-btn.ink-active[aria-pressed="true"] {
+  background: var(--active-slab-bg);
+  color: var(--active-slab-fg);
+}
+
+.ctl-select {
+  height: 36px;
+  padding: 0 28px 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  appearance: none;
+  background-image: var(--select-chevron);
+  background-repeat: no-repeat;
+  background-position: right 9px center;
+  cursor: pointer;
+}
+
+.ctl-select:hover { border-color: var(--line-strong); }
+
+/* Main Bilateral Workspace framed over #F2F2F2 / #0E0E0E canvas */
+.workspace {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px 14px 16px;
+  flex: 1;
+  align-items: start;
+  background: var(--bg);
+}
+
+/* Left Subcategory Rail Panel */
+.rail {
+  position: sticky;
+  top: 63px;
+  max-height: calc(100vh - 75px);
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-rail);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.rail-head {
+  background: var(--rail-head-bg);
+  color: var(--rail-head-fg);
+  border-bottom: 2px solid var(--red-fill);
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.rail-close {
+  display: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: inherit;
+  padding: 2px 7px;
+  font-family: var(--font-body);
+  font-size: 11px;
+}
+
+.rail-search-box {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-subtle);
+  flex-shrink: 0;
+}
+
+.rail-search {
+  width: 100%;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.rail-search::placeholder { color: var(--ink-3); }
+
+.rail-quick {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  background: var(--surface);
+  flex-shrink: 0;
+}
+
+.quick-chip {
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+  color: var(--ink-2);
+  padding: 5px 7px;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  transition: border-color 100ms ease, background-color 100ms ease, color 100ms ease;
+}
+
+.quick-chip:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+  background: var(--surface-hover);
+}
+
+.quick-chip[aria-pressed="true"] {
+  background: var(--red-tint);
+  border-color: var(--red-border);
+  color: var(--red-text);
+}
+
+.rail-scroll {
+  overflow-y: auto;
+  flex: 1;
+  overscroll-behavior: contain;
+}
+
+.rail-group-hdr {
+  padding: 7px 12px 5px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-3);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line-soft);
+  position: sticky;
+  top: 0;
+}
+
+.rail-group-hdr:first-child { border-top: 0; }
+
+.sub-btn {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px dotted var(--line);
+  background: transparent;
+  padding: 7px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--ink-2);
+  transition: background-color 90ms ease, color 90ms ease;
+}
+
+.sub-btn:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.sub-btn[aria-pressed="true"] {
+  background: var(--red-tint);
+  color: var(--red-text);
+  font-weight: 700;
+  border-bottom-style: solid;
+  border-bottom-color: var(--red-border);
+}
+
+.sub-cnt {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+
+.sub-btn[aria-pressed="true"] .sub-cnt { color: var(--red-text); }
+
+/* Content Column: modular panels over canvas */
+.content-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Context & Status Panel */
+.context-band {
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 18px;
+}
+
+.context-left { min-width: 0; flex: 1 1 380px; }
+
+.context-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.ctx-stamp {
+  background: var(--red-fill);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.context-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  line-height: 1.08;
+}
+
+.context-count {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+}
+
+.context-count strong { color: var(--ink); font-weight: 700; }
+
+.context-blurb {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-2);
+  max-width: 74ch;
+}
+
+.context-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.active-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border: 1px solid var(--red-border);
+  background: var(--red-tint);
+  color: var(--red-text);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.filter-chip:hover { border-color: var(--red-text); }
+
+.reset-btn {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 3px 9px;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.reset-btn:hover { background: var(--active-slab-bg); color: var(--active-slab-fg); }
+
+.kbd-hint {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.kbd-hint kbd {
+  font-family: inherit;
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+  padding: 0 4px;
+  color: var(--ink-2);
+}
+
+/* Framed Hairline Module Grid Panel */
+.results-frame {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(278px, 1fr));
+  background: var(--line);
+  gap: 1px;
+}
+
+.module-card {
+  padding: 12px 14px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--surface);
+  min-height: 176px;
+  min-width: 0;
+  position: relative;
+  contain: layout style paint;
+  transition: background-color 90ms ease;
+}
+
+.module-card > * { min-width: 0; }
+
+.module-card:hover {
+  background: var(--surface-subtle);
+}
+
+.module-card:hover .card-repo {
+  color: var(--red-text);
+}
+
+.card-main {
+  padding-bottom: 10px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+
+.card-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  min-width: 0;
+}
+
+.era-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 1px 6px;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+  border: 1px solid transparent;
+}
+
+.era-v2 { background: var(--v2-bg); color: var(--v2-fg); }
+.era-both { background: var(--both-bg); color: var(--both-fg); border-color: var(--both-border); }
+.era-unclear { background: var(--unclear-bg); color: var(--unclear-fg); }
+
+.ev-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 1px 6px;
+  line-height: 1.35;
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+  background: var(--surface-subtle);
+}
+
+.card-metrics {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.star-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  color: var(--red-text);
+  letter-spacing: 0.01em;
+}
+
+.age-val {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.card-repo {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  word-break: break-word;
+  line-height: 1.35;
+  margin-bottom: 5px;
+}
+
+.card-repo:hover { text-decoration: underline; }
+
+.repo-owner {
+  font-weight: 400;
+  color: var(--ink-3);
+}
+
+.card-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--ink-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-lower {
+  margin: 0 -14px;
+}
+
+.card-sub-row {
+  padding: 6px 14px;
+  border-top: 1px dotted var(--line);
+  background: transparent;
+}
+
+.card-sub-btn {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--ink-3);
+  text-align: left;
+  display: block;
+}
+
+.card-sub-btn:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Two-zone split hairline card footer (matching quality-bar board) */
+.card-foot {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  border-top: 1px solid var(--line);
+  background: var(--surface-subtle);
+}
+
+.act-inspect {
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 11.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition: color 100ms ease, background-color 100ms ease;
+}
+
+.act-inspect:hover {
+  color: var(--ink);
+  background: var(--surface-hover);
+}
+
+.act-copy {
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition: background-color 100ms ease, color 100ms ease;
+}
+
+.act-copy .icon { color: var(--red-text); }
+
+.act-copy:hover {
+  background: var(--red-fill);
+  color: #ffffff;
+}
+
+.act-copy:hover .icon { color: #ffffff; }
+
+.act-copy.copied {
+  background: var(--ok);
+  color: #ffffff;
+}
+
+.act-copy.copied .icon { color: #ffffff; }
+
+/* Compact Index Table View */
+.index-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.index-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  background: var(--surface);
+}
+
+.index-table th {
+  text-align: left;
+  padding: 9px 12px;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.index-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: middle;
+}
+
+.index-table tr {
+  contain: layout style;
+}
+
+.index-table tbody tr:hover td { background: var(--surface-subtle); }
+
+.idx-num {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+  width: 40px;
+}
+
+.idx-repo {
+  min-width: 200px;
+  max-width: 260px;
+}
+
+.idx-repo .card-repo { margin-bottom: 1px; font-size: 12.5px; }
+.idx-sub { display: block; font-size: 11px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 245px; }
+
+.idx-desc {
+  color: var(--ink-2);
+  max-width: 470px;
+  line-height: 1.4;
+}
+
+.idx-tags { white-space: nowrap; }
+.idx-tags .card-badges { flex-wrap: nowrap; }
+.idx-stars { text-align: right; white-space: nowrap; }
+.idx-age {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.idx-act { text-align: right; white-space: nowrap; }
+
+.idx-actions {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.idx-actions .act-inspect { height: 28px; padding: 0 8px; }
+.idx-actions .act-copy { height: 28px; padding: 0 9px; }
+
+/* States: Skeleton, Empty, Error */
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(278px, 1fr));
+  background: var(--line);
+  gap: 1px;
+}
+
+.skel-card {
+  background: var(--surface);
+  padding: 14px;
+  min-height: 176px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skel-line { height: 12px; background: var(--surface-hover); }
+
+.empty-state, .error-state {
+  padding: 52px 24px;
+  text-align: center;
+  background: var(--surface);
+}
+
+.empty-state h2, .error-state h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.empty-state p, .error-state p {
+  margin: 0 auto 16px;
+  max-width: 54ch;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.state-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary {
+  border: 1px solid var(--red-fill);
+  background: var(--red-fill);
+  color: #ffffff;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.btn-primary:hover { background: var(--red-fill-hover); border-color: var(--red-fill-hover); }
+
+.btn-secondary {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.btn-secondary:hover { background: var(--surface-hover); }
+
+/* Pagination Panel */
+.pager {
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.pager-info {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.pager-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pg-btn {
+  min-width: 32px;
+  height: 30px;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.pg-btn:hover:not(:disabled) { border-color: var(--line-strong); background: var(--surface-hover); }
+.pg-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.pg-btn[aria-current="page"] { background: var(--red-fill); border-color: var(--red-fill); color: #ffffff; }
+.pg-ellipsis { padding: 0 5px; font-family: var(--font-mono); color: var(--ink-3); }
+
+/* Full-width Anchored Footer (outside main & workspace) */
+.site-footer {
+  background: var(--surface);
+  border-top: 2px solid var(--line-strong);
+  padding: 22px 24px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 20px 32px;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+
+.site-footer > * { min-width: 0; }
+
+.foot-h {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.foot-code {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+  padding: 6px 8px 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink);
+  margin-top: 8px;
+}
+
+.foot-code code {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.foot-copy-btn {
+  height: 26px;
+  padding: 0 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.foot-copy-btn:hover { background: var(--red-fill); border-color: var(--red-fill); color: #ffffff; }
+
+.foot-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px 14px;
+}
+
+.foot-links a {
+  text-decoration: none;
+  color: var(--ink-2);
+}
+.foot-links a:hover { color: var(--red-text); text-decoration: underline; }
+
+/* Prompt Inspector Drawer (<dialog>) */
+dialog.inspector {
+  margin: 0 0 0 auto;
+  padding: 0;
+  width: min(470px, 100vw);
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  border: 0;
+  border-left: 2px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-drawer);
+  overflow: hidden;
+}
+
+dialog.inspector[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.inspector::backdrop {
+  background: rgba(10, 10, 10, 0.5);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.inspector[open] {
+    animation: drawerIn 160ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  @keyframes drawerIn {
+    from { transform: translateX(28px); opacity: 0.6; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+}
+
+.insp-head {
+  padding: 14px 18px;
+  border-bottom: 2px solid var(--line-strong);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--surface-subtle);
+}
+
+.insp-title {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.insp-close {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.insp-close:hover { background: var(--active-slab-bg); color: var(--active-slab-fg); }
+
+.insp-body {
+  padding: 18px;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.insp-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid var(--line);
+}
+
+.insp-stat {
+  padding: 9px 10px;
+  border-right: 1px solid var(--line);
+}
+.insp-stat:last-child { border-right: 0; }
+.insp-stat span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 2px;
+}
+.insp-stat strong {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.insp-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.insp-sec-h {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prompt-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+}
+
+.prompt-tab {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  padding: 4px 9px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+}
+.prompt-tab[aria-pressed="true"] { background: var(--active-slab-bg); color: var(--active-slab-fg); }
+
+.prompt-pre {
+  margin: 0;
+  padding: 12px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--surface-subtle);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--ink);
+}
+
+.insp-copy-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.insp-copy-row .btn-primary {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 14px;
+}
+
+.insp-copy-row .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.ev-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ev-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 9px;
+  border: 1px solid var(--line-soft);
+  background: var(--surface-subtle);
+  font-size: 12px;
+}
+
+.ev-raw {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+}
+
+/* Live Toast */
+.toast {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 90;
+  background: var(--active-slab-bg);
+  color: var(--active-slab-fg);
+  border: 1px solid var(--line-strong);
+  border-top: 3px solid var(--red-fill);
+  padding: 10px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  box-shadow: var(--shadow-toast);
+  max-width: min(380px, calc(100vw - 36px));
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.toast.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1180px) {
+  .brand-sub { display: none; }
+  .domain-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .dom-tab { border-bottom: 1px solid var(--line); }
+  .dom-tab:nth-child(4n) { border-right: 0; }
+  .kbd-hint { display: none; }
+}
+
+@media (max-width: 960px) {
+  .utility-nav { display: none; }
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 10px 12px 14px;
+  }
+  .mobile-rail-btn { display: inline-flex; }
+  .rail {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: min(310px, 86vw);
+    max-height: 100dvh;
+    z-index: 80;
+    border: 0;
+    border-right: 1px solid var(--line-strong);
+    transform: translateX(-105%);
+    transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 16px 0 40px rgba(0, 0, 0, 0.35);
+  }
+  .rail.open { transform: translateX(0); }
+  .rail-close { display: inline-flex; }
+  .rail-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 75;
+    background: rgba(10, 10, 10, 0.5);
+  }
+  .rail-backdrop.open { display: block; }
+  .site-footer { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .site-header { min-height: 48px; }
+  .brand-block { padding: 7px 10px; }
+  .brand-title { font-size: 18px; }
+  .sys-badge { padding: 0 10px; font-size: 13px; }
+  .theme-btn { padding: 0 10px; }
+  .theme-btn span { display: none; }
+
+  .domain-strip-wrap::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 28px;
+    pointer-events: none;
+    background: linear-gradient(to right, transparent, var(--surface-subtle) 85%);
+  }
+
+  .domain-strip {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 22px;
+  }
+  .domain-strip::-webkit-scrollbar { display: none; }
+  .dom-tab {
+    flex: 0 0 auto;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+    padding: 8px 10px;
+  }
+
+  /* Strictly 2 compact rows on mobile: Row 1 = Categories + Search + Grid/Index; Row 2 = Sort + Era + Stars */
+  .control-bar { padding: 6px 10px; gap: 6px; }
+  .mobile-rail-btn { order: 1; flex: 0 0 auto; height: 32px; padding: 0 8px; font-size: 11.5px; }
+  .mobile-rail-btn span { display: none; }
+  .search-wrap { order: 2; flex: 1 1 140px; min-width: 0; }
+  .search-input { height: 32px; padding: 0 28px 0 28px; font-size: 12.5px; }
+  .search-icon { left: 8px; }
+  .search-clear { right: 4px; }
+  .search-kbd { display: none; }
+  .view-seg { order: 3; flex: 0 0 auto; min-height: 32px; padding: 2px; }
+  .sort-seg { order: 4; flex: 0 0 auto; min-height: 32px; padding: 2px; }
+  .ctl-select { order: 5; height: 32px; padding: 0 22px 0 7px; font-size: 11.5px; flex: 1 1 76px; min-width: 0; }
+  .seg-btn { padding: 3px 7px; font-size: 11.5px; }
+  #viewGrid span, #viewIndex span { display: none; }
+
+  .workspace { padding: 8px 10px 12px; gap: 8px; }
+  .module-grid { grid-template-columns: minmax(0, 1fr); }
+  .module-card { min-height: 152px; padding: 11px 12px 0; }
+  .card-lower { margin: 0 -12px; }
+  .card-sub-row { padding: 5px 12px; }
+  .context-band { padding: 9px 12px; gap: 6px; }
+  .context-title { font-size: 22px; }
+  .context-blurb { display: none; }
+  .pager { padding: 10px 12px; }
+  .site-footer { padding: 16px 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div>
-      <h1>Awesome Herdr — Herdr v2 Ecosystem Explorer</h1>
-      <div class="sub">Live search across all <code>herdr-core</code> (<code>hc</code>) and <code>herdr-app</code> projects. <a href="https://github.com/yigitkonur/awesome-herdr">GitHub Repo</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/README.md">Field Guides</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/starter-stacks.md">Starter Stacks</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/skills/awesome-herdr/SKILL.md">Agent Skill</a> &bull; <a href="./catalog.json">JSON API</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/v1/README.md">Classic Herdr v1 (TUI) Archive</a></div>
-    </div>
-    <button id="themeBtn">Toggle Theme</button>
-  </header>
+<a class="skip-link" href="#results-region">Skip to project catalog</a>
 
-  <div class="controls">
-    <input id="q" type="search" placeholder="Search projects, descriptions, repos..." autofocus>
-    <select id="dom"><option value="">All v2 domains</option></select>
-    <select id="sub"><option value="">All subcategories</option></select>
-    <select id="era">
-      <option value="">All eras (v2 + both)</option>
-      <option value="v2">v2 native</option>
-      <option value="both">v2 + v1 (both)</option>
-      <option value="unclear">unclear</option>
-    </select>
-    <select id="minStars">
-      <option value="0">Any stars</option>
-      <option value="1">1+ stars</option>
-      <option value="5">5+ stars</option>
-      <option value="20">20+ stars</option>
-    </select>
+<header class="site-header">
+  <div class="brand-block">
+    <a class="brand-link" href="./" id="brandHome" aria-label="Awesome Herdr, reset filters">
+      <span class="brand-mark" aria-hidden="true">hc</span>
+      <h1 class="brand-title">Awesome Herdr</h1>
+    </a>
+    <span class="brand-sub">Herdr v2 Ecosystem Directory</span>
   </div>
-
-  <div class="stats">
-    <span id="summary">Loading catalog...</span>
-    <span>Tip: Click <strong>Copy prompt</strong> on any layout/mod to paste directly to your Herdr agent.</span>
+  <div class="header-right">
+    <nav class="utility-nav" aria-label="Catalog resources">
+      <a href="https://github.com/yigitkonur/awesome-herdr" target="_blank" rel="noopener">GitHub Repo</a>
+      <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/README.md" target="_blank" rel="noopener">Field Guides</a>
+      <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/starter-stacks.md" target="_blank" rel="noopener">Starter Stacks</a>
+      <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/skills/awesome-herdr/SKILL.md" target="_blank" rel="noopener">Agent Skill</a>
+      <a href="./catalog.json" target="_blank" rel="noopener">JSON API</a>
+      <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/v1/README.md" target="_blank" rel="noopener">v1 Archive</a>
+    </nav>
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="Switch color theme">
+      <svg class="icon" id="themeIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.8A5.5 5.5 0 0 1 6.2 2.5a5.5 5.5 0 1 0 7.3 7.3Z"/></svg>
+      <span id="themeLabel">Dark</span>
+    </button>
+    <div class="sys-badge" id="sysBadge" aria-label="Total verified Herdr v2 projects">V2 &middot; ...</div>
   </div>
+</header>
 
-  <div id="grid" class="grid"></div>
-
-  <div class="pager">
-    <button id="prevBtn">Prev</button>
-    <span id="pageInfo"></span>
-    <button id="nextBtn">Next</button>
-  </div>
+<div class="domain-strip-wrap">
+  <nav class="domain-strip" id="domainStrip" aria-label="Herdr v2 domains">
+    <button type="button" class="dom-tab" data-dom="" aria-pressed="true">
+      <span class="dom-left"><span class="dom-num">ALL</span><span class="dom-label">All v2</span></span>
+      <span class="dom-count" id="allDomCount">...</span>
+    </button>
+  </nav>
 </div>
 
-<script>
-const PAGE_SIZE = 60;
-let allItems = [];
-let domains = [];
-let filtered = [];
-let page = 1;
+<section class="control-bar" aria-label="Search and filter controls">
+  <button type="button" class="mobile-rail-btn" id="mobileRailBtn" aria-expanded="false" aria-controls="subRail" aria-label="Open subcategories">
+    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h8M2 12h10"/></svg>
+    <span>Categories</span>
+  </button>
 
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  <div class="search-wrap">
+    <svg class="icon search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+    <label for="q" class="sr-only">Search projects, repositories, descriptions, or subcategories</label>
+    <input id="q" class="search-input" type="search" placeholder="Search repos, descriptions, mods, layouts, hc skills..." autocomplete="off" spellcheck="false">
+    <button type="button" class="search-clear" id="clearQ" aria-label="Clear search">
+      <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+    </button>
+    <span class="search-kbd" aria-hidden="true">/</span>
+  </div>
 
-async function loadData() {
-  for (const path of ['./catalog.json', '../catalog/index.json']) {
-    try {
-      const r = await fetch(path);
-      if (r.ok) return await r.json();
-    } catch (_) {}
-  }
-  throw new Error('Could not load catalog.json');
-}
+  <div class="seg-group sort-seg" role="group" aria-label="Sort order">
+    <button type="button" class="seg-btn" id="sortStars" data-sort="stars" aria-pressed="true">
+      <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2l1.8 3.7 4.1.6-3 2.9.7 4.1L8 11.4 4.4 13.3l.7-4.1-3-2.9 4.1-.6L8 2z"/></svg>
+      <span>Stars</span>
+    </button>
+    <button type="button" class="seg-btn" id="sortUpdated" data-sort="updated" aria-pressed="false">
+      <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.2l2.2 1.3"/></svg>
+      <span>Updated</span>
+    </button>
+  </div>
 
-function populateDomains() {
-  const domSel = document.getElementById('dom');
-  domains.forEach((d) => {
-    const o = document.createElement('option');
-    o.value = d.number;
-    o.textContent = `${d.number}. ${d.title} (${d.count})`;
-    domSel.appendChild(o);
-  });
-}
+  <label for="era" class="sr-only">Filter by Herdr era</label>
+  <select id="era" class="ctl-select" aria-label="Filter by era">
+    <option value="">Era: All v2</option>
+    <option value="v2">v2 native</option>
+    <option value="both">v2 + v1 (both)</option>
+    <option value="unclear">unclear</option>
+  </select>
 
-function populateSubs() {
-  const domVal = document.getElementById('dom').value;
-  const subSel = document.getElementById('sub');
-  const prev = subSel.value;
-  subSel.innerHTML = '<option value="">All subcategories</option>';
-  domains
-    .filter((d) => !domVal || String(d.number) === domVal)
-    .forEach((d) => d.subcategories.forEach((s) => {
-      const o = document.createElement('option');
-      o.value = s.slug;
-      o.textContent = `${s.title} (${s.count})`;
-      subSel.appendChild(o);
-    }));
-  if ([...subSel.options].some((o) => o.value === prev)) subSel.value = prev;
-}
+  <label for="minStars" class="sr-only">Filter by minimum GitHub stars</label>
+  <select id="minStars" class="ctl-select" aria-label="Minimum stars">
+    <option value="0">Any stars</option>
+    <option value="1">1+ stars</option>
+    <option value="5">5+ stars</option>
+    <option value="20">20+ stars</option>
+    <option value="100">100+ stars</option>
+  </select>
 
-function syncUrl(q, domVal, subVal, eraVal, minStars) {
-  const params = new URLSearchParams();
-  if (q) params.set('q', q);
-  if (domVal) params.set('dom', domVal);
-  if (subVal) params.set('sub', subVal);
-  if (eraVal) params.set('era', eraVal);
-  if (minStars > 0) params.set('stars', String(minStars));
-  const qs = params.toString();
-  const next = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-  history.replaceState(null, '', next);
-}
+  <div class="seg-group view-seg" role="group" aria-label="View density">
+    <button type="button" class="seg-btn ink-active" id="viewGrid" data-view="grid" aria-pressed="true" title="Grid modules (V)" aria-label="Grid view">
+      <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="5" height="5"/><rect x="9" y="2" width="5" height="5"/><rect x="2" y="9" width="5" height="5"/><rect x="9" y="9" width="5" height="5"/></svg>
+      <span>Grid</span>
+    </button>
+    <button type="button" class="seg-btn ink-active" id="viewIndex" data-view="index" aria-pressed="false" title="Compact index rows (V)" aria-label="Index view">
+      <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+      <span>Index</span>
+    </button>
+  </div>
+</section>
 
-function hydrateFromUrl() {
-  const params = new URLSearchParams(window.location.search);
-  if (params.has('q')) document.getElementById('q').value = params.get('q');
-  if (params.has('dom')) {
-    document.getElementById('dom').value = params.get('dom');
-    populateSubs();
-  }
-  if (params.has('sub')) document.getElementById('sub').value = params.get('sub');
-  if (params.has('era')) document.getElementById('era').value = params.get('era');
-  if (params.has('stars')) document.getElementById('minStars').value = params.get('stars');
-}
+<div class="rail-backdrop" id="railBackdrop" aria-hidden="true"></div>
 
-function applyFilters() {
-  const q = document.getElementById('q').value.trim().toLowerCase();
-  const domVal = document.getElementById('dom').value;
-  const subVal = document.getElementById('sub').value;
-  const eraVal = document.getElementById('era').value;
-  const minStars = Number(document.getElementById('minStars').value || 0);
+<div class="workspace">
+  <aside class="rail" id="subRail" aria-label="Subcategory index">
+    <div class="rail-head">
+      <span id="railTitle">SUBCATEGORIES</span>
+      <span id="railCount">135</span>
+      <button type="button" class="rail-close" id="railClose">Close</button>
+    </div>
+    <div class="rail-search-box">
+      <label for="subSearch" class="sr-only">Filter subcategories</label>
+      <input id="subSearch" class="rail-search" type="search" placeholder="Filter subcategories..." autocomplete="off">
+    </div>
+    <div class="rail-quick" aria-label="Quick views">
+      <button type="button" class="quick-chip" id="qOfficial" aria-pressed="false"><span>Official Herdr</span><span>3</span></button>
+      <button type="button" class="quick-chip" id="qRecent" aria-pressed="false"><span>Fresh updates</span><svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.2l2.2 1.3"/></svg></button>
+      <button type="button" class="quick-chip" id="qPopular" aria-pressed="false"><span>20+ stars</span><svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2l1.8 3.7 4.1.6-3 2.9.7 4.1L8 11.4 4.4 13.3l.7-4.1-3-2.9 4.1-.6L8 2z"/></svg></button>
+      <a class="quick-chip" href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/starter-stacks.md" target="_blank" rel="noopener"><span>Starter stacks</span><svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 6 10"/></svg></a>
+    </div>
+    <div class="rail-scroll" id="subList" role="region" aria-label="Subcategory list"></div>
+  </aside>
 
-  syncUrl(document.getElementById('q').value.trim(), domVal, subVal, eraVal, minStars);
-
-  filtered = allItems.filter((it) => {
-    if (domVal && String(it.domNum) !== domVal) return false;
-    if (subVal && it.subSlug !== subVal) return false;
-    if (eraVal && it.era !== eraVal) return false;
-    if ((it.stars || 0) < minStars) return false;
-    if (q && !it.search.includes(q)) return false;
-    return true;
-  });
-  filtered.sort((a, b) => (b.stars || 0) - (a.stars || 0));
-  page = 1;
-  render();
-}
-
-function promptFor(it) {
-  if (it.domNum === 2 || it.domNum === 3) {
-    return `Read ~/.config/herdr-app/AGENTS.md, inspect ${it.url}, and install it if safe.`;
-  }
-  return `Run hc --skill, inspect ${it.url}, and set it up for this workspace.`;
-}
-
-function render() {
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  page = Math.min(page, totalPages);
-  const start = (page - 1) * PAGE_SIZE;
-  const slice = filtered.slice(start, start + PAGE_SIZE);
-
-  document.getElementById('summary').textContent = `Showing ${filtered.length.toLocaleString()} of ${allItems.length.toLocaleString()} Herdr v2 projects`;
-  document.getElementById('pageInfo').textContent = `Page ${page} of ${totalPages}`;
-  document.getElementById('prevBtn').disabled = page <= 1;
-  document.getElementById('nextBtn').disabled = page >= totalPages;
-
-  const grid = document.getElementById('grid');
-  grid.innerHTML = slice.map((it, idx) => `
-    <article class="card">
-      <div>
-        <div class="card-head">
-          <a class="card-title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.label)}</a>
-          <div class="badges">
-            <span class="badge era-${esc(it.era)}">${esc(it.era)}</span>
-            <span class="badge">&#9733; ${it.stars === null ? '—' : it.stars.toLocaleString()}</span>
-          </div>
+  <main class="content-col" id="results-region">
+    <div class="context-band">
+      <div class="context-left">
+        <div class="context-head-row">
+          <span class="ctx-stamp" id="ctxStamp">V2</span>
+          <h2 class="context-title" id="ctxTitle">All Herdr v2 Domains</h2>
+          <span class="context-count" id="summary">Loading catalog...</span>
         </div>
-        <p class="desc">${esc(it.description)}</p>
+        <p class="context-blurb" id="ctxBlurb">Curated plain-English index of herdr-core (hc) orchestrators, Herdr desktop app layouts and mods, MCP bridges, and mobile clients.</p>
       </div>
-      <div class="card-foot">
-        <span>${esc(it.subTitle)}</span>
-        <button class="copy-btn" data-idx="${start + idx}">Copy prompt</button>
+      <div class="context-right">
+        <div class="active-chips" id="activeChips"></div>
+        <span class="kbd-hint" aria-hidden="true"><kbd>/</kbd> search &middot; <kbd>0</kbd>-<kbd>6</kbd> domain &middot; <kbd>V</kbd> view</span>
       </div>
-    </article>
-  `).join('');
+    </div>
 
-  grid.querySelectorAll('.copy-btn').forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      const it = filtered[Number(btn.dataset.idx)];
-      await navigator.clipboard.writeText(promptFor(it));
-      btn.textContent = 'Copied!';
-      setTimeout(() => { btn.textContent = 'Copy prompt'; }, 1200);
+    <div class="results-frame" id="resultsHost" aria-live="polite">
+      <div class="skeleton-grid" aria-hidden="true">
+        <div class="skel-card"><div class="skel-line" style="width:45%"></div><div class="skel-line" style="width:72%"></div><div class="skel-line" style="width:94%"></div><div class="skel-line" style="width:60%"></div></div>
+        <div class="skel-card"><div class="skel-line" style="width:40%"></div><div class="skel-line" style="width:68%"></div><div class="skel-line" style="width:90%"></div><div class="skel-line" style="width:55%"></div></div>
+        <div class="skel-card"><div class="skel-line" style="width:48%"></div><div class="skel-line" style="width:76%"></div><div class="skel-line" style="width:88%"></div><div class="skel-line" style="width:62%"></div></div>
+        <div class="skel-card"><div class="skel-line" style="width:38%"></div><div class="skel-line" style="width:70%"></div><div class="skel-line" style="width:92%"></div><div class="skel-line" style="width:52%"></div></div>
+      </div>
+    </div>
+
+    <nav class="pager" id="pager" aria-label="Catalog pagination">
+      <span class="pager-info" id="pageInfo">Loading...</span>
+      <div class="pager-controls" id="pagerControls"></div>
+    </nav>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div>
+    <h3 class="foot-h">Install Herdr Desktop &amp; herdr-core</h3>
+    <div>The official Herdr desktop app installs <code>herdr-core</code> (<code>hc</code>) and updates itself on macOS, Linux, and Windows.</div>
+    <div class="foot-code">
+      <code id="installCmd">brew install --cask herdr-app</code>
+      <button type="button" class="foot-copy-btn" id="copyInstallBtn">Copy</button>
+    </div>
+  </div>
+  <div>
+    <h3 class="foot-h">Catalog &amp; Guides</h3>
+    <ul class="foot-links">
+      <li><a href="https://github.com/yigitkonur/awesome-herdr" target="_blank" rel="noopener">GitHub Repository</a></li>
+      <li><a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/README.md" target="_blank" rel="noopener">Field Guides</a></li>
+      <li><a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/starter-stacks.md" target="_blank" rel="noopener">Starter Stacks</a></li>
+      <li><a href="https://github.com/yigitkonur/awesome-herdr/blob/main/skills/awesome-herdr/SKILL.md" target="_blank" rel="noopener">Agent Skill</a></li>
+      <li><a href="./catalog.json" target="_blank" rel="noopener">JSON API (catalog.json)</a></li>
+      <li><a href="https://github.com/yigitkonur/awesome-herdr/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Submit a Project</a></li>
+    </ul>
+  </div>
+  <div>
+    <h3 class="foot-h">Official Herdr &amp; Archive</h3>
+    <ul class="foot-links">
+      <li><a href="https://herdr.dev/" target="_blank" rel="noopener">herdr.dev</a></li>
+      <li><a href="https://herdr.dev/download/" target="_blank" rel="noopener">Download Herdr</a></li>
+      <li><a href="https://herdr.dev/gallery/" target="_blank" rel="noopener">Official Gallery</a></li>
+      <li><a href="https://herdr.dev/core/" target="_blank" rel="noopener">herdr-core Docs</a></li>
+      <li><a href="https://herdr.dev/mobile/" target="_blank" rel="noopener">iOS &amp; Android Apps</a></li>
+      <li><a href="https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/v1/README.md" target="_blank" rel="noopener" id="v1FooterLink">Herdr v1 Archive</a></li>
+    </ul>
+  </div>
+</footer>
+
+<dialog class="inspector" id="inspector" aria-labelledby="inspTitle">
+  <div class="insp-head">
+    <div>
+      <h2 class="insp-title" id="inspTitle">owner/repo</h2>
+      <div id="inspPath" style="font-size:12px;color:var(--ink-3);margin-top:3px;"></div>
+    </div>
+    <button type="button" class="insp-close" id="inspClose" aria-label="Close prompt inspector" autofocus>
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+    </button>
+  </div>
+  <div class="insp-body">
+    <div class="insp-metrics">
+      <div class="insp-stat"><span>GitHub Stars</span><strong id="inspStars" style="color:var(--red-text)">0</strong></div>
+      <div class="insp-stat"><span>Last Push</span><strong id="inspUpdated">N/A</strong></div>
+      <div class="insp-stat"><span>Era</span><strong id="inspEra">v2</strong></div>
+    </div>
+
+    <p class="insp-desc" id="inspDesc"></p>
+
+    <div>
+      <div class="insp-sec-h">
+        <span>Agent Install Prompt</span>
+        <div class="prompt-tabs" role="group" aria-label="Prompt mode">
+          <button type="button" class="prompt-tab" id="ptApp" data-pmode="app" aria-pressed="true">herdr-app</button>
+          <button type="button" class="prompt-tab" id="ptHc" data-pmode="hc" aria-pressed="false">hc CLI</button>
+        </div>
+      </div>
+      <pre class="prompt-pre" id="inspPrompt"></pre>
+      <div class="insp-copy-row">
+        <button type="button" class="btn-primary" id="inspCopyBtn">
+          <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9"/><path d="M3 11H2V2h9v1"/></svg>
+          <span id="inspCopyLabel">Copy Prompt to Clipboard</span>
+        </button>
+        <a class="btn-secondary" id="inspGhLink" href="#" target="_blank" rel="noopener">
+          <span>GitHub</span>
+          <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 6 10"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="insp-sec-h"><span>Verified v2 Signals</span><span id="inspEvCount" style="font-family:var(--font-mono);font-size:11px;font-weight:500;"></span></h3>
+      <ul class="ev-list" id="inspEvidence"></ul>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const PAGE_SIZE = 60;
+  const DOMAIN_SHORT = {
+    1: 'Orchestrate',
+    2: 'Layouts & Themes',
+    3: 'Mods & Panels',
+    4: 'Status & MCP',
+    5: 'Worktrees & IDEs',
+    6: 'Apps & Install'
+  };
+
+  const EVIDENCE_MAP = {
+    '+text:herdr_app': { tag: 'app', label: 'References Herdr desktop app' },
+    '+topic:herdr-app': { tag: 'app', label: 'Tagged herdr-app on GitHub' },
+    '+tree:app_mod_files': { tag: 'mod', label: 'Contains Herdr app mod files (mod.json / mods/)' },
+    '+topic:herdr-mod': { tag: 'mod', label: 'Tagged herdr-mod on GitHub' },
+    '+tree:layouts/*.json': { tag: 'layout', label: 'Includes Herdr layout JSON files' },
+    '+topic:herdr-layout': { tag: 'layout', label: 'Tagged herdr-layout on GitHub' },
+    '+text:hc_cmd': { tag: 'hc', label: 'Uses herdr-core (hc) CLI commands' },
+    '+text:hc_env': { tag: 'hc', label: 'Reads HC_* runtime environment variables' },
+    '+text:herdr_core': { tag: 'core', label: 'Integrates with herdr-core runtime' },
+    '+topic:herdr-core': { tag: 'core', label: 'Tagged herdr-core on GitHub' },
+    '+topic:hc': { tag: 'hc', label: 'Tagged hc on GitHub' },
+    '-text:herdr_tui_cmd': { tag: 'v1-compat', label: 'Also supports Herdr v1 TUI CLI' },
+    '-topic:herdr-plugin': { tag: 'v1-compat', label: 'Also tagged herdr-plugin (v1)' },
+    '-tree:herdr-plugin.toml': { tag: 'v1-compat', label: 'Also ships herdr-plugin.toml (v1)' },
+    '-text:herdr_tui_text': { tag: 'v1-compat', label: 'Also mentions Herdr v1 TUI' },
+    '-text:herdr_tui_env': { tag: 'v1-compat', label: 'Also reads v1 HERDR_* env vars' },
+    '-text:herdr_sock_cfg': { tag: 'v1-compat', label: 'Also uses v1 herdr.sock config' },
+    '-text:herdr_plugin_toml': { tag: 'v1-compat', label: 'Also references herdr-plugin.toml' }
+  };
+
+  const SVG = {
+    star: '<svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" fill-opacity="0.2" d="M8 2l1.8 3.7 4.1.6-3 2.9.7 4.1L8 11.4 4.4 13.3l.7-4.1-3-2.9 4.1-.6L8 2z"/></svg>',
+    copy: '<svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9"/><path d="M3 11H2V2h9v1"/></svg>',
+    check: '<svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>',
+    inspect: '<svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5 6 8l-3.5 3.5M7.5 11.5h6"/></svg>',
+    sun: '<circle cx="8" cy="8" r="3"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M12.6 3.4l-1.4 1.4M4.8 11.2l-1.4 1.4"/>',
+    moon: '<path d="M13.5 9.8A5.5 5.5 0 0 1 6.2 2.5a5.5 5.5 0 1 0 7.3 7.3Z"/>'
+  };
+
+  const state = {
+    q: '',
+    dom: '',
+    sub: '',
+    era: '',
+    minStars: 0,
+    sort: 'stars',
+    view: 'grid',
+    page: 1,
+    subQuery: '',
+    inspected: null,
+    promptMode: 'app',
+    initialInspect: ''
+  };
+
+  let domains = [];
+  let allItems = [];
+  let filtered = [];
+  let v1Total = 0;
+  let maxPushMs = Date.now();
+  let toastTimer = null;
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function showToast(msg) {
+    const el = $('toast');
+    el.textContent = msg;
+    el.classList.add('visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('visible'), 2200);
+  }
+
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (_) {}
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (_) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function promptFor(it, mode) {
+    const useApp = mode ? mode === 'app' : (it.domNum === 2 || it.domNum === 3);
+    if (useApp) {
+      return `Read ~/.config/herdr-app/AGENTS.md, inspect ${it.url}, and install it if safe.`;
+    }
+    return `Run hc --skill, inspect ${it.url}, and set it up for this workspace.`;
+  }
+
+  function deriveTags(evidence) {
+    const seen = new Set();
+    const out = [];
+    for (const raw of (evidence || [])) {
+      const m = EVIDENCE_MAP[raw];
+      if (!m || m.tag === 'v1-compat' || seen.has(m.tag)) continue;
+      seen.add(m.tag);
+      out.push(m.tag);
+      if (out.length === 2) break;
+    }
+    return out;
+  }
+
+  function formatAge(ms) {
+    if (!ms) return 'N/A';
+    const diffDays = Math.max(0, Math.floor((maxPushMs - ms) / 86400000));
+    if (diffDays === 0) return 'today';
+    if (diffDays < 30) return `${diffDays}d`;
+    const months = Math.floor(diffDays / 30);
+    if (months < 12) return `${months}mo`;
+    return `${Math.floor(months / 12)}y`;
+  }
+
+  function formatRepoHtml(label) {
+    const slash = label.indexOf('/');
+    if (slash === -1) return esc(label);
+    return `<span class="repo-owner">${esc(label.slice(0, slash + 1))}</span>${esc(label.slice(slash + 1))}`;
+  }
+
+  function updateThemeUi() {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    $('themeIcon').innerHTML = isDark ? SVG.sun : SVG.moon;
+    $('themeLabel').textContent = isDark ? 'Light' : 'Dark';
+    $('themeBtn').setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+
+  function syncUrl() {
+    const p = new URLSearchParams();
+    if (state.q.trim()) p.set('q', state.q.trim());
+    if (state.dom) p.set('dom', state.dom);
+    if (state.sub) p.set('sub', state.sub);
+    if (state.era) p.set('era', state.era);
+    if (state.minStars > 0) p.set('stars', String(state.minStars));
+    if (state.sort !== 'stars') p.set('sort', state.sort);
+    if (state.view !== 'grid') p.set('view', state.view);
+    const qs = p.toString();
+    const next = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    history.replaceState(null, '', next);
+  }
+
+  function hydrateFromUrl() {
+    const p = new URLSearchParams(window.location.search);
+    if (p.has('q')) state.q = p.get('q') || '';
+    if (p.has('dom')) state.dom = p.get('dom') || '';
+    if (p.has('sub')) state.sub = p.get('sub') || '';
+    if (p.has('era')) state.era = p.get('era') || '';
+    if (p.has('stars')) state.minStars = Number(p.get('stars')) || 0;
+    if (p.get('sort') === 'updated') state.sort = 'updated';
+    if (p.get('view') === 'index') state.view = 'index';
+    if (p.has('inspect')) state.initialInspect = p.get('inspect') || '';
+
+    $('q').value = state.q;
+    $('era').value = state.era;
+    $('minStars').value = String(state.minStars);
+    syncControlUi();
+  }
+
+  function syncControlUi() {
+    $('clearQ').classList.toggle('visible', state.q.length > 0);
+    $('sortStars').setAttribute('aria-pressed', String(state.sort === 'stars'));
+    $('sortUpdated').setAttribute('aria-pressed', String(state.sort === 'updated'));
+    $('viewGrid').setAttribute('aria-pressed', String(state.view === 'grid'));
+    $('viewIndex').setAttribute('aria-pressed', String(state.view === 'index'));
+    $('qOfficial').setAttribute('aria-pressed', String(state.sub === 'official-herdr-projects-and-skill'));
+    $('qRecent').setAttribute('aria-pressed', String(state.sort === 'updated'));
+    $('qPopular').setAttribute('aria-pressed', String(state.minStars >= 20));
+
+    $('domainStrip').querySelectorAll('.dom-tab').forEach((btn) => {
+      btn.setAttribute('aria-pressed', String(btn.dataset.dom === state.dom));
     });
-  });
-}
+  }
 
-document.getElementById('themeBtn').addEventListener('click', () => {
-  const r = document.documentElement;
-  r.setAttribute('data-theme', r.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-});
-document.getElementById('q').addEventListener('input', applyFilters);
-document.getElementById('dom').addEventListener('change', () => { populateSubs(); applyFilters(); });
-document.getElementById('sub').addEventListener('change', applyFilters);
-document.getElementById('era').addEventListener('change', applyFilters);
-document.getElementById('minStars').addEventListener('change', applyFilters);
-document.getElementById('prevBtn').addEventListener('click', () => { page--; render(); window.scrollTo(0, 0); });
-document.getElementById('nextBtn').addEventListener('click', () => { page++; render(); window.scrollTo(0, 0); });
+  function buildDomainStrip() {
+    const strip = $('domainStrip');
+    $('allDomCount').textContent = allItems.length.toLocaleString();
+    $('sysBadge').textContent = `V2 · ${allItems.length.toLocaleString()}`;
+    if (v1Total > 0) {
+      $('v1FooterLink').textContent = `Herdr v1 Archive (${v1Total.toLocaleString()})`;
+    }
 
-loadData().then((data) => {
-  domains = data.domains;
-  allItems = [];
-  for (const d of domains) {
-    for (const s of d.subcategories) {
-      for (const p of s.projects) {
-        allItems.push({
-          ...p,
-          domNum: d.number,
-          domTitle: d.title,
-          subTitle: s.title,
-          subSlug: s.slug,
-          search: `${p.label} ${p.description} ${s.title} ${d.title}`.toLowerCase(),
-        });
+    domains.forEach((d) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'dom-tab';
+      btn.dataset.dom = String(d.number);
+      btn.setAttribute('aria-pressed', 'false');
+      btn.title = `${d.number}. ${d.title} (${d.count} projects) — shortcut ${d.number}`;
+      const numStr = String(d.number).padStart(2, '0');
+      btn.innerHTML = `
+        <span class="dom-left">
+          <span class="dom-num">${numStr}</span>
+          <span class="dom-label">${esc(DOMAIN_SHORT[d.number] || d.title)}</span>
+        </span>
+        <span class="dom-count">${d.count.toLocaleString()}</span>
+      `;
+      btn.addEventListener('click', () => {
+        const nextDom = state.dom === String(d.number) ? '' : String(d.number);
+        selectDomain(nextDom);
+      });
+      strip.appendChild(btn);
+    });
+
+    strip.querySelector('[data-dom=""]').addEventListener('click', () => selectDomain(''));
+  }
+
+  function selectDomain(domStr) {
+    state.dom = domStr;
+    if (state.sub && domStr) {
+      const domObj = domains.find((d) => String(d.number) === domStr);
+      if (!domObj || !domObj.subcategories.some((s) => s.slug === state.sub)) {
+        state.sub = '';
       }
     }
+    state.page = 1;
+    renderSubRail();
+    applyFilters();
   }
-  populateDomains();
-  populateSubs();
-  hydrateFromUrl();
-  applyFilters();
-}).catch((err) => {
-  document.getElementById('summary').textContent = `Error: ${err.message}. Serve via local HTTP or GitHub Pages.`;
-});
+
+  function selectSub(slug, domNum) {
+    if (state.sub === slug) {
+      state.sub = '';
+    } else {
+      state.sub = slug;
+      if (domNum) state.dom = String(domNum);
+    }
+    state.page = 1;
+    closeMobileRail();
+    renderSubRail();
+    applyFilters();
+  }
+
+  function renderSubRail() {
+    const host = $('subList');
+    const sq = state.subQuery.trim().toLowerCase();
+    const visibleDoms = state.dom
+      ? domains.filter((d) => String(d.number) === state.dom)
+      : domains;
+
+    let totalSubs = 0;
+    const parts = [];
+
+    if (!sq) {
+      const scopeCount = state.dom
+        ? (visibleDoms[0] ? visibleDoms[0].count : 0)
+        : allItems.length;
+      const scopeLabel = state.dom && visibleDoms[0]
+        ? `All in 0${visibleDoms[0].number}`
+        : 'All subcategories';
+      parts.push(`
+        <button type="button" class="sub-btn" data-sub="" aria-pressed="${state.sub === ''}">
+          <span>${esc(scopeLabel)}</span>
+          <span class="sub-cnt">${scopeCount.toLocaleString()}</span>
+        </button>
+      `);
+    }
+
+    for (const d of visibleDoms) {
+      const matchingSubs = d.subcategories.filter((s) =>
+        !sq || s.title.toLowerCase().includes(sq) || s.blurb.toLowerCase().includes(sq)
+      );
+      if (!matchingSubs.length) continue;
+      totalSubs += matchingSubs.length;
+      if (!state.dom) {
+        parts.push(`<div class="rail-group-hdr">0${d.number} &middot; ${esc(DOMAIN_SHORT[d.number] || d.title)}</div>`);
+      }
+      for (const s of matchingSubs) {
+        parts.push(`
+          <button type="button" class="sub-btn" data-sub="${esc(s.slug)}" data-dom="${d.number}" aria-pressed="${state.sub === s.slug}">
+            <span>${esc(s.title)}</span>
+            <span class="sub-cnt">${s.count}</span>
+          </button>
+        `);
+      }
+    }
+
+    $('railTitle').textContent = state.dom ? `DOMAIN 0${state.dom} SUBS` : 'SUBCATEGORIES';
+    $('railCount').textContent = String(totalSubs);
+
+    if (!parts.length) {
+      host.innerHTML = `<div style="padding:16px 12px;font-size:12px;color:var(--ink-3);">No subcategories match "${esc(state.subQuery)}".</div>`;
+      return;
+    }
+
+    host.innerHTML = parts.join('');
+    host.querySelectorAll('.sub-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const slug = btn.dataset.sub;
+        if (!slug) {
+          state.sub = '';
+          state.page = 1;
+          closeMobileRail();
+          renderSubRail();
+          applyFilters();
+        } else {
+          selectSub(slug, btn.dataset.dom);
+        }
+      });
+    });
+  }
+
+  function renderContextBand() {
+    const domObj = state.dom ? domains.find((d) => String(d.number) === state.dom) : null;
+    let subObj = null;
+    if (state.sub) {
+      for (const d of domains) {
+        const hit = d.subcategories.find((s) => s.slug === state.sub);
+        if (hit) { subObj = hit; break; }
+      }
+    }
+
+    if (subObj) {
+      $('ctxStamp').textContent = domObj ? `0${domObj.number}` : 'SUB';
+      $('ctxTitle').textContent = subObj.title;
+      $('ctxBlurb').textContent = subObj.blurb || (domObj ? domObj.blurb : '');
+    } else if (domObj) {
+      $('ctxStamp').textContent = `0${domObj.number}`;
+      $('ctxTitle').textContent = domObj.title;
+      $('ctxBlurb').textContent = domObj.blurb || '';
+    } else {
+      $('ctxStamp').textContent = 'V2';
+      $('ctxTitle').textContent = 'All Herdr v2 Domains';
+      $('ctxBlurb').textContent = 'Curated plain-English index of herdr-core (hc) orchestrators, Herdr desktop app layouts and mods, MCP bridges, and mobile clients.';
+    }
+
+    $('summary').innerHTML = `Showing <strong>${filtered.length.toLocaleString()}</strong> of ${allItems.length.toLocaleString()} v2 projects`;
+
+    const chips = [];
+    if (state.q.trim()) chips.push({ k: 'q', label: `Query: "${state.q.trim()}"` });
+    if (state.dom && domObj) chips.push({ k: 'dom', label: `0${domObj.number} ${DOMAIN_SHORT[domObj.number]}` });
+    if (state.sub && subObj) chips.push({ k: 'sub', label: subObj.title });
+    if (state.era) chips.push({ k: 'era', label: `Era: ${state.era}` });
+    if (state.minStars > 0) chips.push({ k: 'stars', label: `${state.minStars}+ stars` });
+
+    const host = $('activeChips');
+    if (!chips.length) {
+      host.innerHTML = '';
+      return;
+    }
+
+    host.innerHTML = chips.map((c) => `
+      <button type="button" class="filter-chip" data-clear="${c.k}" title="Remove filter">
+        <span>${esc(c.label)}</span>
+        <span aria-hidden="true">&times;</span>
+      </button>
+    `).join('') + `<button type="button" class="reset-btn" id="resetAllBtn">Reset</button>`;
+
+    host.querySelectorAll('[data-clear]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.clear;
+        if (k === 'q') { state.q = ''; $('q').value = ''; }
+        if (k === 'dom') { state.dom = ''; state.sub = ''; }
+        if (k === 'sub') { state.sub = ''; }
+        if (k === 'era') { state.era = ''; $('era').value = ''; }
+        if (k === 'stars') { state.minStars = 0; $('minStars').value = '0'; }
+        state.page = 1;
+        renderSubRail();
+        applyFilters();
+      });
+    });
+
+    $('resetAllBtn').addEventListener('click', resetAll);
+  }
+
+  function resetAll() {
+    state.q = '';
+    state.dom = '';
+    state.sub = '';
+    state.era = '';
+    state.minStars = 0;
+    state.page = 1;
+    $('q').value = '';
+    $('era').value = '';
+    $('minStars').value = '0';
+    renderSubRail();
+    applyFilters();
+  }
+
+  function applyFilters() {
+    const q = state.q.trim().toLowerCase();
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+
+    filtered = allItems.filter((it) => {
+      if (state.dom && String(it.domNum) !== state.dom) return false;
+      if (state.sub && it.subSlug !== state.sub) return false;
+      if (state.era && it.era !== state.era) return false;
+      if ((it.stars || 0) < state.minStars) return false;
+      for (const t of terms) {
+        if (!it.search.includes(t)) return false;
+      }
+      return true;
+    });
+
+    if (state.sort === 'updated') {
+      filtered.sort((a, b) => (b.pushedMs - a.pushedMs) || ((b.stars || 0) - (a.stars || 0)));
+    } else {
+      filtered.sort((a, b) => ((b.stars || 0) - (a.stars || 0)) || (b.pushedMs - a.pushedMs));
+    }
+
+    syncControlUi();
+    syncUrl();
+    renderContextBand();
+    renderResults();
+  }
+
+  function renderResults() {
+    const host = $('resultsHost');
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    state.page = Math.min(Math.max(1, state.page), totalPages);
+
+    if (filtered.length === 0) {
+      host.innerHTML = `
+        <div class="empty-state">
+          <h2>No matching Herdr v2 projects</h2>
+          <p>No entries matched your current filter combination. Clear the search query or widen domain, era, and star thresholds to browse all ${allItems.length.toLocaleString()} verified tools.</p>
+          <div class="state-actions">
+            <button type="button" class="btn-primary" id="emptyReset">Reset all filters</button>
+            ${state.q ? '<button type="button" class="btn-secondary" id="emptyClearQ">Clear search query</button>' : ''}
+          </div>
+        </div>
+      `;
+      $('emptyReset').addEventListener('click', resetAll);
+      const cq = $('emptyClearQ');
+      if (cq) cq.addEventListener('click', () => { state.q = ''; $('q').value = ''; applyFilters(); });
+      renderPager(0, 1);
+      return;
+    }
+
+    const start = (state.page - 1) * PAGE_SIZE;
+    const slice = filtered.slice(start, start + PAGE_SIZE);
+
+    if (state.view === 'index') {
+      host.innerHTML = `
+        <div class="index-wrap">
+          <table class="index-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Repository</th>
+                <th>What it does</th>
+                <th>Signals</th>
+                <th style="text-align:right">Updated</th>
+                <th style="text-align:right">Stars</th>
+                <th style="text-align:right">Agent Prompt</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${slice.map((it, idx) => {
+                const rank = start + idx + 1;
+                const tags = it.tags.map((t) => `<span class="ev-tag">${esc(t)}</span>`).join('');
+                return `
+                  <tr>
+                    <td class="idx-num">${rank}</td>
+                    <td class="idx-repo">
+                      <a class="card-repo" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoHtml(it.label)}</a>
+                      <span class="idx-sub" title="${esc(it.subTitle)}">${esc(it.subTitle)}</span>
+                    </td>
+                    <td class="idx-desc">${esc(it.description)}</td>
+                    <td class="idx-tags">
+                      <span class="card-badges">
+                        <span class="era-tag era-${esc(it.era)}">${esc(it.era)}</span>
+                        ${tags}
+                      </span>
+                    </td>
+                    <td class="idx-age" title="${esc(it.pushed_at || '')}">${esc(it.ageLabel)}</td>
+                    <td class="idx-stars"><span class="star-val">${SVG.star} ${it.stars === null ? '0' : it.stars.toLocaleString()}</span></td>
+                    <td class="idx-act">
+                      <span class="idx-actions">
+                        <button type="button" class="act-inspect" data-inspect="${start + idx}" title="Inspect agent prompt &amp; signals" aria-label="Inspect ${esc(it.label)}">${SVG.inspect}<span>Inspect</span></button>
+                        <button type="button" class="act-copy" data-copy="${start + idx}">${SVG.copy}<span>Copy</span></button>
+                      </span>
+                    </td>
+                  </tr>
+                `;
+              }).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    } else {
+      host.innerHTML = `
+        <div class="module-grid">
+          ${slice.map((it, idx) => {
+            const tags = it.tags.map((t) => `<span class="ev-tag">${esc(t)}</span>`).join('');
+            return `
+              <article class="module-card">
+                <div class="card-main">
+                  <div class="card-top">
+                    <div class="card-badges">
+                      <span class="era-tag era-${esc(it.era)}">${esc(it.era)}</span>
+                      ${tags}
+                    </div>
+                    <div class="card-metrics">
+                      <span class="age-val" title="Last pushed ${esc(it.pushed_at || 'unknown')}">${esc(it.ageLabel)}</span>
+                      <span class="star-val" aria-label="${it.stars === null ? 'No stars' : it.stars + ' GitHub stars'}">${SVG.star} ${it.stars === null ? '0' : it.stars.toLocaleString()}</span>
+                    </div>
+                  </div>
+                  <a class="card-repo" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoHtml(it.label)}</a>
+                  <p class="card-desc">${esc(it.description)}</p>
+                </div>
+                <div class="card-lower">
+                  <div class="card-sub-row">
+                    <button type="button" class="card-sub-btn" data-sub-jump="${esc(it.subSlug)}" data-dom-jump="${it.domNum}" title="Filter to ${esc(it.subTitle)}">${esc(it.subTitle)}</button>
+                  </div>
+                  <div class="card-foot">
+                    <button type="button" class="act-inspect" data-inspect="${start + idx}" title="Inspect prompt &amp; signals" aria-label="Inspect ${esc(it.label)}">${SVG.inspect}<span>Inspect</span></button>
+                    <button type="button" class="act-copy" data-copy="${start + idx}">${SVG.copy}<span>Copy prompt</span></button>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    host.querySelectorAll('[data-copy]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const it = filtered[Number(btn.dataset.copy)];
+        if (!it) return;
+        const ok = await copyText(promptFor(it));
+        if (ok) {
+          const prev = btn.innerHTML;
+          btn.classList.add('copied');
+          btn.innerHTML = `${SVG.check}<span>Copied</span>`;
+          showToast(`Copied agent prompt for ${it.label}`);
+          setTimeout(() => {
+            btn.classList.remove('copied');
+            btn.innerHTML = prev;
+          }, 1300);
+        }
+      });
+    });
+
+    host.querySelectorAll('[data-inspect]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const it = filtered[Number(btn.dataset.inspect)];
+        if (it) openInspector(it);
+      });
+    });
+
+    host.querySelectorAll('[data-sub-jump]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectSub(btn.dataset.subJump, btn.dataset.domJump);
+      });
+    });
+
+    renderPager(filtered.length, totalPages);
+  }
+
+  function renderPager(total, totalPages) {
+    const info = $('pageInfo');
+    const ctrls = $('pagerControls');
+
+    if (total === 0) {
+      info.textContent = '0 results';
+      ctrls.innerHTML = '';
+      return;
+    }
+
+    const start = (state.page - 1) * PAGE_SIZE + 1;
+    const end = Math.min(total, state.page * PAGE_SIZE);
+    info.textContent = `Items ${start.toLocaleString()}–${end.toLocaleString()} of ${total.toLocaleString()} · Page ${state.page} / ${totalPages}`;
+
+    const pages = new Set([1, totalPages, state.page, state.page - 1, state.page + 1]);
+    const sorted = [...pages].filter((n) => n >= 1 && n <= totalPages).sort((a, b) => a - b);
+
+    let html = `<button type="button" class="pg-btn" data-pg="${state.page - 1}" ${state.page <= 1 ? 'disabled' : ''}>Prev</button>`;
+    let prev = 0;
+    for (const n of sorted) {
+      if (prev && n - prev > 1) html += `<span class="pg-ellipsis">&hellip;</span>`;
+      html += `<button type="button" class="pg-btn" data-pg="${n}" ${n === state.page ? 'aria-current="page"' : ''}>${n}</button>`;
+      prev = n;
+    }
+    html += `<button type="button" class="pg-btn" data-pg="${state.page + 1}" ${state.page >= totalPages ? 'disabled' : ''}>Next</button>`;
+
+    ctrls.innerHTML = html;
+    ctrls.querySelectorAll('[data-pg]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = Number(btn.dataset.pg);
+        if (target >= 1 && target <= totalPages && target !== state.page) {
+          state.page = target;
+          renderResults();
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        }
+      });
+    });
+  }
+
+  function openInspector(it) {
+    state.inspected = it;
+    state.promptMode = (it.domNum === 2 || it.domNum === 3) ? 'app' : 'hc';
+
+    $('inspTitle').textContent = it.label;
+    $('inspPath').textContent = `0${it.domNum} ${it.domTitle} / ${it.subTitle}`;
+    $('inspStars').textContent = it.stars === null ? '0' : it.stars.toLocaleString();
+    $('inspUpdated').textContent = it.pushed_at ? it.pushed_at.slice(0, 10) : 'N/A';
+    $('inspEra').textContent = it.era;
+    $('inspDesc').textContent = it.description;
+    $('inspGhLink').href = it.url;
+
+    const evs = it.evidence || [];
+    $('inspEvCount').textContent = `${evs.length} signals`;
+    $('inspEvidence').innerHTML = evs.length
+      ? evs.map((raw) => {
+          const info = EVIDENCE_MAP[raw];
+          return `<li><span>${esc(info ? info.label : raw)}</span><code class="ev-raw">${esc(raw)}</code></li>`;
+        }).join('')
+      : `<li><span>Listed in verified Herdr v2 catalog</span><code class="ev-raw">catalog/0${it.domNum}</code></li>`;
+
+    updateInspectorPrompt();
+
+    const dlg = $('inspector');
+    if (typeof dlg.showModal === 'function') {
+      if (!dlg.open) dlg.showModal();
+    } else {
+      dlg.setAttribute('open', '');
+    }
+  }
+
+  function updateInspectorPrompt() {
+    if (!state.inspected) return;
+    $('ptApp').setAttribute('aria-pressed', String(state.promptMode === 'app'));
+    $('ptHc').setAttribute('aria-pressed', String(state.promptMode === 'hc'));
+    $('inspPrompt').textContent = promptFor(state.inspected, state.promptMode);
+  }
+
+  function openMobileRail() {
+    $('subRail').classList.add('open');
+    $('railBackdrop').classList.add('open');
+    $('mobileRailBtn').setAttribute('aria-expanded', 'true');
+  }
+
+  function closeMobileRail() {
+    $('subRail').classList.remove('open');
+    $('railBackdrop').classList.remove('open');
+    $('mobileRailBtn').setAttribute('aria-expanded', 'false');
+  }
+
+  async function loadData() {
+    for (const path of ['./catalog.json', '../catalog/index.json']) {
+      try {
+        const r = await fetch(path);
+        if (r.ok) return await r.json();
+      } catch (_) {}
+    }
+    throw new Error('Could not fetch catalog.json');
+  }
+
+  function bindEvents() {
+    $('themeBtn').addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('awesome-herdr-theme', next); } catch (_) {}
+      updateThemeUi();
+    });
+
+    $('brandHome').addEventListener('click', (e) => {
+      e.preventDefault();
+      resetAll();
+    });
+
+    $('q').addEventListener('input', (e) => {
+      state.q = e.target.value;
+      state.page = 1;
+      applyFilters();
+    });
+
+    $('clearQ').addEventListener('click', () => {
+      state.q = '';
+      $('q').value = '';
+      $('q').focus();
+      state.page = 1;
+      applyFilters();
+    });
+
+    $('sortStars').addEventListener('click', () => { state.sort = 'stars'; state.page = 1; applyFilters(); });
+    $('sortUpdated').addEventListener('click', () => { state.sort = 'updated'; state.page = 1; applyFilters(); });
+
+    $('era').addEventListener('change', (e) => { state.era = e.target.value; state.page = 1; applyFilters(); });
+    $('minStars').addEventListener('change', (e) => { state.minStars = Number(e.target.value) || 0; state.page = 1; applyFilters(); });
+
+    $('viewGrid').addEventListener('click', () => { state.view = 'grid'; syncControlUi(); syncUrl(); renderResults(); });
+    $('viewIndex').addEventListener('click', () => { state.view = 'index'; syncControlUi(); syncUrl(); renderResults(); });
+
+    $('subSearch').addEventListener('input', (e) => {
+      state.subQuery = e.target.value;
+      renderSubRail();
+    });
+
+    $('qOfficial').addEventListener('click', () => {
+      selectSub('official-herdr-projects-and-skill', 1);
+    });
+    $('qRecent').addEventListener('click', () => {
+      state.sort = state.sort === 'updated' ? 'stars' : 'updated';
+      state.page = 1;
+      applyFilters();
+    });
+    $('qPopular').addEventListener('click', () => {
+      state.minStars = state.minStars >= 20 ? 0 : 20;
+      $('minStars').value = String(state.minStars);
+      state.page = 1;
+      applyFilters();
+    });
+
+    $('mobileRailBtn').addEventListener('click', openMobileRail);
+    $('railClose').addEventListener('click', closeMobileRail);
+    $('railBackdrop').addEventListener('click', closeMobileRail);
+
+    $('inspClose').addEventListener('click', () => $('inspector').close());
+    $('inspector').addEventListener('click', (e) => {
+      if (e.target === $('inspector')) $('inspector').close();
+    });
+    $('ptApp').addEventListener('click', () => { state.promptMode = 'app'; updateInspectorPrompt(); });
+    $('ptHc').addEventListener('click', () => { state.promptMode = 'hc'; updateInspectorPrompt(); });
+
+    $('inspCopyBtn').addEventListener('click', async () => {
+      const txt = $('inspPrompt').textContent;
+      if (await copyText(txt)) {
+        $('inspCopyLabel').textContent = 'Copied to Clipboard';
+        showToast(`Copied ${state.promptMode === 'app' ? 'herdr-app' : 'hc CLI'} prompt for ${state.inspected.label}`);
+        setTimeout(() => { $('inspCopyLabel').textContent = 'Copy Prompt to Clipboard'; }, 1400);
+      }
+    });
+
+    $('copyInstallBtn').addEventListener('click', async () => {
+      if (await copyText($('installCmd').textContent)) {
+        $('copyInstallBtn').textContent = 'Copied';
+        showToast('Copied brew install --cask herdr-app');
+        setTimeout(() => { $('copyInstallBtn').textContent = 'Copy'; }, 1300);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      const inInput = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+
+      if (e.key === '/' && !inInput && !$('inspector').open) {
+        e.preventDefault();
+        $('q').focus();
+        $('q').select();
+        return;
+      }
+
+      if (e.key === 'Escape') {
+        if ($('subRail').classList.contains('open')) {
+          closeMobileRail();
+          return;
+        }
+        if (document.activeElement === $('q') && state.q) {
+          state.q = '';
+          $('q').value = '';
+          applyFilters();
+          return;
+        }
+      }
+
+      if (inInput || $('inspector').open || e.metaKey || e.ctrlKey || e.altKey) return;
+
+      if (e.key === '0') { selectDomain(''); }
+      else if (e.key >= '1' && e.key <= '6') { selectDomain(e.key); }
+      else if (e.key.toLowerCase() === 'v') {
+        state.view = state.view === 'grid' ? 'index' : 'grid';
+        syncControlUi();
+        syncUrl();
+        renderResults();
+      }
+    });
+  }
+
+  async function init() {
+    updateThemeUi();
+    bindEvents();
+    try {
+      const data = await loadData();
+      domains = data.domains || [];
+      v1Total = data.v1_total || 0;
+      allItems = [];
+      let newest = 0;
+
+      for (const d of domains) {
+        for (const s of d.subcategories) {
+          for (const p of s.projects) {
+            const ms = p.pushed_at ? Date.parse(p.pushed_at) : 0;
+            if (ms > newest) newest = ms;
+            allItems.push({
+              ...p,
+              domNum: d.number,
+              domTitle: d.title,
+              subTitle: s.title,
+              subSlug: s.slug,
+              pushedMs: ms || 0,
+              tags: deriveTags(p.evidence),
+              search: `${p.label} ${p.description} ${s.title} ${d.title} ${(p.evidence || []).join(' ')}`.toLowerCase()
+            });
+          }
+        }
+      }
+      if (newest > 0) maxPushMs = newest;
+      for (const it of allItems) it.ageLabel = formatAge(it.pushedMs);
+
+      buildDomainStrip();
+      hydrateFromUrl();
+      renderSubRail();
+      applyFilters();
+
+      if (state.initialInspect) {
+        const target = allItems.find((x) => x.label.toLowerCase() === state.initialInspect.toLowerCase()) || filtered[0];
+        if (target) openInspector(target);
+      }
+    } catch (err) {
+      $('summary').textContent = 'Catalog unavailable';
+      $('resultsHost').innerHTML = `
+        <div class="error-state">
+          <h2>Could not load catalog.json</h2>
+          <p>${esc(err.message)}. Serve this folder over local HTTP (for example <code>python3 -m http.server</code>) or open the deployed GitHub Pages URL.</p>
+          <div class="state-actions">
+            <button type="button" class="btn-primary" id="retryBtn">Retry fetch</button>
+          </div>
+        </div>
+      `;
+      $('retryBtn').addEventListener('click', () => window.location.reload());
+    }
+  }
+
+  init();
+})();
 </script>
 </body>
 </html>

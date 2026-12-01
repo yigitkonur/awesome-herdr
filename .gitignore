@@ -2,8 +2,11 @@
 node_modules/
 .tmp/
 scratch/
+.impeccable/reference/
 *.json
 !catalog/index.json
+!.impeccable/config.json
+!.impeccable/design.json
 !.agent/**/*.json
 !.agents/**/*.json
 !.claude/skills/**/*.json

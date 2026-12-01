@@ -19,7 +19,8 @@ body { margin:0; padding:24px; background:var(--bg); color:var(--text); font:14p
 header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:18px; }
 h1 { margin:0; font-size:22px; }
 .sub { color:var(--muted); font-size:13px; margin-top:4px; }
-.controls { display:grid; grid-template-columns:2fr 1.2fr 1.2fr .8fr .8fr; gap:10px; margin-bottom:16px; }
+.controls { display:grid; grid-template-columns:1.6fr 1.1fr 1.3fr .8fr .7fr; gap:10px; margin-bottom:16px; }
+.controls > * { min-width:0; width:100%; }
 @media (max-width:860px){ .controls{ grid-template-columns:1fr 1fr; } }
 input, select, button {
   background:var(--surface); color:var(--text); border:1px solid var(--border);
@@ -43,7 +44,7 @@ button:hover { border-color:var(--accent); }
 .era-unclear { color:var(--unclear); }
 .desc { margin:0; font-size:13px; color:var(--text); }
 .card-foot { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12px; color:var(--muted); }
-.copy-btn { padding:4px 8px; font-size:11px; }
+.copy-btn { padding:4px 8px; font-size:11px; white-space:nowrap; flex-shrink:0; }
 .pager { display:flex; justify-content:center; align-items:center; gap:12px; margin-top:20px; }
 a { color:var(--accent); }
 </style>

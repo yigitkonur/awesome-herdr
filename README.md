@@ -127,11 +127,11 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Herdr app games, timers and break-time extras (12)](#herdr-app-games-timers-and-break-time-extras)
    - [Herdr app mail, calendar, chat and watchlist panels (13)](#herdr-app-mail-calendar-chat-and-watchlist-panels)
    - [Herdr app mod managers, updaters and launchers (17)](#herdr-app-mod-managers-updaters-and-launchers)
-4. [Agent status, MCP and notifications (63)](#4-agent-status-mcp-and-notifications)
+4. [Agent status, MCP and notifications (64)](#4-agent-status-mcp-and-notifications)
    - [MCP and ACP bridges for AI clients (8)](#mcp-and-acp-bridges-for-ai-clients)
    - [Bridges to other terminals and agent platforms (11)](#bridges-to-other-terminals-and-agent-platforms)
    - [Agent status reporters and telemetry exporters (23)](#agent-status-reporters-and-telemetry-exporters)
-   - [Chat bots and messaging bridges for Slack, Discord and Telegram (6)](#chat-bots-and-messaging-bridges-for-slack-discord-and-telegram)
+   - [Chat bots and messaging bridges for Slack, Discord and Telegram (7)](#chat-bots-and-messaging-bridges-for-slack-discord-and-telegram)
    - [Desktop, phone and webhook notifications (4)](#desktop-phone-and-webhook-notifications)
    - [Voice control, dictation and audio alerts (6)](#voice-control-dictation-and-audio-alerts)
    - [Remote access and SSH helpers (5)](#remote-access-and-ssh-helpers)
@@ -1646,7 +1646,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ## 4. Agent status, MCP and notifications
 
-*63 projects in 7 subcategories. Status reporters, MCP servers, chat bridges and alerts that connect agents to herdr-core.* Full list: [catalog/04-status-mcp-and-notifications.md](catalog/04-status-mcp-and-notifications.md).
+*64 projects in 7 subcategories. Status reporters, MCP servers, chat bridges and alerts that connect agents to herdr-core.* Full list: [catalog/04-status-mcp-and-notifications.md](catalog/04-status-mcp-and-notifications.md).
 
 **Top 12 in this domain**:
 
@@ -1710,7 +1710,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ### Chat bots and messaging bridges for Slack, Discord and Telegram
 
-*6 projects. Send agent alerts and run two-way prompt or approval threads in Slack, Discord, Telegram, Zulip, and Raft.*
+*7 projects. Send agent alerts and run two-way prompt or approval threads in Slack, Discord, Telegram, Zulip, and Raft.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1719,7 +1719,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**barnuri/herdr-notifications**](https://github.com/barnuri/herdr-notifications) | 1 | Sends Telegram, Discord, or Slack alerts when Herdr TUI agents become idle, blocked, or done, with per-status filters. |
 | [**paper3300/herdr-slackbot**](https://github.com/paper3300/herdr-slackbot) | 0 | Sends Slack DMs when Claude Code or Codex agents in the Herdr app or Herdr TUI finish, with buttons to answer permission prompts. Lets you send prompts to agents from Slack. |
 
-**[All 6 projects →](catalog/04-status-mcp-and-notifications.md#chat-bots-and-messaging-bridges-for-slack-discord-and-telegram)**
+**[All 7 projects →](catalog/04-status-mcp-and-notifications.md#chat-bots-and-messaging-bridges-for-slack-discord-and-telegram)**
 
 ### Desktop, phone and webhook notifications
 

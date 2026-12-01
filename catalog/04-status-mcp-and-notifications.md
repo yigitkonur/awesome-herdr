@@ -5,7 +5,7 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 - [MCP and ACP bridges for AI clients (8)](#mcp-and-acp-bridges-for-ai-clients)
 - [Bridges to other terminals and agent platforms (11)](#bridges-to-other-terminals-and-agent-platforms)
 - [Agent status reporters and telemetry exporters (23)](#agent-status-reporters-and-telemetry-exporters)
-- [Chat bots and messaging bridges for Slack, Discord and Telegram (6)](#chat-bots-and-messaging-bridges-for-slack-discord-and-telegram)
+- [Chat bots and messaging bridges for Slack, Discord and Telegram (7)](#chat-bots-and-messaging-bridges-for-slack-discord-and-telegram)
 - [Desktop, phone and webhook notifications (4)](#desktop-phone-and-webhook-notifications)
 - [Voice control, dictation and audio alerts (6)](#voice-control-dictation-and-audio-alerts)
 - [Remote access and SSH helpers (5)](#remote-access-and-ssh-helpers)
@@ -14,7 +14,7 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 
 ## 4. Agent status, MCP and notifications
 
-*63 projects. Status reporters, MCP servers, chat bridges and alerts that connect agents to herdr-core.*
+*64 projects. Status reporters, MCP servers, chat bridges and alerts that connect agents to herdr-core.*
 
 ### MCP and ACP bridges for AI clients
 
@@ -81,7 +81,7 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 
 ### Chat bots and messaging bridges for Slack, Discord and Telegram
 
-*6 projects. Send agent alerts and run two-way prompt or approval threads in Slack, Discord, Telegram, Zulip, and Raft.*
+*7 projects. Send agent alerts and run two-way prompt or approval threads in Slack, Discord, Telegram, Zulip, and Raft.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -91,6 +91,7 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 | [**atreya2011/herdr-connect**](https://github.com/atreya2011/herdr-connect) | 0 | Bridges local herdr-core coding-agent terminals to Discord and Slack with two-way chat threads and channels. Streams agent replies, activity, permission cards, and question prompts to chat and delivers owner responses back to the matching session. |
 | [**barnuri/herdr-notifications**](https://github.com/barnuri/herdr-notifications) | 1 | Sends Telegram, Discord, or Slack alerts when Herdr TUI agents become idle, blocked, or done, with per-status filters. |
 | [**e06/hc-notify**](https://github.com/e06/hc-notify) | 0 | Watches herdr-core (hc) terminals in the background and posts customizable completion or failure alerts with recent output to Zulip and Raft. Supports inline or file-based templates and direct one-off notifications. |
+| [**yatping/herdr-push**](https://github.com/yatping/herdr-push) | 0 | Sends Telegram, Discord, Slack, ntfy, Bark or webhook alerts when a Herdr app or Herdr TUI agent is blocked, done or in error. Lets you answer from Telegram with buttons for the agent's numbered choices or by replying. |
 
 ### Desktop, phone and webhook notifications
 

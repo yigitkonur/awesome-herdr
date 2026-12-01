@@ -6,8 +6,8 @@ Working rules and language guidelines for anyone — human or agent — editing 
 
 ## 1. Project Philosophy & Minimalist Structure
 
-- **No Onboarding Tutorials:** Do not add introductory installation essays, "how to choose your layer" tables, or getting-started walkthroughs to the catalog root. Keep the README strictly minimalist: title, official links, the Download Herdr block (platform badges, official store badges in `assets/badges/`, and the install one-liners from herdr.dev/download), the Table of Contents with counts, per Herdr v2 domain a **Top m** table and per subcategory a table of its top rows (with `shown(n)` between 3 and 20 by density, near-duplicates collapsed to one in the README only, tuned via `DENSITY` and `SIMILAR` in `scripts/sync-counts.py`, and full lists in `catalog/`), and the collapsed Herdr v1 (TUI) block at the very bottom.
-- **The catalog lives in `catalog/`:** `catalog/NN-*.md` holds Herdr v2 entries, and `catalog/v1/NN-*.md` holds the frozen Herdr v1 (TUI) entries. Edit those files, never the README tables: `scripts/sync-counts.py` regenerates the README from them. GitHub stops rendering a markdown file past 512 KB, so no single catalog file may exceed 500 KB.
+- **No Onboarding Tutorials:** Do not add introductory installation essays, "how to choose your layer" tables, or getting-started walkthroughs to the catalog root. Keep the README strictly minimalist: title, official links, the Download Herdr block (platform badges, official store badges in `assets/badges/`, and the install one-liners from herdr.dev/download), a prominent Herdr v2-only banner, the Table of Contents with counts, per Herdr v2 domain a **Top m** table and per subcategory a table of its top rows (with `shown(n)` between 3 and 20 by density, near-duplicates collapsed to one in the README only, tuned via `DENSITY` and `SIMILAR` in `scripts/sync-counts.py`, and full lists in `catalog/`), and a brief Herdr v1 footer linking to `catalog/v1/README.md`.
+- **The catalog lives in `catalog/`:** `catalog/NN-*.md` holds Herdr v2 entries, `catalog/index.json` holds the generated JSON index for agents and the web explorer (`site/`), and `catalog/v1/NN-*.md` + `catalog/v1/README.md` hold the frozen Herdr v1 (TUI) entries. Edit the catalog markdown files, never `README.md` or `catalog/index.json`: `scripts/sync-counts.py` regenerates them. GitHub stops rendering a markdown file past 512 KB, so no single catalog file may exceed 500 KB.
 - **Fast Jump Navigation:** Readers should jump straight to the relevant problem domain from the Table of Contents in 1 click.
 
 ---
@@ -81,9 +81,9 @@ Inside a domain, subcategories group genuinely similar tools so a reader can com
 
 ## 5. Before Committing
 
-1. Run `python3 scripts/refresh-stars.py` (updates stars, removes archived or deleted repos into `scripts/skipped.txt`, re-sorts tables), `python3 scripts/era.py --reuse --check-placement` (verifies every row is classified and sits in the right era directory), and `python3 scripts/sync-counts.py` (rewrites every count, regenerates the README, checks file sizes < 500 KB, lists duplicate repos). CI runs `sync-counts.py --check`.
+1. Run `python3 scripts/refresh-stars.py` (updates stars, updates renamed repo URLs, removes archived or deleted repos into `scripts/skipped.txt`, re-sorts tables), then `python3 scripts/era.py --reuse --check-placement` (verifies every row is classified and sits in the right era directory — always run after `refresh-stars.py` so `scripts/eras.tsv` row order matches the re-sorted tables), and `python3 scripts/sync-counts.py` (rewrites every count, `catalog/v1/README.md`, `catalog/index.json`, and `README.md`, checks file sizes < 500 KB, validates sort order, and checks canonical URL duplicates). CI runs `sync-counts.py --check` and `scripts/check-links.py`.
 2. Run `npx markdownlint-cli2 "**/*.md"` — it must exit clean with **0 issues** (same check CI runs).
-3. Ensure every internal anchor link resolves correctly.
+3. Run `python3 scripts/check-links.py` to ensure every internal link and anchor resolves cleanly.
 4. Commit with the conventional commit format: `docs(awesome-list): <summary>`.
 
 ---
@@ -95,9 +95,9 @@ Run `python3 scripts/discover.py` (default `--era v2` drops `v1` and `missing`; 
 | Source | What it holds | Product |
 |---|---|---|
 | `assets.herdr.dev/plugins/index.json` | The TUI plugin marketplace: GitHub repos tagged `herdr-plugin` with a valid `herdr-plugin.toml` | Herdr v1 (TUI) |
-| `herdr.dev/gallery/` | Layouts and mods for the Herdr app; one repo can hold many | Herdr v2 (app) |
-| GitHub topics `herdr`, `herdr-layout`, `herdr-mod`, `herdr-app`, `herdr-core`, `hc` | Everything else, including clients, SDKs, and dotfiles | Mixed |
-| GitHub code search (`HC_TERMINAL_ID`, `"hc send"`, `"herdr-core"`, `"herdr-app do"`, `"OSC 7501"`) | Repos using the new-world CLI or protocols without topics (skip with `--no-code`) | Herdr v2 (`hc` / app) |
+| `assets.herdr.dev/layouts/index.json` & `mods/index.json` | Live hourly JSON feeds of layouts and mods for the Herdr app; one repo can hold many | Herdr v2 (app) |
+| GitHub topics `herdr`, `herdr-layout`, `herdr-mod`, `herdr-app`, `herdr-core`, `hc` | Everything else (date-sharded automatically past 950 hits) | Mixed |
+| GitHub code search (`HC_TERMINAL_ID`, `"hc send"`, `"herdr-core"`, `"herdr-app do"`, `"OSC 7501"`, `"OSC 7577"`, `"link_handlers" herdr-app`, `"handleLink"`, `"AGENTS.local.md"`, `"hc connect"`, `"herdr-core/templates"`) | Repos using the new-world CLI or protocols without topics (skip with `--no-code`) | Herdr v2 (`hc` / app) |
 
 Then triage in batches of about 25 candidates per agent:
 
@@ -114,8 +114,8 @@ Open pull requests go through the same checks; correct the description or sectio
 
 The ecosystem splits into two eras:
 
-- **Herdr v2:** `herdr-core` (`hc`), launched on `2026-10-16`, plus the Herdr app (`herdr-app`, layouts and mods) and the official mobile apps. Signals include `hc <subcommand>` and `hc --skill`, `HC_TERMINAL_ID`, `HC_SESSION`, `HC_SOCKET`, `<hc from=`, `herdr-core`, `~/.config/herdr-core`, `OSC 7501`, `herdr-app`, `HERDR_APP_HOME`, `mod.json`, `mods/<name>/`, `layouts/<name>.json`, `RECIPE.md`, `keys.json`, and topics `herdr-core`, `hc`, `herdr-layout`, `herdr-mod`, `herdr-app`.
-- **Herdr v1:** Herdr TUI (`herdr` 0.9.x, last release `v0.9.5` on `2026-10-14`), its `herdr-plugin.toml` plugins, and its socket API. Signals include `herdr-plugin.toml`, topic `herdr-plugin`, `~/.config/herdr/herdr.sock`, `~/.config/herdr/config.toml`, `HERDR_SOCKET_PATH`, `HERDR_PANE_ID`, `HERDR_WORKSPACE_ID`, `HERDR_TAB_ID`, `HERDR_SESSION`, `HERDR_BIN_PATH`, `HERDR_ENV`, `HERDR_PLUGIN_*`, `HERDR_ACTIVE_*`, `herdr api|pane|workspace|tab|plugin|session`, and `Herdr TUI`.
+- **Herdr v2:** `herdr-core` (`hc`), launched on `2026-10-16`, plus the Herdr app (`herdr-app`, layouts and mods) and the official mobile apps. Signals include `hc <subcommand>` (`run`, `send`, `connect`, `--skill`, etc.), `HC_TERMINAL_ID`, `HC_TERMINAL_SOCKET`, `HC_SESSION`, `HC_SOCKET`, `<hc from=`, `OSC 7577` (with `hc`/`herdr-core`), `herdr-core`, `~/.config/herdr-core`, `herdr-app`, `HERDR_APP_HOME`, `mod.json`, `mods/<name>/`, `layouts/<name>.json`, `RECIPE.md`, `.config/herdr-app/AGENTS.local.md`, `link.js`, `"link_handlers": [...]`, `handleLink`, `keys.json`, `gpui-kit`, and topics `herdr-core`, `hc`, `herdr-layout`, `herdr-mod`, `herdr-app`.
+- **Herdr v1:** Herdr TUI (`herdr` 0.9.x, last release `v0.9.5` on `2026-10-14`), its `herdr-plugin.toml` plugins, and its socket API. Signals include `herdr-plugin.toml`, topic `herdr-plugin` (with concrete v1 evidence), `~/.config/herdr/` / `$XDG_CONFIG_HOME/herdr/` / `herdr.sock`, `HERDR_*` TUI env vars, `herdr` CLI subcommands (`api`, `status`, `server`, `pane`, `workspace`, `tab`, `plugin`, `session`, `integration`, `worktree`, etc.), `herdr.dev/tui`, `protocol 14..22`, and `Herdr TUI`.
 
 ### Deterministic classification (`scripts/era.py`)
 
@@ -123,7 +123,7 @@ Run `python3 scripts/era.py` (or `--reuse` to classify only newly added rows, `-
 
 1. Missing, private, or 404 repos classify as `missing`.
 2. Repos pushed before `2026-10-16T00:00:00Z` (`--cutoff`) classify as `v1` (`age`).
-3. Newer repos score topics, root/`mods`/`layouts` tree entries, README, and subpath `README.md`/`SKILL.md`:
+3. Newer repos strip negative disclaimers (`not supported`, `do not work with`), then score topics, description, root/`mods`/`layouts` tree entries, README, subpath files, and secondary docs/manifests (`docs/`, `skills/`, `plugins/`, `packages/`, `crates/`, `src/`):
    - Both v2 and v1 signals present -> `both` (`content`)
    - Only v2 signals -> `v2` (`content`)
    - Only v1 signals -> `v1` (`content`)
@@ -132,6 +132,6 @@ Run `python3 scripts/era.py` (or `--reuse` to classify only newly added rows, `-
 ### Placement and triage rules
 
 - `v1` rows live in `catalog/v1/`.
-- `v2`, `both`, and `unclear` rows live in the main v2 `catalog/` files (`Official Herdr projects and skill` always stays in v2).
+- `v2`, `both`, and `unclear` rows live in the main v2 `catalog/` files.
 - New entries must classify as `v2` or `both`. Any `unclear` candidate requires a manual README check confirming `hc`, `herdr-core`, or Herdr app use.
 - `v1`-only (Herdr TUI) submissions are declined: add them to `scripts/skipped.txt` with reason `Herdr v1 (TUI) only`.

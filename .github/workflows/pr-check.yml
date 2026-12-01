@@ -1,0 +1,64 @@
+name: pr-check
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - "README.md"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  validate-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Check frozen catalog/v1/ and classify new rows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, str(Path("scripts").resolve()))
+          import era
+
+          base = os.environ.get("GITHUB_BASE_REF", "main")
+          changed = subprocess.check_output(["git", "diff", "--name-only", f"origin/{base}...HEAD"], text=True).splitlines()
+          v1_edits = [f for f in changed if f.startswith("catalog/v1/")]
+          if v1_edits:
+              print("WARNING: Frozen catalog/v1/ modified:", v1_edits)
+
+          diff = subprocess.check_output(["git", "diff", f"origin/{base}...HEAD", "--", "catalog/"], text=True)
+          ROW = re.compile(r"^\+\| \[\*\*(.+?)\*\*\]\((\S+?)\) \|")
+          new_repos, new_subs = set(), set()
+          for line in diff.splitlines():
+              if m := ROW.match(line):
+                  rk, sp = era.parse_github_url(m.group(2))
+                  if rk:
+                      new_repos.add(rk)
+                      if sp:
+                          new_subs.add((rk, sp))
+          skipped = {l.split()[0].lower() for l in Path("scripts/skipped.txt").read_text().splitlines() if l.strip() and not l.startswith("#")}
+          lines = []
+          if v1_edits:
+              lines.append(f"- **Frozen v1 edits detected:** {', '.join(v1_edits)}")
+          if new_repos:
+              meta_map = era.fetch(new_repos, subpaths=new_subs, deep_unclear=False)
+              for rk in sorted(new_repos):
+                  meta = meta_map.get(rk)
+                  e, reason, ev, _ = era.classify(meta)
+                  sk = " (in skipped.txt!)" if rk in skipped else ""
+                  arch = " (ARCHIVED!)" if meta and meta.get("isArchived") else ""
+                  lines.append(f"- `{rk}`: era=**{e}** ({reason}){sk}{arch}")
+          summary = "\n".join(lines) if lines else "No new catalog rows detected."
+          print(summary)
+          Path(".tmp").mkdir(exist_ok=True)
+          Path(".tmp/pr_report.md").write_text("### Automated Era & Catalog Check\n\n" + summary + "\n")
+          EOF
+          gh pr comment "${{ github.event.pull_request.number }}" --body-file .tmp/pr_report.md || true

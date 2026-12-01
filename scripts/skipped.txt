@@ -379,34 +379,25 @@ Relrin/dotfiles  # Personal dotfiles with no Herdr plugin or reusable configurat
 hekmon/edfbleu  # Unrelated French EDF electricity tariff calculator; topic hc means heures creuses
 ChengSoon/belfry-desktop  # Standalone Tauri AI coding terminal implementing Rex OSC 7501; no Herdr integration
 Ziy1-Tan/dotfiles  # Personal chezmoi dotfiles repository
-giljae/herdr-mesh  # Duplicate of already listed rmngl/herdr-mesh and runchr-works/herdr-mesh after owner rename
 kralonur/multi-vpn-decryptor-rs  # Unrelated VPN configuration decryptor matched on topic hc
 vnStrawHat/OneTerm  # Standalone Windows terminal emulator with no Herdr integration (only parses generic OSC 7501)
 benjuntilla/areweosc7501yet  # OSC 7501 compatibility tracker website; Herdr is only one of many cataloged terminals
 diffplug/dormouse  # Standalone Tauri and VS Code terminal supporting OSC 7501 with no Herdr integration
 matthewalunni/dotfiles  # Personal chezmoi dotfiles repository
-pierre-charles/remora  # Duplicate of already listed pierre-charles/herdr-menu after repo rename
-sorrellabs/brgr  # Duplicate of already listed justn-hyeok/brgr after owner rename
 indrasvat/shux  # Unrelated standalone terminal multiplexer matched on topic herdr
 astrofork/scribblr  # Standalone Tauri study and notes app copying Herdr's UI look; only reads Herdr theme and settings files with no Herdr integration
-azaeldrm/harns-layout  # Renamed from already listed azaeldrm/herdr-harness (also absorbs deleted azaeldrm/herdr-chat)
-conscientiousness/herdr-rex-pstack-orchestrator  # Renamed from already listed conscientiousness/herdr-pstack-orchestrator
 lamngockhuong/termote-plugins  # Generated mirror of termote skill with no direct Herdr integration (duplicate of lamngockhuong/termote)
 steferic/workbench  # Standalone agent TUI unrelated to Herdr; mentions herdr only in one code comment and parses OSC 7501
 HiCodeHC/HiCodeHC.github.io  # Unrelated to Herdr; HiCode (SimpleLang) programming language site matched only by the hc topic.
 jon-devlapaz/tink-pi-config  # Personal Pi configuration repo rather than a standalone Herdr plugin or shareable template
-jotafurtado/herdr-usage-limits  # Already listed in catalog/02-herdr-app.md under previous name jotafurtado/herdr-quota
 kokogo100/CKD-Architecture  # Design-only whitepaper with no code or working Herdr implementation
 narumiruna/herdr-mods  # Repository is archived (description: AI Slops)
-oocr/Hmux  # Already in catalog as cuqe/Hmux (owner renamed GitHub handle to oocr)
 contursofran/herdr-contr  # Deprecated; backend moved to contr-core and README states repository will be archived
 garbanhh/garbo  # Standalone GPU terminal emulator implementing OSC 7501 with no Herdr integration
 mazzsva/TerminalKit  # Not a Herdr project; standalone SwiftUI/AppKit terminal view implementing OSC 7501 directly for Claude Code with no Herdr integration
 musman550/musfira-ai-qwen4-27bs-4-way-hc-shift  # Not a Herdr project; unrelated Qwen4-27B AI trend summary tagged with topic hc
 ovftank/pi-config  # Personal Windows Pi and herdr-app configuration repo rather than a standalone Herdr plugin or shareable template
 yamadayuki/dotfiles  # Personal macOS dotfiles repository managed with mise rather than a standalone Herdr plugin or shareable template
-alex-roc/herdr-taskr  # Already in catalog/02-herdr-app.md under previous name alex-roc/herdr-tasker (repo renamed)
-kaishin/herdr-codewalker-mod  # Already in catalog/02-herdr-app.md under previous name kaishin/herdr-codewalker (repo renamed)
 mdiloreto/herdr-fleet-quota  # Repository is archived and superseded by mdiloreto/usage-insights
 zoridos/herdr-skill  # repository is archived
 heywji/aiboard  # repository returns 404
@@ -472,3 +463,198 @@ ythx-101/herd-skill  # Herdr v1 (TUI) only (PR #71)
 ivanlutsenko/herdr-prompt-nav  # Herdr v1 (TUI) only (PR #73)
 itigancov/phosglow  # Herdr v1 (TUI) only (PR #75)
 ayberkone/nightlane  # Herdr v1 (TUI) only (PR #77)
+jok8675/herdr-minimal  # repository returns 404
+khw1031/herdr-share  # repository returns 404
+paflopes/herdr-omp-restore  # repository returns 404
+keinstn/drover-notify  # repository is archived
+keinstn/drover  # repository is archived
+fuad-daoud/relevo  # Removed Herdr integration after rename from relay
+mohseenrm/zj-agent-mob  # Zellij WASI plugin inspired by Herdr with no Herdr runtime integration
+kukv/octoscope  # Standalone GitHub PR TUI unrelated to Herdr
+zhaoyuheng200/tmux-agent-herd  # tmux-only port with no Herdr or herdr-core runtime integration
+ardubev16/tmux-agents  # tmux-only tool; dropped Herdr integration after rename
+edj/wsp  # Switched away from Herdr to compound-sup
+matheuseabra/mbtop  # Generic Ratatui monitor without Herdr runtime integration
+minyona/herdr-screensaver-omarchy  # Standalone fake-UI screensaver with no Herdr integration
+yassimba/loom  # Skill collection with no Herdr integration
+nettlesh/dotfiles  # Personal dotfiles repository
+mirkobozzetto/dotfiles  # Personal macOS dotfiles repository
+theshellland/herdr-agent  # Empty stub repository with no working command implementation
+groeponline/herdr-plugins  # Empty organization mirror without README or standalone plugin package
+can1357/oh-my-pi  # general project; mentions code query only, not a Herdr tool
+gitlabhq/gitlabhq  # general project; mentions code query only, not a Herdr tool
+tonhowtf/omniget  # general project; mentions code query only, not a Herdr tool
+Kuberwastaken/claurst  # general project; mentions code query only, not a Herdr tool
+Gaurav-Gosain/tuios  # general project; mentions code query only, not a Herdr tool
+quarto-dev/quarto-cli  # general project; mentions code query only, not a Herdr tool
+AgnesAI-Labs/agnes-harness  # general project; mentions code query only, not a Herdr tool
+haydenbleasel/ultracite  # general project; mentions code query only, not a Herdr tool
+qt-creator/qt-creator  # general project; mentions code query only, not a Herdr tool
+tigshop/Tigshop  # general project; mentions code query only, not a Herdr tool
+QoderAI/better-harness  # general project; mentions code query only, not a Herdr tool
+coder/xum  # general project; mentions code query only, not a Herdr tool
+Start9Labs/start-technologies  # general project; mentions code query only, not a Herdr tool
+dromara/Jpom  # general project; mentions code query only, not a Herdr tool
+dyoshikawa/rulesync  # general project; mentions code query only, not a Herdr tool
+RyanAlberts/best-of-Agent-Harnesses  # general project; mentions code query only, not a Herdr tool
+tontinton/maki  # general project; mentions code query only, not a Herdr tool
+thClaws/thClaws  # general project; mentions code query only, not a Herdr tool
+CallMeGuLab/dsh-purge-safe  # general project; mentions code query only, not a Herdr tool
+timb-machine/linux-malware  # general project; mentions code query only, not a Herdr tool
+MGdaasLab/WHartTest  # general project; mentions code query only, not a Herdr tool
+agents-universe/agents-universe  # general project; mentions code query only, not a Herdr tool
+xyc999-ai/go-bot  # general project; mentions code query only, not a Herdr tool
+cisco-ai-defense/defenseclaw  # general project; mentions code query only, not a Herdr tool
+jamebal/jmal-cloud-view  # general project; mentions code query only, not a Herdr tool
+juggler-ai/juggler  # general project; mentions code query only, not a Herdr tool
+TencentBlueKing/bk-job  # general project; mentions code query only, not a Herdr tool
+TencentBlueKing/bk-bcs  # general project; mentions code query only, not a Herdr tool
+xiaonuobase/Snowy  # general project; mentions code query only, not a Herdr tool
+LeeJim/HowToCookOnMiniprogram  # general project; mentions code query only, not a Herdr tool
+frontman-ai/frontman  # general project; mentions code query only, not a Herdr tool
+NVIDIA/TensorRT-Edge-LLM  # general project; mentions code query only, not a Herdr tool
+trueleaf/apiflow  # general project; mentions code query only, not a Herdr tool
+thepeacemonk/Onigiri  # general project; mentions code query only, not a Herdr tool
+RealZST/HarnessKit  # general project; mentions code query only, not a Herdr tool
+wot-ui/wot-ui  # general project; mentions code query only, not a Herdr tool
+kris-hansen/comanda  # general project; mentions code query only, not a Herdr tool
+myICOR/myPKA  # general project; mentions code query only, not a Herdr tool
+quarto-dev/q2  # general project; mentions code query only, not a Herdr tool
+Scille/parsec-cloud  # general project; mentions code query only, not a Herdr tool
+KimYx0207/Meta_Kim  # general project; mentions code query only, not a Herdr tool
+evilevil/dsh-purge-021rc2  # general project; mentions code query only, not a Herdr tool
+letehaha/moneymatter  # general project; mentions code query only, not a Herdr tool
+the-snowpear/omp-studio  # general project; mentions code query only, not a Herdr tool
+xiaofang142/hivemtk  # general project; mentions code query only, not a Herdr tool
+yushang657/DSH-YS-pojia  # general project; mentions code query only, not a Herdr tool
+basnijholt/agent-cli  # general project; mentions code query only, not a Herdr tool
+Hypabolic/Hypa  # general project; mentions code query only, not a Herdr tool
+matchai/dotfiles  # general project; mentions code query only, not a Herdr tool
+Goldziher/ai-rulez  # general project; mentions code query only, not a Herdr tool
+NVIDIA-NeMo/nemo-helix  # general project; mentions code query only, not a Herdr tool
+aliou/pi-harness  # general project; mentions code query only, not a Herdr tool
+genai-io/san  # general project; mentions code query only, not a Herdr tool
+Goldziher/basemind  # general project; mentions code query only, not a Herdr tool
+TencentBlueKing/blueking-dbm  # general project; mentions code query only, not a Herdr tool
+zhuchongba-01/dsh-breach  # general project; mentions code query only, not a Herdr tool
+pikax/verter  # general project; mentions code query only, not a Herdr tool
+starroyhq/agentkib  # general project; mentions code query only, not a Herdr tool
+music-assistant/frontend  # general project; mentions code query only, not a Herdr tool
+pobredux/pob-redux  # general project; mentions code query only, not a Herdr tool
+eb-k8s/kubeaver  # general project; mentions code query only, not a Herdr tool
+Heerozh/PromptUGUI  # general project; mentions code query only, not a Herdr tool
+MetaConfigurator/meta-configurator  # general project; mentions code query only, not a Herdr tool
+HerbiusYang/Vigilyx  # general project; mentions code query only, not a Herdr tool
+Mai-with-u/Amaidesu  # general project; mentions code query only, not a Herdr tool
+godot-pty/gpty  # general project; mentions code query only, not a Herdr tool
+migueldeicaza/tecolot  # general project; mentions code query only, not a Herdr tool
+leonardcser/smelt  # general project; mentions code query only, not a Herdr tool
+GGGODLIN/gggodlin-cc-harness  # general project; mentions code query only, not a Herdr tool
+stbenjam/skillsaw  # general project; mentions code query only, not a Herdr tool
+squid-protocol/gitgalaxy  # general project; mentions code query only, not a Herdr tool
+gaozhao1989/pyjab  # general project; mentions code query only, not a Herdr tool
+jatoran/swe-mux  # general project; mentions code query only, not a Herdr tool
+chenasraf/nextcloud-pantry  # general project; mentions code query only, not a Herdr tool
+cnjack/jcode  # general project; mentions code query only, not a Herdr tool
+medienbaecker/kirby-tiptap  # general project; mentions code query only, not a Herdr tool
+sweetcornna/Super-Cage  # general project; mentions code query only, not a Herdr tool
+steveclarke/dotfiles  # general project; mentions code query only, not a Herdr tool
+j-martin/dotfiles  # general project; mentions code query only, not a Herdr tool
+c2corg/c2c_ui  # general project; mentions code query only, not a Herdr tool
+kazad/pastecal  # general project; mentions code query only, not a Herdr tool
+SivanCola/deepzora  # general project; mentions code query only, not a Herdr tool
+vorn-run/vorn  # general project; mentions code query only, not a Herdr tool
+greedychipmunk/agent-skills  # general project; mentions code query only, not a Herdr tool
+ll931217/dotfiles  # general project; mentions code query only, not a Herdr tool
+alacritree/alacritree  # general project; mentions code query only, not a Herdr tool
+karaokemugen/karaokemugen-server  # general project; mentions code query only, not a Herdr tool
+ofirgall/dotfiles  # general project; mentions code query only, not a Herdr tool
+arhen/agents  # general project; mentions code query only, not a Herdr tool
+Palpitate-xus/hoimsystem  # general project; mentions code query only, not a Herdr tool
+vibest-dev/vibest  # general project; mentions code query only, not a Herdr tool
+orrybaram/manor  # general project; mentions code query only, not a Herdr tool
+vibeke-ai/vibeke  # general project; mentions code query only, not a Herdr tool
+fosskar/nixfiles  # general project; mentions code query only, not a Herdr tool
+RolittapesReal/hyprnotes  # general project; mentions code query only, not a Herdr tool
+shreyanshsinghks/anki_refine  # general project; mentions code query only, not a Herdr tool
+Wanmixc/nix-conf  # general project; mentions code query only, not a Herdr tool
+annetaan/claude-plugins  # general project; mentions code query only, not a Herdr tool
+conclavio/w11term  # general project; mentions code query only, not a Herdr tool
+Dinoclaro/dupe  # general project; mentions code query only, not a Herdr tool
+goadesign/highbay  # general project; mentions code query only, not a Herdr tool
+Observerstudio/observer-skills  # general project; mentions code query only, not a Herdr tool
+zxwk1998/vue-admin-better  # Unrelated Vue admin template (matched handleLink/layouts)
+modu-ai/moai-adk  # Unrelated Claude Code ADK (matched AGENTS.local.md and Claude mods)
+vincentkoc/tokenjuice  # Unrelated output-compaction CLI (matched AGENTS.local.md)
+agent-sh/agnix  # Unrelated agent-config linter (matched AGENTS.local.md)
+InariNGT-Ofiicial/dsh-bili-humanism  # Unrelated DSH Bilibili plugin (matched AGENTS.local.md)
+pixelgrade/nova-blocks  # Unrelated WordPress blocks plugin (matched AGENTS.local.md)
+kaizakin/dotfiles  # Personal dotfiles repo
+Medamine-Bahassou/TerminalVibe  # Unrelated desktop terminal app (only compares against Herdr in README)
+LeisureLinux/lore  # Unrelated tech blog archive (matched OSC 7577 in an article)
+essendyx/herdr-pocket  # Herdr v1 (TUI) only: talks to ~/.config/herdr/herdr.sock for herdr 0.9.5, with no herdr-core or herdrdev/herdr-app integration
+f0x-it-llc/muxr-app  # Herdr v1 (TUI) only: muxr-core supports herdr 0.9.x and explicitly states herdr-core is not supported
+gaomd/vscode-gaogrid  # Unrelated VS Code terminal multiplexer extension only inspired by cmux and herdr
+jirathip-dev/drover  # Removed Herdr support (docs/runtimes.md states kind = "herdr" no longer loads; uses shed runtime)
+Nadir-Alishly/enki  # Herdr v1 (TUI) only: src/herdr.mjs invokes herdr CLI subcommands and HERDR_ENV=1 with no hc or herdr-app support
+QyperXit/hermux  # Herdr v1 (TUI) only: targets herdr 0.9.5 CLI and events.subscribe socket with no hc or herdr-app support
+Tibilz/shepherd-ios  # Self-declared deprecated and targets Herdr v1 (protocol 22)
+tsoporan/herdr-pocket  # Herdr v1 (TUI) only (uses protocol 22 socket API)
+u1aryz/dotfiles  # Personal dotfiles
+4242labs/ccgram-hermes  # Unrelated project (ccgram plugin for Hermes Agent over tmux; herdr topic only)
+aloki-alok/.macfiles  # Personal macOS dotfiles
+alpertarhan/agent-mesh  # Herdr v1 (TUI) only
+anthonyleung-dev/harness-summit  # No Herdr integration (generic MCP agent messaging server; herdr only in keywords and a test fixture)
+aq2bq/hergy  # Herdr v1 (TUI) only
+Azerax/hepr-isolation  # Standalone Windows AppContainer launcher and design docs/PoC for unreleased Herdr patches (no Herdr integration in repo)
+Banyango/tome  # Herdr v1 (TUI) only
+brendanlees/dotfiles  # Personal dotfiles repository (chezmoi setup with local herdr configs)
+chpock/pi-aft-bash-activity  # Generic Pi extension with Herdr v1 (TUI)-only example bridge
+da-itda/ghostty-claude-code-codex-image-paste  # Herdr v1 (TUI) only
+da-itda/terminal-itda  # Closed-source binary releases only and Herdr v1 (TUI) integration
+dDan4a/agent-skills  # Herdr v1 (TUI) only
+dev1antdev/remuda  # Replaced Herdr with remuda-core; no current Herdr integration
+dirkluijk/herdr-crew  # Herdr v1 (TUI) only
+DMcraft/python_omo_task_view  # Herdr v1 (TUI) only
+ejklock/claude-image-render  # Unrelated Claude Code plugin; only mentions Herdr terminal compatibility
+forsakesoul/palmhelm-mac  # Duplicate of forsakesoul/palmhelm and no verified Herdr v2 integration
+heryTz/dotfiles  # Personal dotfiles repo with no Herdr v2 integration
+Huvudfoting/pi-docker  # Herdr v1 (TUI) only
+hvpaiva/nomos  # Herdr v1 (TUI) only
+imutaroh/dotfiles  # Personal dotfiles
+ivan-gerasimov-1/dotfiles  # Personal dotfiles
+jacedeno/dotfiles  # Personal dotfiles
+jpbaking/herdr-subagent  # Herdr v1 (TUI) only
+Kipung/terminal-browser  # Herdr v1 (TUI) only
+kvoon3/rex-herdr-keybinding  # Rex keymap imitating Herdr TUI bindings; no Herdr v2 integration
+kyoo-147/MinimalShip  # General Pi workflow skill bundle without concrete Herdr v2 integration
+lautioliver/barrilete-workspace  # Personal workspace backup and dotfiles configuration
+LBognanni/gitplume  # Unrelated general Git diff TUI without Herdr integration
+legendxcheng/herdr-kanban  # Herdr v1 (TUI) only
+leinardi/herdquay  # Herdr v1 (TUI) only
+lncch/cryopod  # Herdr v1 (TUI) only
+lzhs1995/multi-agent-collaboration-upgrade-public  # cmux-only multi-agent skill; Herdr workflow is unimplemented
+madic-creates/td-orchestrator  # Herdr v1 (TUI) only
+Manulapo/herdr-router  # Herdr v1 (TUI) only
+mataku/dotfiles  # Personal dotfiles
+matija/dotfiles  # Personal dotfiles
+MussaCharles/herdspace  # Herdr v1 (TUI) only
+NuclleaR/dotenv  # Personal dotfiles
+RabHanz/tessaya  # No Herdr integration found (built on T3 Code with herdr topic only)
+rozsival/devbox  # Herdr v1 (TUI) only
+seonghoshim/agent-ide-config  # Personal dotfiles and multi-machine config sync repo bundling cloned mods
+solonaut-run/solonaut  # Empty pre-release skeleton with unimplemented core and Herdr adapter
+stepankandrushin/iv  # Unrelated general terminal image viewer with no Herdr integration
+svandragt/envlock  # Herdr v1 (TUI) only
+tarutyyy/MyyyDevEnv  # Personal dotfiles and Nix/Emacs environment configuration
+tdl338/frugal  # Standalone Claude Code plugin with no Herdr integration
+tendlane/pepperpaw  # Herdr v1 (TUI) only
+TheBabaYaga/herdr-office  # Herdr v1 (TUI) only
+Tim-van-Oudheusden/omp-claude-desktop  # Unbuilt Herdr spec only; implemented omp extensions have no Herdr integration
+tuan3w/herdr-desktop  # Herdr v1 (TUI) only
+venjiang/mons.cc  # Docs-only closed-source repo with no Herdr v2 integration
+wilkin-barban/pi-auto-compaction  # No Herdr v2 integration; targets Pi and gentle-shell event bus only
+yeisme/dsh-fleet  # Herdr v1 (TUI) only
+zaki2993/nudge  # Herdr v1 (TUI) only
+zeelinkCN/ZeeAI_Term  # Herdr v1 (TUI) only
+zhenq-zq/one-person-lab  # Herdr v1 (TUI) only

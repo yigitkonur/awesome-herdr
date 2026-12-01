@@ -3,5 +3,6 @@ node_modules/
 .tmp/
 scratch/
 *.json
+!catalog/index.json
 CLAUDE.md
 __pycache__/

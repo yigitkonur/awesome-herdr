@@ -1,0 +1,43 @@
+name: weekly-sync
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh stars, discover new v2 candidates, and sync counts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/refresh-stars.py
+          python3 scripts/era.py --reuse --check-placement || true
+          python3 scripts/sync-counts.py
+          python3 scripts/discover.py --since "$(date -u -d '14 days ago' +%Y-%m-%d)" --era v2 --no-code
+      - name: Upload candidate discovery artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidates
+          path: .tmp/candidates.json
+      - name: Open maintenance PR if stars/counts changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            BRANCH="chore/weekly-sync-$(date -u +%Y%m%d)"
+            git checkout -b "$BRANCH"
+            git add README.md catalog/ scripts/eras.tsv scripts/skipped.txt
+            git commit -m "docs(awesome-list): weekly star refresh and count sync"
+            git push -u origin "$BRANCH"
+            gh pr create --base main --head "$BRANCH" --title "docs(awesome-list): weekly star refresh and count sync" --body "Automated weekly refresh of stars, renamed URLs, dead repo pruning, and counts."
+          fi

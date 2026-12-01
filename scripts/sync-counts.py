@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Rebuild the catalog counts and the README from catalog/*.md and catalog/v1/*.md.
+"""Rebuild the catalog counts, catalog/index.json, catalog/v1/README.md, and README.md.
 
 catalog/NN-*.md hold the Herdr v2 tables; catalog/v1/NN-*.md hold the frozen Herdr v1 (TUI)
-tables. Edit those files, never the README tables. This script recounts every table, rewrites
-each catalog file's index and counts, regenerates the README between "## Contents" and
-"## Resources" (showing 3-20 top deduplicated Herdr v2 rows per domain and subcategory) plus
-the collapsed Herdr v1 block at the bottom, and checks file sizes and duplicate repo links.
+tables. Edit those files, never README.md or catalog/index.json directly. This script:
+  - validates table rows (no malformed lines, no duplicate URLs, descending star sort)
+  - rewrites each catalog file's index and counts, plus catalog/v1/README.md
+  - regenerates README.md (showing 3-20 top deduplicated Herdr v2 rows per domain and
+    subcategory, plus a brief footer linking to catalog/v1/README.md)
+  - emits catalog/index.json for agents and the web explorer
 
 Usage: python3 scripts/sync-counts.py [--check]
---check exits 1 if anything is stale, duplicated, or oversized, without writing.
+--check exits 1 if anything is stale, malformed, duplicated, unsorted, or oversized.
 """
+import json
 import math
 import re
 import sys
@@ -22,13 +25,21 @@ SIMILAR = 0.5
 MAX_FILE_BYTES = 500 * 1024
 MAX_README_BYTES = 450 * 1024
 OFFICIAL_SUB = "Official Herdr projects and skill"
+KEEP_ORDER = {OFFICIAL_SUB, "Official Herdr v1 projects and skill"}
 ROW = re.compile(r"^\| \[\*\*(.+?)\*\*\]\((\S+?)\) \| ([\d,]+|—) \| (.*) \|$")
+HEADER_ROW = re.compile(r"^\| Project \|(?: Stars \|)? What it does \|$")
+SEP_ROW = re.compile(r"^\|---\|(?:--:\|)?---\|$")
 V1_START = "<!-- herdr-v1:start -->"
 V1_END = "<!-- herdr-v1:end -->"
 STOP = {
     "the", "and", "for", "with", "that", "this", "from", "into", "each",
     "herdr", "app", "agent", "agents", "adds", "shows", "lets", "your",
     "you", "its", "their", "one", "all",
+}
+GENERIC_NAMES = {
+    "mods", "layouts", "skills", "plugins", "config", "chat", "dotfiles",
+    "themes", "widgets", "herdr", "tools", "scripts", "examples", "prompts",
+    "office", "pokemon",
 }
 slug = lambda t: re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
 plural = lambda n: f"{n} project" if n == 1 else f"{n} projects"
@@ -38,16 +49,28 @@ def shown(n: int) -> int:
     return n if n <= 3 else min(20, max(3, int(DENSITY * math.sqrt(n) + 0.5)))
 
 
-def _norm_name(url: str) -> str:
-    m = re.match(r"https://github\.com/[^/\s)]+/([^/\s)#?]+)", url)
-    s = (m.group(1) if m else url).lower().removesuffix(".git")
+def _canonical_key(url: str) -> str:
+    m = re.match(r"https://github\.com/([^/\s)]+)/([^/\s)#?]+)(?:/(?:tree|blob)/[^/\s)]+/([^\s)#?]+))?", url)
+    if not m:
+        return url.lower().rstrip("/")
+    repo = f"{m.group(1)}/{m.group(2)}".lower().removesuffix(".git")
+    sub = (m.group(3) or "").strip("/").lower()
+    return f"gh:{repo}/{sub}" if sub else f"gh:{repo}"
+
+
+def _norm_owner_repo(url: str) -> tuple[str, str]:
+    m = re.match(r"https://github\.com/([^/\s)]+)/([^/\s)#?]+)", url)
+    if not m:
+        return ("", url.lower())
+    owner = m.group(1).lower()
+    s = m.group(2).lower().removesuffix(".git")
     for p in ("herdr-", "herdr_"):
         if s.startswith(p):
             s = s[len(p):]
     for suf in ("-herdr", "-mod", "-layout"):
         if s.endswith(suf):
             s = s[: -len(suf)]
-    return s
+    return (owner, s)
 
 
 def _tokens(desc: str) -> set[str]:
@@ -57,15 +80,20 @@ def _tokens(desc: str) -> set[str]:
 def _row_info(line: str) -> dict:
     m = ROW.match(line)
     if not m:
-        return {"line": line, "stars": 0, "name": "", "toks": set()}
-    _, url, stars_str, desc = m.groups()
-    stars = int(stars_str.replace(",", "")) if stars_str != "—" else 0
-    return {"line": line, "stars": stars, "name": _norm_name(url), "toks": _tokens(desc)}
+        return {"line": line, "label": "", "url": "", "stars": 0, "desc": "", "owner": "", "name": "", "toks": set()}
+    label, url, stars_str, desc = m.groups()
+    stars = -1 if stars_str == "—" else int(stars_str.replace(",", ""))
+    owner, name = _norm_owner_repo(url)
+    return {
+        "line": line, "label": label, "url": url, "stars": stars, "desc": desc,
+        "owner": owner, "name": name, "toks": _tokens(desc),
+    }
 
 
 def similar(a: dict, b: dict) -> bool:
     if a["name"] and a["name"] == b["name"]:
-        return True
+        if a["owner"] == b["owner"] or a["name"] not in GENERIC_NAMES:
+            return True
     ta, tb = a["toks"], b["toks"]
     if not ta or not tb:
         return False
@@ -90,34 +118,65 @@ def pick(rows: list[str], n: int, keep_order: bool = False) -> tuple[list[str], 
     return [p["line"] for p in picked], skipped
 
 
-def parse(path):
+def parse(path: Path) -> tuple[dict, list[str], list[str]]:
     dom, sub = None, None
-    for line in path.read_text().split("\n"):
+    malformed, unsorted = [], []
+    note_lines: list[str] = []
+    target_for_note = None
+
+    def flush_note():
+        nonlocal note_lines, target_for_note
+        if note_lines and target_for_note is not None:
+            target_for_note["note"] = "\n> ".join(note_lines)
+        note_lines = []
+        target_for_note = None
+
+    for lineno, line in enumerate(path.read_text().split("\n"), 1):
         if m := re.match(r"^## (\d+)\. (.+)$", line):
+            flush_note()
             dom = {"n": int(m.group(1)), "title": m.group(2), "blurb": "", "note": None, "subs": [], "file": path.name}
             sub = None
         elif line.startswith("### ") and dom:
+            flush_note()
             sub = {"title": line[4:], "blurb": "", "note": None, "rows": []}
             dom["subs"].append(sub)
         elif dom and (m := re.match(r"^\*\d+ projects?\. (.*)\*$", line)):
+            flush_note()
             (sub or dom)["blurb"] = m.group(1).rstrip(".")
         elif dom and line.startswith("> "):
-            (sub or dom)["note"] = line[2:]
+            target_for_note = sub or dom
+            note_lines.append(line[2:])
         elif dom and sub and ROW.match(line):
+            flush_note()
             sub["rows"].append(line)
-    return dom
+        elif dom and sub and line.startswith("|") and not HEADER_ROW.match(line) and not SEP_ROW.match(line):
+            flush_note()
+            malformed.append(f"{path.name}:{lineno}: {line[:80]}")
+        else:
+            flush_note()
+    flush_note()
+
+    if dom:
+        for s in dom["subs"]:
+            if s["title"] in KEEP_ORDER:
+                continue
+            stars_seq = [_row_info(r)["stars"] for r in s["rows"]]
+            if stars_seq != sorted(stars_seq, reverse=True):
+                unsorted.append(f"{path.name} / {s['title']}")
+    return dom, malformed, unsorted
 
 
 def block(d, rows_for, more=None):
     total = sum(len(s["rows"]) for s in d["subs"])
-    out = [f"## {d['n']}. {d['title']}", "", f"*{plural(total)}. {d['blurb']}.*", ""]
+    out = [f"## {d['n']}. {d['title']}", "", f"*{plural(total)}. {d['blurb']}.*" if d["blurb"] else f"*{plural(total)}.*", ""]
     if more:
         out = out[:2] + [more, ""]
     if d["note"]:
         out += [f"> {d['note']}", ""]
     for s in d["subs"]:
         n = len(s["rows"])
-        out += [f"### {s['title']}", "", f"*{plural(n)}. {s['blurb']}.*", ""]
+        blurb_line = f"*{plural(n)}. {s['blurb']}.*" if s["blurb"] else f"*{plural(n)}.*"
+        out += [f"### {s['title']}", "", blurb_line, ""]
         if s["note"]:
             out += [f"> {s['note']}", ""]
         out += ["| Project | Stars | What it does |", "|---|--:|---|"] + rows_for(s) + [""]
@@ -132,7 +191,7 @@ def render_v2_file(d):
     footer = [
         "---",
         "",
-        "Looking for Herdr v1 (TUI) plugins? They are kept separately in [catalog/v1/](v1/) and listed at the bottom of the [README](../README.md#herdr-v1-tui-plugins).",
+        "Looking for classic Herdr v1 (TUI) plugins? They are kept in [catalog/v1/](v1/README.md) and linked from the footer of the [README](../README.md#herdr-v1-tui-plugins).",
     ]
     return "\n".join(
         [
@@ -155,7 +214,7 @@ def render_v1_file(d):
         f"Herdr v1 (TUI) projects for domain {d['n']}, ordered by GitHub stars. "
         "They target the older `herdr` terminal app and its plugin and socket API, "
         "and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. "
-        "[Back to the README](../../README.md#herdr-v1-tui-plugins)."
+        "[Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md)."
     )
     return "\n".join(
         [f"# Awesome Herdr v1 (TUI): {d['title']}", "", intro, ""]
@@ -165,7 +224,34 @@ def render_v1_file(d):
     ).rstrip("\n") + "\n"
 
 
-def render_v1_readme_block(v1_domains):
+def render_v1_index_doc(v1_domains) -> str:
+    v1_total = sum(len(s["rows"]) for d in v1_domains for s in d["subs"])
+    v1_subs = sum(len(d["subs"]) for d in v1_domains)
+    lines = [
+        "# Awesome Herdr v1 (Herdr TUI)",
+        "",
+        f"> [!NOTE]\n> This archived index holds **{plural(v1_total)} in {v1_subs} subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)**.",
+        "",
+        "## Official Herdr v1 Links",
+        "",
+        "- **[Herdr TUI](https://herdr.dev/tui/)** (`curl -fsSL https://herdr.dev/install.sh | sh`) — [herdrdev/herdr](https://github.com/herdrdev/herdr) and [herdrdev/herdr-nix](https://github.com/herdrdev/herdr-nix)",
+        "- **[Herdr TUI Documentation](https://herdr.dev/tui/docs/)** · **[Socket API](https://herdr.dev/tui/docs/socket-api/)** · **[Plugin Marketplace](https://herdr.dev/tui/plugins/)** · **[Herdr TUI Skill](https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md)**",
+        "- **Local field guides (frozen v1):** [Agent workflows](../../docs/agent-workflows.md) · [Configuration](../../docs/configuration.md) · [Integrations](../../docs/integrations.md) · [Socket API](../../docs/socket-api.md)",
+        "",
+        "## Domains and Subcategories",
+        "",
+    ]
+    for d in v1_domains:
+        dt = sum(len(s["rows"]) for s in d["subs"])
+        lines.append(f"### {d['n']}. [{d['title']} ({dt})]({d['file']})")
+        lines.append("")
+        for s in d["subs"]:
+            lines.append(f"- [{s['title']} ({len(s['rows'])})]({d['file']}#{slug(s['title'])})")
+        lines.append("")
+    return "\n".join(lines).rstrip("\n") + "\n"
+
+
+def render_v1_readme_block(v1_domains) -> str:
     v1_total = sum(len(s["rows"]) for d in v1_domains for s in d["subs"])
     v1_subs = sum(len(d["subs"]) for d in v1_domains)
     lines = [
@@ -175,33 +261,102 @@ def render_v1_readme_block(v1_domains):
         "",
         "## Herdr v1 (TUI) plugins",
         "",
-        f"*{plural(v1_total)} in {v1_subs} subcategories for Herdr TUI (`herdr` 0.9.x). They do not work with herdr-core (`hc`) or the Herdr app, and the list is frozen.*",
-        "",
-        "<details>",
-        "<summary>Show the Herdr v1 (TUI) catalog</summary>",
+        f"Classic **Herdr v1 (`herdr` 0.9.x TUI)** projects ({plural(v1_total)} across {v1_subs} subcategories) were removed from the main Herdr v2 list and moved to **[catalog/v1/README.md](catalog/v1/README.md)** (frozen):",
         "",
     ]
     for d in v1_domains:
         dt = sum(len(s["rows"]) for s in d["subs"])
-        lines.append(f"**[{d['n']}. {d['title']} ({dt})](catalog/v1/{d['file']})**")
-        lines.append("")
-        for s in d["subs"]:
-            lines.append(f"- [{s['title']} ({len(s['rows'])})](catalog/v1/{d['file']}#{slug(s['title'])})")
-        lines.append("")
-    lines.extend(["</details>", "", V1_END])
+        lines.append(f"- **[{d['n']}. {d['title']} ({dt})](catalog/v1/{d['file']})** — {len(d['subs'])} subcategories")
+    lines.extend(["", V1_END])
     return "\n".join(lines)
+
+
+def build_json_index(v2_domains, v1_domains, era_map: dict) -> str:
+    v1_total = sum(len(s["rows"]) for d in v1_domains for s in d["subs"])
+    out_domains = []
+    for d in v2_domains:
+        subs_out = []
+        for s in d["subs"]:
+            rows_out = []
+            for r in s["rows"]:
+                info = _row_info(r)
+                rk = _canonical_key(info["url"]).removeprefix("gh:")
+                repo_only = "/".join(rk.split("/")[:2]) if "/" in rk else rk
+                sp = "/".join(rk.split("/")[2:]) if len(rk.split("/")) > 2 else ""
+                e_info = era_map.get((repo_only, sp), {})
+                rows_out.append({
+                    "label": info["label"],
+                    "url": info["url"],
+                    "stars": None if info["stars"] < 0 else info["stars"],
+                    "description": info["desc"],
+                    "era": e_info.get("era", "v2"),
+                    "pushed_at": e_info.get("pushed_at", ""),
+                    "evidence": e_info.get("evidence", []),
+                })
+            subs_out.append({
+                "title": s["title"],
+                "slug": slug(s["title"]),
+                "blurb": s["blurb"],
+                "count": len(rows_out),
+                "projects": rows_out,
+            })
+        out_domains.append({
+            "number": d["n"],
+            "title": d["title"],
+            "file": f"catalog/{d['file']}",
+            "blurb": d["blurb"],
+            "count": sum(s["count"] for s in subs_out),
+            "subcategories": subs_out,
+        })
+    payload = {
+        "schema_version": 1,
+        "v2_total": sum(d["count"] for d in out_domains),
+        "v1_total": v1_total,
+        "v1_index": "catalog/v1/README.md",
+        "domains": out_domains,
+    }
+    return json.dumps(payload, indent=2) + "\n"
+
+
+def load_eras_tsv() -> dict[tuple[str, str], dict]:
+    p = ROOT / "scripts" / "eras.tsv"
+    if not p.exists():
+        return {}
+    res = {}
+    for line in p.read_text().splitlines()[1:]:
+        if not line.strip():
+            continue
+        c = line.split("\t")
+        if len(c) >= 9:
+            res[(c[0].lower(), c[1].lower())] = {
+                "era": c[4], "pushed_at": c[6], "evidence": [x for x in c[8].split(",") if x],
+            }
+    return res
 
 
 v2_files = sorted((ROOT / "catalog").glob("[0-9][0-9]-*.md"))
 v1_files = sorted((ROOT / "catalog" / "v1").glob("[0-9][0-9]-*.md"))
-v2_domains = [parse(f) for f in v2_files]
-v1_domains = [parse(f) for f in v1_files]
+
+v2_domains, v1_domains = [], []
+malformed_all, unsorted_all = [], []
+for f in v2_files:
+    d, mf, us = parse(f)
+    v2_domains.append(d)
+    malformed_all.extend(mf)
+    unsorted_all.extend(us)
+for f in v1_files:
+    d, mf, us = parse(f)
+    v1_domains.append(d)
+    malformed_all.extend(mf)
+    unsorted_all.extend(us)
 
 new_files = {}
 for f, d in zip(v2_files, v2_domains):
     new_files[f] = render_v2_file(d)
 for f, d in zip(v1_files, v1_domains):
     new_files[f] = render_v1_file(d)
+if v1_domains:
+    new_files[ROOT / "catalog" / "v1" / "README.md"] = render_v1_index_doc(v1_domains)
 
 readme = (ROOT / "README.md").read_text()
 head, foot = readme[: readme.index("## Contents")], readme[readme.index("## Resources"):]
@@ -247,7 +402,8 @@ for d in v2_domains:
         readme_rows_shown += len(picked_sub)
         readme_dups_skipped += skip_sub
 
-        body += [f"### {s['title']}", "", f"*{plural(sn)}. {s['blurb']}.*", ""]
+        blurb_line = f"*{plural(sn)}. {s['blurb']}.*" if s["blurb"] else f"*{plural(sn)}.*"
+        body += [f"### {s['title']}", "", blurb_line, ""]
         if s["note"]:
             body += [f"> {s['note']}", ""]
         body += ["| Project | Stars | What it does |", "|---|--:|---|", *picked_sub, ""]
@@ -256,24 +412,32 @@ for d in v2_domains:
 
 v1_total = sum(len(s["rows"]) for d in v1_domains for s in d["subs"])
 n_idx = len(v2_domains) + 1
+toc += [f"{n_idx}. [Resources](#resources)", f"{n_idx + 1}. [Reference](#reference)"]
 if v1_domains:
-    toc.append(f"{n_idx}. [Herdr v1 (TUI) plugins ({v1_total})](#herdr-v1-tui-plugins)")
-    n_idx += 1
-toc += [f"{n_idx}. [Resources](#resources)", f"{n_idx + 1}. [Reference](#reference)", ""]
+    toc.append(f"{n_idx + 2}. [Herdr v1 (TUI) plugins ({v1_total})](#herdr-v1-tui-plugins)")
+toc.append("")
 
+tail_after_v1 = ""
 if V1_START in foot and V1_END in foot:
+    tail_after_v1 = foot[foot.index(V1_END) + len(V1_END):].strip("\n")
     foot = foot[: foot.index(V1_START)].rstrip("\n")
 foot = foot.rstrip("\n") + "\n"
 if v1_domains:
     foot += "\n" + render_v1_readme_block(v1_domains) + "\n"
+if tail_after_v1:
+    foot += "\n" + tail_after_v1 + "\n"
 
 new_readme = head + "\n".join(toc + body + ["---", "", ""]) + foot
 
 all_domains = v2_domains + v1_domains
-links = [ROW.match(r).group(1).lower().rstrip("/") for d in all_domains for s in d["subs"] for r in s["rows"]]
+links = [_canonical_key(ROW.match(r).group(2)) for d in all_domains for s in d["subs"] for r in s["rows"]]
 dups = [u for u, c in Counter(links).items() if c > 1]
 for u in dups:
     print(f"duplicate: {u}")
+for mf in malformed_all:
+    print(f"malformed: {mf}")
+for us in unsorted_all:
+    print(f"unsorted: {us}")
 
 oversized = [str(f.relative_to(ROOT)) for f, t in new_files.items() if len(t.encode()) > MAX_FILE_BYTES]
 readme_bytes = len(new_readme.encode())
@@ -282,7 +446,14 @@ if readme_bytes > MAX_README_BYTES:
 for o in oversized:
     print(f"oversized: {o}")
 
-stale = [str(f.relative_to(ROOT)) for f, t in new_files.items() if f.read_text() != t] + (["README.md"] if readme != new_readme else [])
+json_path = ROOT / "catalog" / "index.json"
+new_json = build_json_index(v2_domains, v1_domains, load_eras_tsv())
+
+stale = (
+    [str(f.relative_to(ROOT)) for f, t in new_files.items() if (not f.exists() or f.read_text() != t)]
+    + (["README.md"] if readme != new_readme else [])
+    + (["catalog/index.json"] if (not json_path.exists() or json_path.read_text() != new_json) else [])
+)
 v2_total = sum(len(s["rows"]) for d in v2_domains for s in d["subs"])
 print(
     f"v2: {v2_total} projects in {sum(len(d['subs']) for d in v2_domains)} subcategories across {len(v2_domains)} files; "
@@ -292,8 +463,9 @@ print(
 
 if "--check" in sys.argv:
     print("stale: " + ", ".join(stale) if stale else "counts ok")
-    sys.exit(1 if stale or dups or oversized else 0)
+    sys.exit(1 if stale or dups or oversized or malformed_all or unsorted_all else 0)
 
 for f, t in new_files.items():
     f.write_text(t)
 (ROOT / "README.md").write_text(new_readme)
+json_path.write_text(new_json)

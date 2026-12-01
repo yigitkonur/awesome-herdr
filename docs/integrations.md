@@ -187,7 +187,7 @@ herdr pane report-metadata "$HERDR_PANE_ID" \
 
 ## Community projects
 
-Projects from the [awesome-herdr list](../README.md). Descriptions follow the list.
+Projects from the frozen [Herdr v1 catalog](../catalog/v1/03-mcp-and-socket-api.md) (for Herdr v2, `herdr-core` replaces `herdr integration install` with **OSC 7501** status reporting in [herdr-core](./herdr-core.md) and `programs.json` in [herdr-app](./herdr-app.md)). Descriptions follow the list.
 
 Agents that report their own state to Herdr TUI through the calls above:
 

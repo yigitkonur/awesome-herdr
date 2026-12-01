@@ -4,7 +4,7 @@ How an agent running inside Herdr TUI can inspect, create, drive, and wait on ot
 
 Canonical sources: [Agent automation](https://herdr.dev/tui/docs/agent-automation/), [Agent skill file](https://herdr.dev/tui/docs/agent-skill/), [CLI reference](https://herdr.dev/tui/docs/cli-reference/), [SKILL.md](https://github.com/herdrdev/herdr/blob/v0.9.5/skills/herdr/SKILL.md). Last reviewed: 2026-11-10.
 
-Covers Herdr TUI v0.9.5 (stable, released 2026-10-14). It does not cover the Herdr app or the mobile apps; the closing section points to herdr-core (`hc`), which the Herdr app uses.
+Covers Herdr TUI v0.9.5 (Herdr v1, stable, released 2026-10-14; now frozen in this repository). It does not cover the Herdr app or the mobile apps; for Herdr v2 workflows, see [herdr-core](./herdr-core.md), [Herdr app](./herdr-app.md), and [Starter stacks](./starter-stacks.md).
 
 ## Mental model
 
@@ -139,7 +139,7 @@ herdr agent prompt reviewer "Review the builder's change" --wait --timeout 12000
 
 `$build_pane` and `$review_pane` are pane IDs captured from `pane split`. This is a composition of the commands above, not a recipe from the upstream docs.
 
-Community projects in this repo's [README](../README.md) that pair or orchestrate agents in Herdr TUI:
+Community projects in this repo's frozen [Herdr v1 catalog](../catalog/v1/01-run-and-orchestrate.md) that pair or orchestrate agents in Herdr TUI:
 
 | Project | What it does |
 |---|---|
@@ -242,7 +242,7 @@ hc wait --children all
 - `blocked` means a person is needed; read the screen and ask your user. Do not use `send --force` to bypass a permission decision.
 - Never `hc server stop` or restart the user's core unless asked.
 
-Sources: [herdr-core](https://herdr.dev/core/), [herdr-core README](https://github.com/herdrdev/herdr-core/blob/v0.1.20/README.md), [Herdr app agent guide](https://github.com/herdrdev/herdr-app/blob/v0.1.14/defaults/AGENTS.md). More in the [herdr-core guide](./herdr-core.md).
+Sources: [herdr-core](https://herdr.dev/core/), [herdr-core README](https://github.com/herdrdev/herdr-core/blob/v0.1.23/README.md), [herdr-core Skill](https://github.com/herdrdev/herdr-core/blob/v0.1.23/skills/herdr-core/SKILL.md), [Herdr app agent guide](https://github.com/herdrdev/herdr-app/blob/v0.1.18/defaults/AGENTS.md). More in the [herdr-core guide](./herdr-core.md).
 
 ## Related guides
 

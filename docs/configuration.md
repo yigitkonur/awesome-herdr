@@ -4,7 +4,7 @@ A compact field guide of `config.toml` for people building configs, keymap packs
 
 Canonical sources: [Configuration](https://herdr.dev/tui/docs/configuration/), [Config reference](https://herdr.dev/tui/docs/config-reference/), [Keyboard](https://herdr.dev/tui/docs/keyboard/). Last reviewed: 2026-11-10.
 
-Covers Herdr TUI v0.9.5 (stable, released 2026-10-14). It does not cover the Herdr app, herdr-core (`hc`), or the mobile apps; for those see the guides listed at the end.
+Covers Herdr TUI v0.9.5 (Herdr v1, frozen in [catalog/v1/](../catalog/v1/README.md)). It does not cover the Herdr app (`settings.json` / `keys.json`), herdr-core (`config.toml`), or the mobile apps; for those see [herdr-app](./herdr-app.md) and [herdr-core](./herdr-core.md).
 
 ## Config file
 
@@ -178,7 +178,7 @@ To drop old custom keybindings and take the new defaults:
 herdr config reset-keys
 ```
 
-It backs up `config.toml`, removes `[keys]` and `[[keys.command]]`, and applies the built-in v2 defaults after a restart or `herdr server reload-config`.
+It backs up `config.toml`, removes `[keys]` and `[[keys.command]]`, and applies Herdr TUI's built-in v2 keymap defaults after a restart or `herdr server reload-config`.
 
 ## Indexed keybinds
 

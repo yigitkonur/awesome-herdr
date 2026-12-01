@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Herdr — Herdr v2 Ecosystem Explorer</title>
+<style>
+:root {
+  --bg:#0d1117; --surface:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e;
+  --accent:#58a6ff; --v2:#2ea043; --both:#d29922; --unclear:#8b949e;
+}
+[data-theme="light"] {
+  --bg:#f6f8fa; --surface:#ffffff; --border:#d0d7de; --text:#1f2328; --muted:#57606a;
+  --accent:#0969da; --v2:#1a7f37; --both:#9a6700; --unclear:#57606a;
+}
+* { box-sizing:border-box; }
+body { margin:0; padding:24px; background:var(--bg); color:var(--text); font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+.wrap { max-width:1180px; margin:0 auto; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:18px; }
+h1 { margin:0; font-size:22px; }
+.sub { color:var(--muted); font-size:13px; margin-top:4px; }
+.controls { display:grid; grid-template-columns:2fr 1.2fr 1.2fr .8fr .8fr; gap:10px; margin-bottom:16px; }
+@media (max-width:860px){ .controls{ grid-template-columns:1fr 1fr; } }
+input, select, button {
+  background:var(--surface); color:var(--text); border:1px solid var(--border);
+  border-radius:6px; padding:8px 10px; font-size:13px;
+}
+button { cursor:pointer; }
+button:hover { border-color:var(--accent); }
+.stats { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; color:var(--muted); font-size:13px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:12px; }
+.card {
+  background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:14px;
+  display:flex; flex-direction:column; justify-content:space-between; gap:10px;
+}
+.card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+.card-title { font-weight:600; color:var(--accent); text-decoration:none; word-break:break-word; }
+.card-title:hover { text-decoration:underline; }
+.badges { display:flex; gap:6px; flex-shrink:0; align-items:center; }
+.badge { font-size:11px; padding:1px 7px; border-radius:999px; border:1px solid currentColor; font-weight:600; }
+.era-v2 { color:var(--v2); }
+.era-both { color:var(--both); }
+.era-unclear { color:var(--unclear); }
+.desc { margin:0; font-size:13px; color:var(--text); }
+.card-foot { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12px; color:var(--muted); }
+.copy-btn { padding:4px 8px; font-size:11px; }
+.pager { display:flex; justify-content:center; align-items:center; gap:12px; margin-top:20px; }
+a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Awesome Herdr — Herdr v2 Ecosystem Explorer</h1>
+      <div class="sub">Live search across all <code>herdr-core</code> (<code>hc</code>) and <code>herdr-app</code> projects. <a href="https://github.com/yigitkonur/awesome-herdr">GitHub Repo</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/v1/README.md">Classic Herdr v1 (TUI) Archive</a></div>
+    </div>
+    <button id="themeBtn">Toggle Theme</button>
+  </header>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search projects, descriptions, repos..." autofocus>
+    <select id="dom"><option value="">All v2 domains</option></select>
+    <select id="sub"><option value="">All subcategories</option></select>
+    <select id="era">
+      <option value="">All eras (v2 + both)</option>
+      <option value="v2">v2 native</option>
+      <option value="both">v2 + v1 (both)</option>
+      <option value="unclear">unclear</option>
+    </select>
+    <select id="minStars">
+      <option value="0">Any stars</option>
+      <option value="1">1+ stars</option>
+      <option value="5">5+ stars</option>
+      <option value="20">20+ stars</option>
+    </select>
+  </div>
+
+  <div class="stats">
+    <span id="summary">Loading catalog...</span>
+    <span>Tip: Click <strong>Copy prompt</strong> on any layout/mod to paste directly to your Herdr agent.</span>
+  </div>
+
+  <div id="grid" class="grid"></div>
+
+  <div class="pager">
+    <button id="prevBtn">Prev</button>
+    <span id="pageInfo"></span>
+    <button id="nextBtn">Next</button>
+  </div>
+</div>
+
+<script>
+const PAGE_SIZE = 60;
+let allItems = [];
+let domains = [];
+let filtered = [];
+let page = 1;
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+async function loadData() {
+  for (const path of ['./catalog.json', '../catalog/index.json']) {
+    try {
+      const r = await fetch(path);
+      if (r.ok) return await r.json();
+    } catch (_) {}
+  }
+  throw new Error('Could not load catalog.json');
+}
+
+function populateDomains() {
+  const domSel = document.getElementById('dom');
+  domains.forEach((d) => {
+    const o = document.createElement('option');
+    o.value = d.number;
+    o.textContent = `${d.number}. ${d.title} (${d.count})`;
+    domSel.appendChild(o);
+  });
+}
+
+function populateSubs() {
+  const domVal = document.getElementById('dom').value;
+  const subSel = document.getElementById('sub');
+  const prev = subSel.value;
+  subSel.innerHTML = '<option value="">All subcategories</option>';
+  domains
+    .filter((d) => !domVal || String(d.number) === domVal)
+    .forEach((d) => d.subcategories.forEach((s) => {
+      const o = document.createElement('option');
+      o.value = s.slug;
+      o.textContent = `${s.title} (${s.count})`;
+      subSel.appendChild(o);
+    }));
+  if ([...subSel.options].some((o) => o.value === prev)) subSel.value = prev;
+}
+
+function applyFilters() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const domVal = document.getElementById('dom').value;
+  const subVal = document.getElementById('sub').value;
+  const eraVal = document.getElementById('era').value;
+  const minStars = Number(document.getElementById('minStars').value || 0);
+
+  filtered = allItems.filter((it) => {
+    if (domVal && String(it.domNum) !== domVal) return false;
+    if (subVal && it.subSlug !== subVal) return false;
+    if (eraVal && it.era !== eraVal) return false;
+    if ((it.stars || 0) < minStars) return false;
+    if (q && !it.search.includes(q)) return false;
+    return true;
+  });
+  filtered.sort((a, b) => (b.stars || 0) - (a.stars || 0));
+  page = 1;
+  render();
+}
+
+function promptFor(it) {
+  if (it.domNum === 2 || it.domNum === 3) {
+    return `Read ~/.config/herdr-app/AGENTS.md, inspect ${it.url}, and install it if safe.`;
+  }
+  return `Run hc --skill, inspect ${it.url}, and set it up for this workspace.`;
+}
+
+function render() {
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  page = Math.min(page, totalPages);
+  const start = (page - 1) * PAGE_SIZE;
+  const slice = filtered.slice(start, start + PAGE_SIZE);
+
+  document.getElementById('summary').textContent = `Showing ${filtered.length.toLocaleString()} of ${allItems.length.toLocaleString()} Herdr v2 projects`;
+  document.getElementById('pageInfo').textContent = `Page ${page} of ${totalPages}`;
+  document.getElementById('prevBtn').disabled = page <= 1;
+  document.getElementById('nextBtn').disabled = page >= totalPages;
+
+  const grid = document.getElementById('grid');
+  grid.innerHTML = slice.map((it, idx) => `
+    <article class="card">
+      <div>
+        <div class="card-head">
+          <a class="card-title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.label)}</a>
+          <div class="badges">
+            <span class="badge era-${esc(it.era)}">${esc(it.era)}</span>
+            <span class="badge">&#9733; ${it.stars === null ? '—' : it.stars.toLocaleString()}</span>
+          </div>
+        </div>
+        <p class="desc">${esc(it.description)}</p>
+      </div>
+      <div class="card-foot">
+        <span>${esc(it.subTitle)}</span>
+        <button class="copy-btn" data-idx="${start + idx}">Copy prompt</button>
+      </div>
+    </article>
+  `).join('');
+
+  grid.querySelectorAll('.copy-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const it = filtered[Number(btn.dataset.idx)];
+      await navigator.clipboard.writeText(promptFor(it));
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = 'Copy prompt'; }, 1200);
+    });
+  });
+}
+
+document.getElementById('themeBtn').addEventListener('click', () => {
+  const r = document.documentElement;
+  r.setAttribute('data-theme', r.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+});
+document.getElementById('q').addEventListener('input', applyFilters);
+document.getElementById('dom').addEventListener('change', () => { populateSubs(); applyFilters(); });
+document.getElementById('sub').addEventListener('change', applyFilters);
+document.getElementById('era').addEventListener('change', applyFilters);
+document.getElementById('minStars').addEventListener('change', applyFilters);
+document.getElementById('prevBtn').addEventListener('click', () => { page--; render(); window.scrollTo(0, 0); });
+document.getElementById('nextBtn').addEventListener('click', () => { page++; render(); window.scrollTo(0, 0); });
+
+loadData().then((data) => {
+  domains = data.domains;
+  allItems = [];
+  for (const d of domains) {
+    for (const s of d.subcategories) {
+      for (const p of s.projects) {
+        allItems.push({
+          ...p,
+          domNum: d.number,
+          domTitle: d.title,
+          subTitle: s.title,
+          subSlug: s.slug,
+          search: `${p.label} ${p.description} ${s.title} ${d.title}`.toLowerCase(),
+        });
+      }
+    }
+  }
+  populateDomains();
+  populateSubs();
+  applyFilters();
+}).catch((err) => {
+  document.getElementById('summary').textContent = `Error: ${err.message}. Serve via local HTTP or GitHub Pages.`;
+});
+</script>
+</body>
+</html>

@@ -2,9 +2,9 @@
 
 A field guide to the files, commands, and mod API you use to build layouts, mods, themes, and key maps for the Herdr app (the desktop app), and to share them.
 
-Canonical sources: [Layouts and mods](https://github.com/herdrdev/herdr-app/blob/v0.1.14/docs/mods.md), [the app guide your agent reads (defaults/AGENTS.md)](https://github.com/herdrdev/herdr-app/blob/v0.1.14/defaults/AGENTS.md), [herdr.d.ts](https://github.com/herdrdev/herdr-app/blob/v0.1.14/defaults/herdr.d.ts), [Herdr guide](https://herdr.dev/guide/), [Gallery](https://herdr.dev/gallery/). Last reviewed: 2026-11-10.
+Canonical sources: [Layouts and mods](https://github.com/herdrdev/herdr-app/blob/v0.1.18/docs/mods.md), [the app guide your agent reads (defaults/AGENTS.md)](https://github.com/herdrdev/herdr-app/blob/v0.1.18/defaults/AGENTS.md), [herdr.d.ts](https://github.com/herdrdev/herdr-app/blob/v0.1.18/defaults/herdr.d.ts), [labels](https://github.com/herdrdev/herdr-app/blob/v0.1.18/docs/labels.md), [Herdr guide](https://herdr.dev/guide/), [Gallery](https://herdr.dev/gallery/). Last reviewed: 2026-12-01.
 
-Covers the Herdr app ([herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)) v0.1.14, the release that `releases.herdr.dev/app/latest.json` names on 2026-11-10; its changelog entry is dated 2026-11-08. Unreleased changes on the repo's default branch are not covered. It does not cover Herdr TUI or herdr-core's own CLI (`hc`); see [Agent workflows](./agent-workflows.md) and [herdr-core](./herdr-core.md).
+Covers the Herdr app ([herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)) v0.1.18 (released 2026-11-24). Unreleased changes on the repo's default branch are not covered. For `hc`, see [herdr-core](./herdr-core.md); for frozen Herdr v1 (TUI) guides, see [docs index](./README.md).
 
 ## The idea
 
@@ -32,6 +32,7 @@ The default app home is `~/.config/herdr-app`, including on macOS and Windows (u
 | `programs.json` | How programs show (name, icon, tile), on top of the built-in table. |
 | `themes/<name>.json` | Extra color themes (see below). |
 | `AGENTS.md`, `herdr.d.ts`, `gpui-kit.d.ts` | The agent guide and API types. Written by Herdr on every start; do not edit. |
+| `AGENTS.local.md` | Optional user-maintained notes file read alongside `AGENTS.md`; never overwritten by Herdr. |
 | `icons/`, `frame/` | Shipped program icons and the app's own screens. Herdr rewrites them; put your own files elsewhere. |
 | `view.json`, `shared.json`, `data/`, `seen.json`, `installed.json`, `window.json`, `windows.json` | State Herdr writes. Do not edit. |
 
@@ -55,7 +56,7 @@ herdr-app commands    # every command and its arguments
 
 `herdr-app ls` and `herdr-app status` inspect the open window; `herdr-app commands` also works without one. `herdr-app do` prints what the command made or `{ "error": "..." }` and exits 1. `herdr-app --skill` prints the agent guide for driving the window.
 
-Commands are the one way to change anything: keys, mods (`run(name, args)`), menus and scripts use the same list. Unknown argument names are errors. There is a [generated command reference](https://github.com/herdrdev/herdr-app/blob/v0.1.14/docs/commands.md); the command names include `space.new`, `tab.new`, `pane.split`, `terminal.open`, `agent.focus`, `layout.switch`, `layout.clone`, `mod.clone`, `mod.open` and `app.settings`.
+Commands are the one way to change anything: keys, mods (`run(name, args)`), menus and scripts use the same list (78 commands in v0.1.18). Unknown argument names are errors. There is a [generated command reference](https://github.com/herdrdev/herdr-app/blob/v0.1.18/docs/commands.md); command names include `space.new` (`--focus false`), `tab.new` (`--focus false`), `pane.split`, `pane.rename`, `pane.resize`, `terminal.open`, `terminal.search`, `terminal.select`, `terminal.select_all`, `terminal.adjust_selection`, `terminal.clear_selection`, `agent.focus`, `agent.select`, `layout.switch`, `layout.clone`, `mod.clone`, `mod.open`, `app.settings`, and `app.feedback`.
 
 ## Layouts
 
@@ -108,6 +109,9 @@ Root-only fields:
 | `"traffic_lights": [x, y]` | Where macOS keeps its window buttons over the layout (px). |
 | `"preview": "layouts/<name>.svg"` | The picture the settings screen shows for this layout (png also works). |
 | `"terminal_menu": "my-menu"` | The mod for terminal right-clicks, instead of the shipped `menu`. |
+| `"toast": "my-toast"` | Overrides the notification toast mod (v0.1.15). |
+| `"link_handlers": ["my-link"]` | Enables `link.js` terminal link handler mods for Ctrl/Cmd-clicked URLs and `file:line:col` paths (v0.1.17). |
+| `"window_blur": true` | Enables background window blur where supported (v0.1.16). |
 
 Clicks on a layout (sizes, hidden blocks, floating spots, theme picks) are kept in `layouts/.state/`. Do not edit those files; a deliberate edit of the layout file beats a click on that field.
 
@@ -123,7 +127,7 @@ The `tab` block says how each pane of the shown tab is wrapped:
             "lone": false } }
 ```
 
-A `header` is a mod drawn on each pane, one copy per pane, with `props().pane` and `props().terminal`. `lone: true` frames a tab's only pane too.
+A `header` is a mod drawn on each pane, one copy per pane, with `props().pane` and `props().terminal`. `lone: true` frames a tab's only pane too, and `"veil"` fades unfocused panes (v0.1.18). Divider objects also support `"hover"` and `"active"` colors.
 
 A floating block sits over its node:
 
@@ -182,7 +186,9 @@ A theme is a file at `themes/<name>.json`:
 | `zoom` | Scales the whole app, 0.5 to 3. Write layout sizes as designed at zoom 1. |
 | `sounds` | `{ "enabled": true, "done": "<file>", "blocked": "<file>" }`; `done` and `blocked` replace the bundled MP3s. |
 | `core` | The herdr-core binary to use when it isn't where Herdr looks. Read at start. |
-| `font`, `font_size`, `ui_font` | Used where the layout doesn't set its own. |
+| `font`, `font_size`, `ui_font`, `font_weight`, `font_weight_bold` | Terminal and UI font settings (weights 100–900), used where the layout doesn't set its own. |
+| `terminal_line_height`, `terminal_cell_width`, `terminal_scroll_speed` | Fine-tune terminal row spacing, cell width, and scroll multiplier. |
+| `copy_on_select`, `worktrees` | Auto-copy terminal selections (`copy_on_select`); configure `{ "directory": "..." }` for managed worktrees. |
 | `font_ligatures` | Programming ligatures are off by default; `true` enables them. |
 | `theme`, `colors` | A theme name (or `{light, dark}`) and color overrides, used where the layout sets none. |
 | `appearance` | `"light"` or `"dark"` always; absent, the system's. |
@@ -231,7 +237,8 @@ Every pane, agent and terminal carries a `program`: its name, icon and tile, fro
 ```text
 ~/.config/herdr-app/mods/<name>/
   main.js       the mod (required)
-  mod.json      where it first appears
+  mod.json      where it first appears (`place`, `title`, `focusable`, `palette`, `link_handlers`)
+  link.js       optional `handleLink(click)` interceptor for Ctrl/Cmd-clicked terminal links
   *.js, *.svg   more modules ("./ui.js"), its own icons
 ```
 
@@ -321,18 +328,17 @@ Agent status is `working`, `blocked`, `done` or `idle`. `done` means it finished
 | `hc(args)` | Runs `hc` (herdr-core) with the given arguments. |
 | `readTextFile(path, { on })`, `writeTextFile(path, text, expected)` | Reads UTF-8 text (up to 1 MiB); writes only if the file still matches `expected`. |
 | `watchFolder(dir)` | Resolves with changed paths the next time anything under `dir` changes. |
-| `pickFolder({ prompt })`, `playSound(sound)`, `knownAgents({ on })` | The system folder picker; an attention sound or MP3; the agents people can start. |
-| `setShared(key, value)` | Sets a shared value; every mod re-renders. |
-| `nextCommand()` | Waits for the next key command sent to this mod. |
-| `setAgentOrder(addresses)` | Sets the `agent.next` and `agent.prev` order to match the list a mod displays. |
+| `pickFolder({ prompt })`, `pickFiles(...)`, `playSound(sound)`, `knownAgents({ on })` | System folder/file pickers; attention sound or MP3; agents people can start. |
+| `setShared(key, value)`, `setBadge(text)`, `setWindowTitle(title)` | Sets shared state (`herdr.seen`, `herdr.pinned`), macOS Dock badge, or window title. |
+| `checking()`, `nextCommand()`, `setAgentOrder(addresses)` | Guard during `herdr-app check`; wait for key command; set `agent.next`/`agent.prev` order. |
 
-Mods can also use `localStorage` (per mod copy), `console.log`, `fetch` and `fs/promises` (read in your home folder, write under `~/.config/herdr-app`). `exec` output is capped at 8 MiB; `writeTextFile` and `watchFolder` work on this machine only.
+Mods can also use `localStorage` (shared by copies with the same mod and props as of v0.1.17), `console.log`, `fetch`, `drag_paths`, `ScrollHandle` / `VirtualListScrollHandle`, `TextView` selection/highlight (`raw_html(false)`), `EditorState` Markdown syntax / `blur()`, `View.close(cx)`, `watchFolder(dir).cancel()`, `window()?.visible`, `on_pinch` / `on_size_change`, and `fs/promises` (read in your home folder, write under `~/.config/herdr-app`). `exec` output is capped at 8 MiB; `writeTextFile` and `watchFolder` work on this machine only. Shared cross-client agent unread/pin labels (`herdr.seen=<turn>`, `herdr.pinned=1`) are documented in [labels](https://github.com/herdrdev/herdr-app/blob/v0.1.18/docs/labels.md).
 
 What a mod cannot do: use HTML, CSS, a web view, Node APIs or `setTimeout`; draw outside its block except through overlays; change how a terminal itself draws text; read or change other mods' code at run time.
 
 ### Trust
 
-Mods are trusted code, not sandboxed. A mod can run programs with your environment, fetch URLs and read files; there is no permission prompt for each program or network request. The built-in file API limits writes to the app home, but a mod can run a program to write elsewhere, so that is not a security boundary. Layouts can load mods, so check those references too. The app also keeps a local control socket in its home so agents can drive the window: treat access to that folder as access to the window and its commands. Read the [security and privacy page](https://github.com/herdrdev/herdr-app/blob/v0.1.14/docs/security.md) before installing someone else's mod.
+Mods are trusted code, not sandboxed. A mod can run programs with your environment, fetch URLs and read files; there is no permission prompt for each program or network request. The built-in file API limits writes to the app home, but a mod can run a program to write elsewhere, so that is not a security boundary. Layouts can load mods, so check those references too. The app also keeps a local control socket in its home so agents can drive the window: treat access to that folder as access to the window and its commands. Read the [security and privacy page](https://github.com/herdrdev/herdr-app/blob/v0.1.18/docs/security.md) before installing someone else's mod.
 
 ## Installing from the gallery
 
@@ -378,12 +384,12 @@ Herdr's own [Pasture example](https://herdr.dev/layouts/herdrdev/pasture/) shows
 
 ## Community projects
 
-The README lists the community layouts, mods and themes for the Herdr app under [Herdr app layouts, mods, and themes](../README.md#2-herdr-app-layouts-mods-and-themes). A few to read as examples:
+The README lists the top community layouts, mods and themes for the Herdr app under [Herdr app layouts and themes](../README.md#2-herdr-app-layouts-and-themes) and [Herdr app mods and panels](../README.md#3-herdr-app-mods-and-panels) (full lists in [02-herdr-app-layouts.md](../catalog/02-herdr-app-layouts.md) and [03-herdr-app-mods.md](../catalog/03-herdr-app-mods.md)). A few to read as examples:
 
 | Kind | Project | What it does |
 |---|---|---|
 | Layout | [runkids/skillshare · herdr/skillshare](https://github.com/runkids/skillshare/tree/main/herdr/skillshare) | Adds a Herdr app layout with a skillshare panel for viewing, auditing and syncing skills, agents, MCP servers, plugins and hooks. |
-| Layout | [eliasstravik/shepherdr](https://github.com/eliasstravik/shepherdr) | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
+| Mod | [eliasstravik/shepherdr](https://github.com/eliasstravik/shepherdr) | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
 | Layout | [vib-z/herdr-layouts](https://github.com/vib-z/herdr-layouts) | Adds seven Herdr app layouts, including Control Panel, Falling Code, Fleet Tab, Night City, Queue, The Crew Board and The Noir Office. |
 | Mod | [rabeeh-ta/herdr-git-graph](https://github.com/rabeeh-ta/herdr-git-graph) | Shows a Git commit graph in the Herdr app and offers branch, merge, rebase, and other repository actions. |
 | Mod | [cybertron288/herdr-mods](https://github.com/cybertron288/herdr-mods) | Adds Herdr app mods for file browsing, GitHub Actions, JavaScript scripts, session status, Slack and YouTube Music. |
@@ -391,4 +397,4 @@ The README lists the community layouts, mods and themes for the Herdr app under 
 
 ## Related guides
 
-[herdr-core](./herdr-core.md), [Agent workflows](./agent-workflows.md), [Socket API](./socket-api.md), [Configuration](./configuration.md), [Integrations](./integrations.md).
+[herdr-core](./herdr-core.md), [Starter stacks](./starter-stacks.md), and frozen Herdr v1 (TUI) guides ([Agent workflows](./agent-workflows.md), [Socket API](./socket-api.md), [Configuration](./configuration.md), [Integrations](./integrations.md)).

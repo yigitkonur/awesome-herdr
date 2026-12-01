@@ -234,7 +234,7 @@ herdr api snapshot
 - `--current` on pane commands uses the calling pane's `HERDR_PANE_ID`, and errors when it is unset.
 - The agent skill's guardrail: if `HERDR_ENV=1` is not set, stop; you are not in a Herdr-managed pane.
 - A plugin popup has no pane id and does not get `HERDR_PANE_ID`.
-- `HERDR_PLUGIN_CONFIG_DIR` and `HERDR_PLUGIN_STATE_DIR` are path discovery only; Herdr has no plugin storage API in v1.
+- `HERDR_PLUGIN_CONFIG_DIR` and `HERDR_PLUGIN_STATE_DIR` are path discovery only; Herdr TUI has no plugin storage API in manifest v1. For Herdr v2 (`herdr-core`), use `doc.get` / `doc.set` in [herdr-core](./herdr-core.md).
 - New panes identify as `TERM_PROGRAM=herdr`.
 
 ## API schema
@@ -251,7 +251,7 @@ The binary embeds the schema file, so `herdr api schema` always matches the vers
 
 ## Client libraries
 
-Community clients from the [awesome-herdr README](../README.md), taken from its "Socket API and herdr-core clients and SDKs" section.
+Community Herdr TUI v1 clients from the frozen [Socket API client libraries by language](../catalog/v1/03-mcp-and-socket-api.md#socket-api-client-libraries-by-language) table (for Herdr v2 OpenRPC clients, see [herdr-core](./herdr-core.md) and [04-status-mcp-and-notifications.md](../catalog/04-status-mcp-and-notifications.md)).
 
 | Project | Language and scope (summarized from the README) |
 |---|---|

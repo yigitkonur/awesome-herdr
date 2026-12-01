@@ -2,9 +2,9 @@
 
 A field guide for people building tools, agent workflows, and clients on herdr-core, the terminal runtime behind the Herdr app and its mobile apps.
 
-Canonical sources: [herdr-core README](https://github.com/herdrdev/herdr-core/blob/v0.1.20/README.md), [Commands](https://github.com/herdrdev/herdr-core/blob/v0.1.20/docs/commands.md), [API](https://github.com/herdrdev/herdr-core/blob/v0.1.20/schema/README.md), [Security](https://github.com/herdrdev/herdr-core/blob/v0.1.20/docs/security.md), [herdr.dev/core](https://herdr.dev/core/). Last reviewed: 2026-11-10.
+Canonical sources: [herdr-core README](https://github.com/herdrdev/herdr-core/blob/v0.1.23/README.md), [Commands](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/commands.md), [API](https://github.com/herdrdev/herdr-core/blob/v0.1.23/schema/README.md), [Security](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/security.md), [herdr-core Skill](https://github.com/herdrdev/herdr-core/blob/v0.1.23/skills/herdr-core/SKILL.md), [herdr.dev/core](https://herdr.dev/core/). Last reviewed: 2026-12-01.
 
-Covers herdr-core (`hc`) 0.1.20 (released 2026-11-10). It does not cover Herdr TUI (see [Socket API](./socket-api.md)) or the Herdr app (see [Herdr app](./herdr-app.md)).
+Covers herdr-core (`hc`) 0.1.23 (released 2026-12-01). It does not cover Herdr TUI (see [Socket API](./socket-api.md)) or the Herdr app (see [Herdr app](./herdr-app.md)).
 
 ## What it is
 
@@ -35,12 +35,12 @@ On Windows, use `powershell -c "irm https://releases.herdr.dev/core/install.ps1 
 | Command | What it does |
 | --- | --- |
 | `hc update` | Updates hc. Running terminals keep running. |
-| `hc update --version 0.1.20` | Needs at least this release; nothing changes when hc is already that or newer. |
+| `hc update --version 0.1.23` | Needs at least this release; nothing changes when hc is already that or newer. |
 | `hc update --from <file>` | Installs a build you give it instead of downloading the latest. |
 | `hc server restart` | Restarts the core; programs keep running. |
 | `hc server restart --fresh` | Also takes this shell's environment for new terminals. Run it from a terminal outside Herdr. |
 
-Updates and `hc server restart` keep the environment the core started with. Stopping and starting also takes a fresh environment.
+Updates and `hc server restart` keep the environment the core started with. A stopped core starting fresh loads the login environment rather than inheriting caller agent variables (`CLAUDE_CODE_*`), and terminals identify with `TERM_PROGRAM=ghostty` and the bundled Ghostty `TERM_PROGRAM_VERSION`. On macOS, per-user installs keep the signed `Herdr Core.app` bundle at `~/.local/share/herdr-core/active/Herdr Core.app`.
 
 ## Commands you will use
 
@@ -57,24 +57,24 @@ hc read web --lines 100            # read without attaching
 | Command | Use it to |
 | --- | --- |
 | `hc run <cmd\|template> [task]` | Run a program, or a template by name with its task. `--bg` returns at once. |
-| `hc ls` | List live terminals; `--all` includes finished ones. |
+| `hc ls` | List live terminals; `--all` includes finished ones; `--format table` (`--table`) prints a plain-text table even when piped. |
 | `hc get <t>` | Show one terminal, including its status. |
 | `hc attach [t]` | Put this terminal on a core terminal; `--observe` watches without typing or resizing. |
 | `hc send <t> <text>` | Paste text and press Enter. Waits for a person's unfinished draft. `--wait` then waits for the turn it started; `--force` types into a blocked program. |
 | `hc keys <t> <keys...>` | Press named keys such as `enter`, `esc`, `up`, `ctrl+c`. |
-| `hc wait <t>` | Wait until it stops working. `--output X` waits until it prints X; `--children all\|any` waits on your helpers. |
+| `hc wait <t>` | Wait until it stops working. `--output X` waits until it prints X; `--children all\|any` waits on your helpers. Run one `hc wait` per tool call (no sleep/poll loops). |
 | `hc read <t>` | Print its screen and history. |
 | `hc interrupt <t>` | Press the stop key and report what happened. |
 | `hc kill <t>`, `hc rm <t>` | End its program; remove a finished terminal. |
-| `hc exec [--on m] <cmd>` | Run one program without a terminal; prints exactly what it wrote and exits with its code. |
+| `hc exec [--on m] <cmd>` | Run one program without a terminal; prints exactly what it wrote and exits with its code (60s default, 600s max timeout). |
 | `hc file read\|write\|edit` | Read, write, or edit a file here or on a machine. |
 | `hc put <t> <file>` | Send a file beside a terminal and print where it landed. |
 | `hc label <t> k=v...` | Set labels; `key=` removes one. |
-| `hc keep <t> [--off]` | Replace a lost program with a shell. It never reruns the task. |
-| `hc events` | Follow changes live; `--terminal`, `--children-of` and `--label` filter. |
+| `hc keep <t> [--off]` | Replace a lost program with a shell, or resume programs emitting OSC 7577 (such as `pi`) in their folder. |
+| `hc events` | Follow changes live; `--terminal`, `--children-of`, `--label`, and repeatable `--doc <name\|prefix*>` filter. |
 | `hc templates` | List templates you can run by name. |
 | `hc schema` | Print the API as JSON Schema, for app builders. |
-| `hc --skill` | Print the agent manual. |
+| `hc --skill` | Print the agent manual (also packaged as an installable skill in `skills/herdr-core/SKILL.md`). |
 
 With no program, `hc run --bg` starts the machine's own shell.
 
@@ -92,6 +92,7 @@ Settings live in `~/.config/herdr-core/config.toml` (Windows: `%APPDATA%\herdr-c
 shell = ["nu"]
 notes_quiet = 3 # seconds of quiet before a parent note
 draft_wait = 60 # seconds a draft holds sends and notes; 0 keeps only the quiet pause
+restore_screen = true # show a lost kept program's saved screen above its replacement
 ```
 
 `shell` overrides the shell for new terminals and `keep` recovery. `notes = false` stops hc typing anything on its own: no notes to parent agents, no `<hc>` tags on messages.
@@ -130,7 +131,7 @@ Report bugs with file paths, lines, and a short reason.
 If a parent assigned the review, report back with hc send.
 ```
 
-Run it with `hc run --bg --name review reviewer "Review src/x.rs only."`; `hc templates` lists them. `command` is required. Optional fields: `description`, `ready` (default waits for an OSC 7501 report; `quiet` waits for output to settle), `submit`, `stop`, `paste_gap_ms`. The file name wins over any `name` field. Core appends your task after a blank line. If a launch has a task, check `first_message.sent`: when false, the task was not sent, so read the screen before sending again. Full details: [Templates](https://github.com/herdrdev/herdr-core/blob/v0.1.20/docs/templates.md).
+Run it with `hc run --bg --name review reviewer "Review src/x.rs only."`; `hc templates` lists them. `command` is required. Optional fields: `description`, `ready` (default waits for an OSC 7501 report; `quiet` waits for output to settle), `submit`, `stop`, `paste_gap_ms`. The file name wins over any `name` field. Core appends your task after a blank line. If a launch has a task, check `first_message.sent`: when false, the task was not sent, so read the screen before sending again. Full details: [Templates](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/templates.md).
 
 ## Machines over SSH
 
@@ -154,6 +155,7 @@ Use the address your run returns, not the example's `box/t3`. Programs and files
 - `--temp` only marks a machine as short-lived so clients can show it apart. `--session <SESSION>` selects another hc session on that machine.
 - On Windows, WSL works as a machine: `hc machine add --via 'wsl.exe -d Ubuntu -e sh -c' --name wsl`.
 - Other subcommands: `hc machine ls`, `login`, `update` (copies this hc there and restarts it; its terminals keep running), `rename`, `rm` (forgets the connection; remote terminals keep running).
+- Remote Linux machines check systemd user lingering (`keeps_running_after_logout` / `logout_linger_user`): `hc machine ls` marks `! stops at logout` and prints `sudo loginctl enable-linger -- <user>` when processes would stop on SSH logout. Failed SSH logins mark `needs_login` and back off (`2m -> 5m -> 10m`) until `hc machine login <name>`.
 - Remote paths start at the remote user's home unless you set `--cwd`. Prefer explicit paths.
 - SSH passwords, codes, and host-key prompts need a person at a terminal.
 
@@ -166,11 +168,11 @@ hc file edit --on box /srv/app/config.txt --old 'port=3000' --new 'port=4000'
 hc file write --on box /srv/app/note.txt < note.txt
 ```
 
-`write` replaces the whole file and creates parent folders. `edit` needs the old text exactly once; repeated `--old`/`--new` pairs all succeed or none do. More: [Machines](https://github.com/herdrdev/herdr-core/blob/v0.1.20/docs/machines.md).
+`write` replaces the whole file and creates parent folders. `edit` needs the old text exactly once; repeated `--old`/`--new` pairs all succeed or none do. More: [Machines](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/machines.md).
 
-## Status from the program: OSC 7501
+## Status & Resume Protocols (OSC 7501 and OSC 7577)
 
-A terminal's status is whatever its program reports through OSC 7501, the Program Status Protocol. Core stores what it reports. It does not guess from screen text or recognize agent brands, and a program that does not report status has none. Read status with `hc get <t>` (snapshot) or `hc events` (changes).
+A terminal's status is whatever its program reports through **OSC 7501**, the Program Status Protocol. Core stores what it reports. It does not guess from screen text or recognize agent brands, and a program that does not report status has none. Read status with `hc get <t>` (snapshot) or `hc events` (changes). Added in `0.1.23`, **OSC 7577** lets programs advertise a resume command so kept terminals (`hc keep` / `run --keep`) restart the program in its folder after a reboot, crash, or core stop instead of leaving a bare shell.
 
 Example from herdr.dev/core:
 
@@ -205,19 +207,19 @@ The README and herdr.dev/core document the states and the example; the field lis
 
 `hc schema` prints the request/response API as OpenRPC with JSON Schema; `rpc.discover` on a running core returns the same document. The API is a preview: protocol generation 1, version 0.x. It only grows, and a real break needs a new protocol generation.
 
-Methods, grouped (32 in 0.1.20 via `hc schema`):
+Methods, grouped (36 in 0.1.23 via `hc schema`):
 
 | Group | Methods |
 | --- | --- |
 | Handshake and core | `hello`, `server.status`, `server.stop`, `server.restart`, `rpc.discover` |
-| Terminals | `terminal.run`, `.list`, `.get`, `.kill`, `.rm`, `.keep`, `.label`, `.read`, `.attach`, `.send`, `.wait`, `.keys`, `.interrupt`, `.put`; plus `templates.list` |
+| Terminals | `terminal.run`, `.list`, `.get`, `.kill`, `.rm`, `.keep`, `.label`, `.read`, `.attach`, `.send`, `.wait`, `.keys`, `.interrupt`, `.put`, `.put_begin`, `.put_chunk`, `.put_finish`, `.put_abort`; plus `templates.list` |
 | No terminal | `machine.exec`, `file.read`, `file.write`, `file.edit` |
 | Machines | `machine.add`, `.list`, `.connect`, `.rename`, `.rm` |
-| Events and documents | `events.subscribe`, `doc.get`, `doc.set` |
+| Events and documents | `events.subscribe` (with optional `docs` prefix filter), `doc.get`, `doc.set` |
 
 ### Two ways to connect
 
-On Unix, core listens on a Unix socket; on Windows, a named pipe. `HC_SOCKET` overrides the client endpoint (see [state and endpoints](https://github.com/herdrdev/herdr-core/blob/v0.1.20/docs/security.md#state-and-endpoints)). `hc connect` speaks the same protocol over stdin and stdout, so `ssh box hc connect` is a remote core; `--session` picks the hc session. The mobile apps also go over SSH: "Your phone talks to herdr-core on each machine over SSH. There's no Herdr account and no server of ours in between."
+On Unix, core listens on a Unix socket; on Windows, a named pipe. `HC_SOCKET` overrides the client endpoint (see [state and endpoints](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/security.md#state-and-endpoints)). `hc connect` speaks the same protocol over stdin and stdout, so `ssh box hc connect` is a remote core; `--session` picks the hc session. The mobile apps also go over SSH: "Your phone talks to herdr-core on each machine over SSH. There's no Herdr account and no server of ours in between."
 
 A connection starts in plain mode: JSON-RPC 2.0, one message per line. Any language or `socat` works.
 
@@ -228,7 +230,7 @@ A connection starts in plain mode: JSON-RPC 2.0, one message per line. Any langu
 
 Errors carry a stable kind and a hint: `{"code":-32000,"message":"no terminal t9","data":{"kind":"not_found","hint":"..."}}`.
 
-`hello` with `{"framed": true}` switches to framed mode after its reply. `terminal.attach` needs it. Every frame is `[channel u32 LE][kind u8][len u32 LE][payload]`, payload at most 16 MiB; channel 0 carries JSON-RPC and other channels carry stream bytes. Attach streams send the first paint, then the program's raw output; the viewer sends keys as DATA on the same channel. `observe` viewers never type or resize.
+`hello` with `{"framed": true}` switches to framed mode after its reply (`terminal.attach` and chunked `terminal.put_*` uploads need it). Every frame is `[channel u32 LE][kind u8][len u32 LE][payload]`, payload at most 16 MiB; channel 0 carries JSON-RPC and other channels carry stream bytes (including frame kind `6` for `AUTOMATIC_INPUT`, plus `resize_notifications: true` on `terminal.attach`). Attach streams send the first paint, then the program's raw output; the viewer sends keys as DATA on the same channel. `observe` viewers never type or resize.
 
 ### Events
 
@@ -248,7 +250,7 @@ Event types: `created`, `lost`, `restarted`, `keep`, `finished`, `removed`, `sta
 
 ### Clients
 
-The Herdr app is one client. The core site says the same API is open to "a phone app, an editor panel, a Stream Deck". The official [mobile apps](https://herdr.dev/mobile/) connect to herdr-core over SSH and not to Herdr TUI. Agents that report status through OSC 7501 land in their Inbox. Community projects that use it are spread across the catalog by what they do (start at [Connect through MCP and the socket API](../catalog/03-mcp-and-socket-api.md)), for example [mitkox/dsh-herdr](https://github.com/mitkox/dsh-herdr) (reports agent state via OSC 7501), [glattziehen/hirte](https://github.com/glattziehen/hirte) (iPhone and iPad over SSH), and [nytafar/obsidian-herdr](https://github.com/nytafar/obsidian-herdr) (live terminal tabs in Obsidian). [DeevsDeevs/agent-system](https://github.com/DeevsDeevs/agent-system/tree/main/skills/hc) teaches agents to use hc.
+The Herdr app is one client. The core site says the same API is open to "a phone app, an editor panel, a Stream Deck". The official [mobile apps](https://herdr.dev/mobile/) connect to herdr-core over SSH and not to Herdr TUI. Agents that report status through OSC 7501 land in their Inbox. Community projects that use it are spread across the catalog by what they do (start at [Agent status, MCP and notifications](../catalog/04-status-mcp-and-notifications.md)), for example [mitkox/dsh-herdr](https://github.com/mitkox/dsh-herdr) (reports agent state via OSC 7501), [glattziehen/hirte](https://github.com/glattziehen/hirte) (iPhone and iPad over SSH), and [nytafar/obsidian-herdr](https://github.com/nytafar/obsidian-herdr) (live terminal tabs in Obsidian). [DeevsDeevs/agent-system](https://github.com/DeevsDeevs/agent-system/tree/main/skills/hc) teaches agents to use hc.
 
 ## Security notes
 
@@ -261,8 +263,8 @@ The Herdr app is one client. The core site says the same API is open to "a phone
 - Updates download a manifest from `releases.herdr.dev` and check the archive's SHA-256 against it. The manifest is not verified with a separate signing key. Use `hc update --from` only with a build you trust.
 - Never `hc server stop` or restart a user's core unless asked; it affects every terminal. For tests, use their own `HC_SESSION` and scratch XDG paths.
 
-Details: [Security](https://github.com/herdrdev/herdr-core/blob/v0.1.20/docs/security.md).
+Details: [Security](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/security.md).
 
 ## Related guides
 
-[Agent workflows](./agent-workflows.md), [Herdr app](./herdr-app.md), [Socket API](./socket-api.md), [Configuration](./configuration.md), [Integrations](./integrations.md).
+[Herdr app](./herdr-app.md), [Starter stacks](./starter-stacks.md), and frozen Herdr v1 (TUI) guides ([Agent workflows](./agent-workflows.md), [Socket API](./socket-api.md), [Configuration](./configuration.md), [Integrations](./integrations.md)).

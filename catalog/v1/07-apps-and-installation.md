@@ -1,6 +1,6 @@
 # Awesome Herdr v1 (TUI): Apps, companion integrations, and installation
 
-Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
+Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md) · [Live Herdr v2 Explorer](https://yigitkonur.github.io/awesome-herdr/).
 
 - [Native macOS terminal clients for Herdr (16)](#native-macos-terminal-clients-for-herdr)
 - [Windows desktop clients and workbenches (3)](#windows-desktop-clients-and-workbenches)

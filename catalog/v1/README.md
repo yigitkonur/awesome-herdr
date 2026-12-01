@@ -1,7 +1,7 @@
 # Awesome Herdr v1 (Herdr TUI)
 
 > [!NOTE]
-> This archived index holds **2883 projects in 326 subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)**.
+> This archived index holds **2883 projects in 326 subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)** or search active v2 tools in the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)**.
 
 ## Official Herdr v1 Links
 

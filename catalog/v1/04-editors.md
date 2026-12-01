@@ -1,6 +1,6 @@
 # Awesome Herdr v1 (TUI): Editor integrations
 
-Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
+Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md) · [Live Herdr v2 Explorer](https://yigitkonur.github.io/awesome-herdr/).
 
 - [Vim and Neovim pane navigation and focus handling (12)](#vim-and-neovim-pane-navigation-and-focus-handling)
 - [Edge-aware navigation across tabs, workspaces and resizing (6)](#edge-aware-navigation-across-tabs-workspaces-and-resizing)

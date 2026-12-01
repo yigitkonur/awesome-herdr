@@ -1,6 +1,6 @@
 # Awesome Herdr v1 (TUI): Worktrees and terminal experience
 
-Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
+Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md) · [Live Herdr v2 Explorer](https://yigitkonur.github.io/awesome-herdr/).
 
 - [Plugin collections you install one by one (32)](#plugin-collections-you-install-one-by-one)
 - [Fuzzy command palettes for Herdr actions and plugins (24)](#fuzzy-command-palettes-for-herdr-actions-and-plugins)

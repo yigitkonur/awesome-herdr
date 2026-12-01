@@ -1,6 +1,6 @@
 # Awesome Herdr: Apps, clients and installation
 
-The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-installation), ordered by GitHub stars.
+The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-installation), ordered by GitHub stars. Browse interactively in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
 
 - [Native macOS terminal clients (6)](#native-macos-terminal-clients)
 - [Herdr app forks and custom builds (5)](#herdr-app-forks-and-custom-builds)
@@ -375,4 +375,4 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 
 ---
 
-Looking for classic Herdr v1 (TUI) plugins? They are kept in [catalog/v1/](v1/README.md) and linked from the footer of the [README](../README.md#herdr-v1-tui-plugins).
+Filter these entries in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6) or query [catalog/index.json](index.json). Classic Herdr v1 (TUI) plugins live in [catalog/v1/](v1/README.md) and the [README footer](../README.md#herdr-v1-tui-plugins).

@@ -1,6 +1,6 @@
 # Awesome Herdr v1 (TUI): Connect through MCP and the socket API
 
-Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
+Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md) · [Live Herdr v2 Explorer](https://yigitkonur.github.io/awesome-herdr/).
 
 - [MCP servers for controlling Herdr panes and agents (10)](#mcp-servers-for-controlling-herdr-panes-and-agents)
 - [MCP bridges for ChatGPT, Claude Desktop and web assistants (1)](#mcp-bridges-for-chatgpt-claude-desktop-and-web-assistants)

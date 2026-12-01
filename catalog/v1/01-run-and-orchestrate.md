@@ -1,6 +1,6 @@
 # Awesome Herdr v1 (TUI): Run and orchestrate agents
 
-Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
+Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md) · [Live Herdr v2 Explorer](https://yigitkonur.github.io/awesome-herdr/).
 
 - [Official Herdr v1 projects and skill (2)](#official-herdr-v1-projects-and-skill)
 - [Skills that teach agents to operate Herdr (6)](#skills-that-teach-agents-to-operate-herdr)

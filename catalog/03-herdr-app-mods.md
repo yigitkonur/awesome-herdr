@@ -1,6 +1,6 @@
 # Awesome Herdr: Herdr app mods and panels
 
-The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-panels), ordered by GitHub stars.
+The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-panels), ordered by GitHub stars. Browse interactively in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 - [Herdr app developer workbench suites with Git, PR and file panels (38)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
 - [Herdr app agent inbox, session, quota and workspace suites (29)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
@@ -1744,4 +1744,4 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ---
 
-Looking for classic Herdr v1 (TUI) plugins? They are kept in [catalog/v1/](v1/README.md) and linked from the footer of the [README](../README.md#herdr-v1-tui-plugins).
+Filter these entries in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3) or query [catalog/index.json](index.json). Classic Herdr v1 (TUI) plugins live in [catalog/v1/](v1/README.md) and the [README footer](../README.md#herdr-v1-tui-plugins).

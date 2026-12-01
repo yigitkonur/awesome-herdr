@@ -13,3 +13,5 @@ Thanks for improving Awesome Herdr. This is a curated list — a good entry help
 - [ ] The entry uses the current format and its description follows AGENTS.md section 2.
 - [ ] The description is factual and specific — no hype, no filler.
 - [ ] Links work and `npx markdownlint-cli2 "**/*.md"` passes.
+
+Once merged, entries are synced by [`scripts/sync-counts.py`](scripts/sync-counts.py) into `README.md`, `catalog/index.json`, and the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)**.

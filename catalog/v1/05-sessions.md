@@ -1,6 +1,6 @@
 # Awesome Herdr v1 (TUI): Switch and restore sessions
 
-Herdr v1 (TUI) projects for domain 5, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
+Herdr v1 (TUI) projects for domain 5, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md) · [Live Herdr v2 Explorer](https://yigitkonur.github.io/awesome-herdr/).
 
 - [Fuzzy jump pickers for workspaces, tabs and agents (15)](#fuzzy-jump-pickers-for-workspaces-tabs-and-agents)
 - [Tree and preview navigators for workspaces and panes (9)](#tree-and-preview-navigators-for-workspaces-and-panes)

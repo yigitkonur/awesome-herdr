@@ -1,6 +1,6 @@
 # Awesome Herdr: Herdr app layouts and themes
 
-The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-and-themes), ordered by GitHub stars.
+The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-and-themes), ordered by GitHub stars. Browse interactively in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=2).
 
 - [Herdr app multi-layout packs (18)](#herdr-app-multi-layout-packs)
 - [Herdr app compact sidebar and borderless window layouts (32)](#herdr-app-compact-sidebar-and-borderless-window-layouts)
@@ -613,4 +613,4 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 
 ---
 
-Looking for classic Herdr v1 (TUI) plugins? They are kept in [catalog/v1/](v1/README.md) and linked from the footer of the [README](../README.md#herdr-v1-tui-plugins).
+Filter these entries in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=2) or query [catalog/index.json](index.json). Classic Herdr v1 (TUI) plugins live in [catalog/v1/](v1/README.md) and the [README footer](../README.md#herdr-v1-tui-plugins).

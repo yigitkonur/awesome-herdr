@@ -24,6 +24,7 @@ DENSITY = 1.5
 SIMILAR = 0.5
 MAX_FILE_BYTES = 500 * 1024
 MAX_README_BYTES = 450 * 1024
+EXPLORER_URL = "https://yigitkonur.github.io/awesome-herdr/"
 OFFICIAL_SUB = "Official Herdr projects and skill"
 KEEP_ORDER = {OFFICIAL_SUB, "Official Herdr v1 projects and skill"}
 ROW = re.compile(r"^\| \[\*\*(.+?)\*\*\]\((\S+?)\) \| ([\d,]+|—) \| (.*) \|$")
@@ -191,13 +192,13 @@ def render_v2_file(d):
     footer = [
         "---",
         "",
-        "Looking for classic Herdr v1 (TUI) plugins? They are kept in [catalog/v1/](v1/README.md) and linked from the footer of the [README](../README.md#herdr-v1-tui-plugins).",
+        f"Filter these entries in the [Live Web Explorer]({EXPLORER_URL}?dom={d['n']}) or query [catalog/index.json](index.json). Classic Herdr v1 (TUI) plugins live in [catalog/v1/](v1/README.md) and the [README footer](../README.md#herdr-v1-tui-plugins).",
     ]
     return "\n".join(
         [
             f"# Awesome Herdr: {d['title']}",
             "",
-            f"The full list for domain {d['n']} of [Awesome Herdr](../README.md#{slug(str(d['n']) + '. ' + d['title'])}), ordered by GitHub stars.",
+            f"The full list for domain {d['n']} of [Awesome Herdr](../README.md#{slug(str(d['n']) + '. ' + d['title'])}), ordered by GitHub stars. Browse interactively in the [Live Web Explorer]({EXPLORER_URL}?dom={d['n']}).",
             "",
         ]
         + index
@@ -214,7 +215,7 @@ def render_v1_file(d):
         f"Herdr v1 (TUI) projects for domain {d['n']}, ordered by GitHub stars. "
         "They target the older `herdr` terminal app and its plugin and socket API, "
         "and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. "
-        "[Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md)."
+        f"[Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md) · [Live Herdr v2 Explorer]({EXPLORER_URL})."
     )
     return "\n".join(
         [f"# Awesome Herdr v1 (TUI): {d['title']}", "", intro, ""]
@@ -230,7 +231,7 @@ def render_v1_index_doc(v1_domains) -> str:
     lines = [
         "# Awesome Herdr v1 (Herdr TUI)",
         "",
-        f"> [!NOTE]\n> This archived index holds **{plural(v1_total)} in {v1_subs} subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)**.",
+        f"> [!NOTE]\n> This archived index holds **{plural(v1_total)} in {v1_subs} subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)** or search active v2 tools in the **[Live Web Explorer]({EXPLORER_URL})**.",
         "",
         "## Official Herdr v1 Links",
         "",
@@ -380,7 +381,7 @@ for d in v2_domains:
         "",
         f"## {d['n']}. {d['title']}",
         "",
-        f"*{plural(total)} in {len(d['subs'])} subcategories. {d['blurb']}.* Full list: [{cat}]({cat}).",
+        f"*{plural(total)} in {len(d['subs'])} subcategories. {d['blurb']}.* Full list: [{cat}]({cat}) · [Interactive Explorer]({EXPLORER_URL}?dom={d['n']}).",
         "",
     ]
     if d["note"]:

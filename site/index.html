@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome Herdr — Herdr v2 Ecosystem Explorer</title>
+<meta name="description" content="Search and filter verified Herdr v2 projects: herdr-core (hc) orchestrators, Herdr desktop app layouts and mods, MCP bridges, mobile clients, and SDKs.">
+<link rel="canonical" href="https://yigitkonur.github.io/awesome-herdr/">
 <style>
 :root {
   --bg:#0d1117; --surface:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e;
@@ -54,7 +56,7 @@ a { color:var(--accent); }
   <header>
     <div>
       <h1>Awesome Herdr — Herdr v2 Ecosystem Explorer</h1>
-      <div class="sub">Live search across all <code>herdr-core</code> (<code>hc</code>) and <code>herdr-app</code> projects. <a href="https://github.com/yigitkonur/awesome-herdr">GitHub Repo</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/v1/README.md">Classic Herdr v1 (TUI) Archive</a></div>
+      <div class="sub">Live search across all <code>herdr-core</code> (<code>hc</code>) and <code>herdr-app</code> projects. <a href="https://github.com/yigitkonur/awesome-herdr">GitHub Repo</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/README.md">Field Guides</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/docs/starter-stacks.md">Starter Stacks</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/skills/awesome-herdr/SKILL.md">Agent Skill</a> &bull; <a href="./catalog.json">JSON API</a> &bull; <a href="https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/v1/README.md">Classic Herdr v1 (TUI) Archive</a></div>
     </div>
     <button id="themeBtn">Toggle Theme</button>
   </header>
@@ -136,12 +138,38 @@ function populateSubs() {
   if ([...subSel.options].some((o) => o.value === prev)) subSel.value = prev;
 }
 
+function syncUrl(q, domVal, subVal, eraVal, minStars) {
+  const params = new URLSearchParams();
+  if (q) params.set('q', q);
+  if (domVal) params.set('dom', domVal);
+  if (subVal) params.set('sub', subVal);
+  if (eraVal) params.set('era', eraVal);
+  if (minStars > 0) params.set('stars', String(minStars));
+  const qs = params.toString();
+  const next = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+  history.replaceState(null, '', next);
+}
+
+function hydrateFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  if (params.has('q')) document.getElementById('q').value = params.get('q');
+  if (params.has('dom')) {
+    document.getElementById('dom').value = params.get('dom');
+    populateSubs();
+  }
+  if (params.has('sub')) document.getElementById('sub').value = params.get('sub');
+  if (params.has('era')) document.getElementById('era').value = params.get('era');
+  if (params.has('stars')) document.getElementById('minStars').value = params.get('stars');
+}
+
 function applyFilters() {
   const q = document.getElementById('q').value.trim().toLowerCase();
   const domVal = document.getElementById('dom').value;
   const subVal = document.getElementById('sub').value;
   const eraVal = document.getElementById('era').value;
   const minStars = Number(document.getElementById('minStars').value || 0);
+
+  syncUrl(document.getElementById('q').value.trim(), domVal, subVal, eraVal, minStars);
 
   filtered = allItems.filter((it) => {
     if (domVal && String(it.domNum) !== domVal) return false;
@@ -235,6 +263,7 @@ loadData().then((data) => {
   }
   populateDomains();
   populateSubs();
+  hydrateFromUrl();
   applyFilters();
 }).catch((err) => {
   document.getElementById('summary').textContent = `Error: ${err.message}. Serve via local HTTP or GitHub Pages.`;

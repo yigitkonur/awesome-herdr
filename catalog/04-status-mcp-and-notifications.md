@@ -1,6 +1,6 @@
 # Awesome Herdr: Agent status, MCP and notifications
 
-The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-and-notifications), ordered by GitHub stars.
+The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-and-notifications), ordered by GitHub stars. Browse interactively in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=4).
 
 - [MCP and ACP bridges for AI clients (8)](#mcp-and-acp-bridges-for-ai-clients)
 - [Bridges to other terminals and agent platforms (14)](#bridges-to-other-terminals-and-agent-platforms)
@@ -125,4 +125,4 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 
 ---
 
-Looking for classic Herdr v1 (TUI) plugins? They are kept in [catalog/v1/](v1/README.md) and linked from the footer of the [README](../README.md#herdr-v1-tui-plugins).
+Filter these entries in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=4) or query [catalog/index.json](index.json). Classic Herdr v1 (TUI) plugins live in [catalog/v1/](v1/README.md) and the [README footer](../README.md#herdr-v1-tui-plugins).

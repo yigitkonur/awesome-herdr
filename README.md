@@ -1,8 +1,8 @@
-# Awesome Herdr [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Herdr [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Live Explorer](https://img.shields.io/badge/Live_Explorer-Herdr_v2-0969da?style=flat-square)](https://yigitkonur.github.io/awesome-herdr/)
 
 > A curated plain-English index of tools built for **[Herdr](https://herdr.dev/)**, the app and runtime for running coding agents on every machine you own.
 
-Official links: [Website](https://herdr.dev/) · [Download](https://herdr.dev/download/) · [GitHub](https://github.com/herdrdev) · [Gallery](https://herdr.dev/gallery/) · [Guide](https://herdr.dev/guide/) · [herdr-core](https://herdr.dev/core/) · [Mobile](https://herdr.dev/mobile/) · [herdr-core Skill](https://github.com/herdrdev/herdr-core/blob/master/skills/herdr-core/SKILL.md) · [App Guide](https://github.com/herdrdev/herdr-app/blob/master/defaults/AGENTS.md) · [Core API](https://github.com/herdrdev/herdr-core/blob/master/schema/README.md) · [Herdr v1 Archive](catalog/v1/README.md)
+Official links: [Website](https://herdr.dev/) · [Download](https://herdr.dev/download/) · [GitHub](https://github.com/herdrdev) · [Gallery](https://herdr.dev/gallery/) · [Guide](https://herdr.dev/guide/) · [herdr-core](https://herdr.dev/core/) · [Mobile](https://herdr.dev/mobile/) · [herdr-core Skill](https://github.com/herdrdev/herdr-core/blob/master/skills/herdr-core/SKILL.md) · [App Guide](https://github.com/herdrdev/herdr-app/blob/master/defaults/AGENTS.md) · [Core API](https://github.com/herdrdev/herdr-core/blob/master/schema/README.md) · [Live Explorer](https://yigitkonur.github.io/awesome-herdr/) · [Field Guides](docs/README.md) · [Herdr v1 Archive](catalog/v1/README.md)
 
 ## Download Herdr
 
@@ -30,7 +30,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 ## Herdr v2 Only — Classic Herdr v1 (TUI) Moved
 
 > [!IMPORTANT]
-> **This main catalog covers ONLY Herdr v2** (`herdr-core` `hc`, the Herdr desktop app, and the official mobile apps). **All classic Herdr v1 (`herdr` 0.9.x TUI) projects, skills, and socket clients have been removed from the main list and moved to [catalog/v1/README.md](catalog/v1/README.md)** (briefly linked in the [footer](#herdr-v1-tui-plugins)). Full v2 domain tables live in [catalog/](catalog/) and machine-readable [catalog/index.json](catalog/index.json).
+> **This main catalog covers ONLY Herdr v2** (`herdr-core` `hc`, the Herdr desktop app, and the official mobile apps). **Search and filter every entry in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)** (`catalog/index.json`), or browse the full domain tables in [catalog/](catalog/) and [Field Guides](docs/README.md). **All classic Herdr v1 (`herdr` 0.9.x TUI) projects, skills, and socket clients have been removed from the main list and moved to [catalog/v1/README.md](catalog/v1/README.md)** (linked in the [footer](#herdr-v1-tui-plugins)).
 
 ---
 
@@ -185,7 +185,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 1. Run and orchestrate agents
 
-*115 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md).
+*115 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
 
 **Top 16 in this domain**:
 
@@ -407,7 +407,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 2. Herdr app layouts and themes
 
-*456 projects in 18 subcategories. Full-window layouts, scenes and color themes for the Herdr desktop app.* Full list: [catalog/02-herdr-app-layouts.md](catalog/02-herdr-app-layouts.md).
+*456 projects in 18 subcategories. Full-window layouts, scenes and color themes for the Herdr desktop app.* Full list: [catalog/02-herdr-app-layouts.md](catalog/02-herdr-app-layouts.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=2).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -734,7 +734,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 3. Herdr app mods and panels
 
-*1243 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md).
+*1243 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1721,7 +1721,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 4. Agent status, MCP and notifications
 
-*62 projects in 6 subcategories. Status reporters, MCP servers, chat bridges and alerts that connect agents to herdr-core.* Full list: [catalog/04-status-mcp-and-notifications.md](catalog/04-status-mcp-and-notifications.md).
+*62 projects in 6 subcategories. Status reporters, MCP servers, chat bridges and alerts that connect agents to herdr-core.* Full list: [catalog/04-status-mcp-and-notifications.md](catalog/04-status-mcp-and-notifications.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=4).
 
 **Top 12 in this domain**:
 
@@ -1830,7 +1830,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md).
+*88 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
 
 **Top 14 in this domain**:
 
@@ -2023,7 +2023,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 6. Apps, clients and installation
 
-*158 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md).
+*158 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
 
 **Top 19 in this domain**:
 
@@ -2374,7 +2374,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 - **[Gallery](https://herdr.dev/gallery/)**: Community layouts and mods for the Herdr app, each installable with one line pasted to your agent.
 - **[herdr-core](https://herdr.dev/core/) & [Skill](https://github.com/herdrdev/herdr-core/blob/master/skills/herdr-core/SKILL.md)**: The terminal runtime under the app; agents read its manual with `hc --skill` and its OpenRPC schema with `hc schema`.
 - **[Herdr Mobile](https://herdr.dev/mobile/)**: Official iPhone, iPad, and Android apps connecting directly to `herdr-core` over SSH.
-- **[Catalog Explorer & Agent Index](site/index.html)**: Static web explorer ([site/](site/)) backed by machine-readable [catalog/index.json](catalog/index.json) and the [awesome-herdr skill](skills/awesome-herdr/SKILL.md).
+- **[Interactive Web Explorer](https://yigitkonur.github.io/awesome-herdr/)**: Search, domain/subcategory/era filters, and 1-click agent install prompts ([site/](site/)), backed by live [catalog.json](https://yigitkonur.github.io/awesome-herdr/catalog.json) ([catalog/index.json](catalog/index.json)) and the [awesome-herdr skill](skills/awesome-herdr/SKILL.md).
 - **[Field guides](docs/README.md)**: Fact-checked guides for [Herdr app](docs/herdr-app.md), [herdr-core](docs/herdr-core.md), and [Starter stacks](docs/starter-stacks.md) (frozen v1 TUI guides are listed in [docs/README.md](docs/README.md)).
 
 ## Reference

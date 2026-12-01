@@ -1,6 +1,6 @@
 # Field Guides for Herdr
 
-Technical field guides maintained alongside [Awesome Herdr](../README.md).
+Technical field guides maintained alongside [Awesome Herdr](../README.md). Search every v2 tool interactively in the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)** ([JSON API](../catalog/index.json) · [Agent Skill](../skills/awesome-herdr/SKILL.md)).
 
 ## Herdr v2 (Active)
 

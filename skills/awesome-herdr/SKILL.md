@@ -9,8 +9,9 @@ Use this skill when the user asks to find a Herdr app layout, mod, theme, `herdr
 
 ## Catalog sources
 
-- **Structured JSON index:** `catalog/index.json` (contains every Herdr v2 domain, subcategory, project URL, star count, description, era tag `v2`/`both`, and matching evidence).
-- **Markdown catalog:** `catalog/01-run-and-orchestrate.md` through `catalog/06-apps-and-installation.md`.
+- **Live Web Explorer:** <https://yigitkonur.github.io/awesome-herdr/> (supports URL query filters such as `?dom=2`, `?dom=3`, `?q=kanban`, `?era=v2`, `?stars=5`).
+- **Live JSON feed:** <https://yigitkonur.github.io/awesome-herdr/catalog.json> (same schema as local `catalog/index.json`: domain, subcategory, URL, stars, description, era tag `v2`/`both`, and matching evidence).
+- **Local catalog files:** `catalog/index.json` and `catalog/01-run-and-orchestrate.md` through `catalog/06-apps-and-installation.md`.
 - **Field guides:** `docs/herdr-core.md`, `docs/herdr-app.md`, `docs/starter-stacks.md`.
 - **Classic Herdr v1 (TUI, frozen):** `catalog/v1/README.md` (do not recommend v1-only plugins when the user runs `hc` or the Herdr desktop app).
 

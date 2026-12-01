@@ -4,7 +4,7 @@ A field guide for people building tools, agent workflows, and clients on herdr-c
 
 Canonical sources: [herdr-core README](https://github.com/herdrdev/herdr-core/blob/v0.1.23/README.md), [Commands](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/commands.md), [API](https://github.com/herdrdev/herdr-core/blob/v0.1.23/schema/README.md), [Security](https://github.com/herdrdev/herdr-core/blob/v0.1.23/docs/security.md), [herdr-core Skill](https://github.com/herdrdev/herdr-core/blob/v0.1.23/skills/herdr-core/SKILL.md), [herdr.dev/core](https://herdr.dev/core/). Last reviewed: 2026-12-01.
 
-Covers herdr-core (`hc`) 0.1.23 (released 2026-12-01). It does not cover Herdr TUI (see [Socket API](./socket-api.md)) or the Herdr app (see [Herdr app](./herdr-app.md)).
+Covers herdr-core (`hc`) 0.1.23 (released 2026-12-01). Browse `hc` orchestrators, MCP bridges, and SDKs in the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1)** (`docs/` index: [README](./README.md)). It does not cover Herdr TUI (see [Socket API](./socket-api.md)) or the Herdr app (see [Herdr app](./herdr-app.md)).
 
 ## What it is
 

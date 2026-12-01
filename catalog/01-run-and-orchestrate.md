@@ -1,6 +1,6 @@
 # Awesome Herdr: Run and orchestrate agents
 
-The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate-agents), ordered by GitHub stars.
+The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate-agents), ordered by GitHub stars. Browse interactively in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
 
 - [Official Herdr projects and skill (3)](#official-herdr-projects-and-skill)
 - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
@@ -246,4 +246,4 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ---
 
-Looking for classic Herdr v1 (TUI) plugins? They are kept in [catalog/v1/](v1/README.md) and linked from the footer of the [README](../README.md#herdr-v1-tui-plugins).
+Filter these entries in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1) or query [catalog/index.json](index.json). Classic Herdr v1 (TUI) plugins live in [catalog/v1/](v1/README.md) and the [README footer](../README.md#herdr-v1-tui-plugins).

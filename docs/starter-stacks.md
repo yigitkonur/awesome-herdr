@@ -1,8 +1,8 @@
 # Herdr v2 Starter Stacks
 
-Curated starting setups built from verified **Herdr v2** projects in [Awesome Herdr](../README.md).
+Curated starting setups built from verified **Herdr v2** projects in [Awesome Herdr](../README.md) ([Live Explorer](https://yigitkonur.github.io/awesome-herdr/)).
 
-## 1. Multi-Agent Orchestration (`hc` + Templates)
+## 1. Multi-Agent Orchestration (`hc` + Templates) — [Explore Domain 1](https://yigitkonur.github.io/awesome-herdr/?dom=1)
 
 Run a lead agent that dispatches scoped workers in background `herdr-core` terminals without polling:
 
@@ -26,7 +26,7 @@ hc wait --children all
 hc read --lines 100 review
 ```
 
-## 2. Herdr App Productivity Workspace (Layouts + Mods)
+## 2. Herdr App Productivity Workspace (Layouts + Mods) — [Layouts](https://yigitkonur.github.io/awesome-herdr/?dom=2) · [Mods](https://yigitkonur.github.io/awesome-herdr/?dom=3)
 
 Combine a full-window layout with targeted panel mods (install by pasting the repository gallery link or prompt to your agent after reading `~/.config/herdr-app/AGENTS.md`):
 
@@ -35,7 +35,7 @@ Combine a full-window layout with targeted panel mods (install by pasting the re
 - **Session safety:** [rawhsejar/herdr-session-restore](https://github.com/rawhsejar/herdr-session-restore) (auto-resumes Claude Code, Codex, and Cursor sessions after reboot/core restart).
 - **Personal guardrails:** Save persistent workspace rules in `~/.config/herdr-app/AGENTS.local.md` (never overwritten by app updates).
 
-## 3. Mobile & Remote Machines (SSH + Tailscale + `--via`)
+## 3. Mobile & Remote Machines (SSH + Tailscale + `--via`) — [Clients & Infra](https://yigitkonur.github.io/awesome-herdr/?dom=6) · [MCP & Status](https://yigitkonur.github.io/awesome-herdr/?dom=4)
 
 Supervise agents running on servers or your workstation from your phone or another laptop:
 

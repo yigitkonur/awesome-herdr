@@ -4,7 +4,7 @@ A field guide to the files, commands, and mod API you use to build layouts, mods
 
 Canonical sources: [Layouts and mods](https://github.com/herdrdev/herdr-app/blob/v0.1.18/docs/mods.md), [the app guide your agent reads (defaults/AGENTS.md)](https://github.com/herdrdev/herdr-app/blob/v0.1.18/defaults/AGENTS.md), [herdr.d.ts](https://github.com/herdrdev/herdr-app/blob/v0.1.18/defaults/herdr.d.ts), [labels](https://github.com/herdrdev/herdr-app/blob/v0.1.18/docs/labels.md), [Herdr guide](https://herdr.dev/guide/), [Gallery](https://herdr.dev/gallery/). Last reviewed: 2026-12-01.
 
-Covers the Herdr app ([herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)) v0.1.18 (released 2026-11-24). Unreleased changes on the repo's default branch are not covered. For `hc`, see [herdr-core](./herdr-core.md); for frozen Herdr v1 (TUI) guides, see [docs index](./README.md).
+Covers the Herdr app ([herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)) v0.1.18 (released 2026-11-24). Search community [layouts](https://yigitkonur.github.io/awesome-herdr/?dom=2) and [mods](https://yigitkonur.github.io/awesome-herdr/?dom=3) in the **Live Web Explorer**. Unreleased changes on the repo's default branch are not covered. For `hc`, see [herdr-core](./herdr-core.md); for frozen Herdr v1 (TUI) guides, see [docs index](./README.md).
 
 ## The idea
 

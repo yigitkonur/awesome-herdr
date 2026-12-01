@@ -1,3 +1,7 @@
 scratch/
 node_modules/
 .tmp/
+.agent/
+.agents/
+.claude/
+.gemini/

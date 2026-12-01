@@ -4,5 +4,10 @@ node_modules/
 scratch/
 *.json
 !catalog/index.json
+!.agent/**/*.json
+!.agents/**/*.json
+!.claude/skills/**/*.json
+!.codex/**/*.json
+!.gemini/**/*.json
 CLAUDE.md
 __pycache__/

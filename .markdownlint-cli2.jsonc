@@ -8,6 +8,10 @@
   "ignores": [
     "scratch/**",
     ".tmp/**",
-    "node_modules/**"
+    "node_modules/**",
+    ".agent/**",
+    ".agents/**",
+    ".claude/**",
+    ".gemini/**"
   ]
 }

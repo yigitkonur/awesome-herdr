@@ -1,6 +1,12 @@
-# Awesome Herdr [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Live Explorer](https://img.shields.io/badge/Live_Explorer-Herdr_v2-0969da?style=flat-square)](https://yigitkonur.github.io/awesome-herdr/)
+# Awesome Herdr [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Live Explorer](https://img.shields.io/badge/Live_Explorer-Herdr_v2-d40011?style=flat-square)](https://yigitkonur.github.io/awesome-herdr/)
 
 > A curated plain-English index of tools built for **[Herdr](https://herdr.dev/)**, the app and runtime for running coding agents on every machine you own.
+
+<p align="center">
+  <a href="https://yigitkonur.github.io/awesome-herdr/" title="Open Awesome Herdr Live Web Explorer">
+    <img src="assets/explorer-preview.gif" alt="Awesome Herdr Live Web Explorer — full-text search across 2,122 Herdr v2 projects, 6 domains, and 135 subcategories (click to open)" width="100%">
+  </a>
+</p>
 
 Official links: [Website](https://herdr.dev/) · [Download](https://herdr.dev/download/) · [GitHub](https://github.com/herdrdev) · [Gallery](https://herdr.dev/gallery/) · [Guide](https://herdr.dev/guide/) · [herdr-core](https://herdr.dev/core/) · [Mobile](https://herdr.dev/mobile/) · [herdr-core Skill](https://github.com/herdrdev/herdr-core/blob/master/skills/herdr-core/SKILL.md) · [App Guide](https://github.com/herdrdev/herdr-app/blob/master/defaults/AGENTS.md) · [Core API](https://github.com/herdrdev/herdr-core/blob/master/schema/README.md) · [Live Explorer](https://yigitkonur.github.io/awesome-herdr/) · [Field Guides](docs/README.md) · [Herdr v1 Archive](catalog/v1/README.md)
 

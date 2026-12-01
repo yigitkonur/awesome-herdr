@@ -1156,6 +1156,31 @@ input, textarea { caret-color: var(--red-text); }
 .idx-actions .act-inspect { height: 28px; padding: 0 8px; }
 .idx-actions .act-copy { height: 28px; padding: 0 9px; }
 
+mark.hl {
+  background: var(--red-tint);
+  color: var(--red-text);
+  font-weight: 700;
+  padding: 0 2px;
+  border-bottom: 1px solid var(--red-border);
+}
+
+.scope-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.scope-toggle:hover { background: var(--surface-hover); }
+.scope-toggle[aria-pressed="true"] { background: var(--red-fill); border-color: var(--red-fill); color: #ffffff; }
+
 /* States: Skeleton, Empty, Error */
 .skeleton-grid {
   display: grid;
@@ -1672,6 +1697,20 @@ dialog.inspector::backdrop {
   .context-band { padding: 9px 12px; gap: 6px; }
   .context-title { font-size: 22px; }
   .context-blurb { display: none; }
+  .index-table th:nth-child(1),
+  .index-table td:nth-child(1),
+  .index-table th:nth-child(3),
+  .index-table td:nth-child(3),
+  .index-table th:nth-child(4),
+  .index-table td:nth-child(4),
+  .index-table th:nth-child(5),
+  .index-table td:nth-child(5) { display: none; }
+  .index-table th, .index-table td { padding: 8px 7px; }
+  .idx-repo { min-width: 132px; max-width: 170px; }
+  .idx-sub { max-width: 160px; }
+  .idx-actions .act-inspect span { display: none; }
+  .idx-actions .act-inspect { padding: 0 6px; }
+  .idx-actions .act-copy { padding: 0 7px; }
   .pager { padding: 10px 12px; }
   .site-footer { padding: 16px 12px; }
 }
@@ -1729,8 +1768,8 @@ dialog.inspector::backdrop {
 
   <div class="search-wrap">
     <svg class="icon search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
-    <label for="q" class="sr-only">Search projects, repositories, descriptions, or subcategories</label>
-    <input id="q" class="search-input" type="search" placeholder="Search repos, descriptions, mods, layouts, hc skills..." autocomplete="off" spellcheck="false">
+    <label for="q" class="sr-only">Full-text search across repos, descriptions, domains, subcategories, and v2 signals</label>
+    <input id="q" class="search-input" type="search" placeholder='Full-text search repos, blurbs, signals, "phrases", -exclude, tag:layout...' autocomplete="off" spellcheck="false">
     <button type="button" class="search-clear" id="clearQ" aria-label="Clear search">
       <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
     </button>
@@ -1766,13 +1805,13 @@ dialog.inspector::backdrop {
   </select>
 
   <div class="seg-group view-seg" role="group" aria-label="View density">
-    <button type="button" class="seg-btn ink-active" id="viewGrid" data-view="grid" aria-pressed="true" title="Grid modules (V)" aria-label="Grid view">
-      <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="5" height="5"/><rect x="9" y="2" width="5" height="5"/><rect x="2" y="9" width="5" height="5"/><rect x="9" y="9" width="5" height="5"/></svg>
-      <span>Grid</span>
-    </button>
-    <button type="button" class="seg-btn ink-active" id="viewIndex" data-view="index" aria-pressed="false" title="Compact index rows (V)" aria-label="Index view">
+    <button type="button" class="seg-btn ink-active" id="viewIndex" data-view="index" aria-pressed="true" title="Compact index rows (V)" aria-label="Index view">
       <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
       <span>Index</span>
+    </button>
+    <button type="button" class="seg-btn ink-active" id="viewGrid" data-view="grid" aria-pressed="false" title="Grid modules (V)" aria-label="Grid view">
+      <svg class="icon icon-sm" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="5" height="5"/><rect x="9" y="2" width="5" height="5"/><rect x="2" y="9" width="5" height="5"/><rect x="9" y="9" width="5" height="5"/></svg>
+      <span>Grid</span>
     </button>
   </div>
 </section>
@@ -1962,7 +2001,8 @@ dialog.inspector::backdrop {
     era: '',
     minStars: 0,
     sort: 'stars',
-    view: 'grid',
+    view: 'index',
+    scope: 'scoped',
     page: 1,
     subQuery: '',
     inspected: null,
@@ -1973,12 +2013,80 @@ dialog.inspector::backdrop {
   let domains = [];
   let allItems = [];
   let filtered = [];
+  let activeParsedQuery = null;
   let v1Total = 0;
   let maxPushMs = Date.now();
   let toastTimer = null;
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  function parseQuery(raw) {
+    const pos = [];
+    const neg = [];
+    const filters = { owner: [], era: [], tag: [], dom: [] };
+    const re = /(-?)(?:(owner|era|tag|dom):)?(?:"([^"]+)"|(\S+))/gi;
+    let m;
+    while ((m = re.exec(raw)) !== null) {
+      const isNeg = m[1] === '-';
+      const field = (m[2] || '').toLowerCase();
+      const val = (m[3] || m[4] || '').trim().toLowerCase();
+      if (!val) continue;
+      if (field && !isNeg) {
+        filters[field].push(val);
+      } else if (isNeg) {
+        neg.push(val);
+      } else {
+        pos.push(val);
+      }
+    }
+    const hlTerms = [...new Set(pos.filter((t) => t.length >= 2))];
+    return { pos, neg, filters, hlTerms };
+  }
+
+  function matchesFullText(it, pq) {
+    if (!pq) return true;
+    for (const ow of pq.filters.owner) {
+      if (!it.ownerLower.includes(ow)) return false;
+    }
+    for (const er of pq.filters.era) {
+      if (it.era.toLowerCase() !== er) return false;
+    }
+    for (const tg of pq.filters.tag) {
+      if (!it.tagSearch.includes(tg)) return false;
+    }
+    for (const dm of pq.filters.dom) {
+      if (String(it.domNum) !== dm.replace(/^0+/, '')) return false;
+    }
+    for (const t of pq.pos) {
+      if (!it.search.includes(t)) return false;
+    }
+    for (const n of pq.neg) {
+      if (it.search.includes(n)) return false;
+    }
+    return true;
+  }
+
+  function relevanceScore(it, pq) {
+    if (!pq || !pq.pos.length) return 0;
+    let score = 0;
+    for (const t of pq.pos) {
+      if (it.labelLower === t || it.repoLower === t) score += 120;
+      else if (it.labelLower.includes(t)) score += 60;
+      if (it.subLower.includes(t)) score += 24;
+      if (it.descLower.includes(t)) score += 16;
+      if (it.tagSearch.includes(t)) score += 10;
+    }
+    return score;
+  }
+
+  function hlText(str, terms) {
+    const safe = esc(str);
+    if (!terms || !terms.length) return safe;
+    const pat = new RegExp(`(${terms.map((t) => escRe(esc(t))).join('|')})`, 'gi');
+    return safe.replace(pat, '<mark class="hl">$1</mark>');
+  }
 
   function showToast(msg) {
     const el = $('toast');
@@ -2038,10 +2146,10 @@ dialog.inspector::backdrop {
     return `${Math.floor(months / 12)}y`;
   }
 
-  function formatRepoHtml(label) {
+  function formatRepoHtml(label, terms) {
     const slash = label.indexOf('/');
-    if (slash === -1) return esc(label);
-    return `<span class="repo-owner">${esc(label.slice(0, slash + 1))}</span>${esc(label.slice(slash + 1))}`;
+    if (slash === -1) return hlText(label, terms);
+    return `<span class="repo-owner">${hlText(label.slice(0, slash + 1), terms)}</span>${hlText(label.slice(slash + 1), terms)}`;
   }
 
   function updateThemeUi() {
@@ -2059,7 +2167,8 @@ dialog.inspector::backdrop {
     if (state.era) p.set('era', state.era);
     if (state.minStars > 0) p.set('stars', String(state.minStars));
     if (state.sort !== 'stars') p.set('sort', state.sort);
-    if (state.view !== 'grid') p.set('view', state.view);
+    if (state.view !== 'index') p.set('view', state.view);
+    if (state.scope === 'all' && (state.dom || state.sub)) p.set('scope', 'all');
     const qs = p.toString();
     const next = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     history.replaceState(null, '', next);
@@ -2073,7 +2182,9 @@ dialog.inspector::backdrop {
     if (p.has('era')) state.era = p.get('era') || '';
     if (p.has('stars')) state.minStars = Number(p.get('stars')) || 0;
     if (p.get('sort') === 'updated') state.sort = 'updated';
-    if (p.get('view') === 'index') state.view = 'index';
+    if (p.get('view') === 'grid') state.view = 'grid';
+    else if (p.get('view') === 'index') state.view = 'index';
+    if (p.get('scope') === 'all') state.scope = 'all';
     if (p.has('inspect')) state.initialInspect = p.get('inspect') || '';
 
     $('q').value = state.q;
@@ -2235,7 +2346,11 @@ dialog.inspector::backdrop {
       }
     }
 
-    if (subObj) {
+    if (state.scope === 'all' && state.q.trim() && (state.dom || state.sub)) {
+      $('ctxStamp').textContent = 'ALL';
+      $('ctxTitle').textContent = 'Full-Text Search · All Herdr v2 Domains';
+      $('ctxBlurb').textContent = 'Searching full repository names, descriptions, domain & subcategory blurbs, URLs, and verified v2 signals across all 6 domains.';
+    } else if (subObj) {
       $('ctxStamp').textContent = domObj ? `0${domObj.number}` : 'SUB';
       $('ctxTitle').textContent = subObj.title;
       $('ctxBlurb').textContent = subObj.blurb || (domObj ? domObj.blurb : '');
@@ -2249,7 +2364,10 @@ dialog.inspector::backdrop {
       $('ctxBlurb').textContent = 'Curated plain-English index of herdr-core (hc) orchestrators, Herdr desktop app layouts and mods, MCP bridges, and mobile clients.';
     }
 
-    $('summary').innerHTML = `Showing <strong>${filtered.length.toLocaleString()}</strong> of ${allItems.length.toLocaleString()} v2 projects`;
+    const scopeSuffix = (state.q.trim() && (state.dom || state.sub))
+      ? (state.scope === 'all' ? ' (all domains)' : ' (scoped)')
+      : '';
+    $('summary').innerHTML = `Showing <strong>${filtered.length.toLocaleString()}</strong> of ${allItems.length.toLocaleString()} v2 projects${scopeSuffix}`;
 
     const chips = [];
     if (state.q.trim()) chips.push({ k: 'q', label: `Query: "${state.q.trim()}"` });
@@ -2264,18 +2382,31 @@ dialog.inspector::backdrop {
       return;
     }
 
-    host.innerHTML = chips.map((c) => `
+    const scopeBtnHtml = (state.q.trim() && (state.dom || state.sub))
+      ? `<button type="button" class="scope-toggle" id="scopeToggleBtn" aria-pressed="${state.scope === 'all'}" title="Switch between searching this section or all ${allItems.length.toLocaleString()} projects">${state.scope === 'all' ? 'Scope: All ' + allItems.length.toLocaleString() : 'Scope: This section'}</button>`
+      : '';
+
+    host.innerHTML = scopeBtnHtml + chips.map((c) => `
       <button type="button" class="filter-chip" data-clear="${c.k}" title="Remove filter">
         <span>${esc(c.label)}</span>
         <span aria-hidden="true">&times;</span>
       </button>
     `).join('') + `<button type="button" class="reset-btn" id="resetAllBtn">Reset</button>`;
 
+    const sb = $('scopeToggleBtn');
+    if (sb) {
+      sb.addEventListener('click', () => {
+        state.scope = state.scope === 'all' ? 'scoped' : 'all';
+        state.page = 1;
+        applyFilters();
+      });
+    }
+
     host.querySelectorAll('[data-clear]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const k = btn.dataset.clear;
-        if (k === 'q') { state.q = ''; $('q').value = ''; }
-        if (k === 'dom') { state.dom = ''; state.sub = ''; }
+        if (k === 'q') { state.q = ''; $('q').value = ''; state.scope = 'scoped'; }
+        if (k === 'dom') { state.dom = ''; state.sub = ''; state.scope = 'scoped'; }
         if (k === 'sub') { state.sub = ''; }
         if (k === 'era') { state.era = ''; $('era').value = ''; }
         if (k === 'stars') { state.minStars = 0; $('minStars').value = '0'; }
@@ -2294,6 +2425,7 @@ dialog.inspector::backdrop {
     state.sub = '';
     state.era = '';
     state.minStars = 0;
+    state.scope = 'scoped';
     state.page = 1;
     $('q').value = '';
     $('era').value = '';
@@ -2303,22 +2435,27 @@ dialog.inspector::backdrop {
   }
 
   function applyFilters() {
-    const q = state.q.trim().toLowerCase();
-    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    const rawQ = state.q.trim();
+    activeParsedQuery = rawQ ? parseQuery(rawQ) : null;
+    const enforceScope = !(rawQ && state.scope === 'all');
 
     filtered = allItems.filter((it) => {
-      if (state.dom && String(it.domNum) !== state.dom) return false;
-      if (state.sub && it.subSlug !== state.sub) return false;
+      if (enforceScope && state.dom && String(it.domNum) !== state.dom) return false;
+      if (enforceScope && state.sub && it.subSlug !== state.sub) return false;
       if (state.era && it.era !== state.era) return false;
       if ((it.stars || 0) < state.minStars) return false;
-      for (const t of terms) {
-        if (!it.search.includes(t)) return false;
-      }
+      if (activeParsedQuery && !matchesFullText(it, activeParsedQuery)) return false;
       return true;
     });
 
     if (state.sort === 'updated') {
       filtered.sort((a, b) => (b.pushedMs - a.pushedMs) || ((b.stars || 0) - (a.stars || 0)));
+    } else if (activeParsedQuery && activeParsedQuery.pos.length) {
+      filtered.sort((a, b) => {
+        const ra = relevanceScore(a, activeParsedQuery);
+        const rb = relevanceScore(b, activeParsedQuery);
+        return (rb - ra) || ((b.stars || 0) - (a.stars || 0)) || (b.pushedMs - a.pushedMs);
+      });
     } else {
       filtered.sort((a, b) => ((b.stars || 0) - (a.stars || 0)) || (b.pushedMs - a.pushedMs));
     }
@@ -2334,20 +2471,36 @@ dialog.inspector::backdrop {
     const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
     state.page = Math.min(Math.max(1, state.page), totalPages);
 
+    const hlTerms = activeParsedQuery ? activeParsedQuery.hlTerms : [];
+
     if (filtered.length === 0) {
+      let globalHits = 0;
+      if (activeParsedQuery && state.scope === 'scoped' && (state.dom || state.sub)) {
+        globalHits = allItems.filter((it) =>
+          (!state.era || it.era === state.era) &&
+          ((it.stars || 0) >= state.minStars) &&
+          matchesFullText(it, activeParsedQuery)
+        ).length;
+      }
+
       host.innerHTML = `
         <div class="empty-state">
           <h2>No matching Herdr v2 projects</h2>
-          <p>No entries matched your current filter combination. Clear the search query or widen domain, era, and star thresholds to browse all ${allItems.length.toLocaleString()} verified tools.</p>
+          <p>${globalHits > 0
+            ? `No entries matched inside this section, but ${globalHits.toLocaleString()} matching projects exist across all ${allItems.length.toLocaleString()} verified Herdr v2 tools.`
+            : `No entries matched your current filter combination. Clear the search query or widen domain, era, and star thresholds to browse all ${allItems.length.toLocaleString()} verified tools.`}</p>
           <div class="state-actions">
-            <button type="button" class="btn-primary" id="emptyReset">Reset all filters</button>
+            ${globalHits > 0 ? `<button type="button" class="btn-primary" id="emptyExpandScope">Search all ${allItems.length.toLocaleString()} projects (${globalHits.toLocaleString()})</button>` : ''}
+            <button type="button" class="${globalHits > 0 ? 'btn-secondary' : 'btn-primary'}" id="emptyReset">Reset all filters</button>
             ${state.q ? '<button type="button" class="btn-secondary" id="emptyClearQ">Clear search query</button>' : ''}
           </div>
         </div>
       `;
+      const ex = $('emptyExpandScope');
+      if (ex) ex.addEventListener('click', () => { state.scope = 'all'; state.page = 1; applyFilters(); });
       $('emptyReset').addEventListener('click', resetAll);
       const cq = $('emptyClearQ');
-      if (cq) cq.addEventListener('click', () => { state.q = ''; $('q').value = ''; applyFilters(); });
+      if (cq) cq.addEventListener('click', () => { state.q = ''; $('q').value = ''; state.scope = 'scoped'; applyFilters(); });
       renderPager(0, 1);
       return;
     }
@@ -2378,10 +2531,10 @@ dialog.inspector::backdrop {
                   <tr>
                     <td class="idx-num">${rank}</td>
                     <td class="idx-repo">
-                      <a class="card-repo" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoHtml(it.label)}</a>
-                      <span class="idx-sub" title="${esc(it.subTitle)}">${esc(it.subTitle)}</span>
+                      <a class="card-repo" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoHtml(it.label, hlTerms)}</a>
+                      <span class="idx-sub" title="${esc(it.subTitle)}">${hlText(it.subTitle, hlTerms)}</span>
                     </td>
-                    <td class="idx-desc">${esc(it.description)}</td>
+                    <td class="idx-desc">${hlText(it.description, hlTerms)}</td>
                     <td class="idx-tags">
                       <span class="card-badges">
                         <span class="era-tag era-${esc(it.era)}">${esc(it.era)}</span>
@@ -2421,12 +2574,12 @@ dialog.inspector::backdrop {
                       <span class="star-val" aria-label="${it.stars === null ? 'No stars' : it.stars + ' GitHub stars'}">${SVG.star} ${it.stars === null ? '0' : it.stars.toLocaleString()}</span>
                     </div>
                   </div>
-                  <a class="card-repo" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoHtml(it.label)}</a>
-                  <p class="card-desc">${esc(it.description)}</p>
+                  <a class="card-repo" href="${esc(it.url)}" target="_blank" rel="noopener">${formatRepoHtml(it.label, hlTerms)}</a>
+                  <p class="card-desc">${hlText(it.description, hlTerms)}</p>
                 </div>
                 <div class="card-lower">
                   <div class="card-sub-row">
-                    <button type="button" class="card-sub-btn" data-sub-jump="${esc(it.subSlug)}" data-dom-jump="${it.domNum}" title="Filter to ${esc(it.subTitle)}">${esc(it.subTitle)}</button>
+                    <button type="button" class="card-sub-btn" data-sub-jump="${esc(it.subSlug)}" data-dom-jump="${it.domNum}" title="Filter to ${esc(it.subTitle)}">${hlText(it.subTitle, hlTerms)}</button>
                   </div>
                   <div class="card-foot">
                     <button type="button" class="act-inspect" data-inspect="${start + idx}" title="Inspect prompt &amp; signals" aria-label="Inspect ${esc(it.label)}">${SVG.inspect}<span>Inspect</span></button>
@@ -2705,10 +2858,29 @@ dialog.inspector::backdrop {
       let newest = 0;
 
       for (const d of domains) {
+        const domShort = DOMAIN_SHORT[d.number] || d.title;
         for (const s of d.subcategories) {
           for (const p of s.projects) {
             const ms = p.pushed_at ? Date.parse(p.pushed_at) : 0;
             if (ms > newest) newest = ms;
+            const tags = deriveTags(p.evidence);
+            const evDecoded = (p.evidence || []).map((raw) => {
+              const info = EVIDENCE_MAP[raw];
+              return info ? `${raw} ${info.tag} ${info.label}` : raw;
+            }).join(' ');
+            const labelLower = p.label.toLowerCase();
+            const slashIdx = labelLower.indexOf('/');
+            const ownerLower = slashIdx === -1 ? '' : labelLower.slice(0, slashIdx);
+            const repoLower = slashIdx === -1 ? labelLower : labelLower.slice(slashIdx + 1);
+            const labelSplit = labelLower.replace(/[\/_\-·]+/g, ' ');
+            const fullContext = [
+              p.label, labelSplit, p.url, p.description,
+              `0${d.number}`, d.title, domShort, d.blurb || '',
+              s.title, s.blurb || '', s.slug,
+              p.era, p.pushed_at || '',
+              tags.join(' '), evDecoded
+            ].join(' ').toLowerCase();
+
             allItems.push({
               ...p,
               domNum: d.number,
@@ -2716,8 +2888,14 @@ dialog.inspector::backdrop {
               subTitle: s.title,
               subSlug: s.slug,
               pushedMs: ms || 0,
-              tags: deriveTags(p.evidence),
-              search: `${p.label} ${p.description} ${s.title} ${d.title} ${(p.evidence || []).join(' ')}`.toLowerCase()
+              tags,
+              labelLower,
+              ownerLower,
+              repoLower,
+              subLower: `${s.title} ${s.blurb || ''}`.toLowerCase(),
+              descLower: (p.description || '').toLowerCase(),
+              tagSearch: `${p.era} ${tags.join(' ')} ${(p.evidence || []).join(' ')}`.toLowerCase(),
+              search: fullContext
             });
           }
         }

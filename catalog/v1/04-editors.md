@@ -1,16 +1,16 @@
 # Awesome Herdr v1 (TUI): Editor integrations
 
-Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the README](../../README.md#herdr-v1-tui-plugins).
+Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
 
 - [Vim and Neovim pane navigation and focus handling (12)](#vim-and-neovim-pane-navigation-and-focus-handling)
 - [Edge-aware navigation across tabs, workspaces and resizing (6)](#edge-aware-navigation-across-tabs-workspaces-and-resizing)
 - [Send Neovim selections, file references and prompts to agents (10)](#send-neovim-selections-file-references-and-prompts-to-agents)
 - [Prompt editors and Yazi, Helix or lazygit senders for agents (3)](#prompt-editors-and-yazi-helix-or-lazygit-senders-for-agents)
-- [Neovim dashboards and agent control panels (6)](#neovim-dashboards-and-agent-control-panels)
+- [Neovim dashboards and agent control panels (7)](#neovim-dashboards-and-agent-control-panels)
 - [Review agent changes and send comments from the editor (8)](#review-agent-changes-and-send-comments-from-the-editor)
 - [Open paths from pane output in a running editor (9)](#open-paths-from-pane-output-in-a-running-editor)
 - [Open a Herdr workspace in JetBrains, VS Code, Cursor and other editors (9)](#open-a-herdr-workspace-in-jetbrains-vs-code-cursor-and-other-editors)
-- [VS Code, Cursor and dev container bridges (7)](#vs-code-cursor-and-dev-container-bridges)
+- [VS Code, Cursor and dev container bridges (8)](#vs-code-cursor-and-dev-container-bridges)
 - [Zed integrations and workspace sync (7)](#zed-integrations-and-workspace-sync)
 - [Obsidian vault integrations (3)](#obsidian-vault-integrations)
 - [Terminal editors hosted in Herdr panes (4)](#terminal-editors-hosted-in-herdr-panes)
@@ -22,7 +22,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 
 ## 4. Editor integrations
 
-*100 projects. Bridges and pane synchronizers that let you drive Herdr agents directly from your code editor.*
+*102 projects. Bridges and pane synchronizers that let you drive Herdr agents directly from your code editor.*
 
 ### Vim and Neovim pane navigation and focus handling
 
@@ -85,11 +85,12 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 
 ### Neovim dashboards and agent control panels
 
-*6 projects. Neovim plugins that launch, monitor, and switch Herdr agents and editor sessions from sidebars, floating windows, or decks inside Neovim.*
+*7 projects. Neovim plugins that launch, monitor, and switch Herdr agents and editor sessions from sidebars, floating windows, or decks inside Neovim.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**raymondware/herdr.nvim**](https://github.com/raymondware/herdr.nvim) | 7 | Opens the Herdr TUI in a Neovim floating terminal and shows agent states in a status window and statusline component. |
+| [**nwiizo/herdr.nvim**](https://github.com/nwiizo/herdr.nvim) | 6 | Provides a Neovim floating attention board and control surface for persistent Herdr TUI agents across local and saved SSH machines. Supports ephemeral output previews, cross-space terminal attach, resume pickers, and sending files, selections, or LSP diagnostics as agent context. |
 | [**ctbaum/herdr-agents.nvim**](https://github.com/ctbaum/herdr-agents.nvim) | 5 | Runs Claude Code, Codex, and Pi in Herdr TUI sibling panes while preserving Neovim editor integration and agent connections. |
 | [**MomePP/herd.nvim**](https://github.com/MomePP/herd.nvim) | 3 | Uses Neovim as the primary dashboard to launch, monitor, and control background Herdr agent sessions. |
 | [**ctbaum/herdr-deck**](https://github.com/ctbaum/herdr-deck) | 2 | Adds the companion workspace launcher for herdr-agents.nvim: open or resume Claude and Codex in a ready-made Neovim, agent, shell, and lazygit deck. |
@@ -145,7 +146,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 
 ### VS Code, Cursor and dev container bridges
 
-*7 projects. Extensions, terminal profiles and bridges that bring Herdr spaces, agents, terminals and worktrees into VS Code and Cursor, including dev containers.*
+*8 projects. Extensions, terminal profiles and bridges that bring Herdr spaces, agents, terminals and worktrees into VS Code and Cursor, including dev containers.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -156,6 +157,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 | [**sriharirao92/vscode-herdr-cockpit**](https://github.com/sriharirao92/vscode-herdr-cockpit) | 1 | Brings Herdr spaces, agents and shells into one VS Code window, with a sidebar of agent status and plan usage, and a companion Herdr plugin that opens the current space from the terminal. Also works in Cursor, Kiro and Positron. |
 | [**DcNiemandd/vscode-worktree**](https://github.com/DcNiemandd/vscode-worktree) | 0 | Manages git worktrees and their herdr agent sessions from a VS Code sidebar, no terminal needed. |
 | [**leonardoacosta/hitch**](https://github.com/leonardoacosta/hitch) | 0 | Adds a VS Code and Cursor terminal profile that opens a Herdr pane for the workspace folder and attaches to it. Targets Herdr TUI panes on Linux workspace hosts. |
+| [**phine-apps/herdr-collie**](https://github.com/phine-apps/herdr-collie) | 0 | Bridges VS Code and Herdr to orchestrate AI agents, Git worktrees, and context sharing directly from the editor. |
 
 ### Zed integrations and workspace sync
 
@@ -188,7 +190,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**zenbu-labs/terminal-code · herdr-plugin**](https://github.com/zenbu-labs/terminal-code/tree/main/herdr-plugin) | 2,295 | Adds an action that opens terminal-code, a VS Code-style editor for the terminal, in a split to the right of the focused pane in Herdr TUI. The plugin installs the tode binary when it builds. |
-| [**eugenioenko/ttt · herdr-plugin**](https://github.com/eugenioenko/ttt/tree/main/herdr-plugin) | 1,192 | Opens TTT Editor in a Herdr TUI pane for editing files in the active worktree. |
+| [**eugenioenko/ttt · herdr-plugin**](https://github.com/eugenioenko/ttt/tree/main/herdr-plugin) | 1,199 | Opens TTT Editor in a Herdr TUI pane for editing files in the active worktree. |
 | [**vonzelle-vzt/herdr-edit**](https://github.com/vonzelle-vzt/herdr-edit) | 3 | Edits code in a Herdr TUI pane with language-server diagnostics, completion, navigation, and companion panel integration. |
 | [**AbhijithAnirudhan2907/herdr-sidebar**](https://github.com/AbhijithAnirudhan2907/herdr-sidebar) | 0 | A fork of herdr-sidebar that adds an editor inside the pane, including save, syntax highlighting, undo and redo, and find and replace. |
 

@@ -1,28 +1,28 @@
 # Awesome Herdr v1 (TUI): Connect through MCP and the socket API
 
-Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the README](../../README.md#herdr-v1-tui-plugins).
+Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the older `herdr` terminal app and its plugin and socket API, and do not work with herdr-core (`hc`) or the Herdr app. This list is frozen. [Back to the Herdr v1 index](./README.md) · [Main Herdr v2 README](../../README.md).
 
-- [MCP servers for controlling Herdr panes and agents (8)](#mcp-servers-for-controlling-herdr-panes-and-agents)
+- [MCP servers for controlling Herdr panes and agents (10)](#mcp-servers-for-controlling-herdr-panes-and-agents)
 - [MCP bridges for ChatGPT, Claude Desktop and web assistants (1)](#mcp-bridges-for-chatgpt-claude-desktop-and-web-assistants)
-- [MCP and ACP adapters for specific agent hosts (3)](#mcp-and-acp-adapters-for-specific-agent-hosts)
+- [MCP and ACP adapters for specific agent hosts (4)](#mcp-and-acp-adapters-for-specific-agent-hosts)
 - [Socket API client libraries by language (12)](#socket-api-client-libraries-by-language)
-- [Socket API automation toolkits and drivers (6)](#socket-api-automation-toolkits-and-drivers)
+- [Socket API automation toolkits and drivers (7)](#socket-api-automation-toolkits-and-drivers)
 - [HTTP and WebSocket bridges that expose Herdr (5)](#http-and-websocket-bridges-that-expose-herdr)
-- [Bridges to third-party agent platforms (5)](#bridges-to-third-party-agent-platforms)
-- [Agent-state correctors and background-work markers (7)](#agent-state-correctors-and-background-work-markers)
+- [Bridges to third-party agent platforms (6)](#bridges-to-third-party-agent-platforms)
+- [Agent-state correctors and background-work markers (8)](#agent-state-correctors-and-background-work-markers)
 - [OpenCode status reporters and bridges (5)](#opencode-status-reporters-and-bridges)
 - [DeepSeek Harness and Reasonix integrations (12)](#deepseek-harness-and-reasonix-integrations)
-- [Pi and Oh My Pi status reporters (7)](#pi-and-oh-my-pi-status-reporters)
+- [Pi and Oh My Pi status reporters (8)](#pi-and-oh-my-pi-status-reporters)
 - [Hermes Agent status reporters and Claude Code bridges (3)](#hermes-agent-status-reporters-and-claude-code-bridges)
 - [Hermes Agent workflows, kanban and bot networks (9)](#hermes-agent-workflows-kanban-and-bot-networks)
 - [Command Code, Cline and Freebuff status reporters (4)](#command-code-cline-and-freebuff-status-reporters)
-- [TraeX, MiMo Code, CodeBuddy, ZCode and MiniMax status reporters (8)](#traex-mimo-code-codebuddy-zcode-and-minimax-status-reporters)
+- [TraeX, MiMo Code, CodeBuddy, ZCode and MiniMax status reporters (7)](#traex-mimo-code-codebuddy-zcode-and-minimax-status-reporters)
 - [Mistral Vibe and Goose status reporters (5)](#mistral-vibe-and-goose-status-reporters)
 - [Status reporters for Amp, Auggie, Junie, Kiro, Rovo Dev and Cortex Code (5)](#status-reporters-for-amp-auggie-junie-kiro-rovo-dev-and-cortex-code)
 - [Jcode status reporters (4)](#jcode-status-reporters)
-- [Status reporters for smaller and open-source agent CLIs (10)](#status-reporters-for-smaller-and-open-source-agent-clis)
+- [Status reporters for smaller and open-source agent CLIs (11)](#status-reporters-for-smaller-and-open-source-agent-clis)
 - [Telegram bots for agent alerts (5)](#telegram-bots-for-agent-alerts)
-- [Telegram bots for remote commands and approvals (5)](#telegram-bots-for-remote-commands-and-approvals)
+- [Telegram bots for remote commands and approvals (6)](#telegram-bots-for-remote-commands-and-approvals)
 - [Telegram bridges that map agents to forum topics (6)](#telegram-bridges-that-map-agents-to-forum-topics)
 - [Slack notifications and bots (6)](#slack-notifications-and-bots)
 - [Discord and workplace-messenger bridges (7)](#discord-and-workplace-messenger-bridges)
@@ -30,7 +30,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 - [Alert routers that fan out to chat, push and webhooks (4)](#alert-routers-that-fan-out-to-chat-push-and-webhooks)
 - [macOS notification banners (9)](#macos-notification-banners)
 - [Windows and WSL toast notifications (3)](#windows-and-wsl-toast-notifications)
-- [Cross-platform and remote-host desktop notifiers (4)](#cross-platform-and-remote-host-desktop-notifiers)
+- [Cross-platform and remote-host desktop notifiers (5)](#cross-platform-and-remote-host-desktop-notifiers)
 - [Persistent popups, inboxes and screen cues for waiting agents (5)](#persistent-popups-inboxes-and-screen-cues-for-waiting-agents)
 - [Agent-done sounds and sound packs (8)](#agent-done-sounds-and-sound-packs)
 - [Spoken summaries and text-to-speech alerts (6)](#spoken-summaries-and-text-to-speech-alerts)
@@ -39,28 +39,30 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 - [Webhook, email and hosted-push notifiers (8)](#webhook-email-and-hosted-push-notifiers)
 - [Telemetry exporters and presence feeds (7)](#telemetry-exporters-and-presence-feeds)
 - [Standalone dashboards for agent time, cost and session health (7)](#standalone-dashboards-for-agent-time-cost-and-session-health)
-- [Speech-to-text dictation into panes (8)](#speech-to-text-dictation-into-panes)
-- [Voice assistants and spoken commands at your desk (4)](#voice-assistants-and-spoken-commands-at-your-desk)
+- [Speech-to-text dictation into panes (9)](#speech-to-text-dictation-into-panes)
+- [Voice assistants and spoken commands at your desk (5)](#voice-assistants-and-spoken-commands-at-your-desk)
 - [Phone calls and phone-based voice control for agents (5)](#phone-calls-and-phone-based-voice-control-for-agents)
-- [Remote access over SSH, Tailscale and QUIC (6)](#remote-access-over-ssh-tailscale-and-quic)
+- [Remote access over SSH, Tailscale and QUIC (9)](#remote-access-over-ssh-tailscale-and-quic)
 - [Remote port forwarding, link opening and file transfer (10)](#remote-port-forwarding-link-opening-and-file-transfer)
 - [Browser selections, notes and photos sent to agents (4)](#browser-selections-notes-and-photos-sent-to-agents)
 - [Warp terminal integrations (4)](#warp-terminal-integrations)
 - [cmux integrations (5)](#cmux-integrations)
-- [tmux plugins with Herdr agent detection (2)](#tmux-plugins-with-herdr-agent-detection)
+- [tmux plugins with Herdr agent detection (3)](#tmux-plugins-with-herdr-agent-detection)
 
 ---
 
 ## 3. Connect through MCP and the socket API
 
-*274 projects. Protocols, clients, bots, and event bridges that link Herdr to external tools, editors, and messaging apps.*
+*289 projects. Protocols, clients, bots, and event bridges that link Herdr to external tools, editors, and messaging apps.*
 
 ### MCP servers for controlling Herdr panes and agents
 
-*8 projects. MCP servers that expose Herdr workspaces, panes and agents as tools so any MCP client can inspect, start and steer them.*
+*10 projects. MCP servers that expose Herdr workspaces, panes and agents as tools so any MCP client can inspect, start and steer them.*
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**giljae/herdr-mesh**](https://github.com/giljae/herdr-mesh) | 15 | Exposes Herdr pane management, agent messaging, and contextual handoffs through an MCP server. |
+| [**HowAreAllWell/gpt-agent-bridge**](https://github.com/HowAreAllWell/gpt-agent-bridge) | 6 | Connects ChatGPT Web to local agents in Herdr TUI to dispatch tasks and review returned results. |
 | [**Orange-County-AI/herdr-mcp**](https://github.com/Orange-County-AI/herdr-mcp) | 5 | Exposes Herdr's socket API as a local or remote MCP server. |
 | [**eugeneb50/herdr-mcp**](https://github.com/eugeneb50/herdr-mcp) | 2 | Exposes Herdr workspace and pane controls as tools to any Model Context Protocol (MCP) client. |
 | [**thomasfossum/herdr-mcp**](https://github.com/thomasfossum/herdr-mcp) | 2 | Lets MCP clients control a running Herdr session: see agent status, open tabs and panes, start agents, send them work and run worktree-isolated jobs. Runs over stdio or Streamable HTTP in standard-library Python with Docker and client examples. |
@@ -80,11 +82,12 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### MCP and ACP adapters for specific agent hosts
 
-*3 projects. Adapters that let one particular agent host, such as Goose, Cursor, OpenCode or an ACP client, drive Herdr through MCP or the Agent Client Protocol.*
+*4 projects. Adapters that let one particular agent host, such as Goose, Cursor, OpenCode or an ACP client, drive Herdr through MCP or the Agent Client Protocol.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**aquaherd/goose-herdr**](https://github.com/aquaherd/goose-herdr) | 5 | Connects Goose to Herdr TUI through an MCP extension and reports Goose lifecycle state to the sidebar. |
+| [**frankjoshua/herdr-acp**](https://github.com/frankjoshua/herdr-acp) | 3 | Exposes a Herdr pane as an Agent Client Protocol (ACP) agent, so any ACP client can prompt Claude Code, Codex, Pi, or a plain shell running in that pane. Streams the pane back to the client as one shared session, including text typed directly at the pane, and reads agent transcripts on Linux without hooks. |
 | [**Kuznetsov-Ilia/agy**](https://github.com/Kuznetsov-Ilia/agy) | 0 | Maintains a warm Antigravity worker pool in Herdr and exposes delegation tools to Cursor through an MCP server. |
 | [**bonsai/herdr-mcp**](https://github.com/bonsai/herdr-mcp) | 0 | Lets OpenCode rename and blink Herdr TUI tabs or trigger speech through MCP, with additional plugin actions and monitoring. |
 
@@ -94,7 +97,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**dmmulroy/herdr-ts-sdk**](https://github.com/dmmulroy/herdr-ts-sdk) | 58 | Provides an Effect-native TypeScript SDK for Herdr's local protocol-21 socket API. |
+| [**dmmulroy/herdr-ts-sdk**](https://github.com/dmmulroy/herdr-ts-sdk) | 59 | Provides an Effect-native TypeScript SDK for Herdr's local protocol-21 socket API. |
 | [**54rt1n/herdr-python-client**](https://github.com/54rt1n/herdr-python-client) | 3 | Provides typed Python bindings and socket utilities for automating Herdr programmatically. |
 | [**egriff38/effect-herdr**](https://github.com/egriff38/effect-herdr) | 2 | Controls the Herdr terminal multiplexer through a typed Effect-TS SDK. |
 | [**QuiquiMatCom2004/herdr-py**](https://github.com/QuiquiMatCom2004/herdr-py) | 1 | Lets Python programs control Herdr workspaces, panes, agents, and other resources through its socket API. |
@@ -109,13 +112,14 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Socket API automation toolkits and drivers
 
-*6 projects. Scripts and small frameworks built on the socket API that drive agents, save layouts or script panes rather than just wrapping the protocol.*
+*7 projects. Scripts and small frameworks built on the socket API that drive agents, save layouts or script panes rather than just wrapping the protocol.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**0xGosu/herdr-auto-pilot**](https://github.com/0xGosu/herdr-auto-pilot) | 32 | Prompts a running coding CLI through the Herdr API. A training mode observes user actions, safety checks block dangerous operations, and an optional autonomous mode can continue prompting after sufficient setup. |
 | [**fabzter/herdrbridge**](https://github.com/fabzter/herdrbridge) | 1 | Lets Python bridges drive Herdr agents, track sessions, extract replies, and navigate approval prompts through the CLI and socket API. |
 | [**rrojo02/herdr-bridge**](https://github.com/rrojo02/herdr-bridge) | 1 | Connects external coding agents to Herdr through its local socket API. |
+| [**Dolliwyx/herdr-rpc**](https://github.com/Dolliwyx/herdr-rpc) | 1 | Publishes the focused Herdr workspace and agent counts to Discord Rich Presence from a Windows WSL2 setup. |
 | [**kevinWangSheng/herdr-kit**](https://github.com/kevinWangSheng/herdr-kit) | 0 | Saves and restores declarative Herdr TUI pane layouts, watches events, and calls socket methods. Includes two plugins and an agent skill. |
 | [**opencharly/plugin-herdr**](https://github.com/opencharly/plugin-herdr) | 0 | Controls Herdr terminal multiplexer sessions over its NDJSON socket API using Charly commands. |
 | [**btj93/herdr-tokens**](https://github.com/btj93/herdr-tokens) | 0 | Publishes workspace metadata tokens derived from agent status, so sidebar colours can vary by state. |
@@ -136,7 +140,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Bridges to third-party agent platforms
 
-*5 projects. Connectors between Herdr and other agent platforms and clients such as Rex, T3 Code, OpenScout, ST2 and Grok Bot.*
+*6 projects. Connectors between Herdr and other agent platforms and clients such as Rex, T3 Code, OpenScout, ST2 and Grok Bot.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -145,10 +149,11 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 | [**daniel7an/herdr-t3-import**](https://github.com/daniel7an/herdr-t3-import) | 0 | Imports your terminal Claude Code and Codex chats into T3 Code. Runs as a Herdr TUI plugin or a standalone CLI. |
 | [**openscout-app/herdr-scout**](https://github.com/openscout-app/herdr-scout) | 0 | Lets you ask OpenScout agents from any Herdr TUI pane, send a text selection to one and keep the Scout feed beside your work. |
 | [**slashv/st2-herdr**](https://github.com/slashv/st2-herdr) | 0 | Connects ST2 agent fleets to Herdr workspaces with live attachments, a hierarchy view, and operator-approved agent creation. |
+| [**musingfox/herdr-osc7501**](https://github.com/musingfox/herdr-osc7501) | 0 | Reports the status of every Herdr TUI pane agent to the outer Rex terminal as OSC 7501 sequences. Works in every session including the default one. |
 
 ### Agent-state correctors and background-work markers
 
-*7 projects. Helpers that fix or extend the working, idle and done state Herdr reports, for example by marking idle agents that still run background shells or monitors.*
+*8 projects. Helpers that fix or extend the working, idle and done state Herdr reports, for example by marking idle agents that still run background shells or monitors.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -159,6 +164,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 | [**SpatialNexus/herdr-subagent-state**](https://github.com/SpatialNexus/herdr-subagent-state) | 0 | Uses Claude Code, Codex, and Pi hooks to report working state while tools or delegated subagents are active. |
 | [**daocoding/herdr-claude-lifecycle**](https://github.com/daocoding/herdr-claude-lifecycle) | 0 | Reports Claude Code working, blocked, and idle states to Herdr from hooks and writes a state file for an Omarchy widget. |
 | [**rcosteira79/herdr-idle-shell-badge**](https://github.com/rcosteira79/herdr-idle-shell-badge) | 0 | Marks idle agents that still have background shells running. |
+| [**brooswit-factory/drovr**](https://github.com/brooswit-factory/drovr) | 0 | Wraps a TypeScript Herdr TUI SDK to detect blocked agents and correct reported agent states. |
 
 ### OpenCode status reporters and bridges
 
@@ -193,13 +199,14 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Pi and Oh My Pi status reporters
 
-*7 projects. Pi and Oh My Pi extensions that report Pi lifecycle state, blocked prompts, snooze and crash alerts to the Herdr sidebar.*
+*8 projects. Pi and Oh My Pi extensions that report Pi lifecycle state, blocked prompts, snooze and crash alerts to the Herdr sidebar.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**joelhooks/herdr-pings**](https://github.com/joelhooks/herdr-pings) | 7 | Adds turn-completion alerts and crash detection for Pi agents in Herdr. A Pi extension and companion wait command track workers, while short call signs make concurrent agents easier to identify. |
 | [**briankeefe/herdr-omp**](https://github.com/briankeefe/herdr-omp) | 4 | Corrects false-idle Oh My Pi agent states and names Herdr workspaces after tasks. |
 | [**dk3775/herdr-plugin-omp-state**](https://github.com/dk3775/herdr-plugin-omp-state) | 1 | Reports omp agent state to Herdr TUI from the terminal title, for panes where the official omp integration is not reporting. |
+| [**spi-ca/pi-herdr-presence**](https://github.com/spi-ca/pi-herdr-presence) | 1 | Extends Pi agent presence indicators and runtime status inside Herdr workspaces. |
 | [**Attamusc/pi-herdr**](https://github.com/Attamusc/pi-herdr) | 0 | Reports Pi lifecycle states to Herdr TUI so its sidebar shows working, blocked, done, and idle agents. |
 | [**larryboiNEUQ/pi-herdr-ui-bridge**](https://github.com/larryboiNEUQ/pi-herdr-ui-bridge) | 0 | Reports blocking Pi extension prompts as Herdr agent blocked states so notification plugins can alert users. |
 | [**BrianM0330/pi-herdr-snooze**](https://github.com/BrianM0330/pi-herdr-snooze) | 0 | Adds a forced snooze state to Pi agents in Herdr, controlled through `/snooze` or a key binding and independent of the underlying agent type. |
@@ -244,18 +251,17 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### TraeX, MiMo Code, CodeBuddy, ZCode and MiniMax status reporters
 
-*8 projects. Adapters that report TraeX, MiMo Code, CodeBuddy, ZCode and MiniMax Code agent states, models and sessions to Herdr.*
+*7 projects. Adapters that report TraeX, MiMo Code, CodeBuddy, ZCode and MiniMax Code agent states, models and sessions to Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**Ziy1-Tan/herdr-codebuddy**](https://github.com/Ziy1-Tan/herdr-codebuddy) | 8 | Reports CodeBuddy session, working and permission states to Herdr TUI through hooks. |
-| [**szrenwei/herdr-traex**](https://github.com/szrenwei/herdr-traex) | 2 | Integrates TraeX agent lifecycle states and available model metadata into the Herdr TUI sidebar. |
+| [**szrenwei/herdr-traex**](https://github.com/szrenwei/herdr-traex) | 3 | Integrates TraeX agent lifecycle states and available model metadata into the Herdr TUI sidebar. |
 | [**ShinoharaHaruna/mimo-code-herdr**](https://github.com/ShinoharaHaruna/mimo-code-herdr) | 2 | Integrates MiMo Code agent state and session controls into Herdr TUI, with cleanup on exit and optional OpenCode identity. |
 | [**ichadhr/herdr-zcode**](https://github.com/ichadhr/herdr-zcode) | 1 | Adds ZCode agent support to Herdr TUI, showing zcode panes in the sidebar with live working, blocked, and idle state. Registers hooks in the zcode settings file. |
 | [**jaaacki/herdr-plugin-minimax-code**](https://github.com/jaaacki/herdr-plugin-minimax-code) | 1 | Adds MiniMax Code support to Herdr TUI by launching mcode in a new pane and registering hand-started mcode sessions so they appear as agents. |
 | [**Phoobobo/herdr-traex-integration**](https://github.com/Phoobobo/herdr-traex-integration) | 0 | Connects TraeX lifecycle hooks to Herdr's agent-reporting socket methods, giving TraeX panes correct idle, working, and blocked status. |
-| [**junliu-mde/mimo-code-herdr-plugin**](https://github.com/junliu-mde/mimo-code-herdr-plugin) | 0 | Combines all subagent states into a stable idle, working, blocked, or done status for Herdr. A watchdog releases stale labels after crashes, and nested MiMo tool calls are ignored. |
-| [**StarDuster/mimo-code-herdr-plugin**](https://github.com/StarDuster/mimo-code-herdr-plugin) | 0 | Shows MiMo Code agent state in herdr's sidebar, a user-level MiMo plugin, no herdr changes required. |
+| [**StarDuster/mimo-code-herdr-plugin**](https://github.com/StarDuster/mimo-code-herdr-plugin) | 0 | Combines all subagent states into a stable idle, working, blocked, or done status for Herdr. A watchdog releases stale labels after crashes, and nested MiMo tool calls are ignored. |
 
 ### Mistral Vibe and Goose status reporters
 
@@ -265,8 +271,8 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**guiand888/herdr-mistral-vibe**](https://github.com/guiand888/herdr-mistral-vibe) | 2 | Starts Mistral Vibe sessions in Herdr panes through an action and a pane entrypoint, since Herdr has no built-in agent kind for it. Pairs with herdr-vibe, which reports Vibe state and resume commands. |
 | [**inoribea/herdr-goose-bridge**](https://github.com/inoribea/herdr-goose-bridge) | 2 | Detects goose panes and reports idle, working and blocked state to Herdr, which cannot detect goose on its own, notably on Windows. |
+| [**guiand888/herdr-vibe**](https://github.com/guiand888/herdr-vibe) | 2 | Reports Mistral Vibe agent state to Herdr from Vibe hooks, giving Vibe sessions a sidebar entry, finish and decision notifications, and `herdr agent wait` support. Saves the resume command so a Vibe session comes back in the same pane after a Herdr restart. |
 | [**sgnilreutr/herdr-vibe-integration**](https://github.com/sgnilreutr/herdr-vibe-integration) | 1 | Reports Mistral Vibe agent states to the Herdr TUI sidebar through Vibe hooks and the socket or CLI. |
-| [**guiand888/herdr-vibe**](https://github.com/guiand888/herdr-vibe) | 1 | Reports Mistral Vibe agent state to Herdr from Vibe hooks, giving Vibe sessions a sidebar entry, finish and decision notifications, and `herdr agent wait` support. Saves the resume command so a Vibe session comes back in the same pane after a Herdr restart. |
 | [**meuble/Herdr-mistral-vibe**](https://github.com/meuble/Herdr-mistral-vibe) | 0 | Reports Mistral Vibe working, idle, and blocked states to Herdr TUI through Vibe hooks. |
 
 ### Status reporters for Amp, Auggie, Junie, Kiro, Rovo Dev and Cortex Code
@@ -294,11 +300,12 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Status reporters for smaller and open-source agent CLIs
 
-*10 projects. One-agent adapters for smaller and open-source coding CLIs such as Newt, OpenClaw, Letta, Muse, Kimchi and Polytoken that Herdr does not recognize on its own.*
+*11 projects. One-agent adapters for smaller and open-source coding CLIs such as Newt, OpenClaw, Letta, Muse, Kimchi and Polytoken that Herdr does not recognize on its own.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**gejiliang/herdr-openclaw**](https://github.com/gejiliang/herdr-openclaw) | 6 | Treats OpenClaw TUI sessions as Herdr agents, with live state, model information, and token use in the sidebar. A background watcher parses OpenClaw status lines and reports them through the socket API. |
+| [**Gilamonster-Foundation/newt-agent · newt-tui/src/herdr**](https://github.com/Gilamonster-Foundation/newt-agent/tree/main/newt-tui/src/herdr) | 6 | Reports Newt coding-agent lifecycle states to the Herdr TUI from a pane using its socket API. |
 | [**klittle32/letta-herdr-mod**](https://github.com/klittle32/letta-herdr-mod) | 2 | Modifies Letta Code so sessions running in Herdr report accurate idle, working, and blocked states to the sidebar. |
 | [**akshat12/herdr-muse**](https://github.com/akshat12/herdr-muse) | 2 | Reports Muse Code working, idle, and blocked states to Herdr TUI through lifecycle hooks. |
 | [**getkimchi/herdr-kimchi**](https://github.com/getkimchi/herdr-kimchi) | 2 | Reports Kimchi agent state and session references to Herdr TUI for sidebar status and session restoration. |
@@ -323,12 +330,13 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Telegram bots for remote commands and approvals
 
-*5 projects. Telegram bots that let you list agents, send them text, start work and approve blocked prompts from your phone.*
+*6 projects. Telegram bots that let you list agents, send them text, start work and approve blocked prompts from your phone.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**etinpres/herdr-telegram-remote**](https://github.com/etinpres/herdr-telegram-remote) | 4 | Controls Codex and Claude Code panes in Herdr from Telegram. |
 | [**TerrifiedBug/omp-telegram**](https://github.com/TerrifiedBug/omp-telegram) | 4 | Connects Oh My Pi sessions to Telegram and uses Herdr to spawn and manage sessions remotely. |
+| [**nhype/telegram-harness**](https://github.com/nhype/telegram-harness) | 4 | Runs Claude Code tasks from Telegram using Hermes Agent to manage Herdr TUI panes and status events. |
 | [**hkdom/herdr-telegram-gate**](https://github.com/hkdom/herdr-telegram-gate) | 3 | Sends blocked Herdr agent approvals to Telegram and supports risk-tiered automatic approval policies. |
 | [**amurru/herdr-whistle**](https://github.com/amurru/herdr-whistle) | 3 | Manages Herdr TUI agents from Telegram, including listing agents, reading output, sending text, and starting or closing panes. |
 | [**cookiesmonster7926/herdr-telegram**](https://github.com/cookiesmonster7926/herdr-telegram) | 0 | Sends a Telegram message when a Herdr agent waits on you and lets you answer from your phone with buttons. Runs on macOS and Windows. |
@@ -340,7 +348,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**alexei-led/ccgram**](https://github.com/alexei-led/ccgram) | 289 | Maps forum topics to terminal windows running Claude Code, Codex, Gemini, Pi, or a shell. It relays output and input through Herdr or tmux so sessions remain usable from a phone. |
-| [**permgps/herdr-telegram-agents**](https://github.com/permgps/herdr-telegram-agents) | 96 | Creates a Telegram forum topic for each Herdr agent so users can receive status updates and reply to prompts. |
+| [**permgps/herdr-telegram-agents**](https://github.com/permgps/herdr-telegram-agents) | 98 | Creates a Telegram forum topic for each Herdr agent so users can receive status updates and reply to prompts. |
 | [**gaijinjoe/herdres**](https://github.com/gaijinjoe/herdres) | 7 | Maps every live Herdr pane to a Telegram forum topic. Agent activity appears in the topic, and bot commands can send input back to the matching pane from any device. |
 | [**mvallebr/herdr-telegram-plugin**](https://github.com/mvallebr/herdr-telegram-plugin) | 5 | A Telegram bot companion that maps Herdr agents to forum topics and provides remote control without placing an LLM between the user and the pane. |
 | [**vsem-azamat/herdr-telegram**](https://github.com/vsem-azamat/herdr-telegram) | 0 | Connects Telegram forum topics to stable Herdr agent sessions for ongoing remote conversations. |
@@ -426,7 +434,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Cross-platform and remote-host desktop notifiers
 
-*4 projects. Desktop notifiers that work across Linux, macOS and Windows or tell you which remote host needs attention.*
+*5 projects. Desktop notifiers that work across Linux, macOS and Windows or tell you which remote host needs attention.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -434,6 +442,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 | [**quinnjr/herdr-notifications**](https://github.com/quinnjr/herdr-notifications) | 1 | Sends native desktop notifications when Herdr agent states change on Linux, macOS, Windows, and BSD. |
 | [**diegopzz/herdr-notify**](https://github.com/diegopzz/herdr-notify) | 0 | Sends desktop notifications for Herdr agents on local or remote machines, identifying the host that needs attention. |
 | [**ivorpad/herdr-notify**](https://github.com/ivorpad/herdr-notify) | 0 | Notifies users when Herdr TUI agents need attention or finish and queues messages until agents can receive them. |
+| [**jaltez/agent-notify**](https://github.com/jaltez/agent-notify) | 0 | Monitors local and WSL Herdr sessions in a tray and sends popups, sounds, commands, or webhooks for agent events. |
 
 ### Persistent popups, inboxes and screen cues for waiting agents
 
@@ -548,10 +557,11 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Speech-to-text dictation into panes
 
-*8 projects. Local or cloud dictation plugins that type your speech into the focused Herdr pane.*
+*9 projects. Local or cloud dictation plugins that type your speech into the focused Herdr pane.*
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**T0mSIlver/localvoxtral**](https://github.com/T0mSIlver/localvoxtral) | 66 | Transcribes speech locally in real time and sends voice prompts directly into Herdr agent panes on Apple Silicon. |
 | [**xtwist/herdr-stt**](https://github.com/xtwist/herdr-stt) | 3 | Dictates into the pane where recording started, using a local PipeWire recorder and a faster-whisper worker, with an optional repo-aware text corrector. Linux only. |
 | [**RanolP/herdr-handsfree**](https://github.com/RanolP/herdr-handsfree) | 2 | Adds on-device voice dictation and webcam gaze-based cursor movement to Herdr TUI on Apple Silicon Macs. |
 | [**aliaksandr-haurylau-godel/herdr-voice**](https://github.com/aliaksandr-haurylau-godel/herdr-voice) | 1 | Transcribes held-key voice dictation into the focused Herdr TUI agent input, with context-aware rewriting and selectable speech engines. |
@@ -563,11 +573,12 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Voice assistants and spoken commands at your desk
 
-*4 projects. Voice agents and spoken-command tools for talking to Herdr agents and navigating panes by voice.*
+*5 projects. Voice agents and spoken-command tools for talking to Herdr agents and navigating panes by voice.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**brogrammerMW/herdr-voice**](https://github.com/brogrammerMW/herdr-voice) | 39 | Lets users speak to agents in Herdr TUI panes and hear replies using local OpenLive or realtime xAI, OpenAI, and Google models. |
+| [**brogrammerMW/herdr-voice**](https://github.com/brogrammerMW/herdr-voice) | 40 | Lets users speak to agents in Herdr TUI panes and hear replies using local OpenLive or realtime xAI, OpenAI, and Google models. |
+| [**kvm404/Auren · src/auren/hands/herdr.py**](https://github.com/kvm404/Auren/blob/main/src/auren/hands/herdr.py) | 7 | Starts Herdr coding agents through the Auren voice assistant on Omarchy. |
 | [**aneym/herdr-voice**](https://github.com/aneym/herdr-voice) | 5 | Controls workspaces, pane splits, and agent dispatch with spoken commands through OpenAI's Realtime API. A floating display shows the transcription and asks for confirmation before sending instructions. |
 | [**shadowfax92/herdr-talon**](https://github.com/shadowfax92/herdr-talon) | 1 | Adds spoken Talon labels to visible Herdr targets for hands-free movement between panes. |
 | [**amodi20/herdr-voice-router**](https://github.com/amodi20/herdr-voice-router) | 0 | Routes a prompt to another Herdr TUI pane when you say that pane's name, working with typed text or any dictation tool. Ships a Claude Code hook alongside the Herdr plugin. |
@@ -580,7 +591,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**klarluft/pitupitu**](https://github.com/klarluft/pitupitu) | 203 | Connects phone and browser voice conversations to coding agents running in Herdr TUI. |
+| [**klarluft/pitupitu**](https://github.com/klarluft/pitupitu) | 202 | Connects phone and browser voice conversations to coding agents running in Herdr TUI. |
 | [**Vercantez/herdr-voice**](https://github.com/Vercantez/herdr-voice) | 4 | Connects an installable iPhone web app to Herdr through a private voice gateway using OpenAI Realtime over WebRTC. |
 | [**jonesy827/mate**](https://github.com/jonesy827/mate) | 2 | Controls a Herdr fleet by phone call to start agents, send tasks, check status, and hear Claude Code or Codex replies. |
 | [**freewillythe4th/action-button-agent**](https://github.com/freewillythe4th/action-button-agent) | 2 | Connects an iPhone Action Button to personal Herdr agents. Voice input passes through an iOS Shortcut, Tailscale, Telegram, and a Claude Agent SDK operator, which starts or targets a Herdr session and returns the response. |
@@ -588,12 +599,15 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### Remote access over SSH, Tailscale and QUIC
 
-*6 projects. Transports and tab helpers that attach remote Herdr machines and sessions to your local Herdr.*
+*9 projects. Transports and tab helpers that attach remote Herdr machines and sessions to your local Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**Mic92/herdr-eternal**](https://github.com/Mic92/herdr-eternal) | 13 | Maintains roaming-friendly persistent SSH connections to remote Herdr sessions across network changes. |
 | [**Poor-Plebs/herdr-remote-panes**](https://github.com/Poor-Plebs/herdr-remote-panes) | 7 | Opens SSH terminals for hosts from SSH configuration in separate Herdr TUI workspaces. |
+| [**hackerchai/herdr-relay**](https://github.com/hackerchai/herdr-relay) | 6 | Shares Herdr TUI sessions with another computer using encrypted pairing over a LAN, tailnet, or relay. |
 | [**Luisalt20/herdr-reach**](https://github.com/Luisalt20/herdr-reach) | 2 | Runs a read-only doctor that measures what your network allows to a remote machine and recommends an SSH transport for Herdr with evidence. Only the doctor command is shipped so far. |
+| [**skyisthelimit4me/herdr-remote-setup**](https://github.com/skyisthelimit4me/herdr-remote-setup) | 2 | Shares a Linux or macOS Herdr workspace with a Windows or macOS client over Tailscale and OpenSSH using a six-digit PIN pairing flow. Supports optional one-time guest join codes, an add-only tailnet ACL helper, and a client connection watchdog. |
 | [**hisetu/pi-herdr-remote**](https://github.com/hisetu/pi-herdr-remote) | 0 | Pi-native tools for operating Herdr servers on explicitly approved SSH hosts. |
 | [**alex-devdone/herdr-remote-agent-watch**](https://github.com/alex-devdone/herdr-remote-agent-watch) | 0 | Shows a Claude session running behind SSH and tmux as a live Herdr sidebar agent. It also provides more resilient SSH and remote-Herdr wrapper commands. |
 | [**trillium/herdr-tailscale**](https://github.com/trillium/herdr-tailscale) | 0 | Automatically attaches trusted Tailscale peers to Herdr as remote tabs. |
@@ -607,7 +621,7 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**miko-misa/herdr-portfwd**](https://github.com/miko-misa/herdr-portfwd) | 8 | Forwards remote agent development-server ports to the local machine and opens them after confirmation. |
 | [**go-min/herdr-fwd**](https://github.com/go-min/herdr-fwd) | 6 | Automatically maintains loopback port forwarding between a remote Herdr session and the local machine, making services started by remote agents available without manual SSH tunnels. |
-| [**kosuketut/herdr-remotedownloder**](https://github.com/kosuketut/herdr-remotedownloder) | 5 | Downloads files created or changed in a remote Herdr pane to a local Mac. A plugin action detects paths in the active pane and transfers the selected artifact over the remote connection. |
+| [**Soyomi66/herdr-remotedownloder**](https://github.com/Soyomi66/herdr-remotedownloder) | 5 | Downloads files created or changed in a remote Herdr pane to a local Mac. A plugin action detects paths in the active pane and transfers the selected artifact over the remote connection. |
 | [**mrolafsson/herdr-file-transfer**](https://github.com/mrolafsson/herdr-file-transfer) | 5 | Transfers files between a local machine and a remote Herdr TUI host over SSH and sends their paths to agents. |
 | [**wavrin/herdr-ferry**](https://github.com/wavrin/herdr-ferry) | 4 | Moves files and clipboard between the Herdr box and your laptop over SSH, no cloud bucket. |
 | [**randomradio/herdr-ports**](https://github.com/randomradio/herdr-ports) | 2 | Forwards a port from a remote Herdr workspace to `http://herdr.{workspace}.localhost:{port}` on your laptop through SSH tunnels, using saved Herdr machines. |
@@ -652,9 +666,10 @@ Herdr v1 (TUI) projects for domain 3, ordered by GitHub stars. They target the o
 
 ### tmux plugins with Herdr agent detection
 
-*2 projects. Tmux plugins that bring Herdr-style agent detection, sidebars and orchestration to tmux sessions.*
+*3 projects. Tmux plugins that bring Herdr-style agent detection, sidebars and orchestration to tmux sessions.*
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**27medkamal/tmux-agent-wizard**](https://github.com/27medkamal/tmux-agent-wizard) | 24 | Brings Herdr agent detection and compatible CLI-driven plugins to tmux. |
 | [**maoxiaoke/tmux-agents**](https://github.com/maoxiaoke/tmux-agents) | 0 | Displays live agent states in tmux status bars with hotkey jumping for Claude Code sessions. |
 | [**sandiiarov/tmux-agent-plugin**](https://github.com/sandiiarov/tmux-agent-plugin) | 0 | Provides tmux plugin for a Herdr-like AI agent sidebar. |

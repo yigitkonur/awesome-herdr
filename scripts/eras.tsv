@@ -1776,6 +1776,7 @@ calebcauthon/handoff		05-worktrees-sessions-and-editors.md	Workspace restore, ag
 gpxl-dev/pi-herdr-split		05-worktrees-sessions-and-editors.md	Workspace restore, agent resume and session forks	unclear	none	2026-11-05T12:02:10Z	false	
 pattont/rexagentrestore		05-worktrees-sessions-and-editors.md	Workspace restore, agent resume and session forks	unclear	none	2026-11-26T06:46:15Z	false	
 emiwltz/pi-personal		05-worktrees-sessions-and-editors.md	Workspace restore, agent resume and session forks	v2	content	2026-11-26T00:25:23Z	false	+text:herdr_core
+rawhsejar/herdr-session-restore		05-worktrees-sessions-and-editors.md	Workspace restore, agent resume and session forks	both	content	2026-11-23T08:57:28Z	false	+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app,-text:herdr_tui_text
 jacobatchley/herdr-plugins		05-worktrees-sessions-and-editors.md	Herdr TUI plugin collections	both	content	2026-11-02T20:30:00Z	false	+text:herdr_app,-topic:herdr-plugin,-text:herdr_plugin_toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 wellavelino/gaucho		05-worktrees-sessions-and-editors.md	Herdr TUI plugin collections	both	content	2026-11-03T15:52:21Z	false	+text:herdr_app,-topic:herdr-plugin,-text:herdr_tui_cmd
 programmarchy/herdr-plugins		05-worktrees-sessions-and-editors.md	Herdr TUI plugin collections	both	content	2026-11-17T02:12:57Z	false	+text:herdr_core,+text:herdr_app,-topic:herdr-plugin,-text:herdr_tui_cmd,-text:herdr_tui_text
@@ -1854,6 +1855,7 @@ paulmillr/dispatch		06-apps-and-installation.md	Desktop agent-team and chat apps
 theam/shepherdr		06-apps-and-installation.md	Desktop agent-team and chat apps	unclear	none	2026-11-18T12:05:36Z	false	
 erikedling/herdquarters		06-apps-and-installation.md	Desktop agent-team and chat apps	unclear	none	2026-11-27T09:14:48Z	false	
 captjt/wheelhouse		06-apps-and-installation.md	Desktop agent-team and chat apps	v2	content	2026-11-28T23:47:23Z	false	+topic:herdr-app,+topic:herdr-core,+text:hc_cmd,+text:herdr_core
+jjyr/canban		06-apps-and-installation.md	Desktop agent-team and chat apps	v2	content	2026-11-30T04:43:21Z	false	+text:hc_cmd,+text:herdr_core
 nakiriyuuzu/yuzora		06-apps-and-installation.md	Windows, Linux and cross-platform desktop clients	v2	content	2026-11-25T18:48:17Z	false	+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app
 gudals0320/atrium		06-apps-and-installation.md	Windows, Linux and cross-platform desktop clients	v2	content	2026-11-30T14:51:59Z	false	+text:herdr_core
 ruchira-edirisinghe/zendr		06-apps-and-installation.md	Windows, Linux and cross-platform desktop clients	v2	content	2026-11-28T16:24:55Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app

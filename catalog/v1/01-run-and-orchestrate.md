@@ -229,7 +229,7 @@ Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**alvinunreal/oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) | 10,414 | Assigns OpenCode specialist roles (fixers, librarians, explorers) to dedicated Herdr panes. |
+| [**alvinunreal/oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) | 10,417 | Assigns OpenCode specialist roles (fixers, librarians, explorers) to dedicated Herdr panes. |
 | [**caioniehues/herdmates**](https://github.com/caioniehues/herdmates) | 27 | Runs Claude Code multi-agent teams in Herdr through a teammux translation layer. Teammates work in isolated panes while a mission-control view reports their status and task progress. |
 | [**GavinTomlins/herdr-oh-my-agent**](https://github.com/GavinTomlins/herdr-oh-my-agent) | 9 | Mirrors oh-my-openagent delegations into Herdr panes or tabs as they happen. It records live state and full scrollback transcripts, supports split or tabbed layouts, and does not change the agents' execution. |
 | [**gustavocaiano/opencode-herdr**](https://github.com/gustavocaiano/opencode-herdr) | 4 | Opens a Herdr pane when OpenCode creates a subagent and attaches the subagent session for live viewing. |
@@ -401,11 +401,11 @@ Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**ericbust/namedrop**](https://github.com/ericbust/namedrop) | 47 | Sends named mentions between agents in Herdr TUI panes and workspaces. |
+| [**ericbust/namedrop**](https://github.com/ericbust/namedrop) | 48 | Sends named mentions between agents in Herdr TUI panes and workspaces. |
 | [**aashishd/herdr-agent-messenger**](https://github.com/aashishd/herdr-agent-messenger) | 9 | Defines a small messaging protocol for agents in separate Herdr panes. Peers use memorable call signs and exchange focused one-line messages, allowing coordination without sharing complete session histories. |
 | [**agentwireprotocol/awp · plugin/herdr**](https://github.com/agentwireprotocol/awp/tree/main/plugin/herdr) | 8 | Connects Herdr TUI agents to Agent Wire Protocol messaging with inbox panes, notifications and idle-agent delivery. |
 | [**LZHcode1986/herdr-link**](https://github.com/LZHcode1986/herdr-link) | 5 | Connects agents in a Herdr workspace for peer discovery, typed messages, agent startup, and pane cleanup. |
-| [**alexlayton/herdr-bots**](https://github.com/alexlayton/herdr-bots) | 2 | Lets coding agents in Herdr TUI panes find each other, send messages, and delegate tasks. Nudges an idle bot by typing a one-line prompt into its pane. |
+| [**alexlayton/herdr-bots**](https://github.com/alexlayton/herdr-bots) | 3 | Lets coding agents in Herdr TUI panes find each other, send messages, and delegate tasks. Nudges an idle bot by typing a one-line prompt into its pane. |
 | [**Liquescent-Development/herdr-a2a**](https://github.com/Liquescent-Development/herdr-a2a) | 1 | Connects Pi agents in a Herdr TUI workspace through an A2A broker for peer messages, replies, and team coordination. |
 | [**Luisotee/agent-mesh**](https://github.com/Luisotee/agent-mesh) | 0 | Lets a Claude Code or Antigravity session hand work in another repository to an agent running inside it, in its own Herdr pane and Git worktree, with mailbox messaging both ways. Larger tasks go through planning, approval, and pull-request review by Claude, Antigravity, or Copilot, and a bundled Herdr plugin sends desktop notifications. |
 | [**SRHSolution/srh-session-broker**](https://github.com/SRHSolution/srh-session-broker) | 0 | Lets Claude Code and Codex sessions hand work to each other by name or role, typing the message into the target Herdr pane. Adds a safety gate for risky requests, an MCP server, and a terminal and web dashboard. |
@@ -555,7 +555,7 @@ Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**jpolec/herdr-plugin-odysseus**](https://github.com/jpolec/herdr-plugin-odysseus) | 14 | Runs governed multi-agent tasks in Herdr TUI panes with checks, retries, review, approvals, and draft pull requests. |
-| [**cyperx84/herdr-loop**](https://github.com/cyperx84/herdr-loop) | 5 | Runs iterative planner, coder, and reviewer graphs across Claude Code, Codex, OpenCode, and Pi panes. Socket events and pane output are used to pass intermediate results until the workflow reaches its stopping condition. |
+| [**cyperx84/herdr-loop**](https://github.com/cyperx84/herdr-loop) | 6 | Runs iterative planner, coder, and reviewer graphs across Claude Code, Codex, OpenCode, and Pi panes. Socket events and pane output are used to pass intermediate results until the workflow reaches its stopping condition. |
 | [**night-porter/nightporter**](https://github.com/night-porter/nightporter) | 5 | Runs coding agents on review comments, failing CI, and merge conflicts and opens job worktrees in Herdr TUI. |
 | [**firegnu/herdr-loop-lab**](https://github.com/firegnu/herdr-loop-lab) | 3 | Runs bounded coding loops in Herdr TUI with mechanical checks and cross-model review, parallel worktree fleets, and large-goal decomposition. |
 | [**MovieHolic-Plex/herdr-wish**](https://github.com/MovieHolic-Plex/herdr-wish) | 3 | Starts an omo `/wish` workflow in a new Herdr TUI worktree to implement a request, commit changes, and open a pull request. |

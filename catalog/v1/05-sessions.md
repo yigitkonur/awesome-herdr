@@ -340,7 +340,7 @@ Herdr v1 (TUI) projects for domain 5, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**nikok6/herdr-mirror**](https://github.com/nikok6/herdr-mirror) | 265 | Mirrors remote Herdr workspaces and agent state into a local sidebar over SSH or Docker. Remote panes can be watched and controlled alongside local ones. |
+| [**nikok6/herdr-mirror**](https://github.com/nikok6/herdr-mirror) | 266 | Mirrors remote Herdr workspaces and agent state into a local sidebar over SSH or Docker. Remote panes can be watched and controlled alongside local ones. |
 | [**2lab-ai/herdr-mx**](https://github.com/2lab-ai/herdr-mx) | 11 | Connects multiple local and SSH Herdr TUI servers in one sidebar with a downstream multi-remote client. |
 | [**abdallah/session-hub**](https://github.com/abdallah/session-hub) | 5 | Tracks Claude Code sessions across machines and shows their status and inbox in a Herdr TUI sidebar. |
 | [**joshuadavidthomas/hrd**](https://github.com/joshuadavidthomas/hrd) | 3 | Combines local and remote Herdr sessions with isolated sandboxes for discovery, inspection, and attachment across machines and containers. |
@@ -512,8 +512,8 @@ Herdr v1 (TUI) projects for domain 5, ordered by GitHub stars. They target the o
 | [**bengemine/herdr-hibernate**](https://github.com/bengemine/herdr-hibernate) | 4 | Suspends idle Claude Code, Codex, or Grok panes to reduce memory use while keeping pane state and directory context. Pressing Enter resumes a hibernated session. |
 | [**DnzzL/herdr-idle**](https://github.com/DnzzL/herdr-idle) | 3 | Stops idle Herdr TUI agents to free memory while keeping panes available to resume their conversations. |
 | [**dalogax/herdr-agent-hibernate**](https://github.com/dalogax/herdr-agent-hibernate) | 2 | Ends idle, unfocused OpenCode, Claude Code and Codex panes to free memory and relaunches the same session with native resume flags when you focus the pane again. |
+| [**common-resources/herdr-autopark**](https://github.com/common-resources/herdr-autopark) | 2 | Parks coding agents that have been idle for an hour to free their RAM, keeps the pane showing the conversation, and resumes the agent on Enter. |
 | [**TheThoughtagen/attic**](https://github.com/TheThoughtagen/attic) | 1 | Finds idle coding-agent sessions, saves their state, and closes them to reclaim resources while keeping them restorable. A Textual dashboard and Herdr plugin support pinning, snoozing, and reviewing archived workspaces. |
-| [**common-resources/herdr-autopark**](https://github.com/common-resources/herdr-autopark) | 1 | Parks coding agents that have been idle for an hour to free their RAM, keeps the pane showing the conversation, and resumes the agent on Enter. |
 | [**rrg/herdr-park-agents**](https://github.com/rrg/herdr-park-agents) | 0 | Parks a coding-agent pane in herdr: stop the process, close the pane, and resume the session later from a workspace panel. |
 | [**xenking/herdr-omp-sleep**](https://github.com/xenking/herdr-omp-sleep) | 0 | Parks idle omp sessions in Herdr TUI panes and restores the same session when the user presses Enter. |
 | [**novarii/claude-hibernate**](https://github.com/novarii/claude-hibernate) | 0 | Puts idle Claude Code sessions to sleep to free memory and resumes them on the first keystroke. Ships a Herdr plugin hook. |

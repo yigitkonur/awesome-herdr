@@ -370,8 +370,8 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**hrudek/herdr-better-worktrees**](https://github.com/hrudek/herdr-better-worktrees) | 1 | Opens a popup in Herdr TUI to create, clone, open and inspect git worktrees in an embedded-bare layout where all checkouts live under one repo root. |
+| [**carandev/herdr-repo-worktrees**](https://github.com/carandev/herdr-repo-worktrees) | 1 | Creates Herdr TUI git worktrees at a path inside the repository, by default .claude/worktrees/<branch>, configurable per project. |
 | [**AlphaGodzilla/herdr-plugin-sibling-worktree**](https://github.com/AlphaGodzilla/herdr-plugin-sibling-worktree) | 0 | Creates Git worktrees next to the repository instead of under worktrees.directory, naming them from the branch. |
-| [**carandev/herdr-repo-worktrees**](https://github.com/carandev/herdr-repo-worktrees) | 0 | Creates Herdr TUI git worktrees at a path inside the repository, by default .claude/worktrees/<branch>, configurable per project. |
 | [**tjs0/herdr-repo-worktrees**](https://github.com/tjs0/herdr-repo-worktrees) | 0 | Creates and removes git worktrees inside the repo at .worktrees/name and opens each as a worktree workspace grouped under the repo. Needs only bash, git, jq, and Herdr TUI. |
 
 ### Per-worktree ports, containers and databases
@@ -548,7 +548,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**Crokily/herdr-lazygit**](https://github.com/Crokily/herdr-lazygit) | 46 | Runs lazygit in a Herdr sidebar with shortcuts for opening, expanding, and staging changes, plus AI-assisted commit-message generation from the pending diff. |
+| [**Crokily/herdr-lazygit**](https://github.com/Crokily/herdr-lazygit) | 47 | Runs lazygit in a Herdr sidebar with shortcuts for opening, expanding, and staging changes, plus AI-assisted commit-message generation from the pending diff. |
 | [**VedangP57/gitty · herdr-plugin**](https://github.com/VedangP57/gitty/tree/main/herdr-plugin) | 17 | Opens the gitty Git TUI in a Herdr TUI popup for the focused pane repository. |
 | [**JacquesvanWyk/herdr-lazygit**](https://github.com/JacquesvanWyk/herdr-lazygit) | 4 | Opens lazygit in a Herdr split or tab and intelligently opens, focuses, or closes it based on the current state, while preserving orientation and working directory. |
 | [**tareqmlx/herdr-lazygit-viewer**](https://github.com/tareqmlx/herdr-lazygit-viewer) | 2 | Opens lazygit at the files, branches, commits, or stash panel, in whichever Herdr surface suits the moment. |
@@ -668,7 +668,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**smarzban/herdr-file-viewer**](https://github.com/smarzban/herdr-file-viewer) | 728 | Opens a read-only file viewer in a Herdr TUI split with Git status, diffs, Markdown, and source previews. |
+| [**smarzban/herdr-file-viewer**](https://github.com/smarzban/herdr-file-viewer) | 727 | Opens a read-only file viewer in a Herdr TUI split with Git status, diffs, Markdown, and source previews. |
 | [**alexarthurs/herdr-sidebar**](https://github.com/alexarthurs/herdr-sidebar) | 563 | Opens a dockable file explorer and source-control panel with previews and AI-drafted commit messages in Herdr TUI. |
 | [**thuanlm215/advanced-herdr-file-viewer**](https://github.com/thuanlm215/advanced-herdr-file-viewer) | 11 | Opens a Git-aware file viewer in Herdr TUI with workspace search, previews, file icons, and actions for opening workspaces and panes. |
 | [**azizuysal/herdr-workbench**](https://github.com/azizuysal/herdr-workbench) | 9 | Opens a Herdr TUI sidebar with file browsing, text search, Git status, and previews. |
@@ -795,14 +795,14 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**zenbu-labs/terminal-browser · herdr-plugin**](https://github.com/zenbu-labs/terminal-browser/tree/main/herdr-plugin) | 5,130 | Opens a terminal browser beside a Herdr TUI pane and supports agent-driven browser interaction. |
+| [**zenbu-labs/terminal-browser · herdr-plugin**](https://github.com/zenbu-labs/terminal-browser/tree/main/herdr-plugin) | 5,137 | Opens a terminal browser beside a Herdr TUI pane and supports agent-driven browser interaction. |
 | [**StructuPath/herdr-browser**](https://github.com/StructuPath/herdr-browser) | 33 | Opens a drivable Chromium browser in a Herdr pane for agent automation and manual inspection. |
 | [**g00rek/browsr**](https://github.com/g00rek/browsr) | 2 | Keeps a dedicated Chromium tab group for each Herdr workspace so the browser follows the workspace you switch to. Agents in a pane open pages in their own workspace group, and a Herdr panel shows what the browser is doing; Linux only. |
 | [**salamituns/herdr-browser**](https://github.com/salamituns/herdr-browser) | 2 | Shows the Chrome that Claude Code, Codex, Cursor, Droid or Antigravity drive through chrome-devtools-mcp or Playwright MCP in a Herdr pane beside the agent. You can click and type into the same page, and agents keep their existing browser tools. |
 | [**harshagowda/herdr-web**](https://github.com/harshagowda/herdr-web) | 1 | Adds a real Chromium web tab over a Herdr pane on macOS that hides when you switch tabs. Every browser can be driven over the Chrome DevTools Protocol, for example with Playwright. |
 | [**maynewong/terminal-browser-relay**](https://github.com/maynewong/terminal-browser-relay) | 1 | Throttles and downsizes terminal-browser frames so the browser stays usable in a Herdr TUI pane on a remote machine over SSH. |
 | [**redsquiggle/herdr-browser**](https://github.com/redsquiggle/herdr-browser) | 1 | Keeps Chromium tab groups aligned with Herdr workspaces. |
-| [**WerrySs/herdr-graphical-apps**](https://github.com/WerrySs/herdr-graphical-apps) | 0 | Launches graphical terminal apps inside Herdr TUI splits, tabs, and overlays from an app picker. Includes web link opening, graphics diagnostics, and a colour test page. |
+| [**WerrySs/herdr-graphical-apps**](https://github.com/WerrySs/herdr-graphical-apps) | 1 | Launches graphical terminal apps inside Herdr TUI splits, tabs, and overlays from an app picker. Includes web link opening, graphics diagnostics, and a colour test page. |
 
 ### Shared canvases, mind maps and workflow graphs
 
@@ -1010,7 +1010,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**Tyru5/herdr-floax**](https://github.com/Tyru5/herdr-floax) | 32 | A tmux-floax-style floating shell with one persistent scratch session per Herdr workspace. |
 | [**maro114510/herdr-toggle-popup**](https://github.com/maro114510/herdr-toggle-popup) | 9 | Toggles a shell overlay above the current Herdr session for quick commands, notes, or plan inspection without rearranging panes. |
-| [**AkashJana18/herdr-scratch**](https://github.com/AkashJana18/herdr-scratch) | 6 | Maintains persistent scratch panes that can be shown or hidden without losing shell, note, or REPL state. Scratch areas may be global, workspace-specific, or directory-specific. |
+| [**AkashJana18/herdr-scratch**](https://github.com/AkashJana18/herdr-scratch) | 7 | Maintains persistent scratch panes that can be shown or hidden without losing shell, note, or REPL state. Scratch areas may be global, workspace-specific, or directory-specific. |
 | [**meerzulee/herdr-float**](https://github.com/meerzulee/herdr-float) | 3 | Opens a floating shell for the current Herdr TUI space with Option-F or Alt-F, using Herdr's native popup placement so the tiled layout stays visible. Keeps one persistent shell session per space. |
 | [**jeromychu23/herdr-popupx**](https://github.com/jeromychu23/herdr-popupx) | 3 | Adds persistent floating terminal popups that can be toggled from any workspace without changing the tiled layout or losing scratchpad state. |
 | [**macintacos/herdr-scratch**](https://github.com/macintacos/herdr-scratch) | 1 | Provides a toggleable scratch shell popup for Herdr backed by tmux state preservation. |
@@ -1731,7 +1731,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**wilbeibi/herdr-catchup**](https://github.com/wilbeibi/herdr-catchup) | 12 | Transfers work between Claude Code, Codex, Cursor, Cline, and OpenCode sessions in Herdr. It captures and summarizes a live pane so another agent can continue or branch the task with useful context. |
 | [**Tyru5/herdr-agent-state**](https://github.com/Tyru5/herdr-agent-state) | 3 | Shows real-time, human-readable summaries of what each agent in the current Herdr workspace is doing. |
-| [**thomashuangth/herdr-eartag**](https://github.com/thomashuangth/herdr-eartag) | 2 | Shows a recap panel beside each agent pane in Herdr with the conversation subject, your latest ask, what the agent did and whether it is done. Also lists edited files, context use and 5h and 7d quotas for Claude Code and Codex. |
+| [**thomashuangth/herdr-eartag**](https://github.com/thomashuangth/herdr-eartag) | 3 | Shows a recap panel beside each agent pane in Herdr with the conversation subject, your latest ask, what the agent did and whether it is done. Also lists edited files, context use and 5h and 7d quotas for Claude Code and Codex. |
 | [**natori-hrj/herdr-standup**](https://github.com/natori-hrj/herdr-standup) | 1 | Summarizes each Herdr agent’s commits and uncommitted work in a digest with a persistent count. |
 | [**homur/herdr-recap**](https://github.com/homur/herdr-recap) | 0 | Opens a popup recap of what each Claude Code agent in your Herdr session was doing and what comes next, with no AI calls. |
 | [**mlalewicz/herdr-explain**](https://github.com/mlalewicz/herdr-explain) | 0 | Explains or fixes the last shell error in a pane using a local OpenAI-compatible LLM. The fix is typed into the pane for you to confirm. |
@@ -1760,7 +1760,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**furkankly/zoetrope · herdr-plugin**](https://github.com/furkankly/zoetrope/tree/main/herdr-plugin) | 1,215 | Shows Claude Code and Codex sessions as live flow graphs and opens the view beside a Herdr TUI pane. |
+| [**furkankly/zoetrope · herdr-plugin**](https://github.com/furkankly/zoetrope/tree/main/herdr-plugin) | 1,217 | Shows Claude Code and Codex sessions as live flow graphs and opens the view beside a Herdr TUI pane. |
 | [**blavka/agents-tree**](https://github.com/blavka/agents-tree) | 4 | Shows coding-agent sessions and nested subagents as a live Herdr TUI overlay with model, context, and status. |
 | [**m16khb-org/herdr-agents-graph**](https://github.com/m16khb-org/herdr-agents-graph) | 2 | Shows a live graph of the focused agent pane's session: main agent, spawned subagents, current tools, and failures. Reads Claude Code, Codex, and omp sessions. |
 | [**silencechung/herdr-subagent-watch**](https://github.com/silencechung/herdr-subagent-watch) | 1 | Watches Claude Code sub agents live in a popup viewer and a sidebar tree in Herdr TUI. Reads Claude Code transcripts and needs only Node.js. |
@@ -1826,7 +1826,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**plannotator/herdr-annotate**](https://github.com/plannotator/herdr-annotate) | 807 | Annotates terminal text, reviews documents and agent replies in Herdr, and returns feedback directly to the running agent. |
+| [**plannotator/herdr-annotate**](https://github.com/plannotator/herdr-annotate) | 808 | Annotates terminal text, reviews documents and agent replies in Herdr, and returns feedback directly to the running agent. |
 | [**JonasBaeumer/herdr-file-annotator**](https://github.com/JonasBaeumer/herdr-file-annotator) | 65 | Adds in-editor file annotations for reviewing code while working with agents in Herdr. |
 | [**jagzmz/herdr-annotations**](https://github.com/jagzmz/herdr-annotations) | 5 | Attaches local annotations to selected terminal text and groups them into reusable collections. Line-specific notes can be combined into one feedback prompt for an agent. |
 | [**worldnine/akapen**](https://github.com/worldnine/akapen) | 4 | Enables line-by-line commenting on rendered Markdown documents in a TUI and sends review notes back to agents. |

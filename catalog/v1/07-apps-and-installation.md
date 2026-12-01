@@ -153,7 +153,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**themartianapp/herdrup**](https://github.com/themartianapp/herdrup) | 254 | Monitors Herdr TUI agents and opens their terminals from an iOS app. |
-| [**cobanov/herdrchat**](https://github.com/cobanov/herdrchat) | 85 | Controls Herdr coding agents from an iPhone or iPad. |
+| [**cobanov/herdrchat**](https://github.com/cobanov/herdrchat) | 86 | Controls Herdr coding agents from an iPhone or iPad. |
 | [**DanielOu1208/agentslate**](https://github.com/DanielOu1208/agentslate) | 28 | Supervises Herdr coding agents from an iPhone keypad over Tailscale. |
 | [**Tomyail/herdr-connect**](https://github.com/Tomyail/herdr-connect) | 22 | Monitors and controls Herdr agents from an iPhone over the local network. |
 | [**multiplex-term/Multiplex**](https://github.com/multiplex-term/Multiplex) | 17 | Connects to Herdr and tmux sessions over SSH from Apple Vision Pro, iPad, or iPhone. |
@@ -272,7 +272,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**anomius/nerv-magi**](https://github.com/anomius/nerv-magi) | 7 | Displays Herdr TUI agent and system telemetry in a fullscreen dashboard, terminal board or Omarchy widget. |
+| [**anomius/nerv-magi**](https://github.com/anomius/nerv-magi) | 8 | Displays Herdr TUI agent and system telemetry in a fullscreen dashboard, terminal board or Omarchy widget. |
 | [**finna/omarchy-herdr-hud**](https://github.com/finna/omarchy-herdr-hud) | 7 | Monitors and prompts Herdr agents from a draggable Omarchy overlay. |
 | [**nytafar/gjetr**](https://github.com/nytafar/gjetr) | 2 | Shows every Herdr agent as a live card on a secondary touchscreen or sidebar as an Omarchy shell plugin. Tapping a card jumps to that agent and cards show prompt-cache timers. |
 | [**joshuaswarren/omarchy-fleet-shepherd**](https://github.com/joshuaswarren/omarchy-fleet-shepherd) | 1 | Shows read-only Herdr agent status and OMP usage across local and SSH-connected machines in an Omarchy panel. |
@@ -403,7 +403,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**devswha/ovis**](https://github.com/devswha/ovis) | 2,271 | Shows Herdr agent transcripts and terminals in a desktop or phone browser, with approval cards and SSH connections. |
+| [**devswha/ovis**](https://github.com/devswha/ovis) | 2,274 | Shows Herdr agent transcripts and terminals in a desktop or phone browser, with approval cards and SSH connections. |
 | [**zlxlabs/herdweb**](https://github.com/zlxlabs/herdweb) | 7 | Monitors and drives coding agents from mobile devices, supporting voice input, image pasting, webhooks, and multi-device servers. |
 | [**kkunkunya/herdr-remote-phone**](https://github.com/kkunkunya/herdr-remote-phone) | 4 | Controls Herdr from a phone-focused web interface with Mac profiles and conversation views. |
 | [**spad-0x/herdr-mobile-pro**](https://github.com/spad-0x/herdr-mobile-pro) | 3 | Controls Herdr and coding agents from a mobile-first web dashboard with speech input and image uploads. |
@@ -587,7 +587,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**RizRiyz/pixtui**](https://github.com/RizRiyz/pixtui) | 2 | Opens a terminal pixel-art editor in a Herdr TUI pane with layers, animation, and PNG or GIF export. |
+| [**RizRiyz/pixtui**](https://github.com/RizRiyz/pixtui) | 3 | Opens a terminal pixel-art editor in a Herdr TUI pane with layers, animation, and PNG or GIF export. |
 | [**giorgiostokje/herdr-arcade**](https://github.com/giorgiostokje/herdr-arcade) | 1 | Plays seventeen classic terminal arcade games in a Herdr popup pane that pauses itself when an agent needs attention. Python standard library only. |
 | [**tatsuro-ueda/recess**](https://github.com/tatsuro-ueda/recess) | 1 | Plays a video while your agents work and pauses it to bring you back to the terminal when Herdr TUI calls. Runs on macOS 14 or later. |
 | [**exterkamp/herdr-tarot**](https://github.com/exterkamp/herdr-tarot) | 0 | Draws one pixel-art tarot card a day from the 1909 public-domain deck in a Herdr TUI pane and shows its meaning, including reversed readings. |
@@ -910,7 +910,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**neospeed83/herdr-standup**](https://github.com/neospeed83/herdr-standup) | 2 | Builds a daily standup from Git commits and optional notes, then opens the report from a Herdr TUI workspace. |
+| [**neospeed83/herdr-standup**](https://github.com/neospeed83/herdr-standup) | 3 | Builds a daily standup from Git commits and optional notes, then opens the report from a Herdr TUI workspace. |
 | [**dougcunha/herdr-plugins**](https://github.com/dougcunha/herdr-plugins) | 1 | Dispatches GitHub Actions workflows with ref and inputs from a Herdr pane, follows live jobs, and reruns failures through CI Dash. |
 | [**edmundmiller/herdr-plugin-dotfiles-github-link-preview**](https://github.com/edmundmiller/herdr-plugin-dotfiles-github-link-preview) | 0 | Detects GitHub issue and pull-request links in the active pane and opens their details in a neighboring split through the GitHub CLI. |
 | [**cndreisbach/herdr-gitu**](https://github.com/cndreisbach/herdr-gitu) | 0 | Opens the gitu Git client in a Herdr TUI split or tab with toggle-to-close shortcuts. |

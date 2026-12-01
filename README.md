@@ -135,12 +135,12 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Desktop, phone and webhook notifications (4)](#desktop-phone-and-webhook-notifications)
    - [Voice control, dictation and audio alerts (6)](#voice-control-dictation-and-audio-alerts)
    - [Remote access and SSH helpers (5)](#remote-access-and-ssh-helpers)
-5. [Worktrees, sessions, editors and terminal (102)](#5-worktrees-sessions-editors-and-terminal)
+5. [Worktrees, sessions, editors and terminal (103)](#5-worktrees-sessions-editors-and-terminal)
    - [Neovim, Vim and terminal-editor setups (9)](#neovim-vim-and-terminal-editor-setups)
    - [VS Code, Emacs, Obsidian and prompt-editor bridges (5)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
    - [Workspace pickers and session managers (9)](#workspace-pickers-and-session-managers)
    - [Declarative workspace and project launchers (4)](#declarative-workspace-and-project-launchers)
-   - [Workspace restore, agent resume and session forks (11)](#workspace-restore-agent-resume-and-session-forks)
+   - [Workspace restore, agent resume and session forks (12)](#workspace-restore-agent-resume-and-session-forks)
    - [Herdr TUI plugin collections (5)](#herdr-tui-plugin-collections)
    - [Git worktree and multi-repo workspace tools (7)](#git-worktree-and-multi-repo-workspace-tools)
    - [Live diff reviewers and turn checkpoints (5)](#live-diff-reviewers-and-turn-checkpoints)
@@ -153,9 +153,9 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
    - [Automatic tab and workspace namers (5)](#automatic-tab-and-workspace-namers)
    - [Subscription quota and context monitors (6)](#subscription-quota-and-context-monitors)
    - [System resource and custom status displays (4)](#system-resource-and-custom-status-displays)
-6. [Apps, clients and installation (166)](#6-apps-clients-and-installation)
+6. [Apps, clients and installation (167)](#6-apps-clients-and-installation)
    - [Native macOS terminal clients (9)](#native-macos-terminal-clients)
-   - [Desktop agent-team and chat apps (5)](#desktop-agent-team-and-chat-apps)
+   - [Desktop agent-team and chat apps (6)](#desktop-agent-team-and-chat-apps)
    - [Windows, Linux and cross-platform desktop clients (16)](#windows-linux-and-cross-platform-desktop-clients)
    - [iPhone and iPad clients (13)](#iphone-and-ipad-clients)
    - [Android clients (10)](#android-clients)
@@ -189,15 +189,15 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**herdrdev/herdr**](https://github.com/herdrdev/herdr) | 53,662 | Runs the official Herdr TUI for organizing agents and terminals. The official [SKILL.md](https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md) teaches agents to control its workspaces, tabs, and panes. |
-| [**kunchenguid/firstmate**](https://github.com/kunchenguid/firstmate) | 9,217 | Supervises coding agents in separate Herdr TUI tabs and isolated Git worktrees. Supports Claude Code, Pi, Codex, OpenCode, and other agent harnesses. |
-| [**herdrdev/herdr-app**](https://github.com/herdrdev/herdr-app) | 3,703 | Runs the official Herdr desktop app for terminals and coding agents on macOS, Windows, and Linux. |
-| [**herdrdev/herdr-core**](https://github.com/herdrdev/herdr-core) | 999 | Runs persistent terminals and coding agents through the herdr-core runtime, with commands to start, message and wait for work on local or remote machines. |
+| [**herdrdev/herdr**](https://github.com/herdrdev/herdr) | 53,700 | Runs the official Herdr TUI for organizing agents and terminals. The official [SKILL.md](https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md) teaches agents to control its workspaces, tabs, and panes. |
+| [**kunchenguid/firstmate**](https://github.com/kunchenguid/firstmate) | 9,221 | Supervises coding agents in separate Herdr TUI tabs and isolated Git worktrees. Supports Claude Code, Pi, Codex, OpenCode, and other agent harnesses. |
+| [**herdrdev/herdr-app**](https://github.com/herdrdev/herdr-app) | 3,713 | Runs the official Herdr desktop app for terminals and coding agents on macOS, Windows, and Linux. |
+| [**herdrdev/herdr-core**](https://github.com/herdrdev/herdr-core) | 1,002 | Runs persistent terminals and coding agents through the herdr-core runtime, with commands to start, message and wait for work on local or remote machines. |
 | [**nicobailon/pi-intercom**](https://github.com/nicobailon/pi-intercom) | 630 | Connects Pi coding-agent sessions with direct 1:1 messaging, live status, and guided session handovers. Resolves live Herdr TUI and Herdr app locations and opens missing peer sessions in new Herdr project panes. |
-| [**ogulcancelik/pi-extensions**](https://github.com/ogulcancelik/pi-extensions) | 579 | Extends Pi with overlays, parallel agent spawners, session recall, and direct Herdr pane control. |
+| [**ogulcancelik/pi-extensions**](https://github.com/ogulcancelik/pi-extensions) | 580 | Extends Pi with overlays, parallel agent spawners, session recall, and direct Herdr pane control. |
 | [**aimpact-inc/repo-harness**](https://github.com/aimpact-inc/repo-harness) | 435 | Wraps repositories with a file-backed workflow harness, typed guard hooks, and CodeGraph context for long-running Claude Code, Codex, and Pi tasks. Uses herdr-core (hc) as its peer-terminal runtime for agent dispatch, collaboration, and acceptance reviews. |
 | [**sisyphuslabs/dori-superagent**](https://github.com/sisyphuslabs/dori-superagent) | 276 | Runs a lead agent and parallel coding lanes in Herdr TUI tabs, with resource guards and a gated merge workflow. |
-| [**boadij/pi-herdsman**](https://github.com/boadij/pi-herdsman) | 244 | Delegates work to asynchronous Pi agents in Herdr TUI, with nested delegation and fleet supervision. |
+| [**boadij/pi-herdsman**](https://github.com/boadij/pi-herdsman) | 245 | Delegates work to asynchronous Pi agents in Herdr TUI, with nested delegation and fleet supervision. |
 | [**wanshuiyin/SuperARIS**](https://github.com/wanshuiyin/SuperARIS) | 210 | Runs a persistent research team in Herdr with a lead agent and engineering and writing roles. |
 | [**luongnv89/skills**](https://github.com/luongnv89/skills) | 149 | Provides reusable Agent Skills including hc-agent and herdr-agent for managing AI coding-agent worker fleets in the Herdr app and Herdr TUI. Keeps a root orchestrator pane while spawning, prompting, monitoring, and tearing down split workers. |
 | [**chengyixu/oh-my-herdr**](https://github.com/chengyixu/oh-my-herdr) | 98 | Organizes Codex, Pi, and Claude Code profiles with persistent instructions in shared coding spaces using a separate Herdr-derived runtime. |
@@ -214,9 +214,9 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**herdrdev/herdr-app**](https://github.com/herdrdev/herdr-app) | 3,703 | Runs the official Herdr desktop app for terminals and coding agents on macOS, Windows, and Linux. |
-| [**herdrdev/herdr-core**](https://github.com/herdrdev/herdr-core) | 999 | Runs persistent terminals and coding agents through the herdr-core runtime, with commands to start, message and wait for work on local or remote machines. |
-| [**herdrdev/herdr**](https://github.com/herdrdev/herdr) | 53,662 | Runs the official Herdr TUI for organizing agents and terminals. The official [SKILL.md](https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md) teaches agents to control its workspaces, tabs, and panes. |
+| [**herdrdev/herdr-app**](https://github.com/herdrdev/herdr-app) | 3,713 | Runs the official Herdr desktop app for terminals and coding agents on macOS, Windows, and Linux. |
+| [**herdrdev/herdr-core**](https://github.com/herdrdev/herdr-core) | 1,002 | Runs persistent terminals and coding agents through the herdr-core runtime, with commands to start, message and wait for work on local or remote machines. |
+| [**herdrdev/herdr**](https://github.com/herdrdev/herdr) | 53,700 | Runs the official Herdr TUI for organizing agents and terminals. The official [SKILL.md](https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md) teaches agents to control its workspaces, tabs, and panes. |
 | [**herdrdev/herdr-layout-examples**](https://github.com/herdrdev/herdr-layout-examples) | 34 | Shows a collection of Herdr app window layouts including Board, Chat, Mission, Pasture and Threads, plus a tmux-style prefix mod. |
 | [**herdrdev/herdr-nix**](https://github.com/herdrdev/herdr-nix) | 29 | Installs hash-verified Herdr TUI release binaries through Nix and offers a Cachix binary cache. |
 
@@ -254,7 +254,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**kunchenguid/firstmate**](https://github.com/kunchenguid/firstmate) | 9,217 | Supervises coding agents in separate Herdr TUI tabs and isolated Git worktrees. Supports Claude Code, Pi, Codex, OpenCode, and other agent harnesses. |
+| [**kunchenguid/firstmate**](https://github.com/kunchenguid/firstmate) | 9,221 | Supervises coding agents in separate Herdr TUI tabs and isolated Git worktrees. Supports Claude Code, Pi, Codex, OpenCode, and other agent harnesses. |
 | [**sisyphuslabs/dori-superagent**](https://github.com/sisyphuslabs/dori-superagent) | 276 | Runs a lead agent and parallel coding lanes in Herdr TUI tabs, with resource guards and a gated merge workflow. |
 | [**petekp/coordinator**](https://github.com/petekp/coordinator) | 55 | Turns one Claude Code session into a coordinator that dispatches, monitors, and cleans up up to three parallel worker sessions in separate Git worktrees and Herdr app tabs. Includes a background fleet watcher, backlog tracking, a cleanup skill, and a companion Herdr layout. |
 | [**andrebrov/drover**](https://github.com/andrebrov/drover) | 10 | Coordinates Claude Code, Codex and other agents in Herdr TUI with task dispatch, isolated worktrees and cross-harness review. |
@@ -434,7 +434,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**cantona/herdr-triggers**](https://github.com/cantona/herdr-triggers) | 3 | Watches Herdr TUI pane output for configured regular expressions and triggers actions such as notifications, subprocesses, or pane input. |
+| [**cantona/herdr-triggers**](https://github.com/cantona/herdr-triggers) | 3 | Watches Herdr TUI panes and Herdr app terminals for regular expressions you configure and acts on a match: types into the pane, posts a notification, runs a script, or marks the tab. One triggers.toml serves both, with secrets kept in a mode-0600 file. |
 | [**Wormav/herdr-queue**](https://github.com/Wormav/herdr-queue) | 1 | Lets you draft, reorder and queue prompts in a dedicated terminal panel beside an agent in Herdr TUI, then send the one you want. |
 | [**myxaluch/herdr-agent-watch**](https://github.com/myxaluch/herdr-agent-watch) | 1 | Polls user-defined shell rules from a Herdr app mod and starts Claude Code or Codex agents in isolated Git worktrees when events occur. Ships with GitHub pull-request rules for requested reviews, PR comments, merges, and conflicts, displaying active runs in a bottom strip. |
 
@@ -446,7 +446,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**ogulcancelik/pi-extensions**](https://github.com/ogulcancelik/pi-extensions) | 579 | Extends Pi with overlays, parallel agent spawners, session recall, and direct Herdr pane control. |
+| [**ogulcancelik/pi-extensions**](https://github.com/ogulcancelik/pi-extensions) | 580 | Extends Pi with overlays, parallel agent spawners, session recall, and direct Herdr pane control. |
 | [**joelhooks/pi-bellwether**](https://github.com/joelhooks/pi-bellwether) | 93 | Exposes Herdr agent, pane, and session controls as Pi slash commands and LLM tools. It provides reusable start, send, read, focus, and stop operations for higher-level Pi workflows. |
 | [**giuseppecrj/pi-herdr-agents**](https://github.com/giuseppecrj/pi-herdr-agents) | 86 | Runs asynchronous Pi subagents and approval-based review workflows entirely inside Herdr. |
 | [**July24/pier**](https://github.com/July24/pier) | 9 | Adds a todo loop and interactive Pi subagents backed by herdr-core terminals, optionally displayed in the Herdr app. |
@@ -459,7 +459,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**boadij/pi-herdsman**](https://github.com/boadij/pi-herdsman) | 244 | Delegates work to asynchronous Pi agents in Herdr TUI, with nested delegation and fleet supervision. |
+| [**boadij/pi-herdsman**](https://github.com/boadij/pi-herdsman) | 245 | Delegates work to asynchronous Pi agents in Herdr TUI, with nested delegation and fleet supervision. |
 | [**tobi/pi-herdr-workers**](https://github.com/tobi/pi-herdr-workers) | 16 | Opens Pi worker agents in neighboring Herdr TUI panes with `/team`, loop wakeups, and monitor tools. |
 | [**MikkelKappelPersson/pi-shepherd**](https://github.com/MikkelKappelPersson/pi-shepherd) | 9 | Launches and coordinates specialized Pi agents in visible Herdr TUI panes, with shared fieldnotes for context. |
 
@@ -477,16 +477,16 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**bnhan2710/pixel-hq**](https://github.com/bnhan2710/pixel-hq) | 77 | Turns the Herdr app into a pixel-art night engineering office where spaces become building floors, machines become metro lines, and each coding agent sits as a pet at a desk. Includes desk drag-and-drop, idle break animations, and a team status bar. |
+| [**bnhan2710/pixel-hq**](https://github.com/bnhan2710/pixel-hq) | 79 | Turns the Herdr app into a pixel-art night engineering office where spaces become building floors, machines become metro lines, and each coding agent sits as a pet at a desk. Includes desk drag-and-drop, idle break animations, and a team status bar. |
 | [**munza/herdr-mods**](https://github.com/munza/herdr-mods) | 58 | Adds the Estro layout and a collection of Herdr app mods for Git, files, tabs, settings, Linear, pull requests, staged agent runs and Mac automation. |
-| [**franky5440-afk/herdr-traveler**](https://github.com/franky5440-afk/herdr-traveler) | 46 | Turns the Herdr app into a pixel RPG with agent portraits, status bars, and machine buildings. |
+| [**franky5440-afk/herdr-traveler**](https://github.com/franky5440-afk/herdr-traveler) | 47 | Turns the Herdr app into a pixel RPG with agent portraits, status bars, and machine buildings. |
 | [**herunan/herdr-over9k**](https://github.com/herunan/herdr-over9k) | 41 | Collects the Over9k layout and launcher, sidebar, switcher, timeline, to-do, and usage mods for the Herdr app. |
 | [**kevinpardo/world-of-codecraft**](https://github.com/kevinpardo/world-of-codecraft) | 40 | Frames the Herdr app terminal in a high-fantasy MMO style with a pixel-art village that reflects agent activity, with Claude Code and OpenCode activity hooks. |
 | [**mathieucroset/herdr-pokemon-agents**](https://github.com/mathieucroset/herdr-pokemon-agents) | 32 | Shows agents as animated Pokémon in the Herdr app and lets users jump to an agent by clicking its sprite. |
 | [**jlopezlira/herdr-kanso**](https://github.com/jlopezlira/herdr-kanso) | 29 | Adds the Kanso horizontal-agent layout plus Markdown panel and editor-launcher mods to the Herdr app. |
 | [**shafiqimtiaz/herdr-omarchy**](https://github.com/shafiqimtiaz/herdr-omarchy) | 26 | Adds an Omarchy-inspired Herdr app layout with tiled terminals, agent status, quota, Git panels, themes and wallpapers. |
 | [**tahadx/workspace**](https://github.com/tahadx/workspace) | 25 | Replaces the Herdr app tab bar with a keyboard-driven layout featuring an Alt+F search sheet for pinned places, spaces, worktrees, and agents. Groups sidebar agents by attention state above terminals and nested worktrees, with a compact icon rail. |
-| [**DustyPolk/herdr-office**](https://github.com/DustyPolk/herdr-office) | 21 | Shows coding agents as animated coworkers above Herdr app terminals and jumps to their sessions when clicked. |
+| [**DustyPolk/herdr-office**](https://github.com/DustyPolk/herdr-office) | 22 | Shows coding agents as animated coworkers above Herdr app terminals and jumps to their sessions when clicked. |
 | [**jkuepker/herdr-layouts**](https://github.com/jkuepker/herdr-layouts) | 18 | Collects Board, LCARS, and Slate layouts for organizing agents and workspaces in the Herdr app. |
 | [**carstenlucke/herdr-roundup**](https://github.com/carstenlucke/herdr-roundup) | 16 | Adds the Roundup layout for the Herdr app with custom file browsing, preview, themes, and keyboard shortcuts. |
 | [**CHO-kr/frieren**](https://github.com/CHO-kr/frieren) | 15 | Adds a Windows Herdr app layout for multiple Claude Code and Codex accounts, session lists, and usage gauges. The interface is in Korean. |
@@ -673,7 +673,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**franky5440-afk/herdr-traveler**](https://github.com/franky5440-afk/herdr-traveler) | 46 | Turns the Herdr app into a pixel RPG with agent portraits, status bars, and machine buildings. |
+| [**franky5440-afk/herdr-traveler**](https://github.com/franky5440-afk/herdr-traveler) | 47 | Turns the Herdr app into a pixel RPG with agent portraits, status bars, and machine buildings. |
 | [**kevinpardo/world-of-codecraft**](https://github.com/kevinpardo/world-of-codecraft) | 40 | Frames the Herdr app terminal in a high-fantasy MMO style with a pixel-art village that reflects agent activity, with Claude Code and OpenCode activity hooks. |
 | [**joaovitorwoliveira/herdr-middle-earth**](https://github.com/joaovitorwoliveira/herdr-middle-earth) | 13 | Turns Herdr app agents into animated pixel-art Fellowship characters with rare variants and maps spaces to Middle-earth realms. Switches light and dark themes between the Shire and Mordor and adds character-themed notifications, status counts, and alert sounds. |
 | [**FunnyQ/herdr-layout-p5**](https://github.com/FunnyQ/herdr-layout-p5) | 7 | Styles the Herdr app after Persona 5 menus with red striped bars, slanted pane tops and agents shown as party cards with HP and SP. |
@@ -692,8 +692,8 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**bnhan2710/pixel-hq**](https://github.com/bnhan2710/pixel-hq) | 77 | Turns the Herdr app into a pixel-art night engineering office where spaces become building floors, machines become metro lines, and each coding agent sits as a pet at a desk. Includes desk drag-and-drop, idle break animations, and a team status bar. |
-| [**DustyPolk/herdr-office**](https://github.com/DustyPolk/herdr-office) | 21 | Shows coding agents as animated coworkers above Herdr app terminals and jumps to their sessions when clicked. |
+| [**bnhan2710/pixel-hq**](https://github.com/bnhan2710/pixel-hq) | 79 | Turns the Herdr app into a pixel-art night engineering office where spaces become building floors, machines become metro lines, and each coding agent sits as a pet at a desk. Includes desk drag-and-drop, idle break animations, and a team status bar. |
+| [**DustyPolk/herdr-office**](https://github.com/DustyPolk/herdr-office) | 22 | Shows coding agents as animated coworkers above Herdr app terminals and jumps to their sessions when clicked. |
 | [**funny-it-worked-last-time-gsv/herdr-sit-and-watch**](https://github.com/funny-it-worked-last-time-gsv/herdr-sit-and-watch) | 6 | Adds a Herdr app sidebar that depicts agents as robots at their desks. |
 | [**Skaanning/officetime**](https://github.com/Skaanning/officetime) | 4 | Fills the Herdr app window with a top-down pixel office where each local agent is a coworker at a desk and each space is a team. |
 | [**s3kzk/herdr-rooms**](https://github.com/s3kzk/herdr-rooms) | 3 | Draws spaces as rooms in a pixel-art building where each agent shows as an occupant dressed for its status. Offers sidebar and top-bar variants. |
@@ -714,7 +714,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**mukiwu/herdr-crew-rpg**](https://github.com/mukiwu/herdr-crew-rpg) | 10 | Displays dispatched agents as pixel-art characters in a Herdr app sidebar and battle scene with status and quota information. |
 | [**denonmaryland/project-pals**](https://github.com/denonmaryland/project-pals) | 9 | Turns coding agents of any harness into a crew of pals in the Herdr app, with channels as tabs, rooms, tasks, routines and memory. Linux only for now. |
 | [**kwansing14/herdr-koi-pond**](https://github.com/kwansing14/herdr-koi-pond) | 5 | Adds a pixel-art koi pond under the agents list in the Herdr app where koi swim, scatter on click, and change lighting with the time of day. |
-| [**jparkerweb/herdr-layout--code-garden**](https://github.com/jparkerweb/herdr-layout--code-garden) | 3 | Turns coding agents in the Herdr app into animated pixel-art houseplants that grow over time, bloom when finished, and droop for water when waiting on you. Adds a day-and-night pixel sky with wandering garden scenes and a sprout status bar. |
+| [**jparkerweb/herdr-layout--code-garden**](https://github.com/jparkerweb/herdr-layout--code-garden) | 5 | Turns coding agents in the Herdr app into animated pixel-art houseplants that grow over time, bloom when finished, and droop for water when waiting on you. Adds a day-and-night pixel sky with wandering garden scenes and a sprout status bar. |
 | [**adamentwistle/herdr-woolhill**](https://github.com/adamentwistle/herdr-woolhill) | 2 | Draws your agents as a flock of sheep on a pixel-art hillside along the bottom of the Herdr app window. Sheep graze, rest or hop with live agent state, and the wool you collect pays for upgrades. |
 | [**izerozlu/herdr-critters**](https://github.com/izerozlu/herdr-critters) | 2 | Turns the Herdr app Agents sidebar into cards with a pixel-art critter per agent, in retro, woodblock, Y2K or cyberpunk themes. |
 | [**scott-the-programmer/herdr-blobs**](https://github.com/scott-the-programmer/herdr-blobs) | 1 | Shows each agent in the Herdr app as a draggable, zoomable blob above its terminal, sized by context usage and colored by state. |
@@ -774,17 +774,17 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**runkids/skillshare · herdr/skillshare**](https://github.com/runkids/skillshare/tree/main/herdr/skillshare) | 3,487 | Adds a Herdr app layout with a skillshare panel for viewing, auditing and syncing skills, agents, MCP servers, plugins and hooks. |
+| [**runkids/skillshare · herdr/skillshare**](https://github.com/runkids/skillshare/tree/main/herdr/skillshare) | 3,494 | Adds a Herdr app layout with a skillshare panel for viewing, auditing and syncing skills, agents, MCP servers, plugins and hooks. |
 | [**skillsgate/skillsgate**](https://github.com/skillsgate/skillsgate) | 1,463 | Adds a SkillsGate toggle and side panel to the Herdr app for browsing, installing, editing, and managing AI coding-agent skills from skills.sh. Works across 20+ agent tools locally and on SSH-connected Herdr machines. |
-| [**eliasstravik/shepherdr**](https://github.com/eliasstravik/shepherdr) | 1,192 | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
-| [**sodiumsun/agenttrail · herdr/agenttrail**](https://github.com/sodiumsun/agenttrail/tree/main/herdr/agenttrail) | 1,081 | Shows a read-only project map beside Herdr app terminals, using PLAN.md or inferred Git branches and worktrees. |
-| [**JinJieBeWater/herdr-t3**](https://github.com/JinJieBeWater/herdr-t3) | 193 | Organizes Herdr app agents in an inbox that groups work by attention state and shows agents across machines. |
-| [**petekp/inbox**](https://github.com/petekp/inbox) | 141 | Collects outstanding agent questions, permission asks, tasks, issues, and opportunities into a prioritized Herdr app pane beside your terminal. Works with Claude Code, Codex, and omp and offers recommended quick actions on each item. |
+| [**eliasstravik/shepherdr**](https://github.com/eliasstravik/shepherdr) | 1,194 | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
+| [**sodiumsun/agenttrail · herdr/agenttrail**](https://github.com/sodiumsun/agenttrail/tree/main/herdr/agenttrail) | 1,082 | Shows a read-only project map beside Herdr app terminals, using PLAN.md or inferred Git branches and worktrees. |
+| [**JinJieBeWater/herdr-t3**](https://github.com/JinJieBeWater/herdr-t3) | 194 | Organizes Herdr app agents in an inbox that groups work by attention state and shows agents across machines. |
+| [**petekp/inbox**](https://github.com/petekp/inbox) | 143 | Collects outstanding agent questions, permission asks, tasks, issues, and opportunities into a prioritized Herdr app pane beside your terminal. Works with Claude Code, Codex, and omp and offers recommended quick actions on each item. |
 | [**fatwang2/Pulse · herdr**](https://github.com/fatwang2/Pulse/tree/main/herdr) | 127 | Adds a stock and crypto watchlist mod and a matching Herdr app layout with a docked price panel. |
-| [**GaganSD/coding-agent-toolkit · herdr-insights**](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) | 81 | Shows local token usage and model activity for Pi, Codex, Claude Code, OpenCode and Antigravity in a Herdr app dashboard. |
+| [**GaganSD/coding-agent-toolkit · herdr-insights**](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) | 83 | Shows local token usage and model activity for Pi, Codex, Claude Code, OpenCode and Antigravity in a Herdr app dashboard. |
+| [**stefanoginella/herdr-powertools**](https://github.com/stefanoginella/herdr-powertools) | 65 | Collects the herdr-powertools layout and 15 modular Herdr app mods for weekly agent usage forecasts, Spaces grouping, unread agent markers, Git diffs and history, a file editor, project search, quick actions, and Spotify playback. |
 | [**quaresc/cockpit**](https://github.com/quaresc/cockpit) | 65 | Shows Herdr agents, their work, and items needing attention in an app layout or TUI plugin. |
-| [**stefanoginella/herdr-powertools**](https://github.com/stefanoginella/herdr-powertools) | 59 | Collects the herdr-powertools layout and 15 modular Herdr app mods for weekly agent usage forecasts, Spaces grouping, unread agent markers, Git diffs and history, a file editor, project search, quick actions, and Spotify playback. |
-| [**rabeeh-ta/herdr-git-graph**](https://github.com/rabeeh-ta/herdr-git-graph) | 55 | Shows a Git commit graph in the Herdr app and offers branch, merge, rebase, and other repository actions. |
+| [**rabeeh-ta/herdr-git-graph**](https://github.com/rabeeh-ta/herdr-git-graph) | 56 | Shows a Git commit graph in the Herdr app and offers branch, merge, rebase, and other repository actions. |
 | [**jankeesvw/herdr-space-folders**](https://github.com/jankeesvw/herdr-space-folders) | 44 | Groups Herdr app spaces into colored, collapsible folders using drag-and-drop or project folder rules. |
 | [**wobsoriano/herdr-sim**](https://github.com/wobsoriano/herdr-sim) | 43 | Opens an interactive iOS simulator or Android emulator beside code and terminals in the Herdr app. |
 | [**AkaraChen/2code**](https://github.com/AkaraChen/2code) | 42 | Adds the 2code workstation layout and light and dark themes to the Herdr app, nesting git worktrees under each project with setup and teardown scripts. Includes a syntax-highlighted file editor, diff review with range comments, terminal templates, and a PR top bar. |
@@ -801,7 +801,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**stefanoginella/herdr-powertools**](https://github.com/stefanoginella/herdr-powertools) | 59 | Collects the herdr-powertools layout and 15 modular Herdr app mods for weekly agent usage forecasts, Spaces grouping, unread agent markers, Git diffs and history, a file editor, project search, quick actions, and Spotify playback. |
+| [**stefanoginella/herdr-powertools**](https://github.com/stefanoginella/herdr-powertools) | 65 | Collects the herdr-powertools layout and 15 modular Herdr app mods for weekly agent usage forecasts, Spaces grouping, unread agent markers, Git diffs and history, a file editor, project search, quick actions, and Spotify playback. |
 | [**cybertron288/herdr-mods**](https://github.com/cybertron288/herdr-mods) | 23 | Adds Herdr app mods for file browsing, GitHub Actions, JavaScript scripts, session status, Slack and YouTube Music. |
 | [**saefty/herdr-corgi**](https://github.com/saefty/herdr-corgi) | 9 | Installs, updates and combines plug-and-play Herdr app mods, including a go-to box for agents, spaces, repos and pull requests, with prompts before touching keys.json. |
 | [**allen-hsu/herdr-ranch**](https://github.com/allen-hsu/herdr-ranch) | 9 | Bundles the focus layout and 20 Herdr app mods on macOS for folder-grouped spaces, a Cmd+K command bar, a Kanban board, an agent team timeline, and a multi-tab inspector. Also adds pull-request and Git-graph panels, Claude Code and Codex account switching, session restore, and usage meters. |
@@ -840,7 +840,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**eliasstravik/shepherdr**](https://github.com/eliasstravik/shepherdr) | 1,192 | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
+| [**eliasstravik/shepherdr**](https://github.com/eliasstravik/shepherdr) | 1,194 | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
 | [**simoncrypta/bercail**](https://github.com/simoncrypta/bercail) | 22 | Adds the Bercail layout to the Herdr app for supervising agents across Git worktrees, with a desk pane for each space. |
 | [**adamentwistle/orchi-build**](https://github.com/adamentwistle/orchi-build) | 11 | Adds an Orchi layout for managing Claude Code agents, tickets, agent status, and orchestration in the Herdr app. |
 | [**Lakris2407/herdr-mods**](https://github.com/Lakris2407/herdr-mods) | 9 | Adds the Fleet Herdr app layout and mods for agent lists, quotas, build runners, delivery stats and controls. |
@@ -923,7 +923,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | Project | Stars | What it does |
 |---|--:|---|
 | [**jankeesvw/herdr-space-folders**](https://github.com/jankeesvw/herdr-space-folders) | 44 | Groups Herdr app spaces into colored, collapsible folders using drag-and-drop or project folder rules. |
-| [**madtocc/herdr-workspaces**](https://github.com/madtocc/herdr-workspaces) | 10 | Adds a workspace level above spaces in the Herdr app, where a workspace is a folder of repos with its own agent instructions. Shows only that workspace's spaces and agents after you pick it in a switcher. |
+| [**madtocc/herdr-workspaces**](https://github.com/madtocc/herdr-workspaces) | 11 | Adds a workspace level above spaces in the Herdr app, where a workspace is a folder of repos with its own agent instructions. Shows only that workspace's spaces and agents after you pick it in a switcher. |
 | [**choam2426/herdr-paddock**](https://github.com/choam2426/herdr-paddock) | 6 | Groups Herdr app spaces by project and shows agents, their status, sessions, and subagents in a sidebar. |
 | [**cmg8431/herdr-crest**](https://github.com/cmg8431/herdr-crest) | 4 | Replaces the Spaces sidebar with one that shows each project icon, groups spaces in folders, and marks busy agents and git state. |
 | [**pixeline/herdr-projects-mod**](https://github.com/pixeline/herdr-projects-mod) | 2 | Groups Herdr app spaces by project across machines, with agent status, branch, and ahead/behind under one header. Adds buttons to open a URL or terminal, run a confirmed command, or start and stop a dev server. |
@@ -997,8 +997,8 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**JinJieBeWater/herdr-t3**](https://github.com/JinJieBeWater/herdr-t3) | 193 | Organizes Herdr app agents in an inbox that groups work by attention state and shows agents across machines. |
-| [**petekp/inbox**](https://github.com/petekp/inbox) | 141 | Collects outstanding agent questions, permission asks, tasks, issues, and opportunities into a prioritized Herdr app pane beside your terminal. Works with Claude Code, Codex, and omp and offers recommended quick actions on each item. |
+| [**JinJieBeWater/herdr-t3**](https://github.com/JinJieBeWater/herdr-t3) | 194 | Organizes Herdr app agents in an inbox that groups work by attention state and shows agents across machines. |
+| [**petekp/inbox**](https://github.com/petekp/inbox) | 143 | Collects outstanding agent questions, permission asks, tasks, issues, and opportunities into a prioritized Herdr app pane beside your terminal. Works with Claude Code, Codex, and omp and offers recommended quick actions on each item. |
 | [**quaresc/cockpit**](https://github.com/quaresc/cockpit) | 65 | Shows Herdr agents, their work, and items needing attention in an app layout or TUI plugin. |
 | [**sachin-philip/herdr-agent-ask**](https://github.com/sachin-philip/herdr-agent-ask) | 38 | Collects every question your agents ask in a space, from permission dialogs to plain-text questions, into one side panel of cards in the Herdr app. |
 | [**digitaltracer/herdr-plugins**](https://github.com/digitaltracer/herdr-plugins) | 30 | Adds the Command Center Herdr app layout and mods featuring a unified Inbox for blocked agents, Slack asks, failed CI, and review requests alongside a status Board view. Connects Linear issues to agents and includes per-task notes, standup drafts, and Claude Code and Codex usage bars. |
@@ -1080,7 +1080,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**ernestjsf/herdr-pins**](https://github.com/ernestjsf/herdr-pins) | 1 | Adds a pinned terminal pane to the Herdr app that follows the active space, so lazygit can sit in the same place for every repo. A pin ties a terminal to one space, one machine, or everywhere. |
 | [**riyhs/herdr-tool-rail**](https://github.com/riyhs/herdr-tool-rail) | 1 | Adds a 40px icon rail to the right edge of the Herdr app window, like IntelliJ tool windows. Click an icon to open its panel in the side dock; each space keeps its own arrangement. |
 | [**JinJieBeWater/herdr-t3-actions**](https://github.com/JinJieBeWater/herdr-t3-actions) | 1 | Adds T3 Code-style actions to the Herdr app top bar: run your last command with one click, pick from a list, and edit or add actions. |
-| [**ohzw/herdr-floating-window**](https://github.com/ohzw/herdr-floating-window) | 0 | Opens a floating terminal window over the Herdr app workspace on Cmd+Shift+Space, with its own tabs, split panes, zoom and resize controls, and hides it without ending the terminal. |
+| [**lforato/herdr-workspaces**](https://github.com/lforato/herdr-workspaces) | 1 | Saves Herdr app terminal layouts with tabs, split panes, and per-pane startup commands as projects and grouped profiles. Lets you create, edit, and launch saved workspaces from a keyboard-driven popup. |
 
 **[All 19 projects →](catalog/03-herdr-app-mods.md#herdr-app-docks-floating-terminals-and-command-launchers)**
 
@@ -1157,7 +1157,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**GaganSD/coding-agent-toolkit · herdr-insights**](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) | 81 | Shows local token usage and model activity for Pi, Codex, Claude Code, OpenCode and Antigravity in a Herdr app dashboard. |
+| [**GaganSD/coding-agent-toolkit · herdr-insights**](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) | 83 | Shows local token usage and model activity for Pi, Codex, Claude Code, OpenCode and Antigravity in a Herdr app dashboard. |
 | [**coldtatooine/brutal-metrics**](https://github.com/coldtatooine/brutal-metrics) | 11 | Adds a brutalist Herdr app layout and metrics panel showing token counts, cache hit rates, Codex plan usage, and segmented context-window bars for Claude Code and Codex agents. Includes one-click compact and clear controls, pixel-art avatars, a live hc send message flowchart, and a Files panel. |
 | [**namastex888/worthit**](https://github.com/namastex888/worthit) | 3 | Prices local Claude Code, Codex, and Antigravity logs at API rates in a CLI and Herdr app dialog to show what each subscription plan's weekly limit is worth. Reports tokens out, cost per merged pull request, unused allowance, and open-versus-closed model usage without an account. |
 | [**adamentwistle/herdr-wrapped**](https://github.com/adamentwistle/herdr-wrapped) | 2 | Opens an overlay in the Herdr app with a shareable card of your Claude Code stats. Shows tokens, cost, busiest day and peak parallel agents, read from local transcripts. |
@@ -1217,7 +1217,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**sodiumsun/agenttrail · herdr/agenttrail**](https://github.com/sodiumsun/agenttrail/tree/main/herdr/agenttrail) | 1,081 | Shows a read-only project map beside Herdr app terminals, using PLAN.md or inferred Git branches and worktrees. |
+| [**sodiumsun/agenttrail · herdr/agenttrail**](https://github.com/sodiumsun/agenttrail/tree/main/herdr/agenttrail) | 1,082 | Shows a read-only project map beside Herdr app terminals, using PLAN.md or inferred Git branches and worktrees. |
 | [**dendenlarin/herdr-agent-plans**](https://github.com/dendenlarin/herdr-agent-plans) | 11 | Shows your coding agent's plan beside it in the Herdr app, taken from Claude Code plan mode and Codex Plan Mode. One panel per space. |
 | [**adamentwistle/herdr-timelapse**](https://github.com/adamentwistle/herdr-timelapse) | 2 | Adds an overlay to the Herdr app that replays a past Claude Code agent run in 30 seconds to 2 minutes. Shows agents, tool calls and a draggable timeline. |
 | [**doominkim/herdr-prompt-jump**](https://github.com/doominkim/herdr-prompt-jump) | 1 | Lists the prompts typed into the focused Claude Code, Codex or omp session in a Herdr app side panel, oldest first. Clicking one jumps the terminal to that point. |
@@ -1233,7 +1233,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 |---|--:|---|
 | [**XicuM/smart-git**](https://github.com/XicuM/smart-git) | 22 | Replaces the Herdr app Changes sidebar with a lazygit-style Git panel for files, branches, commits, stashes, worktrees, and submodules. Opens diffs beside terminals and supports line-level staging, interactive rebasing, conflict resolution, and agent-written commit messages. |
 | [**LaiqianDS/herdr-mods**](https://github.com/LaiqianDS/herdr-mods) | 11 | Adds a Herdr app Git panel for diffs, staging, commits and branch switching, alongside a file-icons mod. |
-| [**sangit0/herdr-code-review**](https://github.com/sangit0/herdr-code-review) | 8 | Adds a VS Code-style Source Control mod with branch switching, push and pull, tabbed diffs and line comments that you can send to a coding agent. |
+| [**sangit0/herdr-code-review**](https://github.com/sangit0/herdr-code-review) | 9 | Adds a VS Code-style Source Control mod with branch switching, push and pull, tabbed diffs and line comments that you can send to a coding agent. |
 | [**aBER0724/herdr-git-changes**](https://github.com/aBER0724/herdr-git-changes) | 6 | Adds a Herdr app Git panel for staging, commits, stashes, history, and diff inspection. |
 | [**JeHwanYoo/herdr-git-mods**](https://github.com/JeHwanYoo/herdr-git-mods) | 3 | Adds a right-hand Git client pane to the Herdr app for reviewing side-by-side diffs, staging changes, browsing a commit lane graph, and running interactive rebases and branch operations. |
 | [**o101k/herdr-lazygit**](https://github.com/o101k/herdr-lazygit) | 2 | Adds a Lazygit button next to Files and Changes in the Herdr app top bar that opens a right-side panel running lazygit for the active space repo. |
@@ -1248,7 +1248,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**rabeeh-ta/herdr-git-graph**](https://github.com/rabeeh-ta/herdr-git-graph) | 55 | Shows a Git commit graph in the Herdr app and offers branch, merge, rebase, and other repository actions. |
+| [**rabeeh-ta/herdr-git-graph**](https://github.com/rabeeh-ta/herdr-git-graph) | 56 | Shows a Git commit graph in the Herdr app and offers branch, merge, rebase, and other repository actions. |
 | [**TomiXRM/git-grapher**](https://github.com/TomiXRM/git-grapher) | 4 | Adds a git client to the Herdr app with a commit graph, diffs, branches, worktrees, stashes, and common git operations in a tab or pane. |
 | [**kaishin/herdr-git-mod**](https://github.com/kaishin/herdr-git-mod) | 0 | Adds a Git panel for the focused terminal's checkout with a commit graph, open pull requests and branch switching. Asks for confirmation before pull, push, branch switch and PR checkout. |
 | [**dhoaibao/herdr-mods · git-panel**](https://github.com/dhoaibao/herdr-mods/tree/main/git-panel) | 0 | Opens a repository overlay in the Herdr app with a colored commit graph, everyday git buttons, and views of branches, tags, stashes and the reflog, with cherry-pick, revert, stash and branch actions. |
@@ -1323,7 +1323,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**Srv-02/herdr-filerpro**](https://github.com/Srv-02/herdr-filerpro) | 12 | Adds a Herdr app file panel for browsing and transferring files on local and SSH machines. |
+| [**Srv-02/herdr-filerpro**](https://github.com/Srv-02/herdr-filerpro) | 13 | Adds a Herdr app file panel for browsing and transferring files on local and SSH machines. |
 | [**werlang/herdr-file-editor**](https://github.com/werlang/herdr-file-editor) | 6 | Adds a file browser panel and tabbed file viewer to the Herdr app with syntax highlighting, Markdown and SVG previews, image zoom and live filesystem watching. |
 | [**vladimiryakimenko/herdr-files-transfer**](https://github.com/vladimiryakimenko/herdr-files-transfer) | 3 | Replaces the Files panel with one that downloads, uploads, renames, moves to Trash or deletes files from a right-click menu, locally and on remote machines over SSH, with VS Code file icons. |
 | [**chenweil/herdr-along**](https://github.com/chenweil/herdr-along) | 2 | Adds a right-click menu to the Herdr app Files and Changes panels to copy a file's absolute, relative, or bare name, and a Machines button to toggle herdr-core machines. Ships as a full layout and as standalone panel mods. |
@@ -1563,7 +1563,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**runkids/skillshare · herdr/skillshare**](https://github.com/runkids/skillshare/tree/main/herdr/skillshare) | 3,487 | Adds a Herdr app layout with a skillshare panel for viewing, auditing and syncing skills, agents, MCP servers, plugins and hooks. |
+| [**runkids/skillshare · herdr/skillshare**](https://github.com/runkids/skillshare/tree/main/herdr/skillshare) | 3,494 | Adds a Herdr app layout with a skillshare panel for viewing, auditing and syncing skills, agents, MCP servers, plugins and hooks. |
 | [**skillsgate/skillsgate**](https://github.com/skillsgate/skillsgate) | 1,463 | Adds a SkillsGate toggle and side panel to the Herdr app for browsing, installing, editing, and managing AI coding-agent skills from skills.sh. Works across 20+ agent tools locally and on SSH-connected Herdr machines. |
 | [**runkids/figlens · herdr**](https://github.com/runkids/figlens/tree/main/herdr) | 30 | Adds a figlens layout and panel for viewing local Figma designs and handing screens to agents in the Herdr app. |
 | [**greenflagged/herdr-greenflagged**](https://github.com/greenflagged/herdr-greenflagged) | 10 | Displays project dependency trees in the Herdr app and optionally marks npm dependencies with Greenflagged review verdicts. |
@@ -1661,9 +1661,9 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**Mic92/herdr-eternal**](https://github.com/Mic92/herdr-eternal) | 13 | A roaming-friendly transport for `herdr --remote` using QUIC with a WebSocket fallback, exact byte-stream resumption, and OIDC authentication. |
 | [**whshang/herdr-mcp**](https://github.com/whshang/herdr-mcp) | 11 | Adds a stable MCP and OAuth bridge for remote web planners to inspect and control local Herdr workspaces. |
 | [**LCubero/tehablo**](https://github.com/LCubero/tehablo) | 11 | Speaks Spanish status announcements on CPU using Kyutai Pocket TTS and Phonon when agents finish or wait for input, with both a Herdr TUI plugin and a Herdr app status-bar mod. Supports remote audio over SSH without reading message contents aloud. |
+| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 8 | Bridges DeepSeek Harness desktop and web sessions into herdr-core as hc terminals with live status updates. Lets agents start, read, and reply to DSH sessions via hc while syncing approval prompts between both interfaces. |
 | [**ryanthedev/herderp**](https://github.com/ryanthedev/herderp) | 7 | Adds Claude Code MCP tools for managing agents and terminals across Herdr TUI and herdr-core, including remote hosts and session history. |
 | [**decocms/chat**](https://github.com/decocms/chat) | 7 | Connects Herdr TUI workspaces to deco.chat collaborative agent rooms through a CLI runner and plugin. Opens a Claude Code or Codex workspace per enabled room and jumps to matching workspaces from room links. |
-| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 7 | Bridges DeepSeek Harness desktop and web sessions into herdr-core as hc terminals with live status updates. Lets agents start, read, and reply to DSH sessions via hc while syncing approval prompts between both interfaces. |
 
 ### MCP and ACP bridges for AI clients
 
@@ -1700,7 +1700,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 |---|--:|---|
 | [**mitkox/dsh-herdr**](https://github.com/mitkox/dsh-herdr) | 24 | Reports DeepSeek Harness agent state to herdr-core via OSC 7501 and displays sessions in a Herdr app panel. |
 | [**bubbuild/bub-contrib**](https://github.com/bubbuild/bub-contrib) | 19 | Includes the bub-herdr plugin in the Bub contrib monorepo to report bub chat working, idle, done, and error states to herdr-core via OSC 7501. |
-| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 7 | Bridges DeepSeek Harness desktop and web sessions into herdr-core as hc terminals with live status updates. Lets agents start, read, and reply to DSH sessions via hc while syncing approval prompts between both interfaces. |
+| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 8 | Bridges DeepSeek Harness desktop and web sessions into herdr-core as hc terminals with live status updates. Lets agents start, read, and reply to DSH sessions via hc while syncing approval prompts between both interfaces. |
 | [**Gilamonster-Foundation/newt-agent · newt-tui/src/herdr**](https://github.com/Gilamonster-Foundation/newt-agent/tree/main/newt-tui/src/herdr) | 6 | Reports Newt coding-agent lifecycle states to the Herdr TUI from a pane using its socket API. |
 | [**btspoony/dsh-supervision**](https://github.com/btspoony/dsh-supervision) | 4 | Bridges a running DeepSeek Harness (dsh) web session to herdr-core and other OSC 7501 supervisors with live lifecycle records. Allows operators to steer turns, inspect status, and approve or reject permission requests from the terminal. |
 | [**usrivastava92/herdr-rovo-dev**](https://github.com/usrivastava92/herdr-rovo-dev) | 3 | Detects Rovo Dev CLI sessions and reports them as live agents in Herdr. |
@@ -1766,15 +1766,15 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*102 projects in 17 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md).
+*103 projects in 17 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md).
 
 **Top 15 in this domain**:
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**umputun/revdiff**](https://github.com/umputun/revdiff) | 974 | Reviews code diffs, files, and plans in a terminal UI with inline line annotations that pipe back to coding agents. Ships Claude Code, Codex, OpenCode, and Pi plugins that launch revdiff as a Herdr TUI tab or split or a Herdr app overlay. |
-| [**ChmaraX/herdr-nvim**](https://github.com/ChmaraX/herdr-nvim) | 394 | Opens a persistent Neovim sidebar in Herdr with file search and annotations that can be sent to agents. |
-| [**kryptamine/herdr-auto-title**](https://github.com/kryptamine/herdr-auto-title) | 306 | Updates Herdr tab titles automatically based on active workspace tasks to keep development contexts organized. |
+| [**ChmaraX/herdr-nvim**](https://github.com/ChmaraX/herdr-nvim) | 395 | Opens a persistent Neovim sidebar in Herdr with file search and annotations that can be sent to agents. |
+| [**kryptamine/herdr-auto-title**](https://github.com/kryptamine/herdr-auto-title) | 307 | Updates Herdr tab titles automatically based on active workspace tasks to keep development contexts organized. |
 | [**hhdebb/herdr-radar**](https://github.com/hhdebb/herdr-radar) | 212 | Shows agent activity in the Herdr TUI sidebar, grouping workspaces and worktrees and highlighting waiting or stale sessions. |
 | [**affromero/gitpane**](https://github.com/affromero/gitpane) | 144 | Monitors branches, worktrees, diffs, stashes, and commits across multiple Git repositories from a terminal dashboard and VS Code extension. Detects live Herdr TUI, Herdr app, and herdr-core agent sessions and opens or focuses their panes and tabs. |
 | [**paulbkim-dev/vim-herdr-navigation**](https://github.com/paulbkim-dev/vim-herdr-navigation) | 118 | Ports vim-tmux-navigator behavior to Herdr. Direction keys move within Vim or Neovim until an edge is reached, then shift focus to the adjacent Herdr pane based on the pane's foreground process. |
@@ -1794,7 +1794,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**ChmaraX/herdr-nvim**](https://github.com/ChmaraX/herdr-nvim) | 394 | Opens a persistent Neovim sidebar in Herdr with file search and annotations that can be sent to agents. |
+| [**ChmaraX/herdr-nvim**](https://github.com/ChmaraX/herdr-nvim) | 395 | Opens a persistent Neovim sidebar in Herdr with file search and annotations that can be sent to agents. |
 | [**paulbkim-dev/vim-herdr-navigation**](https://github.com/paulbkim-dev/vim-herdr-navigation) | 118 | Ports vim-tmux-navigator behavior to Herdr. Direction keys move within Vim or Neovim until an edge is reached, then shift focus to the adjacent Herdr pane based on the pane's foreground process. |
 | [**spiritledsoftware/neopane**](https://github.com/spiritledsoftware/neopane) | 34 | Runs a background Neovim daemon whose splits, focusable floats, and tab pages open as real terminal panes across Herdr TUI, the Herdr app, Rex, tmux, and Zellij. Shares buffers, registers, undo history, and language servers across attached terminals. |
 | [**nettlesh/dotfiles**](https://github.com/nettlesh/dotfiles) | 19 | Personal Alacritty, Fish, Herdr, and Neovim dotfiles with workspace navigation and agent-dispatch configuration. |
@@ -1842,7 +1842,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ### Workspace restore, agent resume and session forks
 
-*11 projects. Tools that save and restore Herdr layouts, hibernate or auto-resume idle agents, and fork conversations into new panes.*
+*12 projects. Tools that save and restore Herdr layouts, hibernate or auto-resume idle agents, and fork conversations into new panes.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1852,7 +1852,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**chandrasekharan98/herdr-workspace-save**](https://github.com/chandrasekharan98/herdr-workspace-save) | 4 | Saves Herdr workspace layouts and commands for later restoration through an fzf picker. |
 | [**hmu332233/herdr-agent-restart**](https://github.com/hmu332233/herdr-agent-restart) | 3 | Restarts an idle Claude Code, Codex, Grok, or AGY agent in the same Herdr pane and resumes its session. |
 
-**[All 11 projects →](catalog/05-worktrees-sessions-and-editors.md#workspace-restore-agent-resume-and-session-forks)**
+**[All 12 projects →](catalog/05-worktrees-sessions-and-editors.md#workspace-restore-agent-resume-and-session-forks)**
 
 ### Herdr TUI plugin collections
 
@@ -1972,7 +1972,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**kryptamine/herdr-auto-title**](https://github.com/kryptamine/herdr-auto-title) | 306 | Updates Herdr tab titles automatically based on active workspace tasks to keep development contexts organized. |
+| [**kryptamine/herdr-auto-title**](https://github.com/kryptamine/herdr-auto-title) | 307 | Updates Herdr tab titles automatically based on active workspace tasks to keep development contexts organized. |
 | [**iurysza/herdr-tab-smart-rename**](https://github.com/iurysza/herdr-tab-smart-rename) | 77 | Uses a lightweight LLM to derive short workspace and tab names from pane activity, replacing generic numbers or directory labels with current task summaries. |
 | [**zee-sh/herdr-auto-rename**](https://github.com/zee-sh/herdr-auto-rename) | 0 | Names Herdr tabs and pane borders after each agent's session name, live, including Claude Code's /rename. Includes Herdr app mods. |
 
@@ -2007,23 +2007,23 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ## 6. Apps, clients and installation
 
-*166 projects in 21 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md).
+*167 projects in 21 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md).
 
 **Top 19 in this domain**:
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**sheprd-labs/sheprd**](https://github.com/sheprd-labs/sheprd) | 2,403 | Opens Herdr TUI and herdr-core terminal sessions in a native desktop client. |
-| [**numtide/llm-agents.nix**](https://github.com/numtide/llm-agents.nix) | 2,345 | Packages the Herdr app, herdr-core, and Herdr TUI as daily-updated Nix flake derivations alongside other AI coding agent tools. Supports running or installing each binary on macOS and Linux via Nix. |
+| [**numtide/llm-agents.nix**](https://github.com/numtide/llm-agents.nix) | 2,347 | Packages the Herdr app, herdr-core, and Herdr TUI as daily-updated Nix flake derivations alongside other AI coding agent tools. Supports running or installing each binary on macOS and Linux via Nix. |
 | [**AltanS/collie**](https://github.com/AltanS/collie) | 1,729 | Shows terminal agents in a phone web app and lets users answer them remotely. |
-| [**ZingerLittleBee/Heeler**](https://github.com/ZingerLittleBee/Heeler) | 958 | Supervises Herdr agents from an iOS console with SSH terminals, QR pairing, and push notifications. |
+| [**ZingerLittleBee/Heeler**](https://github.com/ZingerLittleBee/Heeler) | 957 | Supervises Herdr agents from an iOS console with SSH terminals, QR pairing, and push notifications. |
 | [**missuo/herdrm**](https://github.com/missuo/herdrm) | 797 | Adds a native macOS console for Herdr to drive coding agents and monitor live terminals across devices. |
-| [**nwverse/persona**](https://github.com/nwverse/persona) | 467 | Monitors and drives Claude Code, Codex, OpenCode, Pi, DSH, and Antigravity CLI sessions across Herdr TUI and Herdr app hosts from iPhone, iPad, Android, Mac, Apple Watch, Vision Pro, and web clients. Supports live progress tracking, prompt approvals, and cross-device handoffs. |
+| [**nwverse/persona**](https://github.com/nwverse/persona) | 468 | Monitors and drives Claude Code, Codex, OpenCode, Pi, DSH, and Antigravity CLI sessions across Herdr TUI and Herdr app hosts from iPhone, iPad, Android, Mac, Apple Watch, Vision Pro, and web clients. Supports live progress tracking, prompt approvals, and cross-device handoffs. |
 | [**0cv/herdr-mobile-relay**](https://github.com/0cv/herdr-mobile-relay) | 395 | Combines Herdr agents from multiple machines in an installable phone web app. |
-| [**kosumic/whip**](https://github.com/kosumic/whip) | 159 | Connects mobile devices to Herdr as an agent-native SSH client designed specifically for multiplexer workflows. |
-| [**moonframehq/moonframe**](https://github.com/moonframehq/moonframe) | 137 | Builds malleable native desktop apps in Rust, GPUI, and Luau that you or coding agents can reshape live without restarting. Uses herdr-core as its preferred persistent terminal backend and offers one-click herdr-core installation inside the app. |
-| [**kenn-io/ghosthub**](https://github.com/kenn-io/ghosthub) | 109 | Opens local and SSH-hosted Herdr TUI, tmux, and Zellij sessions in a native macOS terminal with worktree creation. |
-| [**IvoryHeart/herdr-world**](https://github.com/IvoryHeart/herdr-world) | 91 | Connects local and SSH Herdr TUI hosts to a web control plane for viewing agents, terminals, files, and changes on desktop or mobile. |
+| [**kosumic/whip**](https://github.com/kosumic/whip) | 160 | Connects mobile devices to Herdr as an agent-native SSH client designed specifically for multiplexer workflows. |
+| [**moonframehq/moonframe**](https://github.com/moonframehq/moonframe) | 138 | Builds malleable native desktop apps in Rust, GPUI, and Luau that you or coding agents can reshape live without restarting. Uses herdr-core as its preferred persistent terminal backend and offers one-click herdr-core installation inside the app. |
+| [**kenn-io/ghosthub**](https://github.com/kenn-io/ghosthub) | 110 | Opens local and SSH-hosted Herdr TUI, tmux, and Zellij sessions in a native macOS terminal with worktree creation. |
+| [**IvoryHeart/herdr-world**](https://github.com/IvoryHeart/herdr-world) | 92 | Connects local and SSH Herdr TUI hosts to a web control plane for viewing agents, terminals, files, and changes on desktop or mobile. |
 | [**lamngockhuong/termote**](https://github.com/lamngockhuong/termote) | 75 | Streams Herdr TUI or herdr-core sessions to a self-hosted browser and mobile PWA, with a TUI plugin for opening and sharing panes. |
 | [**minchenlee/flockbook**](https://github.com/minchenlee/flockbook) | 74 | Shows agent conversations in a native macOS app or Herdr app layout and lets users answer prompts. |
 | [**sisyphuslabs/doriterm**](https://github.com/sisyphuslabs/doriterm) | 64 | Connects desktop, browser and phone clients to herdr-core terminals across an encrypted machine mesh. |
@@ -2031,7 +2031,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | [**JoseValencia125/agents-pixel-dungeon**](https://github.com/JoseValencia125/agents-pixel-dungeon) | 51 | Displays Herdr agents as interactive pixel-art dungeon characters on desktop and lets users answer prompts. |
 | [**alecuba16/herdr-webui**](https://github.com/alecuba16/herdr-webui) | 44 | Browses Herdr-compatible workspaces, terminals, worktrees, and Git operations in a web UI. |
 | [**mifunedev/agro**](https://github.com/mifunedev/agro) | 43 | Runs Herdr inside a Docker workspace for coding agents on a laptop or remote VM, installed with `agro tool install herdr`. Parallel agents use separate git worktrees, work continues after the terminal disconnects, and you choose the harness: Claude Code, Codex, Pi, OpenCode, or T3 Code. |
-| [**tuan3w/herdr-mobile**](https://github.com/tuan3w/herdr-mobile) | 41 | Monitors and answers Herdr agents across machines from an Android client connected over SSH. |
+| [**jjyr/canban**](https://github.com/jjyr/canban) | 42 | Dispatches coding agents from a native macOS and Linux Kanban board and runs them in persistent herdr-core terminals. Supports per-card Git worktrees, YAML workflows, and inline diff review. |
 
 ### Native macOS terminal clients
 
@@ -2042,7 +2042,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | Project | Stars | What it does |
 |---|--:|---|
 | [**missuo/herdrm**](https://github.com/missuo/herdrm) | 797 | Adds a native macOS console for Herdr to drive coding agents and monitor live terminals across devices. |
-| [**kenn-io/ghosthub**](https://github.com/kenn-io/ghosthub) | 109 | Opens local and SSH-hosted Herdr TUI, tmux, and Zellij sessions in a native macOS terminal with worktree creation. |
+| [**kenn-io/ghosthub**](https://github.com/kenn-io/ghosthub) | 110 | Opens local and SSH-hosted Herdr TUI, tmux, and Zellij sessions in a native macOS terminal with worktree creation. |
 | [**buldezir/Herdglass**](https://github.com/buldezir/Herdglass) | 22 | Connects to remote Herdr servers from a native macOS interface with a GPU-accelerated terminal and session status drawer. |
 | [**ventz/moo-mac-terminal**](https://github.com/ventz/moo-mac-terminal) | 16 | Tracks Herdr agents in a native macOS terminal and shows notifications when they need attention. |
 | [**rarce/wooloo**](https://github.com/rarce/wooloo) | 14 | Connects a native macOS client to Herdr sessions with terminals, file browsing, editing, and Git tools. |
@@ -2051,17 +2051,18 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 ### Desktop agent-team and chat apps
 
-*5 projects. Desktop clients that show Herdr agent conversations, queues and team task boards.*
+*6 projects. Desktop clients that show Herdr agent conversations, queues and team task boards.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**minchenlee/flockbook**](https://github.com/minchenlee/flockbook) | 74 | Shows agent conversations in a native macOS app or Herdr app layout and lets users answer prompts. |
+| [**jjyr/canban**](https://github.com/jjyr/canban) | 42 | Dispatches coding agents from a native macOS and Linux Kanban board and runs them in persistent herdr-core terminals. Supports per-card Git worktrees, YAML workflows, and inline diff review. |
 | [**paulmillr/dispatch**](https://github.com/paulmillr/dispatch) | 30 | Maps Herdr sessions to native macOS tabs and spaces and offers a chat view for agents. |
 | [**theam/shepherdr**](https://github.com/theam/shepherdr) | 13 | Shows a prioritized queue of coding agents across Herdr machines in a native macOS client. |
 
-**[All 5 projects →](catalog/06-apps-and-installation.md#desktop-agent-team-and-chat-apps)**
+**[All 6 projects →](catalog/06-apps-and-installation.md#desktop-agent-team-and-chat-apps)**
 
 ### Windows, Linux and cross-platform desktop clients
 
@@ -2072,7 +2073,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 | Project | Stars | What it does |
 |---|--:|---|
 | [**sheprd-labs/sheprd**](https://github.com/sheprd-labs/sheprd) | 2,403 | Opens Herdr TUI and herdr-core terminal sessions in a native desktop client. |
-| [**moonframehq/moonframe**](https://github.com/moonframehq/moonframe) | 137 | Builds malleable native desktop apps in Rust, GPUI, and Luau that you or coding agents can reshape live without restarting. Uses herdr-core as its preferred persistent terminal backend and offers one-click herdr-core installation inside the app. |
+| [**moonframehq/moonframe**](https://github.com/moonframehq/moonframe) | 138 | Builds malleable native desktop apps in Rust, GPUI, and Luau that you or coding agents can reshape live without restarting. Uses herdr-core as its preferred persistent terminal backend and offers one-click herdr-core installation inside the app. |
 | [**sisyphuslabs/doriterm**](https://github.com/sisyphuslabs/doriterm) | 64 | Connects desktop, browser and phone clients to herdr-core terminals across an encrypted machine mesh. |
 | [**getshepherd/shepherd**](https://github.com/getshepherd/shepherd) | 16 | Runs a native macOS and Linux interface for Herdr TUI workspaces and agent status, with experimental herdr-core support. |
 | [**lukeed/rodeo**](https://github.com/lukeed/rodeo) | 14 | Provides a Rust terminal UI client for herdr-core on Linux and macOS using Herdr TUI keybindings and styling. Shares spaces, tabs, and split panes live with the Herdr app while supporting remote machines, worktrees, popups, copy mode, and Kitty graphics. |
@@ -2088,8 +2089,8 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**ZingerLittleBee/Heeler**](https://github.com/ZingerLittleBee/Heeler) | 958 | Supervises Herdr agents from an iOS console with SSH terminals, QR pairing, and push notifications. |
-| [**kosumic/whip**](https://github.com/kosumic/whip) | 159 | Connects mobile devices to Herdr as an agent-native SSH client designed specifically for multiplexer workflows. |
+| [**ZingerLittleBee/Heeler**](https://github.com/ZingerLittleBee/Heeler) | 957 | Supervises Herdr agents from an iOS console with SSH terminals, QR pairing, and push notifications. |
+| [**kosumic/whip**](https://github.com/kosumic/whip) | 160 | Connects mobile devices to Herdr as an agent-native SSH client designed specifically for multiplexer workflows. |
 | [**AkinoKaede/Termind**](https://github.com/AkinoKaede/Termind) | 19 | Reconnects to Herdr sessions from a remote workspace app for Mac, iPhone, and iPad. |
 | [**glattziehen/hirte**](https://github.com/glattziehen/hirte) | 10 | Connects an iPhone or iPad to herdr-core over SSH to inspect agent status, answer prompts and use terminals. |
 | [**zhiyao/herdcats**](https://github.com/zhiyao/herdcats) | 9 | Connects an iPhone or iPad to Herdr TUI or herdr-core over SSH to browse agents and send terminal input. |
@@ -2120,7 +2121,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**nwverse/persona**](https://github.com/nwverse/persona) | 467 | Monitors and drives Claude Code, Codex, OpenCode, Pi, DSH, and Antigravity CLI sessions across Herdr TUI and Herdr app hosts from iPhone, iPad, Android, Mac, Apple Watch, Vision Pro, and web clients. Supports live progress tracking, prompt approvals, and cross-device handoffs. |
+| [**nwverse/persona**](https://github.com/nwverse/persona) | 468 | Monitors and drives Claude Code, Codex, OpenCode, Pi, DSH, and Antigravity CLI sessions across Herdr TUI and Herdr app hosts from iPhone, iPad, Android, Mac, Apple Watch, Vision Pro, and web clients. Supports live progress tracking, prompt approvals, and cross-device handoffs. |
 | [**weekitmo/herdr-pocket**](https://github.com/weekitmo/herdr-pocket) | 25 | Monitors Herdr agents and opens their terminals from a Flutter client over SSH on mobile and desktop. |
 | [**osuki-dev/muqun-app**](https://github.com/osuki-dev/muqun-app) | 12 | Connects iPhone, iPad, and Android users to Herdr TUI terminals through Muqun Gateway. |
 
@@ -2178,7 +2179,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**IvoryHeart/herdr-world**](https://github.com/IvoryHeart/herdr-world) | 91 | Connects local and SSH Herdr TUI hosts to a web control plane for viewing agents, terminals, files, and changes on desktop or mobile. |
+| [**IvoryHeart/herdr-world**](https://github.com/IvoryHeart/herdr-world) | 92 | Connects local and SSH Herdr TUI hosts to a web control plane for viewing agents, terminals, files, and changes on desktop or mobile. |
 | [**alecuba16/herdr-webui**](https://github.com/alecuba16/herdr-webui) | 44 | Browses Herdr-compatible workspaces, terminals, worktrees, and Git operations in a web UI. |
 | [**fivetaku/whosup**](https://github.com/fivetaku/whosup) | 41 | Shows agents across Herdr TUI sessions on a local browser board and jumps to panes needing attention. |
 | [**riba2534/herdrx**](https://github.com/riba2534/herdrx) | 40 | Opens a self-hosted Herdr web workbench for desktop and mobile with multi-host terminals. |
@@ -2330,7 +2331,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) and updates itsel
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**numtide/llm-agents.nix**](https://github.com/numtide/llm-agents.nix) | 2,345 | Packages the Herdr app, herdr-core, and Herdr TUI as daily-updated Nix flake derivations alongside other AI coding agent tools. Supports running or installing each binary on macOS and Linux via Nix. |
+| [**numtide/llm-agents.nix**](https://github.com/numtide/llm-agents.nix) | 2,347 | Packages the Herdr app, herdr-core, and Herdr TUI as daily-updated Nix flake derivations alongside other AI coding agent tools. Supports running or installing each binary on macOS and Linux via Nix. |
 | [**Yassimba/loom**](https://github.com/Yassimba/loom) | 13 | A curated collection of agent skills, Pi packages, and Herdr plugins with a single command-line setup tool. |
 | [**MIDO-ruby7/herdr-plugins-directory**](https://github.com/MIDO-ruby7/herdr-plugins-directory) | 13 | A directory of Herdr plugins organized by the task a user wants to accomplish. |
 | [**kevinpita/herdr-nix**](https://github.com/kevinpita/herdr-nix) | 6 | Installs Nix packages for the Herdr app, herdr-core, and Herdr TUI, with Home Manager and NixOS modules for the TUI. |

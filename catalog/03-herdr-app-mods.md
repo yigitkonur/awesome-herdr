@@ -72,7 +72,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**stefanoginella/herdr-powertools**](https://github.com/stefanoginella/herdr-powertools) | 59 | Collects the herdr-powertools layout and 15 modular Herdr app mods for weekly agent usage forecasts, Spaces grouping, unread agent markers, Git diffs and history, a file editor, project search, quick actions, and Spotify playback. |
+| [**stefanoginella/herdr-powertools**](https://github.com/stefanoginella/herdr-powertools) | 65 | Collects the herdr-powertools layout and 15 modular Herdr app mods for weekly agent usage forecasts, Spaces grouping, unread agent markers, Git diffs and history, a file editor, project search, quick actions, and Spotify playback. |
 | [**cybertron288/herdr-mods**](https://github.com/cybertron288/herdr-mods) | 23 | Adds Herdr app mods for file browsing, GitHub Actions, JavaScript scripts, session status, Slack and YouTube Music. |
 | [**Danipulok/herdr-mods**](https://github.com/Danipulok/herdr-mods) | 22 | Bundles the my-t3 layout with three Herdr app mods for organizing spaces into colored rule-based folders, sorting agents by attention, and holding finish alerts while background tasks run. |
 | [**dougcunha/herdr-mods**](https://github.com/dougcunha/herdr-mods) | 12 | Collects Herdr app mods, layouts and themes that dispatch GitHub Actions, follow jobs and show pending repository work, plus agent cards. |
@@ -202,7 +202,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**eliasstravik/shepherdr**](https://github.com/eliasstravik/shepherdr) | 1,192 | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
+| [**eliasstravik/shepherdr**](https://github.com/eliasstravik/shepherdr) | 1,194 | Organizes coding agents in a Herdr app layout with per-space assistants and task cards, running tasks in separate worktrees. |
 | [**simoncrypta/bercail**](https://github.com/simoncrypta/bercail) | 22 | Adds the Bercail layout to the Herdr app for supervising agents across Git worktrees, with a desk pane for each space. |
 | [**adamentwistle/orchi-build**](https://github.com/adamentwistle/orchi-build) | 11 | Adds an Orchi layout for managing Claude Code agents, tickets, agent status, and orchestration in the Herdr app. |
 | [**Lakris2407/herdr-mods**](https://github.com/Lakris2407/herdr-mods) | 9 | Adds the Fleet Herdr app layout and mods for agent lists, quotas, build runners, delivery stats and controls. |
@@ -221,7 +221,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**farukEncoded/herdr-ai-relay**](https://github.com/farukEncoded/herdr-ai-relay) | 1 | Coordinates Claude Code, Codex, Antigravity, and optional OpenCode across planner, executor, tester, and reviewer roles using a live Herdr app panel and shared .ai/ memory on Windows. Includes task queues, overnight branching mode, and automatic quota fallback. |
 | [**jvdp11/drover**](https://github.com/jvdp11/drover) | 1 | Orchestrates coding-agent missions across all hc-connected machines from a Herdr app layout, placing coordinators, workers, and cross-family reviewers by machine capacity and remaining subscription quota. Includes isolated per-task worktrees, stuck-task recovery, and a live pixel-art pasture panel. |
 | [**Lapis0875/herdr-lazuli**](https://github.com/Lapis0875/herdr-lazuli) | 1 | Adds the Lazuli Herdr app layout and light and dark themes with a stage-based agent board, GitHub inbox, to-do list, and scheduled routines. Includes a line-comment diff review panel, file tabs with Markdown, HTML, PDF, and image previews, a live subagent call tree, prompt queue, and session restore. |
-| [**tikhomirov/herdr-agent-ide**](https://github.com/tikhomirov/herdr-agent-ide) | 1 | Turns the Herdr app into an agent IDE with a per-project Coordinator that dispatches worker and reviewer agents, task and artifact panels, and Chat or Terminal views for Claude Code, Codex, and Pi. Also includes diffs, a file editor, remote SSH file editing, and a shared Chrome panel with element selection. |
+| [**tikhomirov/herdr-agent-ide**](https://github.com/tikhomirov/herdr-agent-ide) | 0 | Turns the Herdr app into an agent IDE with a per-project Coordinator that dispatches worker and reviewer agents, task and artifact panels, and Chat or Terminal views for Claude Code, Codex, and Pi. Also includes diffs, a file editor, remote SSH file editing, and a shared Chrome panel with element selection. |
 | [**michaelasper/themes · conductor**](https://github.com/michaelasper/themes/tree/main/conductor) | 0 | Turns the Herdr app window into a three-column manager view with your own terminal on the left, agents grouped by what they need in the middle, and a reader for the selected agent on the right. |
 | [**FlitCatz/herdr-firstmate**](https://github.com/FlitCatz/herdr-firstmate) | 0 | Adds a task board for a Firstmate installation, a read-only Files and Changes viewer, and a Board button in the tab bar to the Herdr app window. |
 | [**oguzhan-arslan/herdr-helm**](https://github.com/oguzhan-arslan/herdr-helm) | 0 | Sets up the Herdr app for running many agents on many tasks, where each task is a space with its own git worktree and branch per repository. |
@@ -370,7 +370,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | Project | Stars | What it does |
 |---|--:|---|
 | [**jankeesvw/herdr-space-folders**](https://github.com/jankeesvw/herdr-space-folders) | 44 | Groups Herdr app spaces into colored, collapsible folders using drag-and-drop or project folder rules. |
-| [**madtocc/herdr-workspaces**](https://github.com/madtocc/herdr-workspaces) | 10 | Adds a workspace level above spaces in the Herdr app, where a workspace is a folder of repos with its own agent instructions. Shows only that workspace's spaces and agents after you pick it in a switcher. |
+| [**madtocc/herdr-workspaces**](https://github.com/madtocc/herdr-workspaces) | 11 | Adds a workspace level above spaces in the Herdr app, where a workspace is a folder of repos with its own agent instructions. Shows only that workspace's spaces and agents after you pick it in a switcher. |
 | [**choam2426/herdr-paddock**](https://github.com/choam2426/herdr-paddock) | 6 | Groups Herdr app spaces by project and shows agents, their status, sessions, and subagents in a sidebar. |
 | [**cmg8431/herdr-crest**](https://github.com/cmg8431/herdr-crest) | 4 | Replaces the Spaces sidebar with one that shows each project icon, groups spaces in folders, and marks busy agents and git state. |
 | [**pixeline/herdr-projects-mod**](https://github.com/pixeline/herdr-projects-mod) | 2 | Groups Herdr app spaces by project across machines, with agent status, branch, and ahead/behind under one header. Adds buttons to open a URL or terminal, run a confirmed command, or start and stop a dev server. |
@@ -494,8 +494,8 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**JinJieBeWater/herdr-t3**](https://github.com/JinJieBeWater/herdr-t3) | 193 | Organizes Herdr app agents in an inbox that groups work by attention state and shows agents across machines. |
-| [**petekp/inbox**](https://github.com/petekp/inbox) | 141 | Collects outstanding agent questions, permission asks, tasks, issues, and opportunities into a prioritized Herdr app pane beside your terminal. Works with Claude Code, Codex, and omp and offers recommended quick actions on each item. |
+| [**JinJieBeWater/herdr-t3**](https://github.com/JinJieBeWater/herdr-t3) | 194 | Organizes Herdr app agents in an inbox that groups work by attention state and shows agents across machines. |
+| [**petekp/inbox**](https://github.com/petekp/inbox) | 143 | Collects outstanding agent questions, permission asks, tasks, issues, and opportunities into a prioritized Herdr app pane beside your terminal. Works with Claude Code, Codex, and omp and offers recommended quick actions on each item. |
 | [**quaresc/cockpit**](https://github.com/quaresc/cockpit) | 65 | Shows Herdr agents, their work, and items needing attention in an app layout or TUI plugin. |
 | [**sachin-philip/herdr-agent-ask**](https://github.com/sachin-philip/herdr-agent-ask) | 38 | Collects every question your agents ask in a space, from permission dialogs to plain-text questions, into one side panel of cards in the Herdr app. |
 | [**digitaltracer/herdr-plugins**](https://github.com/digitaltracer/herdr-plugins) | 30 | Adds the Command Center Herdr app layout and mods featuring a unified Inbox for blocked agents, Slack asks, failed CI, and review requests alongside a status Board view. Connects Linear issues to agents and includes per-task notes, standup drafts, and Claude Code and Codex usage bars. |
@@ -636,6 +636,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**ernestjsf/herdr-pins**](https://github.com/ernestjsf/herdr-pins) | 1 | Adds a pinned terminal pane to the Herdr app that follows the active space, so lazygit can sit in the same place for every repo. A pin ties a terminal to one space, one machine, or everywhere. |
 | [**riyhs/herdr-tool-rail**](https://github.com/riyhs/herdr-tool-rail) | 1 | Adds a 40px icon rail to the right edge of the Herdr app window, like IntelliJ tool windows. Click an icon to open its panel in the side dock; each space keeps its own arrangement. |
 | [**JinJieBeWater/herdr-t3-actions**](https://github.com/JinJieBeWater/herdr-t3-actions) | 1 | Adds T3 Code-style actions to the Herdr app top bar: run your last command with one click, pick from a list, and edit or add actions. |
+| [**lforato/herdr-workspaces**](https://github.com/lforato/herdr-workspaces) | 1 | Saves Herdr app terminal layouts with tabs, split panes, and per-pane startup commands as projects and grouped profiles. Lets you create, edit, and launch saved workspaces from a keyboard-driven popup. |
 | [**ohzw/herdr-floating-window**](https://github.com/ohzw/herdr-floating-window) | 0 | Opens a floating terminal window over the Herdr app workspace on Cmd+Shift+Space, with its own tabs, split panes, zoom and resize controls, and hides it without ending the terminal. |
 | [**OliverRC/herdr-space-terminal**](https://github.com/OliverRC/herdr-space-terminal) | 0 | Adds a Terminal button beside Files and Changes in the Herdr app that opens a shell for the shown space in the side panel. |
 | [**vaibhav0806/perch**](https://github.com/vaibhav0806/perch) | 0 | Adds a floating dock to the Herdr app for pinned projects, SSH machines, scripts and commands, launched by click or keys 1 to 8. Includes a Today's work recap of commits and uncommitted changes. |
@@ -647,7 +648,6 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**iurysza/herdr-pilot**](https://github.com/iurysza/herdr-pilot) | 0 | Adds a keyboard-first chord palette overlay to the Herdr app with a fuzzy skill picker, SQLite FTS5 session search, and detached Plannotator review launcher. Supports Pi, Claude Code, Codex, Antigravity CLI, Cursor, and OpenCode, and includes a standalone session-search CLI. |
 | [**ernestjsf/herdr-popup-tools**](https://github.com/ernestjsf/herdr-popup-tools) | 0 | Opens a keyboard-driven popup picker in the Herdr app to run configured terminal tools such as lazygit or htop in a floating dialog over the focused pane's folder. Closes the dialog automatically when the tool exits and exposes a shared trigger for other mods. |
 | [**h0ru5/herdr-split-picker**](https://github.com/h0ru5/herdr-split-picker) | 0 | Opens a Herdr app split picker that starts a new shell or coding agent, moves a live terminal from another space into the current tab, or pins a cross-space terminal view beside the tab area. Lists agents waiting for attention first. |
-| [**lforato/herdr-workspaces**](https://github.com/lforato/herdr-workspaces) | 0 | Saves Herdr app terminal layouts with tabs, split panes, and per-pane startup commands as projects and grouped profiles. Lets you create, edit, and launch saved workspaces from a keyboard-driven popup. |
 | [**Raquelle97/herdr-xsplit**](https://github.com/Raquelle97/herdr-xsplit) | 0 | Opens a shell on another connected machine inside a resizable floating window in the Herdr app without leaving your active space. Lists ready local and remote machines in a picker and closes the temporary space when the window closes. |
 
 ### Herdr app agent restart, resume and session restore
@@ -788,7 +788,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**GaganSD/coding-agent-toolkit · herdr-insights**](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) | 81 | Shows local token usage and model activity for Pi, Codex, Claude Code, OpenCode and Antigravity in a Herdr app dashboard. |
+| [**GaganSD/coding-agent-toolkit · herdr-insights**](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) | 83 | Shows local token usage and model activity for Pi, Codex, Claude Code, OpenCode and Antigravity in a Herdr app dashboard. |
 | [**coldtatooine/brutal-metrics**](https://github.com/coldtatooine/brutal-metrics) | 11 | Adds a brutalist Herdr app layout and metrics panel showing token counts, cache hit rates, Codex plan usage, and segmented context-window bars for Claude Code and Codex agents. Includes one-click compact and clear controls, pixel-art avatars, a live hc send message flowchart, and a Files panel. |
 | [**namastex888/worthit**](https://github.com/namastex888/worthit) | 3 | Prices local Claude Code, Codex, and Antigravity logs at API rates in a CLI and Herdr app dialog to show what each subscription plan's weekly limit is worth. Reports tokens out, cost per merged pull request, unused allowance, and open-versus-closed model usage without an account. |
 | [**adamentwistle/herdr-wrapped**](https://github.com/adamentwistle/herdr-wrapped) | 2 | Opens an overlay in the Herdr app with a shareable card of your Claude Code stats. Shows tokens, cost, busiest day and peak parallel agents, read from local transcripts. |
@@ -880,7 +880,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**sodiumsun/agenttrail · herdr/agenttrail**](https://github.com/sodiumsun/agenttrail/tree/main/herdr/agenttrail) | 1,081 | Shows a read-only project map beside Herdr app terminals, using PLAN.md or inferred Git branches and worktrees. |
+| [**sodiumsun/agenttrail · herdr/agenttrail**](https://github.com/sodiumsun/agenttrail/tree/main/herdr/agenttrail) | 1,082 | Shows a read-only project map beside Herdr app terminals, using PLAN.md or inferred Git branches and worktrees. |
 | [**dendenlarin/herdr-agent-plans**](https://github.com/dendenlarin/herdr-agent-plans) | 11 | Shows your coding agent's plan beside it in the Herdr app, taken from Claude Code plan mode and Codex Plan Mode. One panel per space. |
 | [**adamentwistle/herdr-timelapse**](https://github.com/adamentwistle/herdr-timelapse) | 2 | Adds an overlay to the Herdr app that replays a past Claude Code agent run in 30 seconds to 2 minutes. Shows agents, tool calls and a draggable timeline. |
 | [**doominkim/herdr-prompt-jump**](https://github.com/doominkim/herdr-prompt-jump) | 1 | Lists the prompts typed into the focused Claude Code, Codex or omp session in a Herdr app side panel, oldest first. Clicking one jumps the terminal to that point. |
@@ -901,7 +901,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 |---|--:|---|
 | [**XicuM/smart-git**](https://github.com/XicuM/smart-git) | 22 | Replaces the Herdr app Changes sidebar with a lazygit-style Git panel for files, branches, commits, stashes, worktrees, and submodules. Opens diffs beside terminals and supports line-level staging, interactive rebasing, conflict resolution, and agent-written commit messages. |
 | [**LaiqianDS/herdr-mods**](https://github.com/LaiqianDS/herdr-mods) | 11 | Adds a Herdr app Git panel for diffs, staging, commits and branch switching, alongside a file-icons mod. |
-| [**sangit0/herdr-code-review**](https://github.com/sangit0/herdr-code-review) | 8 | Adds a VS Code-style Source Control mod with branch switching, push and pull, tabbed diffs and line comments that you can send to a coding agent. |
+| [**sangit0/herdr-code-review**](https://github.com/sangit0/herdr-code-review) | 9 | Adds a VS Code-style Source Control mod with branch switching, push and pull, tabbed diffs and line comments that you can send to a coding agent. |
 | [**aBER0724/herdr-git-changes**](https://github.com/aBER0724/herdr-git-changes) | 6 | Adds a Herdr app Git panel for staging, commits, stashes, history, and diff inspection. |
 | [**JeHwanYoo/herdr-git-mods**](https://github.com/JeHwanYoo/herdr-git-mods) | 3 | Adds a right-hand Git client pane to the Herdr app for reviewing side-by-side diffs, staging changes, browsing a commit lane graph, and running interactive rebases and branch operations. |
 | [**o101k/herdr-lazygit**](https://github.com/o101k/herdr-lazygit) | 2 | Adds a Lazygit button next to Files and Changes in the Herdr app top bar that opens a right-side panel running lazygit for the active space repo. |
@@ -934,7 +934,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**rabeeh-ta/herdr-git-graph**](https://github.com/rabeeh-ta/herdr-git-graph) | 55 | Shows a Git commit graph in the Herdr app and offers branch, merge, rebase, and other repository actions. |
+| [**rabeeh-ta/herdr-git-graph**](https://github.com/rabeeh-ta/herdr-git-graph) | 56 | Shows a Git commit graph in the Herdr app and offers branch, merge, rebase, and other repository actions. |
 | [**TomiXRM/git-grapher**](https://github.com/TomiXRM/git-grapher) | 4 | Adds a git client to the Herdr app with a commit graph, diffs, branches, worktrees, stashes, and common git operations in a tab or pane. |
 | [**pipisasa/herdr-git-graph**](https://github.com/pipisasa/herdr-git-graph) | 1 | Opens a VS Code-style Git commit graph overlay or tab in the Herdr app with colored branch lanes, ref badges, commit diffs, and context-menu actions for checkout, merge, rebase, cherry-pick, and stash. Includes a dockable Source Control Changes panel and AI commit-message generation using the Claude CLI. |
 | [**kaishin/herdr-git-mod**](https://github.com/kaishin/herdr-git-mod) | 0 | Adds a Git panel for the focused terminal's checkout with a commit graph, open pull requests and branch switching. Asks for confirmation before pull, push, branch switch and PR checkout. |
@@ -1059,7 +1059,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**Srv-02/herdr-filerpro**](https://github.com/Srv-02/herdr-filerpro) | 12 | Adds a Herdr app file panel for browsing and transferring files on local and SSH machines. |
+| [**Srv-02/herdr-filerpro**](https://github.com/Srv-02/herdr-filerpro) | 13 | Adds a Herdr app file panel for browsing and transferring files on local and SSH machines. |
 | [**werlang/herdr-file-editor**](https://github.com/werlang/herdr-file-editor) | 6 | Adds a file browser panel and tabbed file viewer to the Herdr app with syntax highlighting, Markdown and SVG previews, image zoom and live filesystem watching. |
 | [**vladimiryakimenko/herdr-files-transfer**](https://github.com/vladimiryakimenko/herdr-files-transfer) | 3 | Replaces the Files panel with one that downloads, uploads, renames, moves to Trash or deletes files from a right-click menu, locally and on remote machines over SSH, with VS Code file icons. |
 | [**chenweil/herdr-along**](https://github.com/chenweil/herdr-along) | 2 | Adds a right-click menu to the Herdr app Files and Changes panels to copy a file's absolute, relative, or bare name, and a Machines button to toggle herdr-core machines. Ships as a full layout and as standalone panel mods. |
@@ -1433,7 +1433,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**runkids/skillshare · herdr/skillshare**](https://github.com/runkids/skillshare/tree/main/herdr/skillshare) | 3,487 | Adds a Herdr app layout with a skillshare panel for viewing, auditing and syncing skills, agents, MCP servers, plugins and hooks. |
+| [**runkids/skillshare · herdr/skillshare**](https://github.com/runkids/skillshare/tree/main/herdr/skillshare) | 3,494 | Adds a Herdr app layout with a skillshare panel for viewing, auditing and syncing skills, agents, MCP servers, plugins and hooks. |
 | [**skillsgate/skillsgate**](https://github.com/skillsgate/skillsgate) | 1,463 | Adds a SkillsGate toggle and side panel to the Herdr app for browsing, installing, editing, and managing AI coding-agent skills from skills.sh. Works across 20+ agent tools locally and on SSH-connected Herdr machines. |
 | [**runkids/figlens · herdr**](https://github.com/runkids/figlens/tree/main/herdr) | 30 | Adds a figlens layout and panel for viewing local Figma designs and handing screens to agents in the Herdr app. |
 | [**greenflagged/herdr-greenflagged**](https://github.com/greenflagged/herdr-greenflagged) | 10 | Displays project dependency trees in the Herdr app and optionally marks npm dependencies with Greenflagged review verdicts. |

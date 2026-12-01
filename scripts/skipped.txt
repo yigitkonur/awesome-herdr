@@ -465,3 +465,10 @@ bbgo19/herdr-web  # repository returns 404
 alexjpower74-create/herdr-phone  # repository is archived
 taanviir/herdr-scratchpad  # repository is archived
 ecylmz/herdr-drop  # repository returns 404
+rshelekhov/herdr-linear-kickoff  # Herdr v1 (TUI) only (PR #58)
+nwiizo/herdr-goal-manager  # Herdr v1 (TUI) only (PR #60)
+cantona/xcomm  # Herdr v1 (TUI) only (PR #63)
+ythx-101/herd-skill  # Herdr v1 (TUI) only (PR #71)
+ivanlutsenko/herdr-prompt-nav  # Herdr v1 (TUI) only (PR #73)
+itigancov/phosglow  # Herdr v1 (TUI) only (PR #75)
+ayberkone/nightlane  # Herdr v1 (TUI) only (PR #77)

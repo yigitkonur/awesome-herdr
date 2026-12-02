@@ -3141,8 +3141,10 @@ dialog.shot-lightbox::backdrop { background: rgba(10, 10, 10, 0.52); }
     }
 
     // 4. Custom Repo Install Command
-    if (rec && rec.install_cmd) {
-      $('inspCustomInstall').textContent = rec.install_cmd;
+    const rawCmd = rec && rec.install_cmd ? String(rec.install_cmd).trim() : '';
+    const hasRealCmd = rawCmd && !/^[-—–]+$|^n\/a$|^none$/i.test(rawCmd);
+    if (hasRealCmd) {
+      $('inspCustomInstall').textContent = rawCmd;
       $('inspCustomInstallBlock').hidden = false;
     } else {
       $('inspCustomInstallBlock').hidden = true;

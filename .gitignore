@@ -5,6 +5,7 @@ scratch/
 .impeccable/reference/
 *.json
 !catalog/index.json
+!catalog/enriched/*.json
 !.impeccable/config.json
 !.impeccable/design.json
 !.agent/**/*.json

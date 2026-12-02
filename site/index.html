@@ -165,6 +165,8 @@ input, textarea { caret-color: var(--red-text); }
 }
 .skip-link:focus { left: 0; }
 
+[hidden] { display: none !important; }
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -1372,7 +1374,7 @@ mark.hl {
 dialog.inspector {
   margin: 0 0 0 auto;
   padding: 0;
-  width: min(470px, 100vw);
+  width: min(560px, 100vw);
   max-width: 100vw;
   height: 100dvh;
   max-height: 100dvh;
@@ -1382,6 +1384,11 @@ dialog.inspector {
   color: var(--ink);
   box-shadow: var(--shadow-drawer);
   overflow: hidden;
+  transition: width 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+dialog.inspector.wide {
+  width: min(980px, 98vw);
 }
 
 dialog.inspector[open] {
@@ -1390,8 +1397,295 @@ dialog.inspector[open] {
 }
 
 dialog.inspector::backdrop {
-  background: rgba(10, 10, 10, 0.5);
+  background: rgba(10, 10, 10, 0.52);
 }
+
+.insp-tabs-bar {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-subtle);
+  flex-shrink: 0;
+}
+
+.insp-tab-btn {
+  flex: 1;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-2);
+  padding: 9px 14px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  position: relative;
+}
+
+.insp-tab-btn:last-child { border-right: 0; }
+.insp-tab-btn:hover { background: var(--surface-hover); color: var(--ink); }
+
+.insp-tab-btn[aria-selected="true"] {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.insp-tab-btn[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--red-fill);
+}
+
+.insp-tab-cnt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background: var(--red-fill);
+  color: #ffffff;
+  padding: 0 5px;
+  line-height: 1.4;
+}
+
+.shot-gallery {
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.shot-hero-btn {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: var(--bg);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.shot-hero-img {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+  background: var(--bg);
+}
+
+.shot-cap-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-top: 1px solid var(--line);
+  background: var(--surface-subtle);
+  font-size: 11.5px;
+  color: var(--ink-2);
+}
+
+.shot-thumbs {
+  display: flex;
+  gap: 6px;
+  padding: 6px 10px;
+  border-top: 1px solid var(--line-soft);
+  background: var(--surface);
+  overflow-x: auto;
+}
+
+.shot-thumb {
+  width: 68px;
+  height: 44px;
+  padding: 0;
+  border: 1.5px solid var(--line);
+  background: var(--bg);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.shot-thumb[aria-pressed="true"] { border-color: var(--red-fill); }
+
+.shot-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.spec-grid {
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.spec-row {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 12.5px;
+}
+
+.spec-row:last-child { border-bottom: 0; }
+
+.spec-k {
+  padding: 7px 10px;
+  background: var(--surface-subtle);
+  border-right: 1px solid var(--line-soft);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+
+.spec-v {
+  padding: 7px 10px;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.hl-list {
+  margin: 0;
+  padding: 0 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+}
+
+.agent-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.agent-chip {
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+}
+
+.cmp-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.cmp-toolbar .btn-secondary {
+  flex-shrink: 0;
+}
+
+.cmp-wrap {
+  border: 1px solid var(--line);
+  overflow-x: auto;
+  background: var(--surface);
+}
+
+.cmp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.cmp-table th {
+  text-align: left;
+  padding: 8px 10px;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ink-3);
+  line-height: 1.3;
+  vertical-align: bottom;
+}
+
+.cmp-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: top;
+  color: var(--ink-2);
+}
+
+.cmp-table tr.cmp-active td {
+  background: var(--red-tint);
+  color: var(--ink);
+}
+
+.cmp-repo-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+}
+
+.cmp-repo-btn:hover { color: var(--red-text); text-decoration-color: var(--red-text); }
+
+dialog.shot-lightbox {
+  margin: auto;
+  padding: 0;
+  max-width: min(1280px, 96vw);
+  max-height: 94dvh;
+  border: 2px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  overflow: hidden;
+}
+
+dialog.shot-lightbox::backdrop { background: rgba(10, 10, 10, 0.52); }
+
+.lb-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-subtle);
+  font-size: 12px;
+  font-family: var(--font-mono);
+}
+
+.lb-img {
+  display: block;
+  max-width: min(1260px, 95vw);
+  max-height: calc(94dvh - 46px);
+  object-fit: contain;
+  background: var(--bg);
+}
+
+.compare-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border: 1px solid var(--red-fill);
+  background: var(--red-fill);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.compare-cta:hover { background: var(--red-fill-hover); border-color: var(--red-fill-hover); }
 
 @media (prefers-reduced-motion: no-preference) {
   dialog.inspector[open] {
@@ -1913,14 +2207,45 @@ dialog.inspector::backdrop {
       <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
     </button>
   </div>
-  <div class="insp-body">
-    <div class="insp-metrics">
+  <div class="insp-tabs-bar" role="tablist" aria-label="Inspector sections">
+    <button type="button" class="insp-tab-btn" id="tabOverview" role="tab" aria-selected="true">Overview &amp; Prompt</button>
+    <button type="button" class="insp-tab-btn" id="tabCompare" role="tab" aria-selected="false"><span>Compare in Category</span><span class="insp-tab-cnt" id="tabCompareCnt" hidden>0</span></button>
+  </div>
+  <div class="insp-body" id="inspOverviewPanel">
+    <div class="shot-gallery" id="inspGallery" hidden>
+      <button type="button" class="shot-hero-btn" id="inspShotZoom" aria-label="Open full-size screenshot"></button>
+      <div class="shot-cap-bar">
+        <span id="inspShotCap"></span>
+        <span style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);flex-shrink:0;">Click to zoom</span>
+      </div>
+      <div class="shot-thumbs" id="inspShotThumbs" hidden></div>
+    </div>
+
+    <div class="insp-metrics" id="inspMetrics">
       <div class="insp-stat"><span>GitHub Stars</span><strong id="inspStars" style="color:var(--red-text)">0</strong></div>
       <div class="insp-stat"><span>Last Push</span><strong id="inspUpdated">N/A</strong></div>
       <div class="insp-stat"><span>Era</span><strong id="inspEra">v2</strong></div>
     </div>
 
     <p class="insp-desc" id="inspDesc"></p>
+
+    <div id="inspSpecsBlock" hidden>
+      <h3 class="insp-sec-h"><span>Category Comparison Specs</span><span id="inspMetaTags" style="font-family:var(--font-mono);font-size:11px;font-weight:500;color:var(--ink-3);"></span></h3>
+      <div class="spec-grid" id="inspSpecsGrid"></div>
+    </div>
+
+    <div id="inspHighlightsBlock" hidden>
+      <h3 class="insp-sec-h"><span>Key Capabilities</span><span id="inspAgentsWrap"></span></h3>
+      <ul class="hl-list" id="inspHighlights"></ul>
+    </div>
+
+    <div id="inspCustomInstallBlock" hidden>
+      <div class="insp-sec-h">
+        <span>Repo Install Command</span>
+        <button type="button" class="foot-copy-btn" id="inspCopyCmdBtn">Copy</button>
+      </div>
+      <pre class="prompt-pre" id="inspCustomInstall"></pre>
+    </div>
 
     <div>
       <div class="insp-sec-h">
@@ -1948,6 +2273,26 @@ dialog.inspector::backdrop {
       <ul class="ev-list" id="inspEvidence"></ul>
     </div>
   </div>
+  <div class="insp-body" id="inspComparePanel" hidden>
+    <div class="cmp-toolbar">
+      <div>
+        <div class="insp-sec-h" style="margin:0;"><span id="cmpTitle">Subcategory Comparison</span></div>
+        <div id="cmpSubMeta" style="font-size:12px;color:var(--ink-3);margin-top:2px;"></div>
+      </div>
+      <button type="button" class="btn-secondary" id="copyCmpMdBtn">Copy Markdown Table</button>
+    </div>
+    <div class="cmp-wrap" id="cmpTableHost"></div>
+  </div>
+</dialog>
+
+<dialog class="shot-lightbox" id="shotLightbox" aria-label="Full-size screenshot preview">
+  <div class="lb-head">
+    <span id="lbCaption"></span>
+    <button type="button" class="insp-close" id="lbClose" aria-label="Close full-size screenshot">
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+    </button>
+  </div>
+  <div id="lbImgHost"></div>
 </dialog>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -2017,6 +2362,28 @@ dialog.inspector::backdrop {
   let v1Total = 0;
   let maxPushMs = Date.now();
   let toastTimer = null;
+  const enrichedCache = {};
+  let activeShots = [];
+  let activeShotIdx = 0;
+  let activeCompareMd = '';
+  let activeInspTab = 'overview';
+
+  async function loadEnrichedDomain(domNum) {
+    if (enrichedCache[domNum] !== undefined) return enrichedCache[domNum];
+    const pad = String(domNum).padStart(2, '0');
+    for (const path of [`./enriched/${pad}.json`, `../catalog/enriched/${pad}.json`]) {
+      try {
+        const r = await fetch(path);
+        if (r.ok) {
+          const data = await r.json();
+          enrichedCache[domNum] = data;
+          return data;
+        }
+      } catch (_) {}
+    }
+    enrichedCache[domNum] = null;
+    return null;
+  }
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -2186,6 +2553,7 @@ dialog.inspector::backdrop {
     else if (p.get('view') === 'index') state.view = 'index';
     if (p.get('scope') === 'all') state.scope = 'all';
     if (p.has('inspect')) state.initialInspect = p.get('inspect') || '';
+    state.initialTab = p.get('tab') === 'compare' ? 'compare' : 'overview';
 
     $('q').value = state.q;
     $('era').value = state.era;
@@ -2386,12 +2754,23 @@ dialog.inspector::backdrop {
       ? `<button type="button" class="scope-toggle" id="scopeToggleBtn" aria-pressed="${state.scope === 'all'}" title="Switch between searching this section or all ${allItems.length.toLocaleString()} projects">${state.scope === 'all' ? 'Scope: All ' + allItems.length.toLocaleString() : 'Scope: This section'}</button>`
       : '';
 
-    host.innerHTML = scopeBtnHtml + chips.map((c) => `
+    const compareCtaHtml = (subObj && filtered.length > 0)
+      ? `<button type="button" class="compare-cta" id="openSubCompareBtn" title="Open side-by-side category comparison table">Compare Category</button>`
+      : '';
+
+    host.innerHTML = compareCtaHtml + scopeBtnHtml + chips.map((c) => `
       <button type="button" class="filter-chip" data-clear="${c.k}" title="Remove filter">
         <span>${esc(c.label)}</span>
         <span aria-hidden="true">&times;</span>
       </button>
     `).join('') + `<button type="button" class="reset-btn" id="resetAllBtn">Reset</button>`;
+
+    const cmpBtn = $('openSubCompareBtn');
+    if (cmpBtn) {
+      cmpBtn.addEventListener('click', () => {
+        if (filtered[0]) openInspector(filtered[0], 'compare');
+      });
+    }
 
     const sb = $('scopeToggleBtn');
     if (sb) {
@@ -2666,7 +3045,164 @@ dialog.inspector::backdrop {
     });
   }
 
-  function openInspector(it) {
+  function setInspectorTab(tab) {
+    activeInspTab = tab;
+    const isCmp = tab === 'compare';
+    $('tabOverview').setAttribute('aria-selected', String(!isCmp));
+    $('tabCompare').setAttribute('aria-selected', String(isCmp));
+    $('inspOverviewPanel').hidden = isCmp;
+    $('inspComparePanel').hidden = !isCmp;
+    $('inspector').classList.toggle('wide', isCmp);
+  }
+
+  function renderShotSlide(idx) {
+    const zoomBtn = $('inspShotZoom');
+    if (!activeShots.length) {
+      $('inspGallery').hidden = true;
+      zoomBtn.textContent = '';
+      return;
+    }
+    activeShotIdx = Math.max(0, Math.min(idx, activeShots.length - 1));
+    const cur = activeShots[activeShotIdx];
+    let img = zoomBtn.querySelector('img');
+    if (!img) {
+      img = document.createElement('img');
+      img.className = 'shot-hero-img';
+      img.id = 'inspShotImg';
+      img.referrerPolicy = 'no-referrer';
+      img.addEventListener('error', () => {
+        activeShots.splice(activeShotIdx, 1);
+        renderShotSlide(0);
+      });
+      zoomBtn.appendChild(img);
+    }
+    img.src = cur.url;
+    img.alt = cur.caption || (state.inspected ? state.inspected.label : 'Repository screenshot');
+    $('inspShotCap').textContent = cur.caption || `Screenshot ${activeShotIdx + 1} of ${activeShots.length}`;
+    $('inspGallery').hidden = false;
+    $('inspShotThumbs').querySelectorAll('.shot-thumb').forEach((b, i) => {
+      b.setAttribute('aria-pressed', String(i === activeShotIdx));
+    });
+  }
+
+  function renderEnrichedSection(it, domData) {
+    const rec = domData && domData.projects ? domData.projects[it.label] : null;
+    const subComp = domData && domData.subcategories ? domData.subcategories[it.subSlug] : null;
+
+    // 1. Screenshots
+    activeShots = (rec && Array.isArray(rec.screenshots)) ? rec.screenshots.slice() : [];
+    const thumbsHost = $('inspShotThumbs');
+    if (activeShots.length) {
+      thumbsHost.hidden = activeShots.length <= 1;
+      thumbsHost.innerHTML = activeShots.map((sh, i) => `
+        <button type="button" class="shot-thumb" data-sidx="${i}" aria-pressed="${i === 0}" aria-label="View screenshot ${i + 1}">
+          <img src="${esc(sh.url)}" alt="" loading="lazy" referrerpolicy="no-referrer">
+        </button>
+      `).join('');
+      thumbsHost.querySelectorAll('.shot-thumb').forEach((b) => {
+        b.addEventListener('click', () => renderShotSlide(Number(b.dataset.sidx)));
+      });
+      renderShotSlide(0);
+    } else {
+      $('inspGallery').hidden = true;
+      thumbsHost.hidden = true;
+      thumbsHost.innerHTML = '';
+    }
+
+    // 2. Category Comparison Specs (5 custom columns)
+    const specsGrid = $('inspSpecsGrid');
+    const metricsObj = rec && rec.metrics ? rec.metrics : null;
+    const metricEntries = metricsObj ? Object.entries(metricsObj) : [];
+    if (metricEntries.length) {
+      const metaParts = [];
+      if (rec.language) metaParts.push(rec.language);
+      if (rec.license && rec.license !== 'NOASSERTION') metaParts.push(rec.license);
+      if (rec.latest_release) metaParts.push(rec.latest_release);
+      $('inspMetaTags').textContent = metaParts.join(' · ');
+      specsGrid.innerHTML = metricEntries.map(([k, v]) => `
+        <div class="spec-row"><div class="spec-k">${esc(k)}</div><div class="spec-v">${esc(v || '—')}</div></div>
+      `).join('');
+      $('inspSpecsBlock').hidden = false;
+    } else {
+      $('inspSpecsBlock').hidden = true;
+    }
+
+    // 3. Highlights & Supported Agents
+    const hls = (rec && rec.highlights) || [];
+    const agents = (rec && rec.supported_agents) || [];
+    if (hls.length || agents.length) {
+      $('inspAgentsWrap').innerHTML = agents.length
+        ? `<span class="agent-chips">${agents.map((a) => `<span class="agent-chip">${esc(a)}</span>`).join('')}</span>`
+        : '';
+      $('inspHighlights').innerHTML = hls.map((h) => `<li>${esc(h)}</li>`).join('');
+      $('inspHighlightsBlock').hidden = false;
+    } else {
+      $('inspHighlightsBlock').hidden = true;
+    }
+
+    // 4. Custom Repo Install Command
+    if (rec && rec.install_cmd) {
+      $('inspCustomInstall').textContent = rec.install_cmd;
+      $('inspCustomInstallBlock').hidden = false;
+    } else {
+      $('inspCustomInstallBlock').hidden = true;
+    }
+
+    // 5. Compare in Category Tab
+    const cntBadge = $('tabCompareCnt');
+    if (subComp && subComp.repos && subComp.repos.length) {
+      cntBadge.textContent = String(subComp.repos.length);
+      cntBadge.hidden = false;
+      $('cmpTitle').textContent = `${subComp.id} · ${subComp.title}`;
+      $('cmpSubMeta').textContent = `Comparing ${subComp.repos.length} featured README repos across ${subComp.columns.length} category-specific metrics`;
+      activeCompareMd = subComp.comparison_markdown || '';
+
+      const cols = subComp.columns;
+      const rowsHtml = subComp.repos.map((lbl) => {
+        const pr = domData.projects[lbl] || {};
+        const catItem = allItems.find((x) => x.label === lbl);
+        const st = catItem && catItem.stars !== null ? catItem.stars.toLocaleString() : '—';
+        const isCur = lbl === it.label;
+        const cells = cols.map((c) => `<td>${esc((pr.metrics && pr.metrics[c]) || '—')}</td>`).join('');
+        return `
+          <tr class="${isCur ? 'cmp-active' : ''}">
+            <td style="white-space:nowrap;">
+              <button type="button" class="cmp-repo-btn" data-jump-repo="${esc(lbl)}">${esc(lbl)}</button>
+            </td>
+            <td style="font-family:var(--font-display);font-weight:700;color:var(--red-text);text-align:right;white-space:nowrap;">${st}</td>
+            ${cells}
+          </tr>
+        `;
+      }).join('');
+
+      $('cmpTableHost').innerHTML = `
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th style="text-align:right">Stars</th>
+              ${cols.map((c) => `<th>${esc(c)}</th>`).join('')}
+            </tr>
+          </thead>
+          <tbody>${rowsHtml}</tbody>
+        </table>
+      `;
+      $('cmpTableHost').querySelectorAll('[data-jump-repo]').forEach((b) => {
+        b.addEventListener('click', () => {
+          const target = allItems.find((x) => x.label === b.dataset.jumpRepo);
+          if (target) openInspector(target, 'overview');
+        });
+      });
+    } else {
+      cntBadge.hidden = true;
+      activeCompareMd = '';
+      $('cmpTitle').textContent = it.subTitle;
+      $('cmpSubMeta').textContent = 'Detailed comparison metrics are available for README-featured repos in this subcategory.';
+      $('cmpTableHost').innerHTML = '<div style="padding:18px;font-size:12.5px;color:var(--ink-3);">No enriched comparison table loaded for this subcategory.</div>';
+    }
+  }
+
+  function openInspector(it, initialTab) {
     state.inspected = it;
     state.promptMode = (it.domNum === 2 || it.domNum === 3) ? 'app' : 'hc';
 
@@ -2688,6 +3224,13 @@ dialog.inspector::backdrop {
       : `<li><span>Listed in verified Herdr v2 catalog</span><code class="ev-raw">catalog/0${it.domNum}</code></li>`;
 
     updateInspectorPrompt();
+    setInspectorTab(initialTab === 'compare' ? 'compare' : 'overview');
+
+    // Clear stale enriched blocks while lazy-loading domain JSON
+    $('inspGallery').hidden = true;
+    $('inspSpecsBlock').hidden = true;
+    $('inspHighlightsBlock').hidden = true;
+    $('inspCustomInstallBlock').hidden = true;
 
     const dlg = $('inspector');
     if (typeof dlg.showModal === 'function') {
@@ -2695,6 +3238,13 @@ dialog.inspector::backdrop {
     } else {
       dlg.setAttribute('open', '');
     }
+
+    const reqLabel = it.label;
+    loadEnrichedDomain(it.domNum).then((domData) => {
+      if (state.inspected && state.inspected.label === reqLabel) {
+        renderEnrichedSection(it, domData);
+      }
+    });
   }
 
   function updateInspectorPrompt() {
@@ -2789,6 +3339,44 @@ dialog.inspector::backdrop {
     $('inspClose').addEventListener('click', () => $('inspector').close());
     $('inspector').addEventListener('click', (e) => {
       if (e.target === $('inspector')) $('inspector').close();
+    });
+    $('tabOverview').addEventListener('click', () => setInspectorTab('overview'));
+    $('tabCompare').addEventListener('click', () => setInspectorTab('compare'));
+    $('inspShotZoom').addEventListener('click', () => {
+      const cur = activeShots[activeShotIdx];
+      if (!cur) return;
+      const host = $('lbImgHost');
+      let img = host.querySelector('img');
+      if (!img) {
+        img = document.createElement('img');
+        img.className = 'lb-img';
+        img.id = 'lbImg';
+        img.referrerPolicy = 'no-referrer';
+        host.appendChild(img);
+      }
+      img.src = cur.url;
+      img.alt = cur.caption || '';
+      $('lbCaption').textContent = `${state.inspected ? state.inspected.label : ''} — ${cur.caption || 'Screenshot'}`;
+      $('shotLightbox').showModal();
+    });
+    $('lbClose').addEventListener('click', () => $('shotLightbox').close());
+    $('shotLightbox').addEventListener('click', (e) => {
+      if (e.target === $('shotLightbox')) $('shotLightbox').close();
+    });
+    $('inspCopyCmdBtn').addEventListener('click', async () => {
+      if (await copyText($('inspCustomInstall').textContent)) {
+        $('inspCopyCmdBtn').textContent = 'Copied';
+        showToast('Copied install command');
+        setTimeout(() => { $('inspCopyCmdBtn').textContent = 'Copy'; }, 1300);
+      }
+    });
+    $('copyCmpMdBtn').addEventListener('click', async () => {
+      if (!activeCompareMd) return;
+      if (await copyText(activeCompareMd)) {
+        $('copyCmpMdBtn').textContent = 'Copied Markdown';
+        showToast('Copied category comparison Markdown table');
+        setTimeout(() => { $('copyCmpMdBtn').textContent = 'Copy Markdown Table'; }, 1400);
+      }
     });
     $('ptApp').addEventListener('click', () => { state.promptMode = 'app'; updateInspectorPrompt(); });
     $('ptHc').addEventListener('click', () => { state.promptMode = 'hc'; updateInspectorPrompt(); });
@@ -2910,7 +3498,7 @@ dialog.inspector::backdrop {
 
       if (state.initialInspect) {
         const target = allItems.find((x) => x.label.toLowerCase() === state.initialInspect.toLowerCase()) || filtered[0];
-        if (target) openInspector(target);
+        if (target) openInspector(target, state.initialTab || 'overview');
       }
     } catch (err) {
       $('summary').textContent = 'Catalog unavailable';

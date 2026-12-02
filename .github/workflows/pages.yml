@@ -6,6 +6,7 @@ on:
     paths:
       - "site/**"
       - "catalog/index.json"
+      - "catalog/enriched/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -25,9 +26,10 @@ jobs:
       - uses: actions/checkout@v6
       - name: Assemble site artifact
         run: |
-          mkdir -p _site
+          mkdir -p _site/enriched
           cp site/index.html _site/index.html
           cp catalog/index.json _site/catalog.json
+          if [ -d catalog/enriched ]; then cp catalog/enriched/*.json _site/enriched/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

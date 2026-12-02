@@ -1,1 +1,1159 @@
-{"domain":4,"subcategories":{"mcp-and-acp-bridges-for-ai-clients":{"id":"4.01","title":"MCP and ACP bridges for AI clients","columns":["Protocol (MCP/ACP)","AI Clients Supported","Tools / Resources Exposed","Transport (stdio/HTTP/SSE)","Runtime / Install"],"repos":["whshang/herdr-mcp","ryanthedev/herderp","kshvidler/peerband-cli","nytafar/herdr-spawn"],"comparison_markdown":"| Project | Stars | Protocol (MCP/ACP) | AI Clients Supported | Tools / Resources Exposed | Transport (stdio/HTTP/SSE) | Runtime / Install |\n|---|--:|---|---|---|---|---|\n| [**whshang/herdr-mcp**](https://github.com/whshang/herdr-mcp) | 11 | MCP (+ OAuth) | ChatGPT, Claude, Grok | 18 MCP tools (FS, Patch, Git, test) | HTTPS /mcp (Cloudflare Worker) | Rust + CF Worker (GitHub Release) |\n| [**ryanthedev/herderp**](https://github.com/ryanthedev/herderp) | 7 | MCP | Claude Code | 7 herdr_* + 5 necromancy_* tools | stdio | TypeScript / Bun (Claude plugin) |\n| [**kshvidler/peerband-cli**](https://github.com/kshvidler/peerband-cli) | 3 | MCP | ChatGPT, Claude, Claude Code | List/read/message agents, wait_for_agent | Hosted relay + outbound WebSocket | Node.js \u226522.13 (npm: peerband) |\n| [**nytafar/herdr-spawn**](https://github.com/nytafar/herdr-spawn) | 1 | MCP | \u2014 | spawn_agent, agent_session, list_agents\u2026 | \u2014 | Python / uv (pyproject.toml) |"},"bridges-to-other-terminals-and-agent-platforms":{"id":"4.02","title":"Bridges to other terminals and agent platforms","columns":["External Platform Bridged","Direction (Two-Way vs One-Way)","Synced Entities (Panes/Status/Sessions)","Transport / Protocol","Language / Install"],"repos":["decocms/chat","DarkoKuzmanovic/tern-herd","yjsoon/herdrex-bridge","M1racleShih/herdr-agent-bridge","jnotsknab/muxswarm-herdr-integrations","yycholla/herdr-rex-bridge"],"comparison_markdown":"| Project | Stars | External Platform Bridged | Direction (Two-Way vs One-Way) | Synced Entities (Panes/Status/Sessions) | Transport / Protocol | Language / Install |\n|---|--:|---|---|---|---|---|\n| [**decocms/chat**](https://github.com/decocms/chat) | 10 | deco.chat rooms | Two-way (CLI + watch runner) | Rooms, workspaces, messages | CLI & MCP (HTTP/OAuth) | TypeScript \u00b7 npm i -g @decocms/chat |\n| [**DarkoKuzmanovic/tern-herd**](https://github.com/DarkoKuzmanovic/tern-herd) | 2 | Tern terminal | Two-way (watch + steer hc) | Terminals, status, logs, inbox | Tern Luau plugin -> hc CLI | Luau \u00b7 Manual (plugins/herd) |\n| [**yjsoon/herdrex-bridge**](https://github.com/yjsoon/herdrex-bridge) | 2 | Rex terminal multiplexer | Two-way (optional --observe) | Sessions, windows, I/O, resize | hc + Rex CLIs on PATH | Python \u00b7 git clone + ./herdrex_bridge.py |\n| [**M1racleShih/herdr-agent-bridge**](https://github.com/M1racleShih/herdr-agent-bridge) | 1 | Hermes Agent & Grok Bot | Two-way (task + evidence) | Sessions, diffs, test results | herdr-bridge CLI -> hc CLI | Python \u00b7 uv tool install herdr-agent-bridge |\n| [**jnotsknab/muxswarm-herdr-integrations**](https://github.com/jnotsknab/muxswarm-herdr-integrations) | 1 | Mux-Swarm | Two-way (hooks + tools + mods) | Sessions, subagents, status, files | Hooks, loopback HTTP, hc templates | Python \u00b7 Manual (hooks/mods/extension) |\n| [**yycholla/herdr-rex-bridge**](https://github.com/yycholla/herdr-rex-bridge) | 0 | Rex servers | Two-way (I/O, layout, spaces) | Servers, spaces, tabs, panes | hc --via machine + Unix socket | Rust (Zig 0.16) \u00b7 cargo build --locked |"},"agent-status-reporters-and-telemetry-exporters":{"id":"4.03","title":"Agent status reporters and telemetry exporters","columns":["Signal Source (Hooks/OSC 7501/Socket/Logs)","Agents Supported","Output Format (OSC/JSON/OTel/Webhook)","Daemon Required?","Language / Install"],"repos":["mitkox/dsh-herdr","bubbuild/bub-contrib","Hariketsu/dsh-herdr-bridge","btspoony/dsh-supervision","usrivastava92/herdr-rovo-dev","gillesdandrea/bob-shim","jakobbeyer/herdr-kharka"],"comparison_markdown":"| Project | Stars | Signal Source (Hooks/OSC 7501/Socket/Logs) | Agents Supported | Output Format (OSC/JSON/OTel/Webhook) | Daemon Required? | Language / Install |\n|---|--:|---|---|---|---|---|\n| [**mitkox/dsh-herdr**](https://github.com/mitkox/dsh-herdr) | 24 | DSH v4 JSONL.zstd logs | DeepSeek Harness (dsh) | OSC 7501, agents.json | Yes (journal tailer) | JavaScript / install.sh |\n| [**bubbuild/bub-contrib**](https://github.com/bubbuild/bub-contrib) | 19 | Bub chat plugin (bub-herdr) | bub chat | OSC 7501 | \u2014 | Python (pyproject.toml) |\n| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 8 | DSH plugin (Desktop & web) | DeepSeek Harness (DSH) | hc terminals (herdr-core) | No (DSH plugin + hc) | JS / dsh plugin add |\n| [**btspoony/dsh-supervision**](https://github.com/btspoony/dsh-supervision) | 4 | dsh web plugin + control socket | DeepSeek Harness (dsh web) | OSC 7501 (root & child recs) | No (in-process + dsh-sup PTY) | TypeScript / Node >=22 (npm) |\n| [**usrivastava92/herdr-rovo-dev**](https://github.com/usrivastava92/herdr-rovo-dev) | 3 | Rovo event hooks + state scan | Rovo CLI, Rovo Dev CLI | pane report-agent + OSC 7501 | \u2014 | Shell / Herdr plugin |\n| [**gillesdandrea/bob-shim**](https://github.com/gillesdandrea/bob-shim) | 3 | Bob hooks + CLI command shim | IBM Bob (2.1.0) | OSC 7501 | No (hooks + command shim) | Shell (bin/lib + package.json) |\n| [**jakobbeyer/herdr-kharka**](https://github.com/jakobbeyer/herdr-kharka) | 2 | hc event stream + Claude JSONL | Any hc agent + Claude Code | kharka replica (herdr/) | Yes (per-machine watcher) | Rust (Cargo.toml) |"},"chat-bots-messaging-bridges-and-webhook-alerts":{"id":"4.04","title":"Chat bots, messaging bridges and webhook alerts","columns":["Messaging Platforms (Slack/Discord/Telegram/etc.)","Two-Way Reply & Approval","Rich Formatting / Threads","Self-Hosted vs Bot Token","Language / Install"],"repos":["naturalmoods/herdr-telegram-notify","yatping/herdr-push","barnuri/herdr-notifications","THL-AI/herdr-link","paper3300/herdr-slackbot"],"comparison_markdown":"| Project | Stars | Messaging Platforms (Slack/Discord/Telegram/etc.) | Two-Way Reply & Approval | Rich Formatting / Threads | Self-Hosted vs Bot Token | Language / Install |\n|---|--:|---|---|---|---|---|\n| [**naturalmoods/herdr-telegram-notify**](https://github.com/naturalmoods/herdr-telegram-notify) | 3 | Telegram | Replies, buttons, voice & remote cmds | Topics, pinned herd board, timing/diffs | Local plugin/daemon + Telegram bot token | JS (Node 18+) \u00b7 herdr plugin / git clone |\n| [**yatping/herdr-push**](https://github.com/yatping/herdr-push) | 2 | Telegram, Discord, Slack, ntfy, Bark, webhook | Telegram replies & numbered-choice buttons | Screen lines snippet & Telegram buttons | Local binary + Telegram bot token / hooks | Go 1.26+ \u00b7 brew cask / binary / go install |\n| [**barnuri/herdr-notifications**](https://github.com/barnuri/herdr-notifications) | 1 | Telegram, Discord, Slack | Two-way relay: buttons & typed replies | Inline/Block Kit buttons, in-place edits | Local poll-only plugin + bot/app tokens | JavaScript \u00b7 Herdr TUI plugin (0 deps) |\n| [**THL-AI/herdr-link**](https://github.com/THL-AI/herdr-link) | 1 | Discord, Telegram, JSON-RPC adapters | Thread chat, Allow/Deny & form buttons | Space rooms, tab threads, live edits | Local daemon + adapters + bot tokens | TypeScript (Node 24) \u00b7 npm global + init |\n| [**paper3300/herdr-slackbot**](https://github.com/paper3300/herdr-slackbot) | 0 | Slack (DM & App Home) | Thread prompts, approval/form buttons | 1 DM thread/agent, Home tab, modals | Local Socket Mode bridge + own Slack app | Python 3.11+ (Win 10/11) \u00b7 CLI/app bridge |"},"voice-control-dictation-and-audio-alerts":{"id":"4.05","title":"Voice control, dictation and audio alerts","columns":["Mode (Voice Control/Dictation/TTS/SFX)","Speech Engine (Local Whisper/Cloud/OS)","Wake Word / Hotkey","Agents / Surfaces Supported","OS Support"],"repos":["kccarlos/herdr-sheepdog","LCubero/tehablo","shanev/herdr-voice"],"comparison_markdown":"| Project | Stars | Mode (Voice Control/Dictation/TTS/SFX) | Speech Engine (Local Whisper/Cloud/OS) | Wake Word / Hotkey | Agents / Surfaces Supported | OS Support |\n|---|--:|---|---|---|---|---|\n| [**kccarlos/herdr-sheepdog**](https://github.com/kccarlos/herdr-sheepdog) | 26 | Voice Control & Spoken Status | Gemini Live, GPT Live | \u2014 | Herdr panel & iPhone; Claude, Codex | macOS, Linux, iOS (TestFlight) |\n| [**LCubero/tehablo**](https://github.com/LCubero/tehablo) | 11 | TTS & Spoken Status Alerts | Local CPU (Kyutai Pocket TTS, Phonon) | \u2014 | Herdr TUI/app, Pi, OpenCode, SSH | macOS, Linux, Windows |\n| [**shanev/herdr-voice**](https://github.com/shanev/herdr-voice) | 1 | Voice Control & Desk Alerts | \u2014 | \u2014 | Herdr TUI/core; all Herdr agents | \u2014 |"},"remote-access-and-ssh-helpers":{"id":"4.06","title":"Remote access and SSH helpers","columns":["Transport (SSH/Tailscale/QUIC/Mosh)","Key Features (Share/Forward/Reconnect)","Auth / Encryption","OS Support","Install Method"],"repos":["jeffarese/herdr-remote-open","Syndim/herdr-devtunnel","TolemyW/bash-screen"],"comparison_markdown":"| Project | Stars | Transport (SSH/Tailscale/QUIC/Mosh) | Key Features (Share/Forward/Reconnect) | Auth / Encryption | OS Support | Install Method |\n|---|--:|---|---|---|---|---|\n| [**jeffarese/herdr-remote-open**](https://github.com/jeffarese/herdr-remote-open) | 1 | SSH | Port & OAuth forwarding, image viewer | \u2014 | macOS | \u2014 |\n| [**Syndim/herdr-devtunnel**](https://github.com/Syndim/herdr-devtunnel) | 1 | Microsoft Dev Tunnels | Bridge hc, register machine, reconnect | Owner-only Dev Tunnel (same identity) | Linux, macOS, Windows | mise / cargo install |\n| [**TolemyW/bash-screen**](https://github.com/TolemyW/bash-screen) | 0 | SSH | Remote GUI control, live Herdr preview | \u2014 | Remote: Ubuntu 22.04+ / Debian 12+ | herdr plugin / GitHub release binary |"}},"projects":{"whshang/herdr-mcp":{"sub_slug":"mcp-and-acp-bridges-for-ai-clients","language":"Rust","license":"","latest_release":"v1.3.0","homepage":"https://whshang.github.io/herdr-mcp/","metrics":{"Protocol (MCP/ACP)":"MCP (+ OAuth)","AI Clients Supported":"ChatGPT, Claude, Grok","Tools / Resources Exposed":"18 MCP tools (FS, Patch, Git, test)","Transport (stdio/HTTP/SSE)":"HTTPS /mcp (Cloudflare Worker)","Runtime / Install":"Rust + CF Worker (GitHub Release)"},"highlights":["Expose 18 deterministic MCP tools for file reads/writes, patches, Git, and test runs.","Bridge ChatGPT, Claude, and Grok to multiple local workstations via one Cloudflare Worker /mcp endpoint with OAuth.","Dispatch complex tasks to Codex, Claude Code, Pi, Cline, or OpenCode while keeping persistent Herdr TUI workspaces.","Automate browser tabs via browser-page (observe, click, fill, navigate) and self-update with Sigstore verification."],"supported_agents":["ChatGPT","Claude","Grok","Codex","Claude Code","Pi","Cline","OpenCode"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Derived from README excerpt, GitHub metadata (Rust, v1.3.0), root file list, and catalog description."},"ryanthedev/herderp":{"sub_slug":"mcp-and-acp-bridges-for-ai-clients","language":"TypeScript","license":"","latest_release":"","homepage":"","metrics":{"Protocol (MCP/ACP)":"MCP","AI Clients Supported":"Claude Code","Tools / Resources Exposed":"7 herdr_* + 5 necromancy_* tools","Transport (stdio/HTTP/SSE)":"stdio","Runtime / Install":"TypeScript / Bun (Claude plugin)"},"highlights":["Wrap ~35 herdr CLI subcommands into 7 action-parameterized MCP tools (herdr_agent, herdr_pane, herdr_tab, herdr_workspace, herdr_worktree, herdr_session_list, h","Manage agents and terminals across both the herdr TUI server and herdr-core (hc), including named remote hosts.","Search and digest past Claude Code transcripts in place via 5 read-only necromancy_* tools.","Reject missing fields by name and return hint pointers to natural next tool calls."],"supported_agents":["Claude Code"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Derived from README excerpt, GitHub metadata (TypeScript), root file list (.claude-plugin, bun.lock), and catalog description."},"kshvidler/peerband-cli":{"sub_slug":"mcp-and-acp-bridges-for-ai-clients","language":"TypeScript","license":"Apache-2.0","latest_release":"v0.4.0","homepage":"https://peerband.com","metrics":{"Protocol (MCP/ACP)":"MCP","AI Clients Supported":"ChatGPT, Claude, Claude Code","Tools / Resources Exposed":"List/read/message agents, wait_for_agent","Transport (stdio/HTTP/SSE)":"Hosted relay + outbound WebSocket","Runtime / Install":"Node.js \u226522.13 (npm: peerband)"},"highlights":["Connect ChatGPT, Claude, Claude Code, or any MCP client to local Herdr and herdr-core (hc) agents through the PeerBand relay.","Maintain an outbound-only WebSocket from the local peerband connector with zero inbound ports.","List agents, stream status updates without polling, wait with wait_for_agent, and send gated instructions (agents:message).","Share read-only or messaging invite links (peerband share) and route peerband notify alerts to Telegram, Slack, Discord, or Standard Webhooks."],"supported_agents":["ChatGPT","Claude","Claude Code","Codex","Gemini CLI","OpenCode"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Derived from README excerpt, GitHub metadata (TypeScript, v0.4.0, Apache-2.0), root file list, and catalog description."},"nytafar/herdr-spawn":{"sub_slug":"mcp-and-acp-bridges-for-ai-clients","language":"Python","license":"MIT","latest_release":"","homepage":"","metrics":{"Protocol (MCP/ACP)":"MCP","AI Clients Supported":"\u2014","Tools / Resources Exposed":"spawn_agent, agent_session, list_agents\u2026","Transport (stdio/HTTP/SSE)":"\u2014","Runtime / Install":"Python / uv (pyproject.toml)"},"highlights":["Expose spawn_agent, agent_session, list_agents, and list_folders MCP tools alongside an optional prompt library tool and web UI.","Launch coding agents in herdr-core (hc) spaces by default or in herdr TUI panes via ui: \"herdr\".","Return a Claude Code Remote Control link when spawning Claude Code, or a live terminal for other agents.","Enforce cwd_allowlist and list_deny rules while mapping spawns to folder-matched Herdr spaces."],"supported_agents":["Claude Code"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Derived from README excerpt, GitHub metadata (Python, MIT), root file list (pyproject.toml, uv.lock), and catalog description."},"decocms/chat":{"sub_slug":"bridges-to-other-terminals-and-agent-platforms","language":"TypeScript","license":"MIT","latest_release":"tray-v1.10.19","homepage":"https://vibebook.dev","metrics":{"External Platform Bridged":"deco.chat rooms","Direction (Two-Way vs One-Way)":"Two-way (CLI + watch runner)","Synced Entities (Panes/Status/Sessions)":"Rooms, workspaces, messages","Transport / Protocol":"CLI & MCP (HTTP/OAuth)","Language / Install":"TypeScript \u00b7 npm i -g @decocms/chat"},"highlights":["Connects Herdr and hc workspaces to deco.chat collaborative agent rooms.","Opens a Claude Code or Codex workspace per enabled room and jumps from room links.","Polls unread room messages and runs local agents via deco-chat watch.","Exposes room tools through an HTTP/OAuth MCP server and Claude Code plugin."],"supported_agents":["Claude Code","Codex"],"install_cmd":"npm i -g @decocms/chat","screenshots":[],"evidence_note":"Derived from README excerpt, catalog description, and repository metadata; Herdr integration lives in herdr-plugin/."},"DarkoKuzmanovic/tern-herd":{"sub_slug":"bridges-to-other-terminals-and-agent-platforms","language":"Luau","license":"MIT","latest_release":"v0.3.0","homepage":"","metrics":{"External Platform Bridged":"Tern terminal","Direction (Two-Way vs One-Way)":"Two-way (watch + steer hc)","Synced Entities (Panes/Status/Sessions)":"Terminals, status, logs, inbox","Transport / Protocol":"Tern Luau plugin -> hc CLI","Language / Install":"Luau \u00b7 Manual (plugins/herd)"},"highlights":["Renders a parent-child tree of herdr-core terminals with agent, status, turn count, and worktree inside Tern.","Provides All, Needs you, Working, and Done filters plus next/previous needs-you keyboard navigation.","Tracks transition history and unread blocked/completed updates in a scope-aware Activity inbox.","Supports read-only Watch viewers, writable Attach, and confirmed send or interrupt actions."],"supported_agents":["Claude Code","Codex"],"install_cmd":"\u2014","screenshots":[{"url":"https://raw.githubusercontent.com/DarkoKuzmanovic/tern-herd/main/docs/screenshots/demo.png","caption":"Herd console in Tern showing a shop lead, builder tree, and selected-terminal details"},{"url":"https://raw.githubusercontent.com/DarkoKuzmanovic/tern-herd/main/docs/screenshots/activity.png","caption":"Activity inbox with unread blocked, completed, and finished-terminal updates"}],"evidence_note":"Derived from README excerpt, catalog description, topics, and verified screenshots; install steps are in plugins/herd/README.md."},"yjsoon/herdrex-bridge":{"sub_slug":"bridges-to-other-terminals-and-agent-platforms","language":"Python","license":"MIT","latest_release":"","homepage":"","metrics":{"External Platform Bridged":"Rex terminal multiplexer","Direction (Two-Way vs One-Way)":"Two-way (optional --observe)","Synced Entities (Panes/Status/Sessions)":"Sessions, windows, I/O, resize","Transport / Protocol":"hc + Rex CLIs on PATH","Language / Install":"Python \u00b7 git clone + ./herdrex_bridge.py"},"highlights":["Maps each live herdr-core (hc) terminal to a titled window inside a Rex session.","Forwards input and window resizes bidirectionally, with an --observe read-only flag.","Supports single-pass sync (--once), dry-run previews (--dry-run), and custom session names.","Ships a systemd user unit file for continuous background syncing on Linux."],"supported_agents":[],"install_cmd":"git clone https://github.com/yjsoon/herdrex-bridge && cd herdrex-bridge && ./herdrex_bridge.py","screenshots":[{"url":"https://raw.githubusercontent.com/yjsoon/herdrex-bridge/main/docs/rex-herdr-session.jpg","caption":"The Rex app showing the herdr session with one window per live hc terminal"}],"evidence_note":"Derived from README excerpt, catalog description, root files, and verified screenshot."},"M1racleShih/herdr-agent-bridge":{"sub_slug":"bridges-to-other-terminals-and-agent-platforms","language":"Python","license":"Apache-2.0","latest_release":"v0.1.1","homepage":"","metrics":{"External Platform Bridged":"Hermes Agent & Grok Bot","Direction (Two-Way vs One-Way)":"Two-way (task + evidence)","Synced Entities (Panes/Status/Sessions)":"Sessions, diffs, test results","Transport / Protocol":"herdr-bridge CLI -> hc CLI","Language / Install":"Python \u00b7 uv tool install herdr-agent-bridge"},"highlights":["Bridges personal agents (Hermes Agent, Grok Bot) to Pi and Codex CLI sessions in herdr-core.","Preserves native session threads across follow-up rounds and invokes TUI commands like /name and /fast.","Verifies git worktree diffs against baseline, checks allowed paths, and records test command exit codes.","Supports pausing automation so users can take over the live TUI and answer permission prompts directly."],"supported_agents":["Hermes Agent","Grok Bot","Pi","Codex CLI"],"install_cmd":"uv tool install herdr-agent-bridge","screenshots":[{"url":"https://raw.githubusercontent.com/M1racleShih/herdr-agent-bridge/main/assets/brand/illustrations/bridge-overview.png","caption":"Architecture overview: Hermes Agent or Grok Bot sending tasks to Pi or Codex CLI in Herdr"},{"url":"https://raw.githubusercontent.com/M1racleShih/herdr-agent-bridge/main/assets/brand/illustrations/bridge-in-action.png","caption":"Workflow diagram showing multi-round debugging between Hermes Agent and Pi in Herdr"}],"evidence_note":"Derived from README excerpt, catalog description, metadata, and verified overview/action diagrams."},"jnotsknab/muxswarm-herdr-integrations":{"sub_slug":"bridges-to-other-terminals-and-agent-platforms","language":"Python","license":"Apache-2.0","latest_release":"","homepage":"","metrics":{"External Platform Bridged":"Mux-Swarm","Direction (Two-Way vs One-Way)":"Two-way (hooks + tools + mods)","Synced Entities (Panes/Status/Sessions)":"Sessions, subagents, status, files","Transport / Protocol":"Hooks, loopback HTTP, hc templates","Language / Install":"Python \u00b7 Manual (hooks/mods/extension)"},"highlights":["Streams Mux-Swarm live status, child subagent records, mux.* labels, and transcripts into Herdr.","Adds /herdr slash commands, a docked panel, and herdr_* agent tools to spawn, read, send, and wait on Herdr panes.","Bundles Graph, Board, Wall, Zen, and Ops Herdr layouts plus mux-code and mux-review hc templates.","Includes muxbar, agents-mux, and mux-follow Herdr app mods for context/effort controls and subagent inspection."],"supported_agents":["Mux-Swarm","Claude Code","Codex"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Derived from README excerpt, catalog description, and root directory layout; no setup CLI command shown in excerpt."},"yycholla/herdr-rex-bridge":{"sub_slug":"bridges-to-other-terminals-and-agent-platforms","language":"Rust","license":"Apache-2.0","latest_release":"","homepage":"","metrics":{"External Platform Bridged":"Rex servers","Direction (Two-Way vs One-Way)":"Two-way (I/O, layout, spaces)","Synced Entities (Panes/Status/Sessions)":"Servers, spaces, tabs, panes","Transport / Protocol":"hc --via machine + Unix socket","Language / Install":"Rust (Zig 0.16) \u00b7 cargo build --locked"},"highlights":["Adds rex-bridge and rex-bridge-spaces sidebar mods displaying Rex servers and connection states in Herdr.","Maps Rex sessions, windows, and terminal blocks to native Herdr spaces, tabs, and panes.","Preserves native terminal I/O, resize, focus, reconnect repaint, and anchored Herdr mod panes.","Connects via herdr-core's hc machine --via transport using a compiled Rust/Zig binary."],"supported_agents":[],"install_cmd":"cargo build --locked","screenshots":[{"url":"https://raw.githubusercontent.com/yycholla/herdr-rex-bridge/main/preview.png","caption":"Rex servers and collapsible space list rendered inside Herdr's sidebar"}],"evidence_note":"Derived from README excerpt, RECIPE.md excerpt, catalog description, metadata, and verified preview screenshot."},"mitkox/dsh-herdr":{"sub_slug":"agent-status-reporters-and-telemetry-exporters","language":"JavaScript","license":"Apache-2.0","latest_release":"v0.3.0","homepage":"","metrics":{"Signal Source (Hooks/OSC 7501/Socket/Logs)":"DSH v4 JSONL.zstd logs","Agents Supported":"DeepSeek Harness (dsh)","Output Format (OSC/JSON/OTel/Webhook)":"OSC 7501, agents.json","Daemon Required?":"Yes (journal tailer)","Language / Install":"JavaScript / install.sh"},"highlights":["Tails DeepSeek Harness append-only v4 zstd JSONL session journals read-only without restarting dsh","Emits OSC 7501 state, app=dsh-tui, and base64 title/message payloads to herdr-core","Writes aggregated session state to ~/.local/state/dsh-herdr/agents.json for the herdr-app monitor panel"],"supported_agents":["DeepSeek Harness (dsh)"],"install_cmd":"\u2014","screenshots":[{"url":"https://raw.githubusercontent.com/mitkox/dsh-herdr/main/screenshots/final-agent-and-panel.png","caption":"DSH agent in the Herdr sidebar with the monitor panel"},{"url":"https://raw.githubusercontent.com/mitkox/dsh-herdr/main/app/screenshots/monitor-live.png","caption":"The monitor panel"}],"evidence_note":"Extracted from README diagram/description, catalog description, root files (install.sh, package.json, monitor/), and GitHub metadata."},"bubbuild/bub-contrib":{"sub_slug":"agent-status-reporters-and-telemetry-exporters","language":"Python","license":"Apache-2.0","latest_release":"","homepage":"","metrics":{"Signal Source (Hooks/OSC 7501/Socket/Logs)":"Bub chat plugin (bub-herdr)","Agents Supported":"bub chat","Output Format (OSC/JSON/OTel/Webhook)":"OSC 7501","Daemon Required?":"\u2014","Language / Install":"Python (pyproject.toml)"},"highlights":["Provides the bub-herdr plugin inside the bub-contrib Python monorepo","Reports bub chat working, idle, done, and error lifecycle states to herdr-core via OSC 7501","Cataloged alongside bub-codex, bub-context-budget, and bub-cursor plugins"],"supported_agents":["bub chat"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Extracted from catalog description (bub-herdr plugin), README monorepo overview, root files (pyproject.toml, uv.lock), and GitHub metadata. Daemon requirement not explicitly stated."},"Hariketsu/dsh-herdr-bridge":{"sub_slug":"agent-status-reporters-and-telemetry-exporters","language":"JavaScript","license":"MIT","latest_release":"v0.4.0","homepage":"","metrics":{"Signal Source (Hooks/OSC 7501/Socket/Logs)":"DSH plugin (Desktop & web)","Agents Supported":"DeepSeek Harness (DSH)","Output Format (OSC/JSON/OTel/Webhook)":"hc terminals (herdr-core)","Daemon Required?":"No (DSH plugin + hc)","Language / Install":"JS / dsh plugin add"},"highlights":["Registers each DSH Desktop or dsh web session as an hc terminal in herdr-core","Reports live working, done, needs you, and error statuses into Herdr App and hc ls","Bidirectionally syncs approval prompts between DSH and hc where the first answer wins","Enables hc agents to start, wait on, read, and reply to DSH sessions via hc run and hc send"],"supported_agents":["DeepSeek Harness (DSH)"],"install_cmd":"dsh plugin --profile desktop add dsh-herdr-bridge","screenshots":[{"url":"https://raw.githubusercontent.com/Hariketsu/dsh-herdr-bridge/main/docs/media/herdr-app.webp","caption":"Three DSH sessions in Herdr App: one waiting for approval, one working, one finished; on the right, "},{"url":"https://raw.githubusercontent.com/Hariketsu/dsh-herdr-bridge/main/docs/media/approval.webp","caption":"Left: the approval dialog in DSH Web. Right: the same session in Herdr App, waiting on the same appr"}],"evidence_note":"Extracted from README requirements/install/usage sections, catalog description, and verified screenshots. Requires herdr-core (hc) on PATH."},"btspoony/dsh-supervision":{"sub_slug":"agent-status-reporters-and-telemetry-exporters","language":"TypeScript","license":"MIT","latest_release":"v0.2.2","homepage":"","metrics":{"Signal Source (Hooks/OSC 7501/Socket/Logs)":"dsh web plugin + control socket","Agents Supported":"DeepSeek Harness (dsh web)","Output Format (OSC/JSON/OTel/Webhook)":"OSC 7501 (root & child recs)","Daemon Required?":"No (in-process + dsh-sup PTY)","Language / Install":"TypeScript / Node >=22 (npm)"},"highlights":["Mounts inside a running dsh web process to emit OSC 7501 root and child session records","Reports idle, working, done, blocked (kind=permission), and error states to any OSC 7501 supervisor","Accepts operator steering, /cancel, /status, /new, /attach, /approve, and /reject from the terminal","Connects via HC_TERMINAL_ID or DSH_SUP_TERMINAL_ID in-process TTY and a dsh-sup control socket"],"supported_agents":["DeepSeek Harness (dsh web)"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Extracted from README overview, Works with table, badges (Node >=22, npm, DSH 0.2.2-rc.5), and catalog description."},"usrivastava92/herdr-rovo-dev":{"sub_slug":"agent-status-reporters-and-telemetry-exporters","language":"Shell","license":"MIT","latest_release":"v2.1.0","homepage":"","metrics":{"Signal Source (Hooks/OSC 7501/Socket/Logs)":"Rovo event hooks + state scan","Agents Supported":"Rovo CLI, Rovo Dev CLI","Output Format (OSC/JSON/OTel/Webhook)":"pane report-agent + OSC 7501","Daemon Required?":"\u2014","Language / Install":"Shell / Herdr plugin"},"highlights":["Detects Rovo CLI (~/.rovo) and legacy Rovo Dev CLI (~/.rovodev) sessions on macOS and Linux","Prioritizes Rovo lifecycle event hooks over pane scanning for prompt, permission, tool, and run events","Reports status via Herdr pane report-agent API and a standalone OSC 7501 bridge for herdr-app"],"supported_agents":["Rovo CLI","Rovo Dev CLI (acli rovodev run)"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Extracted from README sections, catalog description, root files (herdr-plugin.toml, bin/), and GitHub metadata. Daemon requirement not explicitly stated."},"gillesdandrea/bob-shim":{"sub_slug":"agent-status-reporters-and-telemetry-exporters","language":"Shell","license":"MIT","latest_release":"","homepage":"","metrics":{"Signal Source (Hooks/OSC 7501/Socket/Logs)":"Bob hooks + CLI command shim","Agents Supported":"IBM Bob (2.1.0)","Output Format (OSC/JSON/OTel/Webhook)":"OSC 7501","Daemon Required?":"No (hooks + command shim)","Language / Install":"Shell (bin/lib + package.json)"},"highlights":["Wraps the bob binary with a command shim and Bob hooks to emit OSC 7501 status updates","Maps Bob activity to idle, working, blocked (permission/question/auth), done, and cleared states","Integrates with herdr-core, Herdr app Start an agent menu, Rex, and generic OSC 7501 terminals","Supports session resume after terminal restarts and optional --auto-approve or API key injection"],"supported_agents":["IBM Bob"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Extracted from README overview and status table, catalog description, GitHub topics (osc-7501, osc-7577), and root files (package.json, bin/, lib/)."},"jakobbeyer/herdr-kharka":{"sub_slug":"agent-status-reporters-and-telemetry-exporters","language":"Rust","license":"MIT","latest_release":"v0.3.2","homepage":"","metrics":{"Signal Source (Hooks/OSC 7501/Socket/Logs)":"hc event stream + Claude JSONL","Agents Supported":"Any hc agent + Claude Code","Output Format (OSC/JSON/OTel/Webhook)":"kharka replica (herdr/)","Daemon Required?":"Yes (per-machine watcher)","Language / Install":"Rust (Cargo.toml)"},"highlights":["Subscribes to herdr-core's event stream (at most every 3s) and syncs local agent state into kharka","Enriches Claude Code sessions with context_tokens from transcript JSONL and git branch metadata","Marks herdr offline after three consecutive timeouts or 10s while omitting remote SSH terminals","Optionally executes allowed agent.* commands from herdr.commands/<node>/ when --commands is enabled"],"supported_agents":["Claude Code","Any herdr-core (hc) agent"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Extracted from README feature list, catalog description, root files (Cargo.toml, Cargo.lock), and GitHub metadata."},"naturalmoods/herdr-telegram-notify":{"sub_slug":"chat-bots-messaging-bridges-and-webhook-alerts","language":"JavaScript","license":"MIT","latest_release":"v0.13.0","homepage":"","metrics":{"Messaging Platforms (Slack/Discord/Telegram/etc.)":"Telegram","Two-Way Reply & Approval":"Replies, buttons, voice & remote cmds","Rich Formatting / Threads":"Topics, pinned herd board, timing/diffs","Self-Hosted vs Bot Token":"Local plugin/daemon + Telegram bot token","Language / Install":"JS (Node 18+) \u00b7 herdr plugin / git clone"},"highlights":["Sends Telegram alerts with prompt, timing, usage, changes, and last response for Claude Code, Codex, or pi.","Routes chat replies, inline buttons, files, photos, and locally transcribed voice back to Herdr TUI or herdr-core agents.","Supports remote commands to stop work, inspect screens or diffs, and launch agents in tabs or worktrees.","Includes quiet hours, workspace filters, muting, secret masking, and an optional pinned herd board."],"supported_agents":["Claude Code","Codex","pi"],"install_cmd":"herdr plugin install naturalmoods/herdr-telegram-notify --yes","screenshots":[],"evidence_note":"Verified from README excerpt, catalog description, root files, and GitHub metadata."},"yatping/herdr-push":{"sub_slug":"chat-bots-messaging-bridges-and-webhook-alerts","language":"Go","license":"Apache-2.0","latest_release":"v0.1.0","homepage":"","metrics":{"Messaging Platforms (Slack/Discord/Telegram/etc.)":"Telegram, Discord, Slack, ntfy, Bark, webhook","Two-Way Reply & Approval":"Telegram replies & numbered-choice buttons","Rich Formatting / Threads":"Screen lines snippet & Telegram buttons","Self-Hosted vs Bot Token":"Local binary + Telegram bot token / hooks","Language / Install":"Go 1.26+ \u00b7 brew cask / binary / go install"},"highlights":["Pushes blocked, done/idle, and error alerts to Telegram, Discord, Slack, ntfy, Bark, or custom webhooks.","Supports answering blocked agents from Telegram via message replies, /keys or /read commands, and numbered choice buttons.","Includes the last 8 lines of screen output by default with configurable cooldowns and min_working thresholds.","Ships as a single dependency-free Go binary following both herdr-core and Herdr TUI."],"supported_agents":["Any Herdr agent"],"install_cmd":"brew install --cask yatping/tap/herdr-push","screenshots":[],"evidence_note":"Verified from README excerpt, catalog description, root files, and GitHub metadata (README truncated in Telegram setup)."},"barnuri/herdr-notifications":{"sub_slug":"chat-bots-messaging-bridges-and-webhook-alerts","language":"JavaScript","license":"MIT","latest_release":"v0.2.0","homepage":"","metrics":{"Messaging Platforms (Slack/Discord/Telegram/etc.)":"Telegram, Discord, Slack","Two-Way Reply & Approval":"Two-way relay: buttons & typed replies","Rich Formatting / Threads":"Inline/Block Kit buttons, in-place edits","Self-Hosted vs Bot Token":"Local poll-only plugin + bot/app tokens","Language / Install":"JavaScript \u00b7 Herdr TUI plugin (0 deps)"},"highlights":["Polls Herdr TUI agent states and broadcasts idle, blocked, and done transitions to Telegram, Discord, and Slack in parallel.","Relays selectable numbered menus and (y/n) prompts back into blocked panes via Telegram inline buttons, Slack Socket Mode Block Kit buttons, or typed replies.","Edits the original alert message in place across all enabled providers once an option is selected.","Filters idle and done alerts by a 15-minute default run threshold while always notifying on blocked states."],"supported_agents":["Any Herdr TUI agent"],"install_cmd":"\u2014","screenshots":[],"evidence_note":"Verified from README excerpt, catalog description, root files, and GitHub metadata (README truncated in interactive relay section)."},"THL-AI/herdr-link":{"sub_slug":"chat-bots-messaging-bridges-and-webhook-alerts","language":"TypeScript","license":"MIT","latest_release":"v0.6.5","homepage":"https://thl-ai.github.io/herdr-link/","metrics":{"Messaging Platforms (Slack/Discord/Telegram/etc.)":"Discord, Telegram, JSON-RPC adapters","Two-Way Reply & Approval":"Thread chat, Allow/Deny & form buttons","Rich Formatting / Threads":"Space rooms, tab threads, live edits","Self-Hosted vs Bot Token":"Local daemon + adapters + bot tokens","Language / Install":"TypeScript (Node 24) \u00b7 npm global + init"},"highlights":["Mirrors every Herdr space to a private room and each tab to a thread across Discord, Telegram, or custom JSON-RPC adapters.","Renders permission prompts with Allow, Allow always, and Deny buttons and converts AskUserQuestion forms into interactive buttons.","Creates, messages, and closes agent tabs directly from chat threads, with closed tabs moved to an archive.","Includes a Herdr window bar mod (herdr-link mod install) to toggle between desk and away push-notification modes."],"supported_agents":["Claude Code","Grok","Custom agents"],"install_cmd":"npm install -g @thl-ai/herdr-link && herdr-link init","screenshots":[],"evidence_note":"Verified from README excerpt, catalog description, root files, and GitHub metadata (README truncated in install section)."},"paper3300/herdr-slackbot":{"sub_slug":"chat-bots-messaging-bridges-and-webhook-alerts","language":"Python","license":"MIT","latest_release":"v0.2.0","homepage":"","metrics":{"Messaging Platforms (Slack/Discord/Telegram/etc.)":"Slack (DM & App Home)","Two-Way Reply & Approval":"Thread prompts, approval/form buttons","Rich Formatting / Threads":"1 DM thread/agent, Home tab, modals","Self-Hosted vs Bot Token":"Local Socket Mode bridge + own Slack app","Language / Install":"Python 3.11+ (Win 10/11) \u00b7 CLI/app bridge"},"highlights":["Sends Slack DMs on done and blocked states and routes replies in each agent's DM thread back as prompts.","Turns permission prompts, AskUserQuestion forms, and plan approvals into interactive Slack buttons.","Provides a Slack App Home tab, /herdr new, and /herdr send modals to list workspaces, start agents, and inspect recent conversation history.","Connects over Slack Socket Mode and a local named pipe on Windows 10/11 without exposing a public URL."],"supported_agents":["Claude Code","Codex"],"install_cmd":"\u2014","screenshots":[{"url":"https://raw.githubusercontent.com/paper3300/herdr-slackbot/main/docs/images/home-tab.png","caption":"Slack Home tab listing agents grouped by workspace with New Agent, Send, and Refresh buttons"},{"url":"https://raw.githubusercontent.com/paper3300/herdr-slackbot/main/docs/images/send-modal.png","caption":"Slack Send modal with agent picker, conversation history, and prompt input"},{"url":"https://raw.githubusercontent.com/paper3300/herdr-slackbot/main/docs/images/new-agent-modal.png","caption":"Slack New Agent modal with model, effort, permission mode, name, and prompt fields"}],"evidence_note":"Verified from README excerpt, catalog description, root files, and GitHub metadata (Quick start steps truncated in README excerpt)."},"kccarlos/herdr-sheepdog":{"sub_slug":"voice-control-dictation-and-audio-alerts","language":"Go","license":"MIT","latest_release":"v0.1.31","homepage":"","metrics":{"Mode (Voice Control/Dictation/TTS/SFX)":"Voice Control & Spoken Status","Speech Engine (Local Whisper/Cloud/OS)":"Gemini Live, GPT Live","Wake Word / Hotkey":"\u2014","Agents / Surfaces Supported":"Herdr panel & iPhone; Claude, Codex","OS Support":"macOS, Linux, iOS (TestFlight)"},"highlights":["Monitors Herdr coding agents and speaks status updates, blockers, and completions.","Approves agent command requests or answers prompts by voice, text, or tap.","Pairs a 340px Herdr panel and TestFlight iPhone app with a Go orchestrator.","Routes real-time voice interaction through Gemini Live and GPT Live models."],"supported_agents":["Herdr","Claude Code","Codex","DeepSeek"],"install_cmd":"","screenshots":[{"url":"https://raw.githubusercontent.com/kccarlos/herdr-sheepdog/main/assets/readme/app/conversation.png","caption":"iPhone app conversation showing spoken agent status and suggested follow-up prompts"},{"url":"https://raw.githubusercontent.com/kccarlos/herdr-sheepdog/main/assets/readme/app/approval.png","caption":"iPhone app approval card allowing command approval by tap or spoken word"}],"evidence_note":"Catalog desc, RECIPE.md, README excerpt, badges, topics, and root file listing."},"LCubero/tehablo":{"sub_slug":"voice-control-dictation-and-audio-alerts","language":"Python","license":"MIT","latest_release":"","homepage":"","metrics":{"Mode (Voice Control/Dictation/TTS/SFX)":"TTS & Spoken Status Alerts","Speech Engine (Local Whisper/Cloud/OS)":"Local CPU (Kyutai Pocket TTS, Phonon)","Wake Word / Hotkey":"\u2014","Agents / Surfaces Supported":"Herdr TUI/app, Pi, OpenCode, SSH","OS Support":"macOS, Linux, Windows"},"highlights":["Speaks Spanish status announcements and agent responses offline on CPU without a GPU or cloud.","Bundles Kyutai Pocket TTS voices plus optional Phonon voices with Spanish technical pronunciations.","Integrates via a Herdr TUI plugin, Herdr app status-bar mod, Pi extension, and OpenCode plugin.","Delivers remote audio status alerts over SSH without reading message contents aloud."],"supported_agents":["Herdr","Pi","OpenCode"],"install_cmd":"git clone https://github.com/LCubero/tehablo.git && cd tehablo && ./install.sh","screenshots":[],"evidence_note":"Catalog desc, README excerpt, topics, and root file listing."},"shanev/herdr-voice":{"sub_slug":"voice-control-dictation-and-audio-alerts","language":"Python","license":"MIT","latest_release":"","homepage":"","metrics":{"Mode (Voice Control/Dictation/TTS/SFX)":"Voice Control & Desk Alerts","Speech Engine (Local Whisper/Cloud/OS)":"\u2014","Wake Word / Hotkey":"\u2014","Agents / Surfaces Supported":"Herdr TUI/core; all Herdr agents","OS Support":"\u2014"},"highlights":["Starts, queries, steers, and stops Herdr agents by voice through Hermes or Vux.","Spawns isolated git worktrees automatically when an agent is already active in a repo.","Monitors running agents in background subagents and reports status, blockers, cost, and context.","Ships skills for Herdr TUI and herdr-core alongside a desk-alerts plugin."],"supported_agents":["Herdr","Claude Code","Codex","omp","Grok","Pi","OpenCode","Cursor"],"install_cmd":"","screenshots":[],"evidence_note":"Catalog desc, README excerpt, topics, and root file listing."},"jeffarese/herdr-remote-open":{"sub_slug":"remote-access-and-ssh-helpers","language":"JavaScript","license":"MIT","latest_release":"","homepage":"","metrics":{"Transport (SSH/Tailscale/QUIC/Mosh)":"SSH","Key Features (Share/Forward/Reconnect)":"Port & OAuth forwarding, image viewer","Auth / Encryption":"\u2014","OS Support":"macOS","Install Method":"\u2014"},"highlights":["Forwards remote localhost dev server ports and OAuth sign-in callbacks back over SSH to open in the local Mac browser.","Displays remote images, Markdown files, and terminal-printed screenshots in a floating Herdr viewer.","Opens localhost links, file paths, and terminal-printed images via Cmd-click or the terminal right-click menu."],"supported_agents":[],"install_cmd":"\u2014","screenshots":[{"url":"https://raw.githubusercontent.com/jeffarese/herdr-remote-open/main/preview.png","caption":"Floating Remote open viewer in Herdr displaying a remote chart from studio"},{"url":"https://raw.githubusercontent.com/jeffarese/herdr-remote-open/main/docs/media/demo.gif","caption":"Seven-frame demo of remote image viewing, right-click gallery, and forwarded login flows"}],"evidence_note":"Extracted from catalog description, RECIPE.md, truncated README.md excerpt, and GitHub metadata (MIT, JavaScript). Root files include install.sh and package.json, though no install command appears in the truncated README"},"Syndim/herdr-devtunnel":{"sub_slug":"remote-access-and-ssh-helpers","language":"Rust","license":"MIT","latest_release":"v0.7.5","homepage":"","metrics":{"Transport (SSH/Tailscale/QUIC/Mosh)":"Microsoft Dev Tunnels","Key Features (Share/Forward/Reconnect)":"Bridge hc, register machine, reconnect","Auth / Encryption":"Owner-only Dev Tunnel (same identity)","OS Support":"Linux, macOS, Windows","Install Method":"mise / cargo install"},"highlights":["Bridges a remote hc session to loopback over an owner-only private Microsoft Dev Tunnel without SSH.","Registers the tunneled bridge as a Herdr machine on the client for Herdr App and hc CLI access.","Reconnects running servers and registered machines after restarts or network interruptions via hd client reconnect --all.","Verifies local dependencies and signs in to Dev Tunnels on server and client with hd setup."],"supported_agents":[],"install_cmd":"mise use -g github:Syndim/herdr-devtunnel@latest","screenshots":[],"evidence_note":"Extracted from README.md, catalog description, and GitHub metadata (v0.7.5, Rust, MIT). Requires hc and Microsoft devtunnel CLI on both machines."},"TolemyW/bash-screen":{"sub_slug":"remote-access-and-ssh-helpers","language":"Rust","license":"Apache-2.0","latest_release":"v0.5.3","homepage":"","metrics":{"Transport (SSH/Tailscale/QUIC/Mosh)":"SSH","Key Features (Share/Forward/Reconnect)":"Remote GUI control, live Herdr preview","Auth / Encryption":"\u2014","OS Support":"Remote: Ubuntu 22.04+ / Debian 12+","Install Method":"herdr plugin / GitHub release binary"},"highlights":["Operates GUI apps on remote Ubuntu 22.04+ or Debian 12+ hosts over SSH via accessibility-tree refs and screenshot fallback.","Opens a live GUI preview pane in the Herdr app when installed as a Herdr plugin.","Chains multi-step GUI actions in one command via bash-screen do to reduce round trips.","Installs an Agent Skill for Claude Code and compatible agents via bash-screen skill --install."],"supported_agents":["Claude Code"],"install_cmd":"herdr plugin install TolemyW/bash-screen","screenshots":[{"url":"https://raw.githubusercontent.com/TolemyW/bash-screen/main/herdr-app/preview.png","caption":"The bash-screen live preview pane inside the Herdr app"}],"evidence_note":"Extracted from README.md, catalog description, and GitHub metadata (v0.5.3, Rust, Apache-2.0)."}}}
+{
+  "domain": 4,
+  "subcategories": {
+    "mcp-and-acp-bridges-for-ai-clients": {
+      "id": "4.01",
+      "title": "MCP and ACP bridges for AI clients",
+      "columns": [
+        "Protocol (MCP/ACP)",
+        "AI Clients Supported",
+        "Tools / Resources Exposed",
+        "Transport (stdio/HTTP/SSE)",
+        "Runtime / Install"
+      ],
+      "repos": [
+        "whshang/herdr-mcp",
+        "ryanthedev/herderp",
+        "kshvidler/peerband-cli",
+        "nytafar/herdr-spawn"
+      ],
+      "comparison_markdown": "| Project | Stars | Protocol (MCP/ACP) | AI Clients Supported | Tools / Resources Exposed | Transport (stdio/HTTP/SSE) | Runtime / Install |\n|---|--:|---|---|---|---|---|\n| [**whshang/herdr-mcp**](https://github.com/whshang/herdr-mcp) | 11 | MCP (+ OAuth) | ChatGPT, Claude, Grok | 18 MCP tools (FS, Patch, Git, test) | HTTPS /mcp (Cloudflare Worker) | Rust + CF Worker (GitHub Release) |\n| [**ryanthedev/herderp**](https://github.com/ryanthedev/herderp) | 7 | MCP | Claude Code | 7 herdr_* + 5 necromancy_* tools | stdio | TypeScript / Bun (Claude plugin) |\n| [**kshvidler/peerband-cli**](https://github.com/kshvidler/peerband-cli) | 3 | MCP | ChatGPT, Claude, Claude Code | List/read/message agents, wait_for_agent | Hosted relay + outbound WebSocket | Node.js ≥22.13 (npm: peerband) |\n| [**nytafar/herdr-spawn**](https://github.com/nytafar/herdr-spawn) | 1 | MCP | — | spawn_agent, agent_session, list_agents… | — | Python / uv (pyproject.toml) |",
+      "readme_columns": [
+        "AI Clients",
+        "MCP Tools",
+        "Runtime / Install"
+      ],
+      "sub_blurb": "Expose local or remote Herdr panes, workspaces, and coding agents to ChatGPT, Claude, Grok, and other MCP clients"
+    },
+    "bridges-to-other-terminals-and-agent-platforms": {
+      "id": "4.02",
+      "title": "Bridges to other terminals and agent platforms",
+      "columns": [
+        "External Platform Bridged",
+        "Direction (Two-Way vs One-Way)",
+        "Synced Entities (Panes/Status/Sessions)",
+        "Transport / Protocol",
+        "Language / Install"
+      ],
+      "repos": [
+        "decocms/chat",
+        "DarkoKuzmanovic/tern-herd",
+        "yjsoon/herdrex-bridge",
+        "M1racleShih/herdr-agent-bridge",
+        "jnotsknab/muxswarm-herdr-integrations",
+        "yycholla/herdr-rex-bridge"
+      ],
+      "comparison_markdown": "| Project | Stars | External Platform Bridged | Direction (Two-Way vs One-Way) | Synced Entities (Panes/Status/Sessions) | Transport / Protocol | Language / Install |\n|---|--:|---|---|---|---|---|\n| [**decocms/chat**](https://github.com/decocms/chat) | 10 | deco.chat rooms | Two-way (CLI + watch runner) | Rooms, workspaces, messages | CLI & MCP (HTTP/OAuth) | TypeScript · npm i -g @decocms/chat |\n| [**DarkoKuzmanovic/tern-herd**](https://github.com/DarkoKuzmanovic/tern-herd) | 2 | Tern terminal | Two-way (watch + steer hc) | Terminals, status, logs, inbox | Tern Luau plugin -> hc CLI | Luau · Manual (plugins/herd) |\n| [**yjsoon/herdrex-bridge**](https://github.com/yjsoon/herdrex-bridge) | 2 | Rex terminal multiplexer | Two-way (optional --observe) | Sessions, windows, I/O, resize | hc + Rex CLIs on PATH | Python · git clone + ./herdrex_bridge.py |\n| [**M1racleShih/herdr-agent-bridge**](https://github.com/M1racleShih/herdr-agent-bridge) | 1 | Hermes Agent & Grok Bot | Two-way (task + evidence) | Sessions, diffs, test results | herdr-bridge CLI -> hc CLI | Python · uv tool install herdr-agent-bridge |\n| [**jnotsknab/muxswarm-herdr-integrations**](https://github.com/jnotsknab/muxswarm-herdr-integrations) | 1 | Mux-Swarm | Two-way (hooks + tools + mods) | Sessions, subagents, status, files | Hooks, loopback HTTP, hc templates | Python · Manual (hooks/mods/extension) |\n| [**yycholla/herdr-rex-bridge**](https://github.com/yycholla/herdr-rex-bridge) | 0 | Rex servers | Two-way (I/O, layout, spaces) | Servers, spaces, tabs, panes | hc --via machine + Unix socket | Rust (Zig 0.16) · cargo build --locked |",
+      "readme_columns": [
+        "Bridged Platform",
+        "Synced Entities",
+        "Transport"
+      ],
+      "sub_blurb": "Connect Herdr workspaces and herdr-core terminals to Tern, Rex, deco.chat, Mux-Swarm, and external agents"
+    },
+    "agent-status-reporters-and-telemetry-exporters": {
+      "id": "4.03",
+      "title": "Agent status reporters and telemetry exporters",
+      "columns": [
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)",
+        "Agents Supported",
+        "Output Format (OSC/JSON/OTel/Webhook)",
+        "Daemon Required?",
+        "Language / Install"
+      ],
+      "repos": [
+        "mitkox/dsh-herdr",
+        "bubbuild/bub-contrib",
+        "Hariketsu/dsh-herdr-bridge",
+        "btspoony/dsh-supervision",
+        "usrivastava92/herdr-rovo-dev",
+        "gillesdandrea/bob-shim",
+        "jakobbeyer/herdr-kharka"
+      ],
+      "comparison_markdown": "| Project | Stars | Signal Source (Hooks/OSC 7501/Socket/Logs) | Agents Supported | Output Format (OSC/JSON/OTel/Webhook) | Daemon Required? | Language / Install |\n|---|--:|---|---|---|---|---|\n| [**mitkox/dsh-herdr**](https://github.com/mitkox/dsh-herdr) | 24 | DSH v4 JSONL.zstd logs | DeepSeek Harness (dsh) | OSC 7501, agents.json | Yes (journal tailer) | JavaScript / install.sh |\n| [**bubbuild/bub-contrib**](https://github.com/bubbuild/bub-contrib) | 19 | Bub chat plugin (bub-herdr) | bub chat | OSC 7501 | — | Python (pyproject.toml) |\n| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 8 | DSH plugin (Desktop & web) | DeepSeek Harness (DSH) | hc terminals (herdr-core) | No (DSH plugin + hc) | JS / dsh plugin add |\n| [**btspoony/dsh-supervision**](https://github.com/btspoony/dsh-supervision) | 4 | dsh web plugin + control socket | DeepSeek Harness (dsh web) | OSC 7501 (root & child recs) | No (in-process + dsh-sup PTY) | TypeScript / Node >=22 (npm) |\n| [**usrivastava92/herdr-rovo-dev**](https://github.com/usrivastava92/herdr-rovo-dev) | 3 | Rovo event hooks + state scan | Rovo CLI, Rovo Dev CLI | pane report-agent + OSC 7501 | — | Shell / Herdr plugin |\n| [**gillesdandrea/bob-shim**](https://github.com/gillesdandrea/bob-shim) | 3 | Bob hooks + CLI command shim | IBM Bob (2.1.0) | OSC 7501 | No (hooks + command shim) | Shell (bin/lib + package.json) |\n| [**jakobbeyer/herdr-kharka**](https://github.com/jakobbeyer/herdr-kharka) | 2 | hc event stream + Claude JSONL | Any hc agent + Claude Code | kharka replica (herdr/) | Yes (per-machine watcher) | Rust (Cargo.toml) |",
+      "readme_columns": [
+        "Agents",
+        "Signal Source",
+        "Output Format"
+      ],
+      "sub_blurb": "Report coding-agent lifecycle states via OSC 7501, plugins, or hooks and export live session feeds"
+    },
+    "chat-bots-messaging-bridges-and-webhook-alerts": {
+      "id": "4.04",
+      "title": "Chat bots, messaging bridges and webhook alerts",
+      "columns": [
+        "Messaging Platforms (Slack/Discord/Telegram/etc.)",
+        "Two-Way Reply & Approval",
+        "Rich Formatting / Threads",
+        "Self-Hosted vs Bot Token",
+        "Language / Install"
+      ],
+      "repos": [
+        "naturalmoods/herdr-telegram-notify",
+        "yatping/herdr-push",
+        "barnuri/herdr-notifications",
+        "THL-AI/herdr-link",
+        "paper3300/herdr-slackbot"
+      ],
+      "comparison_markdown": "| Project | Stars | Messaging Platforms (Slack/Discord/Telegram/etc.) | Two-Way Reply & Approval | Rich Formatting / Threads | Self-Hosted vs Bot Token | Language / Install |\n|---|--:|---|---|---|---|---|\n| [**naturalmoods/herdr-telegram-notify**](https://github.com/naturalmoods/herdr-telegram-notify) | 3 | Telegram | Replies, buttons, voice & remote cmds | Topics, pinned herd board, timing/diffs | Local plugin/daemon + Telegram bot token | JS (Node 18+) · herdr plugin / git clone |\n| [**yatping/herdr-push**](https://github.com/yatping/herdr-push) | 2 | Telegram, Discord, Slack, ntfy, Bark, webhook | Telegram replies & numbered-choice buttons | Screen lines snippet & Telegram buttons | Local binary + Telegram bot token / hooks | Go 1.26+ · brew cask / binary / go install |\n| [**barnuri/herdr-notifications**](https://github.com/barnuri/herdr-notifications) | 1 | Telegram, Discord, Slack | Two-way relay: buttons & typed replies | Inline/Block Kit buttons, in-place edits | Local poll-only plugin + bot/app tokens | JavaScript · Herdr TUI plugin (0 deps) |\n| [**THL-AI/herdr-link**](https://github.com/THL-AI/herdr-link) | 1 | Discord, Telegram, JSON-RPC adapters | Thread chat, Allow/Deny & form buttons | Space rooms, tab threads, live edits | Local daemon + adapters + bot tokens | TypeScript (Node 24) · npm global + init |\n| [**paper3300/herdr-slackbot**](https://github.com/paper3300/herdr-slackbot) | 0 | Slack (DM & App Home) | Thread prompts, approval/form buttons | 1 DM thread/agent, Home tab, modals | Local Socket Mode bridge + own Slack app | Python 3.11+ (Win 10/11) · CLI/app bridge |",
+      "readme_columns": [
+        "Platforms",
+        "Two-Way & UI",
+        "Runtime & Install"
+      ],
+      "sub_blurb": "Push agent alerts to chat or webhook channels and relay two-way replies, approvals, and prompts back to Herdr"
+    },
+    "voice-control-dictation-and-audio-alerts": {
+      "id": "4.05",
+      "title": "Voice control, dictation and audio alerts",
+      "columns": [
+        "Mode (Voice Control/Dictation/TTS/SFX)",
+        "Speech Engine (Local Whisper/Cloud/OS)",
+        "Wake Word / Hotkey",
+        "Agents / Surfaces Supported",
+        "OS Support"
+      ],
+      "repos": [
+        "kccarlos/herdr-sheepdog",
+        "LCubero/tehablo",
+        "shanev/herdr-voice"
+      ],
+      "comparison_markdown": "| Project | Stars | Mode (Voice Control/Dictation/TTS/SFX) | Speech Engine (Local Whisper/Cloud/OS) | Wake Word / Hotkey | Agents / Surfaces Supported | OS Support |\n|---|--:|---|---|---|---|---|\n| [**kccarlos/herdr-sheepdog**](https://github.com/kccarlos/herdr-sheepdog) | 26 | Voice Control & Spoken Status | Gemini Live, GPT Live | — | Herdr panel & iPhone; Claude, Codex | macOS, Linux, iOS (TestFlight) |\n| [**LCubero/tehablo**](https://github.com/LCubero/tehablo) | 11 | TTS & Spoken Status Alerts | Local CPU (Kyutai Pocket TTS, Phonon) | — | Herdr TUI/app, Pi, OpenCode, SSH | macOS, Linux, Windows |\n| [**shanev/herdr-voice**](https://github.com/shanev/herdr-voice) | 1 | Voice Control & Desk Alerts | — | — | Herdr TUI/core; all Herdr agents | — |",
+      "readme_columns": [
+        "Mode",
+        "Speech Engine",
+        "Surfaces & Agents"
+      ],
+      "sub_blurb": "Steer agents by voice, dictate into panes, and play spoken updates or audio alerts on status changes"
+    },
+    "remote-access-and-ssh-helpers": {
+      "id": "4.06",
+      "title": "Remote access and SSH helpers",
+      "columns": [
+        "Transport (SSH/Tailscale/QUIC/Mosh)",
+        "Key Features (Share/Forward/Reconnect)",
+        "Auth / Encryption",
+        "OS Support",
+        "Install Method"
+      ],
+      "repos": [
+        "jeffarese/herdr-remote-open",
+        "Syndim/herdr-devtunnel",
+        "TolemyW/bash-screen"
+      ],
+      "comparison_markdown": "| Project | Stars | Transport (SSH/Tailscale/QUIC/Mosh) | Key Features (Share/Forward/Reconnect) | Auth / Encryption | OS Support | Install Method |\n|---|--:|---|---|---|---|---|\n| [**jeffarese/herdr-remote-open**](https://github.com/jeffarese/herdr-remote-open) | 1 | SSH | Port & OAuth forwarding, image viewer | — | macOS | — |\n| [**Syndim/herdr-devtunnel**](https://github.com/Syndim/herdr-devtunnel) | 1 | Microsoft Dev Tunnels | Bridge hc, register machine, reconnect | Owner-only Dev Tunnel (same identity) | Linux, macOS, Windows | mise / cargo install |\n| [**TolemyW/bash-screen**](https://github.com/TolemyW/bash-screen) | 0 | SSH | Remote GUI control, live Herdr preview | — | Remote: Ubuntu 22.04+ / Debian 12+ | herdr plugin / GitHub release binary |",
+      "readme_columns": [
+        "Transport",
+        "Key Features",
+        "OS Support"
+      ],
+      "sub_blurb": "Forward ports and OAuth logins over SSH, view remote files, bridge herdr-core via Dev Tunnels, and control remote Linux GUIs"
+    }
+  },
+  "projects": {
+    "whshang/herdr-mcp": {
+      "sub_slug": "mcp-and-acp-bridges-for-ai-clients",
+      "language": "Rust",
+      "license": "",
+      "latest_release": "v1.3.0",
+      "homepage": "https://whshang.github.io/herdr-mcp/",
+      "metrics": {
+        "Protocol (MCP/ACP)": "MCP (+ OAuth)",
+        "AI Clients Supported": "ChatGPT, Claude, Grok",
+        "Tools / Resources Exposed": "18 MCP tools (FS, Patch, Git, test)",
+        "Transport (stdio/HTTP/SSE)": "HTTPS /mcp (Cloudflare Worker)",
+        "Runtime / Install": "Rust + CF Worker (GitHub Release)"
+      },
+      "highlights": [
+        "Expose 18 deterministic MCP tools for file reads/writes, patches, Git, and test runs.",
+        "Bridge ChatGPT, Claude, and Grok to multiple local workstations via one Cloudflare Worker /mcp endpoint with OAuth.",
+        "Dispatch complex tasks to Codex, Claude Code, Pi, Cline, or OpenCode while keeping persistent Herdr TUI workspaces.",
+        "Automate browser tabs via browser-page (observe, click, fill, navigate) and self-update with Sigstore verification."
+      ],
+      "supported_agents": [
+        "ChatGPT",
+        "Claude",
+        "Grok",
+        "Codex",
+        "Claude Code",
+        "Pi",
+        "Cline",
+        "OpenCode"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Derived from README excerpt, GitHub metadata (Rust, v1.3.0), root file list, and catalog description.",
+      "readme_desc": "Exposes 18 FS, patch, Git, and test tools over an OAuth Cloudflare Worker endpoint to manage local Herdr workspaces and dispatch coding agents.",
+      "readme_metrics": {
+        "AI Clients": "ChatGPT, Claude, Grok",
+        "MCP Tools": "18 (FS, Patch, Git, test)",
+        "Runtime / Install": "Rust + CF Worker (Release)"
+      }
+    },
+    "ryanthedev/herderp": {
+      "sub_slug": "mcp-and-acp-bridges-for-ai-clients",
+      "language": "TypeScript",
+      "license": "",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "Protocol (MCP/ACP)": "MCP",
+        "AI Clients Supported": "Claude Code",
+        "Tools / Resources Exposed": "7 herdr_* + 5 necromancy_* tools",
+        "Transport (stdio/HTTP/SSE)": "stdio",
+        "Runtime / Install": "TypeScript / Bun (Claude plugin)"
+      },
+      "highlights": [
+        "Wrap ~35 herdr CLI subcommands into 7 action-parameterized MCP tools (herdr_agent, herdr_pane, herdr_tab, herdr_workspace, herdr_worktree, herdr_session_list, h",
+        "Manage agents and terminals across both the herdr TUI server and herdr-core (hc), including named remote hosts.",
+        "Search and digest past Claude Code transcripts in place via 5 read-only necromancy_* tools.",
+        "Reject missing fields by name and return hint pointers to natural next tool calls."
+      ],
+      "supported_agents": [
+        "Claude Code"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Derived from README excerpt, GitHub metadata (TypeScript), root file list (.claude-plugin, bun.lock), and catalog description.",
+      "readme_desc": "Wraps ~35 herdr CLI commands in 7 stdio tools to manage local or remote herdr TUI and hc agents, plus 5 read-only transcript search tools.",
+      "readme_metrics": {
+        "AI Clients": "Claude Code",
+        "MCP Tools": "7 `herdr_*`, 5 `necromancy_*`",
+        "Runtime / Install": "TS / Bun (Claude plugin)"
+      }
+    },
+    "kshvidler/peerband-cli": {
+      "sub_slug": "mcp-and-acp-bridges-for-ai-clients",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "latest_release": "v0.4.0",
+      "homepage": "https://peerband.com",
+      "metrics": {
+        "Protocol (MCP/ACP)": "MCP",
+        "AI Clients Supported": "ChatGPT, Claude, Claude Code",
+        "Tools / Resources Exposed": "List/read/message agents, wait_for_agent",
+        "Transport (stdio/HTTP/SSE)": "Hosted relay + outbound WebSocket",
+        "Runtime / Install": "Node.js ≥22.13 (npm: peerband)"
+      },
+      "highlights": [
+        "Connect ChatGPT, Claude, Claude Code, or any MCP client to local Herdr and herdr-core (hc) agents through the PeerBand relay.",
+        "Maintain an outbound-only WebSocket from the local peerband connector with zero inbound ports.",
+        "List agents, stream status updates without polling, wait with wait_for_agent, and send gated instructions (agents:message).",
+        "Share read-only or messaging invite links (peerband share) and route peerband notify alerts to Telegram, Slack, Discord, or Standard Webhooks."
+      ],
+      "supported_agents": [
+        "ChatGPT",
+        "Claude",
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "OpenCode"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Derived from README excerpt, GitHub metadata (TypeScript, v0.4.0, Apache-2.0), root file list, and catalog description.",
+      "readme_desc": "Connects MCP clients to Herdr and hc agents via a hosted outbound WebSocket relay with zero inbound ports to stream status and message them.",
+      "readme_metrics": {
+        "AI Clients": "ChatGPT, Claude, Claude Code",
+        "MCP Tools": "List/msg, wait_for_agent",
+        "Runtime / Install": "Node ≥22.13 (npm: peerband)"
+      }
+    },
+    "nytafar/herdr-spawn": {
+      "sub_slug": "mcp-and-acp-bridges-for-ai-clients",
+      "language": "Python",
+      "license": "MIT",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "Protocol (MCP/ACP)": "MCP",
+        "AI Clients Supported": "—",
+        "Tools / Resources Exposed": "spawn_agent, agent_session, list_agents…",
+        "Transport (stdio/HTTP/SSE)": "—",
+        "Runtime / Install": "Python / uv (pyproject.toml)"
+      },
+      "highlights": [
+        "Expose spawn_agent, agent_session, list_agents, and list_folders MCP tools alongside an optional prompt library tool and web UI.",
+        "Launch coding agents in herdr-core (hc) spaces by default or in herdr TUI panes via ui: \"herdr\".",
+        "Return a Claude Code Remote Control link when spawning Claude Code, or a live terminal for other agents.",
+        "Enforce cwd_allowlist and list_deny rules while mapping spawns to folder-matched Herdr spaces."
+      ],
+      "supported_agents": [
+        "Claude Code"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Derived from README excerpt, GitHub metadata (Python, MIT), root file list (pyproject.toml, uv.lock), and catalog description.",
+      "readme_desc": "Starts coding agents in hc spaces or herdr panes via MCP with an optional web UI, returning Claude Code Remote Control links or live terminals.",
+      "readme_metrics": {
+        "AI Clients": "—",
+        "MCP Tools": "spawn_agent, agent_session…",
+        "Runtime / Install": "Python / uv (pyproject.toml)"
+      }
+    },
+    "decocms/chat": {
+      "sub_slug": "bridges-to-other-terminals-and-agent-platforms",
+      "language": "TypeScript",
+      "license": "MIT",
+      "latest_release": "tray-v1.10.19",
+      "homepage": "https://vibebook.dev",
+      "metrics": {
+        "External Platform Bridged": "deco.chat rooms",
+        "Direction (Two-Way vs One-Way)": "Two-way (CLI + watch runner)",
+        "Synced Entities (Panes/Status/Sessions)": "Rooms, workspaces, messages",
+        "Transport / Protocol": "CLI & MCP (HTTP/OAuth)",
+        "Language / Install": "TypeScript · npm i -g @decocms/chat"
+      },
+      "highlights": [
+        "Connects Herdr and hc workspaces to deco.chat collaborative agent rooms.",
+        "Opens a Claude Code or Codex workspace per enabled room and jumps from room links.",
+        "Polls unread room messages and runs local agents via deco-chat watch.",
+        "Exposes room tools through an HTTP/OAuth MCP server and Claude Code plugin."
+      ],
+      "supported_agents": [
+        "Claude Code",
+        "Codex"
+      ],
+      "install_cmd": "npm i -g @decocms/chat",
+      "screenshots": [],
+      "evidence_note": "Derived from README excerpt, catalog description, and repository metadata; Herdr integration lives in herdr-plugin/.",
+      "readme_desc": "Pairs Herdr workspaces with deco.chat rooms via TypeScript CLI and MCP, opening Claude Code or Codex per room and polling unread messages.",
+      "readme_metrics": {
+        "Bridged Platform": "deco.chat rooms",
+        "Synced Entities": "Rooms, workspaces, messages",
+        "Transport": "CLI & MCP (HTTP/OAuth)"
+      }
+    },
+    "DarkoKuzmanovic/tern-herd": {
+      "sub_slug": "bridges-to-other-terminals-and-agent-platforms",
+      "language": "Luau",
+      "license": "MIT",
+      "latest_release": "v0.3.0",
+      "homepage": "",
+      "metrics": {
+        "External Platform Bridged": "Tern terminal",
+        "Direction (Two-Way vs One-Way)": "Two-way (watch + steer hc)",
+        "Synced Entities (Panes/Status/Sessions)": "Terminals, status, logs, inbox",
+        "Transport / Protocol": "Tern Luau plugin -> hc CLI",
+        "Language / Install": "Luau · Manual (plugins/herd)"
+      },
+      "highlights": [
+        "Renders a parent-child tree of herdr-core terminals with agent, status, turn count, and worktree inside Tern.",
+        "Provides All, Needs you, Working, and Done filters plus next/previous needs-you keyboard navigation.",
+        "Tracks transition history and unread blocked/completed updates in a scope-aware Activity inbox.",
+        "Supports read-only Watch viewers, writable Attach, and confirmed send or interrupt actions."
+      ],
+      "supported_agents": [
+        "Claude Code",
+        "Codex"
+      ],
+      "install_cmd": "—",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/DarkoKuzmanovic/tern-herd/main/docs/screenshots/demo.png",
+          "caption": "Herd console in Tern showing a shop lead, builder tree, and selected-terminal details"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DarkoKuzmanovic/tern-herd/main/docs/screenshots/activity.png",
+          "caption": "Activity inbox with unread blocked, completed, and finished-terminal updates"
+        }
+      ],
+      "evidence_note": "Derived from README excerpt, catalog description, topics, and verified screenshots; install steps are in plugins/herd/README.md.",
+      "readme_desc": "Displays and steers a herdr-core tree of Claude Code and Codex terminals in Tern via a Luau plugin with 4 status filters and an Activity inbox.",
+      "readme_metrics": {
+        "Bridged Platform": "Tern terminal",
+        "Synced Entities": "Terminals, status, inbox",
+        "Transport": "Tern Luau plugin -> hc CLI"
+      }
+    },
+    "yjsoon/herdrex-bridge": {
+      "sub_slug": "bridges-to-other-terminals-and-agent-platforms",
+      "language": "Python",
+      "license": "MIT",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "External Platform Bridged": "Rex terminal multiplexer",
+        "Direction (Two-Way vs One-Way)": "Two-way (optional --observe)",
+        "Synced Entities (Panes/Status/Sessions)": "Sessions, windows, I/O, resize",
+        "Transport / Protocol": "hc + Rex CLIs on PATH",
+        "Language / Install": "Python · git clone + ./herdrex_bridge.py"
+      },
+      "highlights": [
+        "Maps each live herdr-core (hc) terminal to a titled window inside a Rex session.",
+        "Forwards input and window resizes bidirectionally, with an --observe read-only flag.",
+        "Supports single-pass sync (--once), dry-run previews (--dry-run), and custom session names.",
+        "Ships a systemd user unit file for continuous background syncing on Linux."
+      ],
+      "supported_agents": [],
+      "install_cmd": "git clone https://github.com/yjsoon/herdrex-bridge && cd herdrex-bridge && ./herdrex_bridge.py",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/yjsoon/herdrex-bridge/main/docs/rex-herdr-session.jpg",
+          "caption": "The Rex app showing the herdr session with one window per live hc terminal"
+        }
+      ],
+      "evidence_note": "Derived from README excerpt, catalog description, root files, and verified screenshot.",
+      "readme_desc": "Maps live herdr-core terminals into titled Rex windows via Python, syncing two-way I/O and resizes with --observe, --once, and --dry-run.",
+      "readme_metrics": {
+        "Bridged Platform": "Rex terminal multiplexer",
+        "Synced Entities": "Sessions, windows, I/O",
+        "Transport": "hc + Rex CLIs on PATH"
+      }
+    },
+    "M1racleShih/herdr-agent-bridge": {
+      "sub_slug": "bridges-to-other-terminals-and-agent-platforms",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "latest_release": "v0.1.1",
+      "homepage": "",
+      "metrics": {
+        "External Platform Bridged": "Hermes Agent & Grok Bot",
+        "Direction (Two-Way vs One-Way)": "Two-way (task + evidence)",
+        "Synced Entities (Panes/Status/Sessions)": "Sessions, diffs, test results",
+        "Transport / Protocol": "herdr-bridge CLI -> hc CLI",
+        "Language / Install": "Python · uv tool install herdr-agent-bridge"
+      },
+      "highlights": [
+        "Bridges personal agents (Hermes Agent, Grok Bot) to Pi and Codex CLI sessions in herdr-core.",
+        "Preserves native session threads across follow-up rounds and invokes TUI commands like /name and /fast.",
+        "Verifies git worktree diffs against baseline, checks allowed paths, and records test command exit codes.",
+        "Supports pausing automation so users can take over the live TUI and answer permission prompts directly."
+      ],
+      "supported_agents": [
+        "Hermes Agent",
+        "Grok Bot",
+        "Pi",
+        "Codex CLI"
+      ],
+      "install_cmd": "uv tool install herdr-agent-bridge",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/M1racleShih/herdr-agent-bridge/main/assets/brand/illustrations/bridge-overview.png",
+          "caption": "Architecture overview: Hermes Agent or Grok Bot sending tasks to Pi or Codex CLI in Herdr"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/M1racleShih/herdr-agent-bridge/main/assets/brand/illustrations/bridge-in-action.png",
+          "caption": "Workflow diagram showing multi-round debugging between Hermes Agent and Pi in Herdr"
+        }
+      ],
+      "evidence_note": "Derived from README excerpt, catalog description, metadata, and verified overview/action diagrams.",
+      "readme_desc": "Routes Hermes Agent and Grok Bot to Pi and Codex CLI in herdr-core via Python, keeping threads while verifying git diffs and test exit codes.",
+      "readme_metrics": {
+        "Bridged Platform": "Hermes Agent & Grok Bot",
+        "Synced Entities": "Sessions, diffs, tests",
+        "Transport": "herdr-bridge CLI -> hc CLI"
+      }
+    },
+    "jnotsknab/muxswarm-herdr-integrations": {
+      "sub_slug": "bridges-to-other-terminals-and-agent-platforms",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "External Platform Bridged": "Mux-Swarm",
+        "Direction (Two-Way vs One-Way)": "Two-way (hooks + tools + mods)",
+        "Synced Entities (Panes/Status/Sessions)": "Sessions, subagents, status, files",
+        "Transport / Protocol": "Hooks, loopback HTTP, hc templates",
+        "Language / Install": "Python · Manual (hooks/mods/extension)"
+      },
+      "highlights": [
+        "Streams Mux-Swarm live status, child subagent records, mux.* labels, and transcripts into Herdr.",
+        "Adds /herdr slash commands, a docked panel, and herdr_* agent tools to spawn, read, send, and wait on Herdr panes.",
+        "Bundles Graph, Board, Wall, Zen, and Ops Herdr layouts plus mux-code and mux-review hc templates.",
+        "Includes muxbar, agents-mux, and mux-follow Herdr app mods for context/effort controls and subagent inspection."
+      ],
+      "supported_agents": [
+        "Mux-Swarm",
+        "Claude Code",
+        "Codex"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Derived from README excerpt, catalog description, and root directory layout; no setup CLI command shown in excerpt.",
+      "readme_desc": "Streams Mux-Swarm status and subagents to Herdr via Python hooks, /herdr commands, and herdr_* tools with 5 layouts, 3 mods, and 2 hc templates.",
+      "readme_metrics": {
+        "Bridged Platform": "Mux-Swarm",
+        "Synced Entities": "Sessions, subagents, files",
+        "Transport": "Hooks, loopback HTTP, hc"
+      }
+    },
+    "yycholla/herdr-rex-bridge": {
+      "sub_slug": "bridges-to-other-terminals-and-agent-platforms",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "External Platform Bridged": "Rex servers",
+        "Direction (Two-Way vs One-Way)": "Two-way (I/O, layout, spaces)",
+        "Synced Entities (Panes/Status/Sessions)": "Servers, spaces, tabs, panes",
+        "Transport / Protocol": "hc --via machine + Unix socket",
+        "Language / Install": "Rust (Zig 0.16) · cargo build --locked"
+      },
+      "highlights": [
+        "Adds rex-bridge and rex-bridge-spaces sidebar mods displaying Rex servers and connection states in Herdr.",
+        "Maps Rex sessions, windows, and terminal blocks to native Herdr spaces, tabs, and panes.",
+        "Preserves native terminal I/O, resize, focus, reconnect repaint, and anchored Herdr mod panes.",
+        "Connects via herdr-core's hc machine --via transport using a compiled Rust/Zig binary."
+      ],
+      "supported_agents": [],
+      "install_cmd": "cargo build --locked",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/yycholla/herdr-rex-bridge/main/preview.png",
+          "caption": "Rex servers and collapsible space list rendered inside Herdr's sidebar"
+        }
+      ],
+      "evidence_note": "Derived from README excerpt, RECIPE.md excerpt, catalog description, metadata, and verified preview screenshot.",
+      "readme_desc": "Opens Rex sessions, windows, and terminals as Herdr spaces, tabs, and panes via a Rust bridge and 2 sidebar mods, preserving I/O and resize.",
+      "readme_metrics": {
+        "Bridged Platform": "Rex servers",
+        "Synced Entities": "Servers, spaces, tabs, panes",
+        "Transport": "hc --via + Unix socket"
+      }
+    },
+    "mitkox/dsh-herdr": {
+      "sub_slug": "agent-status-reporters-and-telemetry-exporters",
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "latest_release": "v0.3.0",
+      "homepage": "",
+      "metrics": {
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)": "DSH v4 JSONL.zstd logs",
+        "Agents Supported": "DeepSeek Harness (dsh)",
+        "Output Format (OSC/JSON/OTel/Webhook)": "OSC 7501, agents.json",
+        "Daemon Required?": "Yes (journal tailer)",
+        "Language / Install": "JavaScript / install.sh"
+      },
+      "highlights": [
+        "Tails DeepSeek Harness append-only v4 zstd JSONL session journals read-only without restarting dsh",
+        "Emits OSC 7501 state, app=dsh-tui, and base64 title/message payloads to herdr-core",
+        "Writes aggregated session state to ~/.local/state/dsh-herdr/agents.json for the herdr-app monitor panel"
+      ],
+      "supported_agents": [
+        "DeepSeek Harness (dsh)"
+      ],
+      "install_cmd": "—",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/mitkox/dsh-herdr/main/screenshots/final-agent-and-panel.png",
+          "caption": "DSH agent in the Herdr sidebar with the monitor panel"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mitkox/dsh-herdr/main/app/screenshots/monitor-live.png",
+          "caption": "The monitor panel"
+        }
+      ],
+      "evidence_note": "Extracted from README diagram/description, catalog description, root files (install.sh, package.json, monitor/), and GitHub metadata.",
+      "readme_desc": "Tails DeepSeek Harness v4 zstd JSONL journals read-only, emitting OSC 7501 to herdr-core and writing agents.json for herdr-app.",
+      "readme_metrics": {
+        "Agents": "DeepSeek Harness (dsh)",
+        "Signal Source": "DSH v4 JSONL.zstd logs",
+        "Output Format": "OSC 7501, agents.json"
+      }
+    },
+    "bubbuild/bub-contrib": {
+      "sub_slug": "agent-status-reporters-and-telemetry-exporters",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)": "Bub chat plugin (bub-herdr)",
+        "Agents Supported": "bub chat",
+        "Output Format (OSC/JSON/OTel/Webhook)": "OSC 7501",
+        "Daemon Required?": "—",
+        "Language / Install": "Python (pyproject.toml)"
+      },
+      "highlights": [
+        "Provides the bub-herdr plugin inside the bub-contrib Python monorepo",
+        "Reports bub chat working, idle, done, and error lifecycle states to herdr-core via OSC 7501",
+        "Cataloged alongside bub-codex, bub-context-budget, and bub-cursor plugins"
+      ],
+      "supported_agents": [
+        "bub chat"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Extracted from catalog description (bub-herdr plugin), README monorepo overview, root files (pyproject.toml, uv.lock), and GitHub metadata. Daemon requirement not explicitly stated.",
+      "readme_desc": "Provides the bub-herdr Python monorepo plugin to report bub chat working, idle, done, and error states to herdr-core via OSC 7501.",
+      "readme_metrics": {
+        "Agents": "bub chat",
+        "Signal Source": "Bub chat plugin (bub-herdr)",
+        "Output Format": "OSC 7501"
+      }
+    },
+    "Hariketsu/dsh-herdr-bridge": {
+      "sub_slug": "agent-status-reporters-and-telemetry-exporters",
+      "language": "JavaScript",
+      "license": "MIT",
+      "latest_release": "v0.4.0",
+      "homepage": "",
+      "metrics": {
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)": "DSH plugin (Desktop & web)",
+        "Agents Supported": "DeepSeek Harness (DSH)",
+        "Output Format (OSC/JSON/OTel/Webhook)": "hc terminals (herdr-core)",
+        "Daemon Required?": "No (DSH plugin + hc)",
+        "Language / Install": "JS / dsh plugin add"
+      },
+      "highlights": [
+        "Registers each DSH Desktop or dsh web session as an hc terminal in herdr-core",
+        "Reports live working, done, needs you, and error statuses into Herdr App and hc ls",
+        "Bidirectionally syncs approval prompts between DSH and hc where the first answer wins",
+        "Enables hc agents to start, wait on, read, and reply to DSH sessions via hc run and hc send"
+      ],
+      "supported_agents": [
+        "DeepSeek Harness (DSH)"
+      ],
+      "install_cmd": "dsh plugin --profile desktop add dsh-herdr-bridge",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Hariketsu/dsh-herdr-bridge/main/docs/media/herdr-app.webp",
+          "caption": "Three DSH sessions in Herdr App: one waiting for approval, one working, one finished; on the right, "
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Hariketsu/dsh-herdr-bridge/main/docs/media/approval.webp",
+          "caption": "Left: the approval dialog in DSH Web. Right: the same session in Herdr App, waiting on the same appr"
+        }
+      ],
+      "evidence_note": "Extracted from README requirements/install/usage sections, catalog description, and verified screenshots. Requires herdr-core (hc) on PATH.",
+      "readme_desc": "Registers DSH Desktop and web sessions as hc terminals in herdr-core with live status updates and two-way approval prompt sync.",
+      "readme_metrics": {
+        "Agents": "DeepSeek Harness (DSH)",
+        "Signal Source": "DSH plugin (Desktop & web)",
+        "Output Format": "hc terminals (herdr-core)"
+      }
+    },
+    "btspoony/dsh-supervision": {
+      "sub_slug": "agent-status-reporters-and-telemetry-exporters",
+      "language": "TypeScript",
+      "license": "MIT",
+      "latest_release": "v0.2.2",
+      "homepage": "",
+      "metrics": {
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)": "dsh web plugin + control socket",
+        "Agents Supported": "DeepSeek Harness (dsh web)",
+        "Output Format (OSC/JSON/OTel/Webhook)": "OSC 7501 (root & child recs)",
+        "Daemon Required?": "No (in-process + dsh-sup PTY)",
+        "Language / Install": "TypeScript / Node >=22 (npm)"
+      },
+      "highlights": [
+        "Mounts inside a running dsh web process to emit OSC 7501 root and child session records",
+        "Reports idle, working, done, blocked (kind=permission), and error states to any OSC 7501 supervisor",
+        "Accepts operator steering, /cancel, /status, /new, /attach, /approve, and /reject from the terminal",
+        "Connects via HC_TERMINAL_ID or DSH_SUP_TERMINAL_ID in-process TTY and a dsh-sup control socket"
+      ],
+      "supported_agents": [
+        "DeepSeek Harness (dsh web)"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Extracted from README overview, Works with table, badges (Node >=22, npm, DSH 0.2.2-rc.5), and catalog description.",
+      "readme_desc": "Mounts in running dsh web processes to emit OSC 7501 root and child records and accept terminal steering, /approve, and /reject.",
+      "readme_metrics": {
+        "Agents": "DeepSeek Harness (dsh web)",
+        "Signal Source": "dsh web plugin + socket",
+        "Output Format": "OSC 7501 (root & child)"
+      }
+    },
+    "usrivastava92/herdr-rovo-dev": {
+      "sub_slug": "agent-status-reporters-and-telemetry-exporters",
+      "language": "Shell",
+      "license": "MIT",
+      "latest_release": "v2.1.0",
+      "homepage": "",
+      "metrics": {
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)": "Rovo event hooks + state scan",
+        "Agents Supported": "Rovo CLI, Rovo Dev CLI",
+        "Output Format (OSC/JSON/OTel/Webhook)": "pane report-agent + OSC 7501",
+        "Daemon Required?": "—",
+        "Language / Install": "Shell / Herdr plugin"
+      },
+      "highlights": [
+        "Detects Rovo CLI (~/.rovo) and legacy Rovo Dev CLI (~/.rovodev) sessions on macOS and Linux",
+        "Prioritizes Rovo lifecycle event hooks over pane scanning for prompt, permission, tool, and run events",
+        "Reports status via Herdr pane report-agent API and a standalone OSC 7501 bridge for herdr-app"
+      ],
+      "supported_agents": [
+        "Rovo CLI",
+        "Rovo Dev CLI (acli rovodev run)"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Extracted from README sections, catalog description, root files (herdr-plugin.toml, bin/), and GitHub metadata. Daemon requirement not explicitly stated.",
+      "readme_desc": "Detects Rovo CLI and Rovo Dev CLI on macOS and Linux using event hooks and state scans, reporting via pane report-agent and OSC 7501.",
+      "readme_metrics": {
+        "Agents": "Rovo CLI, Rovo Dev CLI",
+        "Signal Source": "Rovo hooks + state scan",
+        "Output Format": "report-agent + OSC 7501"
+      }
+    },
+    "gillesdandrea/bob-shim": {
+      "sub_slug": "agent-status-reporters-and-telemetry-exporters",
+      "language": "Shell",
+      "license": "MIT",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)": "Bob hooks + CLI command shim",
+        "Agents Supported": "IBM Bob (2.1.0)",
+        "Output Format (OSC/JSON/OTel/Webhook)": "OSC 7501",
+        "Daemon Required?": "No (hooks + command shim)",
+        "Language / Install": "Shell (bin/lib + package.json)"
+      },
+      "highlights": [
+        "Wraps the bob binary with a command shim and Bob hooks to emit OSC 7501 status updates",
+        "Maps Bob activity to idle, working, blocked (permission/question/auth), done, and cleared states",
+        "Integrates with herdr-core, Herdr app Start an agent menu, Rex, and generic OSC 7501 terminals",
+        "Supports session resume after terminal restarts and optional --auto-approve or API key injection"
+      ],
+      "supported_agents": [
+        "IBM Bob"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Extracted from README overview and status table, catalog description, GitHub topics (osc-7501, osc-7577), and root files (package.json, bin/, lib/).",
+      "readme_desc": "Wraps the IBM Bob binary with a shell shim and hooks to emit OSC 7501 states to herdr-core and Rex, plus Herdr launch and resume.",
+      "readme_metrics": {
+        "Agents": "IBM Bob (2.1.0)",
+        "Signal Source": "Bob hooks + CLI shim",
+        "Output Format": "OSC 7501"
+      }
+    },
+    "jakobbeyer/herdr-kharka": {
+      "sub_slug": "agent-status-reporters-and-telemetry-exporters",
+      "language": "Rust",
+      "license": "MIT",
+      "latest_release": "v0.3.2",
+      "homepage": "",
+      "metrics": {
+        "Signal Source (Hooks/OSC 7501/Socket/Logs)": "hc event stream + Claude JSONL",
+        "Agents Supported": "Any hc agent + Claude Code",
+        "Output Format (OSC/JSON/OTel/Webhook)": "kharka replica (herdr/)",
+        "Daemon Required?": "Yes (per-machine watcher)",
+        "Language / Install": "Rust (Cargo.toml)"
+      },
+      "highlights": [
+        "Subscribes to herdr-core's event stream (at most every 3s) and syncs local agent state into kharka",
+        "Enriches Claude Code sessions with context_tokens from transcript JSONL and git branch metadata",
+        "Marks herdr offline after three consecutive timeouts or 10s while omitting remote SSH terminals",
+        "Optionally executes allowed agent.* commands from herdr.commands/<node>/ when --commands is enabled"
+      ],
+      "supported_agents": [
+        "Claude Code",
+        "Any herdr-core (hc) agent"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Extracted from README feature list, catalog description, root files (Cargo.toml, Cargo.lock), and GitHub metadata.",
+      "readme_desc": "Syncs local herdr-core events via a Rust daemon into a kharka replica, enriching Claude Code with context_tokens and git branches.",
+      "readme_metrics": {
+        "Agents": "Any hc agent + Claude Code",
+        "Signal Source": "hc stream + Claude JSONL",
+        "Output Format": "kharka replica (herdr/)"
+      }
+    },
+    "naturalmoods/herdr-telegram-notify": {
+      "sub_slug": "chat-bots-messaging-bridges-and-webhook-alerts",
+      "language": "JavaScript",
+      "license": "MIT",
+      "latest_release": "v0.13.0",
+      "homepage": "",
+      "metrics": {
+        "Messaging Platforms (Slack/Discord/Telegram/etc.)": "Telegram",
+        "Two-Way Reply & Approval": "Replies, buttons, voice & remote cmds",
+        "Rich Formatting / Threads": "Topics, pinned herd board, timing/diffs",
+        "Self-Hosted vs Bot Token": "Local plugin/daemon + Telegram bot token",
+        "Language / Install": "JS (Node 18+) · herdr plugin / git clone"
+      },
+      "highlights": [
+        "Sends Telegram alerts with prompt, timing, usage, changes, and last response for Claude Code, Codex, or pi.",
+        "Routes chat replies, inline buttons, files, photos, and locally transcribed voice back to Herdr TUI or herdr-core agents.",
+        "Supports remote commands to stop work, inspect screens or diffs, and launch agents in tabs or worktrees.",
+        "Includes quiet hours, workspace filters, muting, secret masking, and an optional pinned herd board."
+      ],
+      "supported_agents": [
+        "Claude Code",
+        "Codex",
+        "pi"
+      ],
+      "install_cmd": "herdr plugin install naturalmoods/herdr-telegram-notify --yes",
+      "screenshots": [],
+      "evidence_note": "Verified from README excerpt, catalog description, root files, and GitHub metadata.",
+      "readme_desc": "Bridges Telegram topics to Claude Code, Codex, or pi in Herdr, relaying replies, transcribed voice, files, and worktree/diff commands.",
+      "readme_metrics": {
+        "Platforms": "Telegram",
+        "Two-Way & UI": "Topics, buttons, voice, cmds",
+        "Runtime & Install": "JS Node 18+ · herdr plugin"
+      }
+    },
+    "yatping/herdr-push": {
+      "sub_slug": "chat-bots-messaging-bridges-and-webhook-alerts",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "latest_release": "v0.1.0",
+      "homepage": "",
+      "metrics": {
+        "Messaging Platforms (Slack/Discord/Telegram/etc.)": "Telegram, Discord, Slack, ntfy, Bark, webhook",
+        "Two-Way Reply & Approval": "Telegram replies & numbered-choice buttons",
+        "Rich Formatting / Threads": "Screen lines snippet & Telegram buttons",
+        "Self-Hosted vs Bot Token": "Local binary + Telegram bot token / hooks",
+        "Language / Install": "Go 1.26+ · brew cask / binary / go install"
+      },
+      "highlights": [
+        "Pushes blocked, done/idle, and error alerts to Telegram, Discord, Slack, ntfy, Bark, or custom webhooks.",
+        "Supports answering blocked agents from Telegram via message replies, /keys or /read commands, and numbered choice buttons.",
+        "Includes the last 8 lines of screen output by default with configurable cooldowns and min_working thresholds.",
+        "Ships as a single dependency-free Go binary following both herdr-core and Herdr TUI."
+      ],
+      "supported_agents": [
+        "Any Herdr agent"
+      ],
+      "install_cmd": "brew install --cask yatping/tap/herdr-push",
+      "screenshots": [],
+      "evidence_note": "Verified from README excerpt, catalog description, root files, and GitHub metadata (README truncated in Telegram setup).",
+      "readme_desc": "Pushes Herdr blocked/idle/error alerts with 8-line output to Discord, Slack, ntfy, Bark, webhooks, and Telegram with choice buttons and /keys.",
+      "readme_metrics": {
+        "Platforms": "Telegram, Discord, Slack +3",
+        "Two-Way & UI": "TG replies, buttons, /keys",
+        "Runtime & Install": "Go 1.26+ · brew / binary"
+      }
+    },
+    "barnuri/herdr-notifications": {
+      "sub_slug": "chat-bots-messaging-bridges-and-webhook-alerts",
+      "language": "JavaScript",
+      "license": "MIT",
+      "latest_release": "v0.2.0",
+      "homepage": "",
+      "metrics": {
+        "Messaging Platforms (Slack/Discord/Telegram/etc.)": "Telegram, Discord, Slack",
+        "Two-Way Reply & Approval": "Two-way relay: buttons & typed replies",
+        "Rich Formatting / Threads": "Inline/Block Kit buttons, in-place edits",
+        "Self-Hosted vs Bot Token": "Local poll-only plugin + bot/app tokens",
+        "Language / Install": "JavaScript · Herdr TUI plugin (0 deps)"
+      },
+      "highlights": [
+        "Polls Herdr TUI agent states and broadcasts idle, blocked, and done transitions to Telegram, Discord, and Slack in parallel.",
+        "Relays selectable numbered menus and (y/n) prompts back into blocked panes via Telegram inline buttons, Slack Socket Mode Block Kit buttons, or typed replies.",
+        "Edits the original alert message in place across all enabled providers once an option is selected.",
+        "Filters idle and done alerts by a 15-minute default run threshold while always notifying on blocked states."
+      ],
+      "supported_agents": [
+        "Any Herdr TUI agent"
+      ],
+      "install_cmd": "—",
+      "screenshots": [],
+      "evidence_note": "Verified from README excerpt, catalog description, root files, and GitHub metadata (README truncated in interactive relay section).",
+      "readme_desc": "Polls Herdr TUI panes to alert Telegram, Discord, and Slack in parallel, relaying menu/(y/n) buttons and editing alerts in place once selected.",
+      "readme_metrics": {
+        "Platforms": "Telegram, Discord, Slack",
+        "Two-Way & UI": "Menus, (y/n), in-place edit",
+        "Runtime & Install": "JS (0 deps) · TUI plugin"
+      }
+    },
+    "THL-AI/herdr-link": {
+      "sub_slug": "chat-bots-messaging-bridges-and-webhook-alerts",
+      "language": "TypeScript",
+      "license": "MIT",
+      "latest_release": "v0.6.5",
+      "homepage": "https://thl-ai.github.io/herdr-link/",
+      "metrics": {
+        "Messaging Platforms (Slack/Discord/Telegram/etc.)": "Discord, Telegram, JSON-RPC adapters",
+        "Two-Way Reply & Approval": "Thread chat, Allow/Deny & form buttons",
+        "Rich Formatting / Threads": "Space rooms, tab threads, live edits",
+        "Self-Hosted vs Bot Token": "Local daemon + adapters + bot tokens",
+        "Language / Install": "TypeScript (Node 24) · npm global + init"
+      },
+      "highlights": [
+        "Mirrors every Herdr space to a private room and each tab to a thread across Discord, Telegram, or custom JSON-RPC adapters.",
+        "Renders permission prompts with Allow, Allow always, and Deny buttons and converts AskUserQuestion forms into interactive buttons.",
+        "Creates, messages, and closes agent tabs directly from chat threads, with closed tabs moved to an archive.",
+        "Includes a Herdr window bar mod (herdr-link mod install) to toggle between desk and away push-notification modes."
+      ],
+      "supported_agents": [
+        "Claude Code",
+        "Grok",
+        "Custom agents"
+      ],
+      "install_cmd": "npm install -g @thl-ai/herdr-link && herdr-link init",
+      "screenshots": [],
+      "evidence_note": "Verified from README excerpt, catalog description, root files, and GitHub metadata (README truncated in install section).",
+      "readme_desc": "Maps Herdr spaces to rooms and tabs to threads via Discord, Telegram, or JSON-RPC with approval/form buttons, tab control, and an app bar mod.",
+      "readme_metrics": {
+        "Platforms": "Discord, Telegram, JSON-RPC",
+        "Two-Way & UI": "Threads, Allow/Deny & forms",
+        "Runtime & Install": "TS (Node 24) · npm + init"
+      }
+    },
+    "paper3300/herdr-slackbot": {
+      "sub_slug": "chat-bots-messaging-bridges-and-webhook-alerts",
+      "language": "Python",
+      "license": "MIT",
+      "latest_release": "v0.2.0",
+      "homepage": "",
+      "metrics": {
+        "Messaging Platforms (Slack/Discord/Telegram/etc.)": "Slack (DM & App Home)",
+        "Two-Way Reply & Approval": "Thread prompts, approval/form buttons",
+        "Rich Formatting / Threads": "1 DM thread/agent, Home tab, modals",
+        "Self-Hosted vs Bot Token": "Local Socket Mode bridge + own Slack app",
+        "Language / Install": "Python 3.11+ (Win 10/11) · CLI/app bridge"
+      },
+      "highlights": [
+        "Sends Slack DMs on done and blocked states and routes replies in each agent's DM thread back as prompts.",
+        "Turns permission prompts, AskUserQuestion forms, and plan approvals into interactive Slack buttons.",
+        "Provides a Slack App Home tab, /herdr new, and /herdr send modals to list workspaces, start agents, and inspect recent conversation history.",
+        "Connects over Slack Socket Mode and a local named pipe on Windows 10/11 without exposing a public URL."
+      ],
+      "supported_agents": [
+        "Claude Code",
+        "Codex"
+      ],
+      "install_cmd": "—",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/paper3300/herdr-slackbot/main/docs/images/home-tab.png",
+          "caption": "Slack Home tab listing agents grouped by workspace with New Agent, Send, and Refresh buttons"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/paper3300/herdr-slackbot/main/docs/images/send-modal.png",
+          "caption": "Slack Send modal with agent picker, conversation history, and prompt input"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/paper3300/herdr-slackbot/main/docs/images/new-agent-modal.png",
+          "caption": "Slack New Agent modal with model, effort, permission mode, name, and prompt fields"
+        }
+      ],
+      "evidence_note": "Verified from README excerpt, catalog description, root files, and GitHub metadata (Quick start steps truncated in README excerpt).",
+      "readme_desc": "Connects Claude Code and Codex to Slack Socket Mode on Windows with one DM thread per agent, App Home, /herdr modals, and approval buttons.",
+      "readme_metrics": {
+        "Platforms": "Slack (DM & App Home)",
+        "Two-Way & UI": "DM threads, Home, modals",
+        "Runtime & Install": "Python 3.11+ (Win) · bridge"
+      }
+    },
+    "kccarlos/herdr-sheepdog": {
+      "sub_slug": "voice-control-dictation-and-audio-alerts",
+      "language": "Go",
+      "license": "MIT",
+      "latest_release": "v0.1.31",
+      "homepage": "",
+      "metrics": {
+        "Mode (Voice Control/Dictation/TTS/SFX)": "Voice Control & Spoken Status",
+        "Speech Engine (Local Whisper/Cloud/OS)": "Gemini Live, GPT Live",
+        "Wake Word / Hotkey": "—",
+        "Agents / Surfaces Supported": "Herdr panel & iPhone; Claude, Codex",
+        "OS Support": "macOS, Linux, iOS (TestFlight)"
+      },
+      "highlights": [
+        "Monitors Herdr coding agents and speaks status updates, blockers, and completions.",
+        "Approves agent command requests or answers prompts by voice, text, or tap.",
+        "Pairs a 340px Herdr panel and TestFlight iPhone app with a Go orchestrator.",
+        "Routes real-time voice interaction through Gemini Live and GPT Live models."
+      ],
+      "supported_agents": [
+        "Herdr",
+        "Claude Code",
+        "Codex",
+        "DeepSeek"
+      ],
+      "install_cmd": "",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/kccarlos/herdr-sheepdog/main/assets/readme/app/conversation.png",
+          "caption": "iPhone app conversation showing spoken agent status and suggested follow-up prompts"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kccarlos/herdr-sheepdog/main/assets/readme/app/approval.png",
+          "caption": "iPhone app approval card allowing command approval by tap or spoken word"
+        }
+      ],
+      "evidence_note": "Catalog desc, RECIPE.md, README excerpt, badges, topics, and root file listing.",
+      "readme_desc": "Links a 340px Herdr panel and TestFlight iPhone app via a Go orchestrator to speak updates and steer Claude Code, Codex, or DeepSeek by voice.",
+      "readme_metrics": {
+        "Mode": "Voice control, TTS updates",
+        "Speech Engine": "Gemini Live, GPT Live",
+        "Surfaces & Agents": "Panel, iPhone; Claude/Codex"
+      }
+    },
+    "LCubero/tehablo": {
+      "sub_slug": "voice-control-dictation-and-audio-alerts",
+      "language": "Python",
+      "license": "MIT",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "Mode (Voice Control/Dictation/TTS/SFX)": "TTS & Spoken Status Alerts",
+        "Speech Engine (Local Whisper/Cloud/OS)": "Local CPU (Kyutai Pocket TTS, Phonon)",
+        "Wake Word / Hotkey": "—",
+        "Agents / Surfaces Supported": "Herdr TUI/app, Pi, OpenCode, SSH",
+        "OS Support": "macOS, Linux, Windows"
+      },
+      "highlights": [
+        "Speaks Spanish status announcements and agent responses offline on CPU without a GPU or cloud.",
+        "Bundles Kyutai Pocket TTS voices plus optional Phonon voices with Spanish technical pronunciations.",
+        "Integrates via a Herdr TUI plugin, Herdr app status-bar mod, Pi extension, and OpenCode plugin.",
+        "Delivers remote audio status alerts over SSH without reading message contents aloud."
+      ],
+      "supported_agents": [
+        "Herdr",
+        "Pi",
+        "OpenCode"
+      ],
+      "install_cmd": "git clone https://github.com/LCubero/tehablo.git && cd tehablo && ./install.sh",
+      "screenshots": [],
+      "evidence_note": "Catalog desc, README excerpt, topics, and root file listing.",
+      "readme_desc": "Speaks offline Spanish TTS alerts on CPU via a Herdr TUI plugin, status-bar mod, Pi extension, and OpenCode plugin, plus remote audio over SSH.",
+      "readme_metrics": {
+        "Mode": "Spanish TTS status alerts",
+        "Speech Engine": "Kyutai Pocket TTS, Phonon",
+        "Surfaces & Agents": "Herdr TUI/app, Pi, OpenCode"
+      }
+    },
+    "shanev/herdr-voice": {
+      "sub_slug": "voice-control-dictation-and-audio-alerts",
+      "language": "Python",
+      "license": "MIT",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "Mode (Voice Control/Dictation/TTS/SFX)": "Voice Control & Desk Alerts",
+        "Speech Engine (Local Whisper/Cloud/OS)": "—",
+        "Wake Word / Hotkey": "—",
+        "Agents / Surfaces Supported": "Herdr TUI/core; all Herdr agents",
+        "OS Support": "—"
+      },
+      "highlights": [
+        "Starts, queries, steers, and stops Herdr agents by voice through Hermes or Vux.",
+        "Spawns isolated git worktrees automatically when an agent is already active in a repo.",
+        "Monitors running agents in background subagents and reports status, blockers, cost, and context.",
+        "Ships skills for Herdr TUI and herdr-core alongside a desk-alerts plugin."
+      ],
+      "supported_agents": [
+        "Herdr",
+        "Claude Code",
+        "Codex",
+        "omp",
+        "Grok",
+        "Pi",
+        "OpenCode",
+        "Cursor"
+      ],
+      "install_cmd": "",
+      "screenshots": [],
+      "evidence_note": "Catalog desc, README excerpt, topics, and root file listing.",
+      "readme_desc": "Steers Herdr agents by voice via Hermes or Vux, spawns isolated git worktrees, and ships TUI/herdr-core skills plus a desk-alerts plugin.",
+      "readme_metrics": {
+        "Mode": "Voice control & desk alerts",
+        "Speech Engine": "—",
+        "Surfaces & Agents": "Herdr TUI/core; all agents"
+      }
+    },
+    "jeffarese/herdr-remote-open": {
+      "sub_slug": "remote-access-and-ssh-helpers",
+      "language": "JavaScript",
+      "license": "MIT",
+      "latest_release": "",
+      "homepage": "",
+      "metrics": {
+        "Transport (SSH/Tailscale/QUIC/Mosh)": "SSH",
+        "Key Features (Share/Forward/Reconnect)": "Port & OAuth forwarding, image viewer",
+        "Auth / Encryption": "—",
+        "OS Support": "macOS",
+        "Install Method": "—"
+      },
+      "highlights": [
+        "Forwards remote localhost dev server ports and OAuth sign-in callbacks back over SSH to open in the local Mac browser.",
+        "Displays remote images, Markdown files, and terminal-printed screenshots in a floating Herdr viewer.",
+        "Opens localhost links, file paths, and terminal-printed images via Cmd-click or the terminal right-click menu."
+      ],
+      "supported_agents": [],
+      "install_cmd": "—",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/jeffarese/herdr-remote-open/main/preview.png",
+          "caption": "Floating Remote open viewer in Herdr displaying a remote chart from studio"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jeffarese/herdr-remote-open/main/docs/media/demo.gif",
+          "caption": "Seven-frame demo of remote image viewing, right-click gallery, and forwarded login flows"
+        }
+      ],
+      "evidence_note": "Extracted from catalog description, RECIPE.md, truncated README.md excerpt, and GitHub metadata (MIT, JavaScript). Root files include install.sh and package.json, though no install command appears in the truncated README",
+      "readme_desc": "Forwards localhost ports and OAuth callbacks over SSH to a Mac browser and shows remote images, Markdown, and screenshots in a floating viewer.",
+      "readme_metrics": {
+        "Transport": "SSH",
+        "Key Features": "Ports, OAuth, image viewer",
+        "OS Support": "macOS"
+      }
+    },
+    "Syndim/herdr-devtunnel": {
+      "sub_slug": "remote-access-and-ssh-helpers",
+      "language": "Rust",
+      "license": "MIT",
+      "latest_release": "v0.7.5",
+      "homepage": "",
+      "metrics": {
+        "Transport (SSH/Tailscale/QUIC/Mosh)": "Microsoft Dev Tunnels",
+        "Key Features (Share/Forward/Reconnect)": "Bridge hc, register machine, reconnect",
+        "Auth / Encryption": "Owner-only Dev Tunnel (same identity)",
+        "OS Support": "Linux, macOS, Windows",
+        "Install Method": "mise / cargo install"
+      },
+      "highlights": [
+        "Bridges a remote hc session to loopback over an owner-only private Microsoft Dev Tunnel without SSH.",
+        "Registers the tunneled bridge as a Herdr machine on the client for Herdr App and hc CLI access.",
+        "Reconnects running servers and registered machines after restarts or network interruptions via hd client reconnect --all.",
+        "Verifies local dependencies and signs in to Dev Tunnels on server and client with hd setup."
+      ],
+      "supported_agents": [],
+      "install_cmd": "mise use -g github:Syndim/herdr-devtunnel@latest",
+      "screenshots": [],
+      "evidence_note": "Extracted from README.md, catalog description, and GitHub metadata (v0.7.5, Rust, MIT). Requires hc and Microsoft devtunnel CLI on both machines.",
+      "readme_desc": "Bridges remote hc sessions to loopback over owner-only Microsoft Dev Tunnels without SSH, registering and reconnecting Herdr client machines.",
+      "readme_metrics": {
+        "Transport": "Microsoft Dev Tunnels",
+        "Key Features": "Bridge hc, reconnect",
+        "OS Support": "Linux, macOS, Windows"
+      }
+    },
+    "TolemyW/bash-screen": {
+      "sub_slug": "remote-access-and-ssh-helpers",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "latest_release": "v0.5.3",
+      "homepage": "",
+      "metrics": {
+        "Transport (SSH/Tailscale/QUIC/Mosh)": "SSH",
+        "Key Features (Share/Forward/Reconnect)": "Remote GUI control, live Herdr preview",
+        "Auth / Encryption": "—",
+        "OS Support": "Remote: Ubuntu 22.04+ / Debian 12+",
+        "Install Method": "herdr plugin / GitHub release binary"
+      },
+      "highlights": [
+        "Operates GUI apps on remote Ubuntu 22.04+ or Debian 12+ hosts over SSH via accessibility-tree refs and screenshot fallback.",
+        "Opens a live GUI preview pane in the Herdr app when installed as a Herdr plugin.",
+        "Chains multi-step GUI actions in one command via bash-screen do to reduce round trips.",
+        "Installs an Agent Skill for Claude Code and compatible agents via bash-screen skill --install."
+      ],
+      "supported_agents": [
+        "Claude Code"
+      ],
+      "install_cmd": "herdr plugin install TolemyW/bash-screen",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/TolemyW/bash-screen/main/herdr-app/preview.png",
+          "caption": "The bash-screen live preview pane inside the Herdr app"
+        }
+      ],
+      "evidence_note": "Extracted from README.md, catalog description, and GitHub metadata (v0.5.3, Rust, Apache-2.0).",
+      "readme_desc": "Drives remote Ubuntu 22.04+ or Debian 12+ GUI apps over SSH via accessibility-tree refs, screenshot fallback, and a live Herdr preview pane.",
+      "readme_metrics": {
+        "Transport": "SSH",
+        "Key Features": "GUI control, live preview",
+        "OS Support": "Ubuntu 22.04+ / Debian 12+"
+      }
+    }
+  }
+}

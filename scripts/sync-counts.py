@@ -335,6 +335,56 @@ def load_eras_tsv() -> dict[tuple[str, str], dict]:
     return res
 
 
+def load_enriched_domains() -> dict[int, dict]:
+    """Load per-domain enriched JSONs (catalog/enriched/01..06.json) for specialized README tables."""
+    out = {}
+    enr_dir = ROOT / "catalog" / "enriched"
+    if not enr_dir.exists():
+        return out
+    for p in sorted(enr_dir.glob("[0-9][0-9].json")):
+        try:
+            d = json.loads(p.read_text())
+            out[int(d["domain"])] = d
+        except Exception:
+            pass
+    return out
+
+
+def _escape_md_cell(val: str) -> str:
+    s = str(val or "").replace("|", "/").replace("\n", " ").strip()
+    return s if s else "—"
+
+
+def render_specialized_sub_table(
+    picked_sub: list[str],
+    sub_slug: str,
+    dom_enriched: dict | None,
+) -> list[str]:
+    """Render a concise 6-column specialized GitHub table when enriched columns exist, else 3-column fallback."""
+    if not dom_enriched:
+        return ["| Project | Stars | What it does |", "|---|--:|---|", *picked_sub]
+    sc = (dom_enriched.get("subcategories") or {}).get(sub_slug)
+    cols = (sc or {}).get("readme_columns") or []
+    if len(cols) != 3:
+        return ["| Project | Stars | What it does |", "|---|--:|---|", *picked_sub]
+
+    projs = dom_enriched.get("projects") or {}
+    header = "| Project | Stars | What it does | " + " | ".join(_escape_md_cell(c) for c in cols) + " |"
+    sep = "|---|--:|---|---|---|---|"
+    rows_out = []
+    for line in picked_sub:
+        m = ROW.match(line)
+        if not m:
+            rows_out.append(line)
+            continue
+        label, url, stars_str, desc = m.groups()
+        pr = projs.get(label) or {}
+        rm = pr.get("readme_metrics") or {}
+        extra = [_escape_md_cell(rm.get(c, "—")) for c in cols]
+        rows_out.append(f"| [**{label}**]({url}) | {stars_str} | {desc} | " + " | ".join(extra) + " |")
+    return [header, sep, *rows_out]
+
+
 v2_files = sorted((ROOT / "catalog").glob("[0-9][0-9]-*.md"))
 v1_files = sorted((ROOT / "catalog" / "v1").glob("[0-9][0-9]-*.md"))
 
@@ -365,10 +415,12 @@ toc, body = ["## Contents", ""], []
 readme_rows_shown = 0
 readme_dups_skipped = 0
 
+enriched_domains = load_enriched_domains()
 for d in v2_domains:
     all_dom_rows = [r for s in d["subs"] for r in s["rows"]]
     total = len(all_dom_rows)
     cat = f"catalog/{d['file']}"
+    dom_enr = enriched_domains.get(d["n"])
     toc.append(f"{d['n']}. [{d['title']} ({total})](#{slug(str(d['n']) + '. ' + d['title'])})")
     toc += [f"   - [{s['title']} ({len(s['rows'])})](#{slug(s['title'])})" for s in d["subs"]]
 
@@ -403,13 +455,17 @@ for d in v2_domains:
         readme_rows_shown += len(picked_sub)
         readme_dups_skipped += skip_sub
 
+        s_slug = slug(s["title"])
         blurb_line = f"*{plural(sn)}. {s['blurb']}.*" if s["blurb"] else f"*{plural(sn)}.*"
         body += [f"### {s['title']}", "", blurb_line, ""]
         if s["note"]:
             body += [f"> {s['note']}", ""]
-        body += ["| Project | Stars | What it does |", "|---|--:|---|", *picked_sub, ""]
+        body += render_specialized_sub_table(picked_sub, s_slug, dom_enr) + [""]
+        exp_link = f"[Explorer (screenshots & 5-col specs) →]({EXPLORER_URL}?dom={d['n']}&sub={s_slug})"
         if sn > len(picked_sub):
-            body += [f"**[All {sn} projects →]({cat}#{slug(s['title'])})**", ""]
+            body += [f"**[All {sn} projects →]({cat}#{s_slug})** · {exp_link}", ""]
+        else:
+            body += [exp_link, ""]
 
 v1_total = sum(len(s["rows"]) for d in v1_domains for s in d["subs"])
 n_idx = len(v2_domains) + 1

@@ -21,7 +21,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app inboxes of agents waiting on you (41)](#herdr-app-inboxes-of-agents-waiting-on-you)
 - [Herdr app desktop and phone alerts for finished agents (10)](#herdr-app-desktop-and-phone-alerts-for-finished-agents)
 - [Herdr app go-to popups and number shortcuts for spaces, tabs and agents (13)](#herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents)
-- [Herdr app pane focus, movement and resize keys (28)](#herdr-app-pane-focus-movement-and-resize-keys)
+- [Herdr app pane focus, movement and resize keys (29)](#herdr-app-pane-focus-movement-and-resize-keys)
 - [Herdr app dialogs that open a repository or branch as a new space (18)](#herdr-app-dialogs-that-open-a-repository-or-branch-as-a-new-space)
 - [Herdr app docks, floating terminals and command launchers (21)](#herdr-app-docks-floating-terminals-and-command-launchers)
 - [Herdr app agent restart, resume and session restore (26)](#herdr-app-agent-restart-resume-and-session-restore)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1243 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -652,7 +652,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app pane focus, movement and resize keys
 
-*28 projects. Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history.*
+*29 projects. Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -684,6 +684,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**afk-ankit/herdr-minimap**](https://github.com/afk-ankit/herdr-minimap) | 0 | Displays a floating minimap of the active Herdr app tab whenever a pane is zoomed so you can click cells to switch zoomed panes or unzoom. Hovering reveals a drag grip that snaps the card to screen edges. |
 | [**andrebras/herdr-tmux-keys**](https://github.com/andrebras/herdr-tmux-keys) | 0 | Brings tmux-style prefix keybindings to the Herdr desktop app so you can split, navigate, zoom, resize, and close panes or switch tabs with familiar tmux sequences. Displays a quiet prefix indicator at the bottom of the window and supports repeatable arrow navigation. |
 | [**droland123/herdr-space-swap**](https://github.com/droland123/herdr-space-swap) | 0 | Moves the focused Herdr app space one slot earlier or later within its machine group using keyboard shortcuts and swaps adjacent panes directionally. |
+| [**fjij/herdr-tmux-binds**](https://github.com/fjij/herdr-tmux-binds) | 0 | Adds a tmux-style Ctrl+B prefix to the Herdr app with tmux's default keys for tabs, spaces, panes, and agents, showing only a small pill until ? opens the key list. Reads the prefix from keys.json, layers personal bindings from tmux-binds.json, and opens the command palette on colon. |
 
 ### Herdr app dialogs that open a repository or branch as a new space
 

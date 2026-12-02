@@ -1043,6 +1043,7 @@ smatheusblu/herdr-scroll-strip		03-herdr-app-mods.md	Herdr app pane focus, movem
 afk-ankit/herdr-minimap		03-herdr-app-mods.md	Herdr app pane focus, movement and resize keys	v2	content	2026-11-26T06:44:12Z	false	+topic:herdr-mod,+tree:app_mod_files
 andrebras/herdr-tmux-keys		03-herdr-app-mods.md	Herdr app pane focus, movement and resize keys	v2	content	2026-12-01T02:57:33Z	false	+tree:app_mod_files,+text:herdr_app
 droland123/herdr-space-swap		03-herdr-app-mods.md	Herdr app pane focus, movement and resize keys	v2	content	2026-11-26T20:46:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+fjij/herdr-tmux-binds		03-herdr-app-mods.md	Herdr app pane focus, movement and resize keys	v2	content	2026-12-02T20:46:00Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 thomasschafer/kiosk		03-herdr-app-mods.md	Herdr app dialogs that open a repository or branch as a new space	v2	content	2026-11-30T13:44:51Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 izzy2024/more-agent-mod		03-herdr-app-mods.md	Herdr app dialogs that open a repository or branch as a new space	v2	content	2026-11-24T16:45:01Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 cgill27/project-presets		03-herdr-app-mods.md	Herdr app dialogs that open a repository or branch as a new space	both	content	2026-11-25T21:35:42Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-text:herdr_tui_cmd

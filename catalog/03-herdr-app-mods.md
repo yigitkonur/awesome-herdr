@@ -15,10 +15,10 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app automatic tab and space namers (16)](#herdr-app-automatic-tab-and-space-namers)
 - [Herdr app space folders, groups and tab groups (35)](#herdr-app-space-folders-groups-and-tab-groups)
 - [Herdr app space icons, avatars and sidebar branding (18)](#herdr-app-space-icons-avatars-and-sidebar-branding)
-- [Herdr app pane headers, terminal IDs and agent labels (15)](#herdr-app-pane-headers-terminal-ids-and-agent-labels)
+- [Herdr app pane headers, terminal IDs and agent labels (16)](#herdr-app-pane-headers-terminal-ids-and-agent-labels)
 - [Herdr app closing, pinning and archiving spaces and tabs (20)](#herdr-app-closing-pinning-and-archiving-spaces-and-tabs)
 - [Herdr app interface tweaks and translations (14)](#herdr-app-interface-tweaks-and-translations)
-- [Herdr app inboxes of agents waiting on you (41)](#herdr-app-inboxes-of-agents-waiting-on-you)
+- [Herdr app inboxes of agents waiting on you (42)](#herdr-app-inboxes-of-agents-waiting-on-you)
 - [Herdr app desktop and phone alerts for finished agents (10)](#herdr-app-desktop-and-phone-alerts-for-finished-agents)
 - [Herdr app go-to popups and number shortcuts for spaces, tabs and agents (13)](#herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents)
 - [Herdr app pane focus, movement and resize keys (29)](#herdr-app-pane-focus-movement-and-resize-keys)
@@ -28,7 +28,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app past-session search and history browsers (18)](#herdr-app-past-session-search-and-history-browsers)
 - [Herdr app plan-usage gauges in the status bar (30)](#herdr-app-plan-usage-gauges-in-the-status-bar)
 - [Herdr app per-provider quota and rate-limit panels (35)](#herdr-app-per-provider-quota-and-rate-limit-panels)
-- [Herdr app multi-account switchers and profile launchers (9)](#herdr-app-multi-account-switchers-and-profile-launchers)
+- [Herdr app multi-account switchers and profile launchers (10)](#herdr-app-multi-account-switchers-and-profile-launchers)
 - [Herdr app token, cost and context usage dashboards (28)](#herdr-app-token-cost-and-context-usage-dashboards)
 - [Herdr app machine vitals and resource monitors (18)](#herdr-app-machine-vitals-and-resource-monitors)
 - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1247 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -497,7 +497,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app pane headers, terminal IDs and agent labels
 
-*15 projects. Mods that display terminal IDs, session titles, agent status and info cards in Herdr pane headers, tabs and rows.*
+*16 projects. Mods that display terminal IDs, session titles, agent status and info cards in Herdr pane headers, tabs and rows.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -516,6 +516,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**m-interwebb/herdr-glyph-badges**](https://github.com/m-interwebb/herdr-glyph-badges) | 0 | Replaces the Herdr app agents, tabs, and pane mods to display animated glyph status badges for working, idle, done, and blocked states. Colors all glyphs dynamically from the active theme. |
 | [**jeanlorencini/herdr-terminal-name**](https://github.com/jeanlorencini/herdr-terminal-name) | 0 | Adds a native pane-header badge to the Herdr app showing each terminal's herdr-core reference alongside its name and copying it on click. Supports English and Brazilian Portuguese. |
 | [**mattsandovalb/herdr-mod-claude-context**](https://github.com/mattsandovalb/herdr-mod-claude-context) | 0 | Replaces Herdr app pane headers on Linux to show each Claude Code session's context window bar, usage percentage, token counts, and active model. Keeps the standard header for all other panes. |
+| [**kevin-nous/herdr-mods**](https://github.com/kevin-nous/herdr-mods) | 0 | Adds clones of the Herdr app tab bar, Agents list and pane header mods that mark each agent's state with a spinner, a !, a check or a ring, and group the Agents list by whose turn it is. Also includes ft-salmon, a pink-newsprint light theme with a matching terminal palette. |
 
 ### Herdr app closing, pinning and archiving spaces and tabs
 
@@ -567,7 +568,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app inboxes of agents waiting on you
 
-*41 projects. Inboxes, unread marks, and reply panels inside the Herdr app for tracking waiting agents and answering questions.*
+*42 projects. Inboxes, unread marks, and reply panels inside the Herdr app for tracking waiting agents and answering questions.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -612,6 +613,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**stardino2lab/herdr-control-tower**](https://github.com/stardino2lab/herdr-control-tower) | 0 | Lists every coding agent across connected machines in a one-line Herdr app side panel tree sorted by urgency. Provides one-click approve and deny buttons, a prompt box, and an opt-in guarded auto-approve mode in eight languages. |
 | [**zlingbo/herdr-restore-done**](https://github.com/zlingbo/herdr-restore-done) | 0 | Restores an agent's native Done status in the Herdr app with one click or shortcut after you glance at its pane, acting like mark-as-unread across the Agents sidebar, tab dots, pane headers, and next-agent navigation. Persists across restarts and clears automatically the next time you return to the pane or when the agent resumes working. |
 | [**andrebras/herdr-tempo**](https://github.com/andrebras/herdr-tempo) | 0 | Displays open Tempo questions for the active project in a Herdr app side panel with recommended options, note threads, new-question alerts, and tab-bar counts. Requires the Tempo CLI and a Herdr build supporting the panel mod key such as andrebras/herdr-app. |
+| [**kevin-nous/herdr-runthrough**](https://github.com/kevin-nous/herdr-runthrough) | 0 | Opens each agent waiting on you in a Herdr app dialog over your tab on ⌥E, oldest first, so you can answer them one after another. The next agent swipes in once the shown one is working again, and agents in settled tabs are left out. |
 
 ### Herdr app desktop and phone alerts for finished agents
 
@@ -878,7 +880,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app multi-account switchers and profile launchers
 
-*9 projects. Herdr mods switch between Claude Code or Codex accounts and launch isolated sessions from panels, chips, or dialogs.*
+*10 projects. Herdr mods switch between Claude Code or Codex accounts and launch isolated sessions from panels, chips, or dialogs.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -891,6 +893,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**MrBullet/herdr-accounts**](https://github.com/MrBullet/herdr-accounts) | 0 | Opens Codex and Claude Code panes from 0700 profiles via a 560px dialog or Python CLI and polls usage limit bars and Codex reset credits. |
 | [**saefty/herdr-corgi-accounts**](https://github.com/saefty/herdr-corgi-accounts) | 0 | Maps spaces and worktrees to Claude Code accounts by folder or Git remote rules, adding sidebar filter chips and shared state for Corgi mods. |
 | [**youmin1017/herdr-claude-account**](https://github.com/youmin1017/herdr-claude-account) | 0 | Adds a Claude Code account-switcher chip and Usage panel to the Herdr app tab bar using aisw and Nushell. Switches active credentials across running sessions without restarting or optionally resumes them, while displaying 5-hour and weekly plan limits. |
+| [**kevin-nous/claude-pick**](https://github.com/kevin-nous/claude-pick) | 0 | Adds a Herdr app sidebar panel with each Claude Code account's 5-hour and weekly use, plus a claude-pick command that names the account with the most of its 5-hour and weekly limits left. The command needs only Python's standard library and also works without Herdr. |
 
 ### Herdr app token, cost and context usage dashboards
 

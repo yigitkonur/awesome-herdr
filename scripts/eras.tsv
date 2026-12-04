@@ -917,6 +917,7 @@ lucindo/herdr-app-pane-header		03-herdr-app-mods.md	Herdr app pane headers, term
 m-interwebb/herdr-glyph-badges		03-herdr-app-mods.md	Herdr app pane headers, terminal IDs and agent labels	v2	content	2026-11-15T17:10:39Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 jeanlorencini/herdr-terminal-name		03-herdr-app-mods.md	Herdr app pane headers, terminal IDs and agent labels	both	content	2026-11-11T15:05:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_cmd
 mattsandovalb/herdr-mod-claude-context		03-herdr-app-mods.md	Herdr app pane headers, terminal IDs and agent labels	v2	content	2026-11-27T17:10:41Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+kevin-nous/herdr-mods		03-herdr-app-mods.md	Herdr app pane headers, terminal IDs and agent labels	v2	content	2026-12-04T13:03:27Z	false	+text:herdr_core,+text:herdr_app
 werlang/herdr-space-actions		03-herdr-app-mods.md	Herdr app closing, pinning and archiving spaces and tabs	v2	content	2026-11-26T01:27:34Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 hariketsu/herdr-confirm-close		03-herdr-app-mods.md	Herdr app closing, pinning and archiving spaces and tabs	v2	content	2026-11-06T12:37:59Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 mustafatokmak/herdr-reopen-tab		03-herdr-app-mods.md	Herdr app closing, pinning and archiving spaces and tabs	v2	content	2026-10-30T05:10:08Z	true	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
@@ -992,6 +993,7 @@ selan-ai/herdr-reactor		03-herdr-app-mods.md	Herdr app inboxes of agents waiting
 stardino2lab/herdr-control-tower		03-herdr-app-mods.md	Herdr app inboxes of agents waiting on you	v2	content	2026-11-13T14:33:13Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 zlingbo/herdr-restore-done		03-herdr-app-mods.md	Herdr app inboxes of agents waiting on you	v2	content	2026-11-21T18:44:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 andrebras/herdr-tempo		03-herdr-app-mods.md	Herdr app inboxes of agents waiting on you	v2	content	2026-11-30T18:04:08Z	false	+tree:app_mod_files,+text:herdr_app
+kevin-nous/herdr-runthrough		03-herdr-app-mods.md	Herdr app inboxes of agents waiting on you	v2	content	2026-12-04T12:53:07Z	false	+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 benjaminsicard/herdr-mods		03-herdr-app-mods.md	Herdr app desktop and phone alerts for finished agents	v2	content	2026-11-06T16:39:22Z	false	+topic:herdr-mod,+text:herdr_app
 jankeesvw/herdr-omarchy-notifications		03-herdr-app-mods.md	Herdr app desktop and phone alerts for finished agents	v2	content	2026-12-01T14:53:11Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 adamentwistle/herdr-pageme		03-herdr-app-mods.md	Herdr app desktop and phone alerts for finished agents	v2	content	2026-11-07T15:35:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
@@ -1201,6 +1203,7 @@ djf1982/herdr-claude-accounts		03-herdr-app-mods.md	Herdr app multi-account swit
 mrbullet/herdr-accounts		03-herdr-app-mods.md	Herdr app multi-account switchers and profile launchers	v2	content	2026-11-30T00:50:18Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 saefty/herdr-corgi-accounts		03-herdr-app-mods.md	Herdr app multi-account switchers and profile launchers	v2	content	2026-12-01T09:54:05Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 youmin1017/herdr-claude-account		03-herdr-app-mods.md	Herdr app multi-account switchers and profile launchers	v2	content	2026-12-01T09:51:07Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
+kevin-nous/claude-pick		03-herdr-app-mods.md	Herdr app multi-account switchers and profile launchers	v2	content	2026-12-04T12:53:05Z	false	+text:herdr_app
 gagansd/coding-agent-toolkit	herdr-insights	03-herdr-app-mods.md	Herdr app token, cost and context usage dashboards	v2	content	2026-12-01T06:31:53Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 coldtatooine/brutal-metrics		03-herdr-app-mods.md	Herdr app token, cost and context usage dashboards	v2	content	2026-11-15T20:47:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:hc_env,+text:herdr_app
 namastex888/worthit		03-herdr-app-mods.md	Herdr app token, cost and context usage dashboards	v2	content	2026-12-01T16:38:23Z	false	+topic:herdr-mod

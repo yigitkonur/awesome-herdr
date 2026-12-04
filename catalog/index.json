@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2126,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1247,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -13064,7 +13064,7 @@
           "title": "Herdr app pane headers, terminal IDs and agent labels",
           "slug": "herdr-app-pane-headers-terminal-ids-and-agent-labels",
           "blurb": "Mods that display terminal IDs, session titles, agent status and info cards in Herdr pane headers, tabs and rows",
-          "count": 15,
+          "count": 16,
           "projects": [
             {
               "label": "dendenlarin/herdr-terminal-ids",
@@ -13271,6 +13271,18 @@
               "evidence": [
                 "+topic:herdr-mod",
                 "+tree:app_mod_files",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "kevin-nous/herdr-mods",
+              "url": "https://github.com/kevin-nous/herdr-mods",
+              "stars": 0,
+              "description": "Adds clones of the Herdr app tab bar, Agents list and pane header mods that mark each agent's state with a spinner, a !, a check or a ring, and group the Agents list by whose turn it is. Also includes ft-salmon, a pink-newsprint light theme with a matching terminal palette.",
+              "era": "v2",
+              "pushed_at": "2026-12-04T13:03:27Z",
+              "evidence": [
+                "+text:herdr_core",
                 "+text:herdr_app"
               ]
             }
@@ -13756,7 +13768,7 @@
           "title": "Herdr app inboxes of agents waiting on you",
           "slug": "herdr-app-inboxes-of-agents-waiting-on-you",
           "blurb": "Inboxes, unread marks, and reply panels inside the Herdr app for tracking waiting agents and answering questions",
-          "count": 41,
+          "count": 42,
           "projects": [
             {
               "label": "JinJieBeWater/herdr-t3",
@@ -14349,6 +14361,19 @@
               "pushed_at": "2026-11-30T18:04:08Z",
               "evidence": [
                 "+tree:app_mod_files",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "kevin-nous/herdr-runthrough",
+              "url": "https://github.com/kevin-nous/herdr-runthrough",
+              "stars": 0,
+              "description": "Opens each agent waiting on you in a Herdr app dialog over your tab on \u2325E, oldest first, so you can answer them one after another. The next agent swipes in once the shown one is working again, and agents in settled tabs are left out.",
+              "era": "v2",
+              "pushed_at": "2026-12-04T12:53:07Z",
+              "evidence": [
+                "+tree:app_mod_files",
+                "+text:herdr_core",
                 "+text:herdr_app"
               ]
             }
@@ -17163,7 +17188,7 @@
           "title": "Herdr app multi-account switchers and profile launchers",
           "slug": "herdr-app-multi-account-switchers-and-profile-launchers",
           "blurb": "Herdr mods switch between Claude Code or Codex accounts and launch isolated sessions from panels, chips, or dialogs",
-          "count": 9,
+          "count": 10,
           "projects": [
             {
               "label": "maskshell/herdr-provider-menu",
@@ -17286,6 +17311,17 @@
                 "+tree:app_mod_files",
                 "+text:hc_cmd",
                 "+text:herdr_core",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "kevin-nous/claude-pick",
+              "url": "https://github.com/kevin-nous/claude-pick",
+              "stars": 0,
+              "description": "Adds a Herdr app sidebar panel with each Claude Code account's 5-hour and weekly use, plus a claude-pick command that names the account with the most of its 5-hour and weekly limits left. The command needs only Python's standard library and also works without Herdr.",
+              "era": "v2",
+              "pushed_at": "2026-12-04T12:53:05Z",
+              "evidence": [
                 "+text:herdr_app"
               ]
             }

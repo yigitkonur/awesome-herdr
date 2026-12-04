@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2122,
+  "v2_total": 2123,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1243,
+      "count": 1244,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -14691,7 +14691,7 @@
           "title": "Herdr app pane focus, movement and resize keys",
           "slug": "herdr-app-pane-focus-movement-and-resize-keys",
           "blurb": "Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history",
-          "count": 28,
+          "count": 29,
           "projects": [
             {
               "label": "Tuuxic/herdr-whistle",
@@ -15072,6 +15072,19 @@
               "description": "Moves the focused Herdr app space one slot earlier or later within its machine group using keyboard shortcuts and swaps adjacent panes directionally.",
               "era": "v2",
               "pushed_at": "2026-11-26T20:46:17Z",
+              "evidence": [
+                "+topic:herdr-mod",
+                "+tree:app_mod_files",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "fjij/herdr-tmux-binds",
+              "url": "https://github.com/fjij/herdr-tmux-binds",
+              "stars": 0,
+              "description": "Adds a tmux-style Ctrl+B prefix to the Herdr app with tmux's default keys for tabs, spaces, panes, and agents, showing only a small pill until ? opens the key list. Reads the prefix from keys.json, layers personal bindings from tmux-binds.json, and opens the command palette on colon.",
+              "era": "v2",
+              "pushed_at": "2026-12-02T20:46:00Z",
               "evidence": [
                 "+topic:herdr-mod",
                 "+tree:app_mod_files",

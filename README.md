@@ -77,7 +77,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (5)](#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Herdr app mods and panels (1243)](#3-herdr-app-mods-and-panels)
+3. [Herdr app mods and panels (1244)](#3-herdr-app-mods-and-panels)
    - [Herdr app developer workbench suites with Git, PR and file panels (38)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
    - [Herdr app agent inbox, session, quota and workspace suites (29)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
    - [Herdr app small standalone mod packs without layouts (34)](#herdr-app-small-standalone-mod-packs-without-layouts)
@@ -97,7 +97,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Herdr app inboxes of agents waiting on you (41)](#herdr-app-inboxes-of-agents-waiting-on-you)
    - [Herdr app desktop and phone alerts for finished agents (10)](#herdr-app-desktop-and-phone-alerts-for-finished-agents)
    - [Herdr app go-to popups and number shortcuts for spaces, tabs and agents (13)](#herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents)
-   - [Herdr app pane focus, movement and resize keys (28)](#herdr-app-pane-focus-movement-and-resize-keys)
+   - [Herdr app pane focus, movement and resize keys (29)](#herdr-app-pane-focus-movement-and-resize-keys)
    - [Herdr app dialogs that open a repository or branch as a new space (18)](#herdr-app-dialogs-that-open-a-repository-or-branch-as-a-new-space)
    - [Herdr app docks, floating terminals and command launchers (21)](#herdr-app-docks-floating-terminals-and-command-launchers)
    - [Herdr app agent restart, resume and session restore (26)](#herdr-app-agent-restart-resume-and-session-restore)
@@ -742,7 +742,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 3. Herdr app mods and panels
 
-*1243 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
+*1244 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1079,7 +1079,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### Herdr app pane focus, movement and resize keys
 
-*28 projects. Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history.*
+*29 projects. Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history.*
 
 | Project | Stars | What it does | Key Actions | Navigation Style | Keybinding Config |
 |---|--:|---|---|---|---|
@@ -1092,7 +1092,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 | [**sahksas/herdr-pane-equalize**](https://github.com/sahksas/herdr-pane-equalize) | 1 | Equalizes widths across all panes in a row via pane.resize when double-clicking within 6px of a header gap while keeping the 30px pane header. | Equalize row widths | Double-click header gap | — |
 | [**dawidope/herdr-nav-history**](https://github.com/dawidope/herdr-nav-history) | 1 | Tracks up to 50 focus steps across panes, tabs, spaces, and Files/Changes panels for mouse/key back-forward and a Ctrl+Shift+H search overlay. | Back/forward + history list | Side buttons + keys + list | keys.json + nav-history.json |
 
-**[All 28 projects →](catalog/03-herdr-app-mods.md#herdr-app-pane-focus-movement-and-resize-keys)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-pane-focus-movement-and-resize-keys)
+**[All 29 projects →](catalog/03-herdr-app-mods.md#herdr-app-pane-focus-movement-and-resize-keys)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-pane-focus-movement-and-resize-keys)
 
 ### Herdr app dialogs that open a repository or branch as a new space
 

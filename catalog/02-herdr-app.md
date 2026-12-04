@@ -745,7 +745,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-m
 | [**iosif2/herdr-claude-resume**](https://github.com/iosif2/herdr-claude-resume) | 0 | Restarts the focused Herdr app agent in place with one key, or every agent with another, resuming the same Claude Code conversation. |
 | [**jordanlyall/herdr-claude-resume**](https://github.com/jordanlyall/herdr-claude-resume) | 0 | Remembers which Claude Code chat ran in each Herdr app pane and types claude --resume into those panes the first time Herdr opens after a Mac restart. |
 | [**arhen/herdr-import**](https://github.com/arhen/herdr-import) | 0 | Imports Herdr TUI workspaces, tabs, and agent sessions into the Herdr app from a dialog, resuming each agent's conversation in place. |
-| [**cofoundy/herdr-familiars**](https://github.com/cofoundy/herdr-familiars) | 0 | Gives a Claude Code session a name and its own Herdr app space, ends its process when its turn is done and leaves a card in its tab. Resumes it there with its whole conversation on a message by name, an alarm, a local webhook or another familiar. |
+| [**cofoundy/herdr-hires**](https://github.com/cofoundy/herdr-hires) | 0 | Gives a Claude Code session a name and its own Herdr app space, ends its process when its turn is done and leaves a card in its tab. Resumes it there with its whole conversation on a message by name, an alarm, a local webhook or another hire. |
 
 ### Herdr app past-session search and history browsers
 

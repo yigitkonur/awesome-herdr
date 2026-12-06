@@ -77,7 +77,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (5)](#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Herdr app mods and panels (1244)](#3-herdr-app-mods-and-panels)
+3. [Herdr app mods and panels (1245)](#3-herdr-app-mods-and-panels)
    - [Herdr app developer workbench suites with Git, PR and file panels (38)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
    - [Herdr app agent inbox, session, quota and workspace suites (29)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
    - [Herdr app small standalone mod packs without layouts (34)](#herdr-app-small-standalone-mod-packs-without-layouts)
@@ -110,7 +110,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
    - [Herdr app chat views for agent terminals (16)](#herdr-app-chat-views-for-agent-terminals)
    - [Herdr app prompt history, turn summaries and agent timelines (12)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
-   - [Herdr app Git sidebar for staging, stashing and branch switching (32)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
+   - [Herdr app Git sidebar for staging, stashing and branch switching (33)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
    - [Herdr app branch-graph overlays with merge and rebase actions (9)](#herdr-app-branch-graph-overlays-with-merge-and-rebase-actions)
    - [Herdr app code-review panes with inline comments and threads (33)](#herdr-app-code-review-panes-with-inline-comments-and-threads)
    - [Herdr app Plannotator, Roborev and plan-review panes (7)](#herdr-app-plannotator-roborev-and-plan-review-panes)
@@ -742,7 +742,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 3. Herdr app mods and panels
 
-*1244 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
+*1245 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1284,7 +1284,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### Herdr app Git sidebar for staging, stashing and branch switching
 
-*32 projects. Sidebars and lazygit launchers for reviewing diffs, staging, committing, stashing, and switching branches in Herdr.*
+*33 projects. Sidebars and lazygit launchers for reviewing diffs, staging, committing, stashing, and switching branches in Herdr.*
 
 | Project | Stars | What it does | VCS & Remotes | Diff Preview | UI & Engine |
 |---|--:|---|---|---|---|
@@ -1296,8 +1296,9 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 | [**o101k/herdr-lazygit**](https://github.com/o101k/herdr-lazygit) | 2 | Adds a top-bar Lazygit toggle next to Files/Changes for persistent per-space and remote-space lazygit panels with saved per-space open state. | Full lazygit TUI; TUI sync | Lazygit TUI diff pane | Lazygit CLI (right panel) |
 | [**arvi/herdr-mod-git-in-changes**](https://github.com/arvi/herdr-mod-git-in-changes) | 2 | Replaces Changes with a cmd-shift-g lazygit-keybound sidebar adding hunk staging, commit graph, GitHub/GitLab PRs, and L lazygit launch. | Commit, branch, push, PRs | Side-by-side; hunk staging | Native JS + lazygit (L) |
 | [**wkruan/herdr-app-perforce**](https://github.com/wkruan/herdr-app-perforce) | 1 | Adds a read-only P4V-style Perforce sidebar next to Changes showing pending changelists, status flags, +/- counts, and have-revision diffs. | Read-only P4 changelists | Vs have rev; inline/wide | Native JS (p4 CLI, r/o) |
+| [**weiyiao/herdr-git**](https://github.com/weiyiao/herdr-git) | 1 | Adds a Git panel on the right of the Herdr app window with a commit graph of the latest 300 commits, per-file diffs and an Ask Claude button that explains a commit. | — | — | — |
 
-**[All 32 projects →](catalog/03-herdr-app-mods.md#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
+**[All 33 projects →](catalog/03-herdr-app-mods.md#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
 
 ### Herdr app branch-graph overlays with merge and rebase actions
 

@@ -160,10 +160,10 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Sidebar agent grouping, attention and approval overlays (9)](#sidebar-agent-grouping-attention-and-approval-overlays)
    - [Automatic tab and workspace namers (6)](#automatic-tab-and-workspace-namers)
    - [Quota, context and system resource monitors (7)](#quota-context-and-system-resource-monitors)
-6. [Apps, clients and installation (158)](#6-apps-clients-and-installation)
+6. [Apps, clients and installation (159)](#6-apps-clients-and-installation)
    - [Native macOS terminal clients (6)](#native-macos-terminal-clients)
    - [Herdr app forks and custom builds (5)](#herdr-app-forks-and-custom-builds)
-   - [Desktop agent-team and chat apps (5)](#desktop-agent-team-and-chat-apps)
+   - [Desktop agent-team and chat apps (6)](#desktop-agent-team-and-chat-apps)
    - [Windows, Linux and cross-platform desktop clients (11)](#windows-linux-and-cross-platform-desktop-clients)
    - [Desktop tray and Linux bar widgets (4)](#desktop-tray-and-linux-bar-widgets)
    - [iPhone and iPad clients (9)](#iphone-and-ipad-clients)
@@ -2031,7 +2031,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 6. Apps, clients and installation
 
-*158 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
+*159 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
 
 **Top 19 in this domain**:
 
@@ -2088,7 +2088,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### Desktop agent-team and chat apps
 
-*5 projects. Desktop clients for managing Herdr agent chats, attention queues, Kanban boards, and team dockets.*
+*6 projects. Desktop clients for managing Herdr agent chats, attention queues, Kanban boards, and team dockets.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -2097,8 +2097,9 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 | [**minchenlee/flockbook**](https://github.com/minchenlee/flockbook) | 75 | Turns Claude, Codex, pi, Antigravity, and Grok tabs into Markdown chats with a Needs-you queue, Overview grid, and a Tailscale mobile page. | Chat, Needs-you, tab cards | macOS, Linux (Herdr mod) | Swift, SwiftUI |
 | [**jjyr/canban**](https://github.com/jjyr/canban) | 42 | Runs Claude, Codex, Cursor, agy, and pi in restart-safe herdr-core PTYs from Kanban cards with Git worktrees, YAML workflows, and diff review. | Kanban, Daily Briefing, PTYs | macOS, Linux, Android | Rust, libghostty-vt, SQLite |
 | [**captjt/wheelhouse**](https://github.com/captjt/wheelhouse) | 3 | Records Claude, Codex, Antigravity, and Pi on Herdr and Rex as signed dockets with phone chat, blind PR reviews, and Linear-triggered builds. | Dockets, inbox, team share | macOS (+ mobile web UI) | Rust, SwiftUI, mobile web |
+| [**donovan-ratefison/toko**](https://github.com/donovan-ratefison/toko) | 2 | Sends cards from a local-first Tauri board to Claude Code, pi, Codex, and other agents in herdr-core (hc) or Herdr 1 terminals, and brings each answer back as a linked reply card. Adds a send queue with Send later, hc machine setup from Settings, and a phone page. | — | — | — |
 
-**[All 5 projects →](catalog/06-apps-and-installation.md#desktop-agent-team-and-chat-apps)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=desktop-agent-team-and-chat-apps)
+**[All 6 projects →](catalog/06-apps-and-installation.md#desktop-agent-team-and-chat-apps)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=desktop-agent-team-and-chat-apps)
 
 ### Windows, Linux and cross-platform desktop clients
 

@@ -36,7 +36,7 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**decocms/chat**](https://github.com/decocms/chat) | 10 | Pairs Herdr workspaces with deco.chat rooms via TypeScript CLI and MCP, opening Claude Code or Codex per room and polling unread messages. |
+| [**decocms/chat**](https://github.com/decocms/chat) | 16 | Pairs Herdr workspaces with deco.chat rooms via TypeScript CLI and MCP, opening Claude Code or Codex per room and polling unread messages. |
 | [**DarkoKuzmanovic/tern-herd**](https://github.com/DarkoKuzmanovic/tern-herd) | 2 | Displays and steers a herdr-core tree of Claude Code and Codex terminals in Tern via a Luau plugin with 4 status filters and an Activity inbox. |
 | [**yjsoon/herdrex-bridge**](https://github.com/yjsoon/herdrex-bridge) | 2 | Maps live herdr-core terminals into titled Rex windows via Python, syncing two-way I/O and resizes with --observe, --once, and --dry-run. |
 | [**M1racleShih/herdr-agent-bridge**](https://github.com/M1racleShih/herdr-agent-bridge) | 1 | Routes Hermes Agent and Grok Bot to Pi and Codex CLI in herdr-core via Python, keeping threads while verifying git diffs and test exit codes. |
@@ -59,14 +59,14 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 |---|--:|---|
 | [**mitkox/dsh-herdr**](https://github.com/mitkox/dsh-herdr) | 24 | Tails DeepSeek Harness v4 zstd JSONL journals read-only, emitting OSC 7501 to herdr-core and writing agents.json for herdr-app. |
 | [**bubbuild/bub-contrib**](https://github.com/bubbuild/bub-contrib) | 19 | Provides the bub-herdr Python monorepo plugin to report bub chat working, idle, done, and error states to herdr-core via OSC 7501. |
-| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 8 | Registers DSH Desktop and web sessions as hc terminals in herdr-core with live status updates and two-way approval prompt sync. |
+| [**Hariketsu/dsh-herdr-bridge**](https://github.com/Hariketsu/dsh-herdr-bridge) | 7 | Registers DSH Desktop and web sessions as hc terminals in herdr-core with live status updates and two-way approval prompt sync. |
 | [**btspoony/dsh-supervision**](https://github.com/btspoony/dsh-supervision) | 4 | Mounts in running dsh web processes to emit OSC 7501 root and child records and accept terminal steering, /approve, and /reject. |
 | [**usrivastava92/herdr-rovo-dev**](https://github.com/usrivastava92/herdr-rovo-dev) | 3 | Detects Rovo CLI and Rovo Dev CLI on macOS and Linux using event hooks and state scans, reporting via pane report-agent and OSC 7501. |
 | [**gillesdandrea/bob-shim**](https://github.com/gillesdandrea/bob-shim) | 3 | Wraps the IBM Bob binary with a shell shim and hooks to emit OSC 7501 states to herdr-core and Rex, plus Herdr launch and resume. |
 | [**jakobbeyer/herdr-kharka**](https://github.com/jakobbeyer/herdr-kharka) | 2 | Syncs local herdr-core events via a Rust daemon into a kharka replica, enriching Claude Code with context_tokens and git branches. |
-| [**essence-s/herdr-status-plugins**](https://github.com/essence-s/herdr-status-plugins) | 1 | Bundles Herdr app status-bridge mods for Kilo Code and Freebuff terminals using OSC 7501. Reports working, done, blocked, and idle lifecycle states to the Agents panel alongside setup scripts. |
+| [**essence-s/herdr-status-plugins**](https://github.com/essence-s/herdr-status-plugins) | 2 | Bundles Herdr app status-bridge mods for Kilo Code and Freebuff terminals using OSC 7501. Reports working, done, blocked, and idle lifecycle states to the Agents panel alongside setup scripts. |
 | [**jond34/herdr-freebuff**](https://github.com/jond34/herdr-freebuff) | 1 | Runs Freebuff inside a Herdr TUI pane on Linux, macOS, and Windows and reports live idle, working, and blocked states to the sidebar. Supports native notifications, agent wait commands, and conversation restore across restarts. |
-| [**netresearch/herdr-bg-activity**](https://github.com/netresearch/herdr-bg-activity) | 0 | Marks idle Claude Code agents that still run monitors or background shells. Includes Herdr app mods and a layout with service links. |
+| [**lufox-digital/herdr-bg-activity**](https://github.com/lufox-digital/herdr-bg-activity) | 0 | Marks idle Claude Code agents that still run monitors or background shells. Includes Herdr app mods and a layout with service links. |
 | [**shu-go/hcstatus**](https://github.com/shu-go/hcstatus) | 0 | Emits OSC 7501 working, blocked, idle, done, and error status sequences from the command line or a reusable Go package, including wrapping arbitrary commands with `hcstatus run`. Updates terminal window titles and optionally renames Herdr app tabs when running inside herdr-core. |
 | [**Torbraw/opencode-herdr-app-bridge**](https://github.com/Torbraw/opencode-herdr-app-bridge) | 0 | Publishes OpenCode tab, session title, activity, and model details to the Herdr app so the sidebar shows them. Clicking a session focuses its OpenCode tab. |
 | [**jspoynor/herdr-hermes-status**](https://github.com/jspoynor/herdr-hermes-status) | 0 | Makes classic Hermes Agent terminal sessions appear in the Herdr app as agents with Working, Idle, or Blocked status through OSC 7501, including over SSH. |
@@ -106,8 +106,8 @@ The full list for domain 4 of [Awesome Herdr](../README.md#4-agent-status-mcp-an
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**kccarlos/herdr-sheepdog**](https://github.com/kccarlos/herdr-sheepdog) | 26 | Links a 340px Herdr panel and TestFlight iPhone app via a Go orchestrator to speak updates and steer Claude Code, Codex, or DeepSeek by voice. |
-| [**LCubero/tehablo**](https://github.com/LCubero/tehablo) | 11 | Speaks offline Spanish TTS alerts on CPU via a Herdr TUI plugin, status-bar mod, Pi extension, and OpenCode plugin, plus remote audio over SSH. |
+| [**kccarlos/herdr-sheepdog**](https://github.com/kccarlos/herdr-sheepdog) | 27 | Links a 340px Herdr panel and TestFlight iPhone app via a Go orchestrator to speak updates and steer Claude Code, Codex, or DeepSeek by voice. |
+| [**LCubero/tehablo**](https://github.com/LCubero/tehablo) | 15 | Speaks offline Spanish TTS alerts on CPU via a Herdr TUI plugin, status-bar mod, Pi extension, and OpenCode plugin, plus remote audio over SSH. |
 | [**shanev/herdr-voice**](https://github.com/shanev/herdr-voice) | 1 | Steers Herdr agents by voice via Hermes or Vux, spawns isolated git worktrees, and ships TUI/herdr-core skills plus a desk-alerts plugin. |
 | [**danieluntiedt/herdr-mods**](https://github.com/danieluntiedt/herdr-mods) | 0 | Plays Age of Empires II Barracks and Siege Workshop sound effects when Herdr agents block or finish. Includes a panel to preview each sound and apply the audio paths to settings.json. |
 | [**2Steaks/herdr-narrator**](https://github.com/2Steaks/herdr-narrator) | 0 | Speaks one-sentence audio summaries aloud via Kokoro or Qwen3-TTS when coding agents in Herdr TUI or Herdr app panes finish, block, or gain focus. Includes a Herdr app overlay mod for replaying lines, muting, and controlling the daemon. |

@@ -51,7 +51,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**lmilojevicc/herdr-splits.nvim**](https://github.com/lmilojevicc/herdr-splits.nvim) | 69 | Bridges Neovim split navigation and smart pane resizing with Herdr terminal panes. |
 | [**odiumuniverse/herdr-smart-nav**](https://github.com/odiumuniverse/herdr-smart-nav) | 4 | Moves between Neovim windows, Herdr TUI panes, tabs and workspaces with directional shortcuts. |
-| [**suderman/edger**](https://github.com/suderman/edger) | 2 | Moves between Herdr panes and Neovim, Emacs or tmux splits with the same alt-hjkl keys. At the edge of a tab or workspace it continues into the neighboring Herdr tab or workspace. |
+| [**suderman/edger**](https://github.com/suderman/edger) | 3 | Moves between Herdr panes and Neovim, Emacs or tmux splits with the same alt-hjkl keys. At the edge of a tab or workspace it continues into the neighboring Herdr tab or workspace. |
 | [**sebcbi1/herdr-edge-nav**](https://github.com/sebcbi1/herdr-edge-nav) | 1 | Unifies directional navigation and resizing across Neovim splits, Herdr panes, tabs, and workspaces. Boundary detection forwards focus to the next surface without changing modes. |
 | [**KoalaVim/herdr-nvim-aware**](https://github.com/KoalaVim/herdr-nvim-aware) | 1 | Routes navigation, split, close, zoom, and scroll shortcuts to Neovim or Herdr TUI according to pane focus. |
 | [**solidsnakedev/herdr-pane-tools**](https://github.com/solidsnakedev/herdr-pane-tools) | 0 | Navigates Neovim windows and Herdr TUI panes and adds directional pane moves and rotation. |
@@ -93,7 +93,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 | [**nwiizo/herdr.nvim**](https://github.com/nwiizo/herdr.nvim) | 6 | Provides a Neovim floating attention board and control surface for persistent Herdr TUI agents across local and saved SSH machines. Supports ephemeral output previews, cross-space terminal attach, resume pickers, and sending files, selections, or LSP diagnostics as agent context. |
 | [**ctbaum/herdr-agents.nvim**](https://github.com/ctbaum/herdr-agents.nvim) | 5 | Runs Claude Code, Codex, and Pi in Herdr TUI sibling panes while preserving Neovim editor integration and agent connections. |
 | [**MomePP/herd.nvim**](https://github.com/MomePP/herd.nvim) | 3 | Uses Neovim as the primary dashboard to launch, monitor, and control background Herdr agent sessions. |
-| [**ctbaum/herdr-deck**](https://github.com/ctbaum/herdr-deck) | 2 | Adds the companion workspace launcher for herdr-agents.nvim: open or resume Claude and Codex in a ready-made Neovim, agent, shell, and lazygit deck. |
+| [**ctbaum/herdr-deck**](https://github.com/ctbaum/herdr-deck) | 3 | Adds the companion workspace launcher for herdr-agents.nvim: open or resume Claude and Codex in a ready-made Neovim, agent, shell, and lazygit deck. |
 | [**jtnovellis/herdr-nvim**](https://github.com/jtnovellis/herdr-nvim) | 1 | Opens a persistent Neovim sidebar per Herdr tab and sends selected code and context to an agent. |
 | [**kremeshnoi/herdr-nvim-sessions**](https://github.com/kremeshnoi/herdr-nvim-sessions) | 0 | Lists every running Neovim session across Herdr TUI workspaces in a sidebar pane. Jumps to an editor with a key or click. |
 
@@ -150,7 +150,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**scott-the-programmer/vscode-devcontainers-herdr**](https://github.com/scott-the-programmer/vscode-devcontainers-herdr) | 16 | Forwards Herdr's Unix socket into VS Code development containers through a loopback TCP bridge, allowing containerized agents to report status and receive commands from the host Herdr instance. |
+| [**scott-the-programmer/vscode-devcontainers-herdr**](https://github.com/scott-the-programmer/vscode-devcontainers-herdr) | 17 | Forwards Herdr's Unix socket into VS Code development containers through a loopback TCP bridge, allowing containerized agents to report status and receive commands from the host Herdr instance. |
 | [**gambtho/herdr-devcontainer**](https://github.com/gambtho/herdr-devcontainer) | 12 | Starts shells and coding agents inside a repository's Dev Container through the official Dev Containers CLI and presents them as normal Herdr panes. |
 | [**mkellerman/herdex**](https://github.com/mkellerman/herdex) | 3 | Displays Herdr TUI workspaces and agent status in VS Code, with a terminal and editor actions. |
 | [**clement-micol/herdr-bridge**](https://github.com/clement-micol/herdr-bridge) | 1 | Bridges from herdr panes to VS Code: attach herdr terminals via vscode:// URIs. |
@@ -165,8 +165,8 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**ImArtisann/zed-herdr**](https://github.com/ImArtisann/zed-herdr) | 37 | Keeps Zed projects synchronized with Herdr workspaces by listening to lifecycle events over the Unix socket. It supports reconnection and full snapshot synchronization after interruptions. |
-| [**ryonakae/zerdr**](https://github.com/ryonakae/zerdr) | 11 | Keeps Herdr TUI workspace focus aligned with the matching Zed checkout and connects Zed terminal threads to Herdr panes. |
+| [**ImArtisann/zed-herdr**](https://github.com/ImArtisann/zed-herdr) | 38 | Keeps Zed projects synchronized with Herdr workspaces by listening to lifecycle events over the Unix socket. It supports reconnection and full snapshot synchronization after interruptions. |
+| [**ryonakae/zerdr**](https://github.com/ryonakae/zerdr) | 13 | Keeps Herdr TUI workspace focus aligned with the matching Zed checkout and connects Zed terminal threads to Herdr panes. |
 | [**dlwr/herdr-zed-follow**](https://github.com/dlwr/herdr-zed-follow) | 1 | Brings the Zed window for the focused workspace forward whenever you switch workspaces in Herdr TUI. |
 | [**surajt02/herdr-here**](https://github.com/surajt02/herdr-here) | 0 | Attaches Herdr TUI to the workspace that owns a directory when Zed opens a terminal thread, and brings that workspace's checkout to the front in Zed through the zed-route plugin. |
 | [**darjss/herdr-zed**](https://github.com/darjss/herdr-zed) | 0 | Opens the focused folder in Zed from the Herdr TUI, using ssh:// remote projects when a remote machine is selected. |
@@ -179,7 +179,7 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**AgriciDaniel/obsidian-herdr**](https://github.com/AgriciDaniel/obsidian-herdr) | 28 | Runs persistent Herdr TUI agent terminals in Obsidian and lets agents make logged, undoable vault edits. |
+| [**AgriciDaniel/obsidian-herdr**](https://github.com/AgriciDaniel/obsidian-herdr) | 29 | Runs persistent Herdr TUI agent terminals in Obsidian and lets agents make logged, undoable vault edits. |
 | [**Daniel-Steinberger/obsidian-herdr**](https://github.com/Daniel-Steinberger/obsidian-herdr) | 2 | Sends the next unchecked Markdown task to an agent in the matching Herdr workspace and marks it complete when the agent finishes. Continuous mode can process an entire checklist. |
 | [**XicuM/herdr-obsidian**](https://github.com/XicuM/herdr-obsidian) | 0 | Runs Herdr inside Obsidian on desktop and mobile with embedded terminal tabs, live agent status, and drag-and-drop file references. Lets agents open vault notes through herdr-bridge. |
 
@@ -189,8 +189,8 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**zenbu-labs/terminal-code · herdr-plugin**](https://github.com/zenbu-labs/terminal-code/tree/main/herdr-plugin) | 2,295 | Adds an action that opens terminal-code, a VS Code-style editor for the terminal, in a split to the right of the focused pane in Herdr TUI. The plugin installs the tode binary when it builds. |
-| [**eugenioenko/ttt · herdr-plugin**](https://github.com/eugenioenko/ttt/tree/main/herdr-plugin) | 1,199 | Opens TTT Editor in a Herdr TUI pane for editing files in the active worktree. |
+| [**zenbu-labs/terminal-code · herdr-plugin**](https://github.com/zenbu-labs/terminal-code/tree/main/herdr-plugin) | 2,314 | Adds an action that opens terminal-code, a VS Code-style editor for the terminal, in a split to the right of the focused pane in Herdr TUI. The plugin installs the tode binary when it builds. |
+| [**eugenioenko/ttt · herdr-plugin**](https://github.com/eugenioenko/ttt/tree/main/herdr-plugin) | 1,242 | Opens TTT Editor in a Herdr TUI pane for editing files in the active worktree. |
 | [**vonzelle-vzt/herdr-edit**](https://github.com/vonzelle-vzt/herdr-edit) | 3 | Edits code in a Herdr TUI pane with language-server diagnostics, completion, navigation, and companion panel integration. |
 | [**AbhijithAnirudhan2907/herdr-sidebar**](https://github.com/AbhijithAnirudhan2907/herdr-sidebar) | 0 | A fork of herdr-sidebar that adds an editor inside the pane, including save, syntax highlighting, undo and redo, and find and replace. |
 
@@ -201,8 +201,8 @@ Herdr v1 (TUI) projects for domain 4, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**roman/herdr.el**](https://github.com/roman/herdr.el) | 7 | Provides an Emacs porcelain interface for managing Herdr workspaces and agent sessions. |
+| [**baongoc124/emacs-herdr**](https://github.com/baongoc124/emacs-herdr) | 4 | Runs the Herdr TUI in an Emacs Ghostel buffer and adds agent switching, project launches, and code dispatch. |
 | [**ionrock/ghostherd**](https://github.com/ionrock/ghostherd) | 3 | Manages Herdr agent terminals from Emacs through ghostel. |
-| [**baongoc124/emacs-herdr**](https://github.com/baongoc124/emacs-herdr) | 3 | Runs the Herdr TUI in an Emacs Ghostel buffer and adds agent switching, project launches, and code dispatch. |
 | [**eddof13/herdr.el**](https://github.com/eddof13/herdr.el) | 0 | Controls Herdr from Emacs while hosting Herdr's terminal sessions inside Emacs through ghostel. |
 | [**Yukaii/herdr-kakoune-popup**](https://github.com/Yukaii/herdr-kakoune-popup) | 0 | Runs Kakoune terminal commands in native Herdr popups. |
 | [**Yukaii/herdr.kak**](https://github.com/Yukaii/herdr.kak) | 0 | Controls Herdr panes, tabs, focus, and popups from Kakoune. |

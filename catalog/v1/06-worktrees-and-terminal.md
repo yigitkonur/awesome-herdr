@@ -25,10 +25,10 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 - [tuicr, revdiff and lumen review launchers (7)](#tuicr-revdiff-and-lumen-review-launchers)
 - [Pull request, stacked-diff and plan review sessions (10)](#pull-request-stacked-diff-and-plan-review-sessions)
 - [Source-control panels with staging and commits (8)](#source-control-panels-with-staging-and-commits)
-- [lazygit, gitui and other Git TUI launchers (8)](#lazygit-gitui-and-other-git-tui-launchers)
+- [lazygit, gitui and other Git TUI launchers (7)](#lazygit-gitui-and-other-git-tui-launchers)
 - [Git graph and commit history panes (4)](#git-graph-and-commit-history-panes)
 - [Git branch and dirty-file counts in the sidebar (10)](#git-branch-and-dirty-file-counts-in-the-sidebar)
-- [Pull request and CI status tokens on workspaces (25)](#pull-request-and-ci-status-tokens-on-workspaces)
+- [Pull request and CI status tokens on workspaces (24)](#pull-request-and-ci-status-tokens-on-workspaces)
 - [Pull request, issue and spec boards (15)](#pull-request-issue-and-spec-boards)
 - [CI check and build run panes (4)](#ci-check-and-build-run-panes)
 - [Test and build runners that report back to agents (5)](#test-and-build-runners-that-report-back-to-agents)
@@ -50,12 +50,12 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 - [Pane equalizers and auto-resize (9)](#pane-equalizers-and-auto-resize)
 - [Focus-driven resizing, zen width and smart splits (9)](#focus-driven-resizing-zen-width-and-smart-splits)
 - [tmux-style layout presets and tiling layouts (13)](#tmux-style-layout-presets-and-tiling-layouts)
-- [Swap, rotate and rearrange panes in a tab (7)](#swap-rotate-and-rearrange-panes-in-a-tab)
+- [Swap, rotate and rearrange panes in a tab (5)](#swap-rotate-and-rearrange-panes-in-a-tab)
 - [Pane grids and visual layout editors (3)](#pane-grids-and-visual-layout-editors)
 - [Live tiled overviews of all panes (5)](#live-tiled-overviews-of-all-panes)
 - [Broadcast input to several panes (7)](#broadcast-input-to-several-panes)
-- [Scratch shells and floating popup terminals (11)](#scratch-shells-and-floating-popup-terminals)
-- [Confirm-before-close prompts (6)](#confirm-before-close-prompts)
+- [Scratch shells and floating popup terminals (10)](#scratch-shells-and-floating-popup-terminals)
+- [Confirm-before-close prompts (5)](#confirm-before-close-prompts)
 - [Which-key menus and keybinding cheat sheets (15)](#which-key-menus-and-keybinding-cheat-sheets)
 - [Keymap presets that mimic tmux, Chrome and Hyprland (7)](#keymap-presets-that-mimic-tmux-chrome-and-hyprland)
 - [Repeatable keys, key modes and extra keybindable actions (5)](#repeatable-keys-key-modes-and-extra-keybindable-actions)
@@ -87,7 +87,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 - [Tab icons, emoji and codename labels (7)](#tab-icons-emoji-and-codename-labels)
 - [Pane border labels and agent aliases (7)](#pane-border-labels-and-agent-aliases)
 - [Outer terminal and window title sync (11)](#outer-terminal-and-window-title-sync)
-- [Herdr TUI subscription quota gauges in the sidebar (21)](#herdr-tui-subscription-quota-gauges-in-the-sidebar)
+- [Herdr TUI subscription quota gauges in the sidebar (20)](#herdr-tui-subscription-quota-gauges-in-the-sidebar)
 - [Herdr TUI subscription quota in the tab bar (11)](#herdr-tui-subscription-quota-in-the-tab-bar)
 - [Herdr TUI quota popups and dashboard panes (18)](#herdr-tui-quota-popups-and-dashboard-panes)
 - [Herdr TUI quota trackers that compare several accounts and profiles (6)](#herdr-tui-quota-trackers-that-compare-several-accounts-and-profiles)
@@ -119,7 +119,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 ## 6. Worktrees and terminal experience
 
-*1059 projects. Git worktree automation, terminal navigation, status displays, HUDs, and developer environment tools.*
+*1052 projects. Git worktree automation, terminal navigation, status displays, HUDs, and developer environment tools.*
 
 ### Plugin collections you install one by one
 
@@ -129,7 +129,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**ogulcancelik/herdr-plugin-examples**](https://github.com/ogulcancelik/herdr-plugin-examples) | 22 | Shows standalone Herdr TUI plugin examples for Telegram notifications, development layouts, GitHub link previews, and Rust release checks. |
 | [**choplin/herdr-plugins**](https://github.com/choplin/herdr-plugins) | 10 | Collects Herdr TUI plugins for agent metadata, agent navigation, text selection, repository identity, and pane splitting as Git submodules. |
-| [**JJLiebig/herdr-plugins**](https://github.com/JJLiebig/herdr-plugins) | 7 | Collects Herdr TUI plugins for GitHub status, cache timing, worktree discovery, agent dispatch and Stream Deck controls. |
+| [**JJLiebig/herdr-plugins**](https://github.com/JJLiebig/herdr-plugins) | 8 | Collects Herdr TUI plugins for GitHub status, cache timing, worktree discovery, agent dispatch and Stream Deck controls. |
 | [**vonzelle-vzt/herdr-extensions**](https://github.com/vonzelle-vzt/herdr-extensions) | 7 | Installs a complete 13-panel developer environment inside Herdr for diagnostics, language-server completion, tests, and in-terminal agent diff review. |
 | [**klinter007/herdr-macos-plugins**](https://github.com/klinter007/herdr-macos-plugins) | 3 | Collects macOS Herdr TUI plugins for opening files, keeping the computer awake, monitoring resources and managing Jev sessions. |
 | [**peteretelej/herdr-plugins**](https://github.com/peteretelej/herdr-plugins) | 2 | Collects four Herdr TUI plugins, each installable on its own: agent-tab-name for topic-based tab names, notify for Telegram alerts, opencode-cost-tokens, and herdr-fleet for dispatching consultation workers as panes. |
@@ -169,8 +169,8 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | [**JanTvrdik/herdr-command-palette**](https://github.com/JanTvrdik/herdr-command-palette) | 47 | Opens an fzf overlay containing every action from every installed plugin. It preserves the originating workspace directory, runs the selected action, and removes the temporary overlay afterward. |
 | [**vjeantet/herdr-palette**](https://github.com/vjeantet/herdr-palette) | 21 | Combines Herdr's built-in operations, every installed plugin's actions, user-defined commands, and reusable prompts in one fuzzy Rust/Ratatui palette. It preserves the originating pane context and asks for inputs, selections, or confirmation when an operation needs them. |
 | [**mmjang/herdr-omni**](https://github.com/mmjang/herdr-omni) | 14 | Searches Herdr TUI workspaces, actions, and live or saved Claude and Codex sessions, including conversation contents. |
-| [**ramarivera/herdr-palette**](https://github.com/ramarivera/herdr-palette) | 12 | A Rust and Ratatui fuzzy command palette for Herdr workspaces. |
-| [**enekos/herdr-quick-actions**](https://github.com/enekos/herdr-quick-actions) | 9 | Opens an fzf picker for native Herdr TUI actions and jump targets, showing the configured shortcut for each action. |
+| [**ramarivera/herdr-palette**](https://github.com/ramarivera/herdr-palette) | 13 | A Rust and Ratatui fuzzy command palette for Herdr workspaces. |
+| [**enekos/herdr-quick-actions**](https://github.com/enekos/herdr-quick-actions) | 10 | Opens an fzf picker for native Herdr TUI actions and jump targets, showing the configured shortcut for each action. |
 | [**cesarferreira/herdr-palette**](https://github.com/cesarferreira/herdr-palette) | 5 | Finds and runs Herdr TUI actions in a popup while showing their effective shortcuts. |
 | [**hota911/herdr-command-palette**](https://github.com/hota911/herdr-command-palette) | 3 | Opens an fzf popup for Herdr TUI workspace, tab, pane, agent, and configuration commands. |
 | [**vika2603/herdr-palette**](https://github.com/vika2603/herdr-palette) | 3 | Searches Herdr TUI commands, plugin actions, configured scripts, and open panes from a popup. |
@@ -216,9 +216,9 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**OndrejDrapalik/worktree-management-skills**](https://github.com/OndrejDrapalik/worktree-management-skills) | 5 | Creates, opens, removes, and sweeps Git worktrees using a CLI and agent skills with Herdr or tmux. |
-| [**jal-co/pi-herdr-worktree**](https://github.com/jal-co/pi-herdr-worktree) | 2 | Lets Pi list, create, open, and remove Herdr TUI worktrees with project hooks and optional file links. |
 | [**jsutter909/corral**](https://github.com/jsutter909/corral) | 2 | Creates isolated Git worktrees and Herdr TUI workspaces for parallel coding agents, with commands to start and clean up sessions. |
 | [**mcuste/pi-herdr-worktree**](https://github.com/mcuste/pi-herdr-worktree) | 2 | Gives Pi and Oh My Pi a typed tool for managing Herdr TUI worktree workspaces. |
+| [**jal-co/pi-herdr-worktree**](https://github.com/jal-co/pi-herdr-worktree) | 1 | Lets Pi list, create, open, and remove Herdr TUI worktrees with project hooks and optional file links. |
 | [**danieljvdm/herdr-composer**](https://github.com/danieljvdm/herdr-composer) | 1 | Composes coding tasks with screenshots and agent settings, then launches them in a new worktree or an existing checkout’s Herdr TUI tab. |
 | [**adamazad/remuda**](https://github.com/adamazad/remuda) | 0 | Creates a Git worktree, starts a Claude session in a Herdr TUI pane, and sends it a task. |
 | [**danielv14/herdr-treehouse**](https://github.com/danielv14/herdr-treehouse) | 0 | Creates Git worktrees as Herdr tabs, applies repository-specific setup, and starts a coding agent. |
@@ -272,14 +272,14 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**devashish2203/herdr-worktrunk**](https://github.com/devashish2203/herdr-worktrunk) | 197 | Creates, switches, merges, and removes Git worktrees with Worktrunk from Herdr TUI, using Worktrunk lifecycle hooks and an interactive branch picker. |
+| [**devashish2203/herdr-worktrunk**](https://github.com/devashish2203/herdr-worktrunk) | 198 | Creates, switches, merges, and removes Git worktrees with Worktrunk from Herdr TUI, using Worktrunk lifecycle hooks and an interactive branch picker. |
 | [**ditwrd/herdr-remote-worktrunk**](https://github.com/ditwrd/herdr-remote-worktrunk) | 4 | Pulls remote branches, pull requests, and issues into Herdr TUI workspaces through Worktrunk. |
 | [**disintegrator/trunkr**](https://github.com/disintegrator/trunkr) | 2 | Connects Worktrunk worktree operations to persistent Herdr workspaces so creation, switching, and cleanup remain synchronized. |
 | [**mattarau/wt-herdr**](https://github.com/mattarau/wt-herdr) | 2 | Keeps Worktrunk worktrees and Herdr workspaces synchronized. Workspace creation, removal, and focus follow Worktrunk changes, with health checks, dry runs, and lifecycle notifications. |
 | [**tjg184/herdr-worktree**](https://github.com/tjg184/herdr-worktree) | 1 | Connects Worktrunk hooks and native Git worktree operations to Herdr workspaces and tabs, including dependency installation and environment propagation for newly created checkouts. |
 | [**gregorgebhardt/worktrunk-herdr.zsh**](https://github.com/gregorgebhardt/worktrunk-herdr.zsh) | 1 | Opens Worktrunk worktrees as Herdr TUI spaces through Zsh commands. |
+| [**marcusjihansson/worktrunk-tui**](https://github.com/marcusjihansson/worktrunk-tui) | 1 | Shows a TUI dashboard of worktrunk worktrees for watching agents work, and installs as a Herdr TUI plugin. |
 | [**danieljvdm/herdr-worktrunk**](https://github.com/danieljvdm/herdr-worktrunk) | 0 | Integrates Worktrunk worktree management with Herdr as a plugin. |
-| [**marcusjihansson/worktrunk-tui**](https://github.com/marcusjihansson/worktrunk-tui) | 0 | Shows a TUI dashboard of worktrunk worktrees for watching agents work, and installs as a Herdr TUI plugin. |
 | [**owpac/herdr-worktrunk**](https://github.com/owpac/herdr-worktrunk) | 0 | Gives each task a worktrunk git worktree and its own Herdr workspace, and removes both when the pull request ends. Includes a popup picker and a cleaner for leftovers. |
 
 ### Browsers and listers for existing worktrees
@@ -334,7 +334,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | [**lamngockhuong/herdr-worktree-setup**](https://github.com/lamngockhuong/herdr-worktree-setup) | 7 | Prepares new Herdr TUI worktrees by copying ignored configuration files, linking shared directories and running optional setup commands. |
 | [**tanshio/herdr-worktreeinclude**](https://github.com/tanshio/herdr-worktreeinclude) | 5 | Copies gitignored environment and configuration files into new worktrees from standard `.worktreeinclude` patterns when Herdr reports creation. |
 | [**jlimas/herdr-worktree-seed**](https://github.com/jlimas/herdr-worktree-seed) | 4 | Seeds new Node.js worktrees with copy-on-write `node_modules` and project dotfiles, reducing duplicated storage and setup time for temporary agent branches. |
-| [**eightHundreds/herdr-worktreeinclude**](https://github.com/eightHundreds/herdr-worktreeinclude) | 3 | Copies gitignored files selected by `.worktreeinclude` into new Herdr worktrees. |
+| [**eightHundreds/herdr-worktreeinclude**](https://github.com/eightHundreds/herdr-worktreeinclude) | 4 | Copies gitignored files selected by `.worktreeinclude` into new Herdr worktrees. |
 | [**crexi/herdr-worktree-copy**](https://github.com/crexi/herdr-worktree-copy) | 2 | Reads a `.worktree-copy` manifest when Herdr creates a worktree and copies environment files or symlinks shared directories from the main checkout. |
 | [**zerodice0/herdr-plugin-worktree-bootstrap**](https://github.com/zerodice0/herdr-plugin-worktree-bootstrap) | 2 | Copies ignored local configuration, environment files, and credentials into new worktrees and runs required setup commands so agent panes can start working immediately. |
 | [**serhii-chernenko/herdr-worktreeinclude**](https://github.com/serhii-chernenko/herdr-worktreeinclude) | 1 | Supports custom worktree target locations and copies files matched by `.worktreeinclude`, following Claude CLI behavior for local environment setup. |
@@ -462,11 +462,11 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**persiyanov/herdr-reviewr**](https://github.com/persiyanov/herdr-reviewr) | 1,036 | Opens an interactive diff review interface for inspecting agent changes and sending review feedback. |
+| [**persiyanov/herdr-reviewr**](https://github.com/persiyanov/herdr-reviewr) | 1,053 | Opens an interactive diff review interface for inspecting agent changes and sending review feedback. |
+| [**quantk/herdr-review**](https://github.com/quantk/herdr-review) | 4 | Opens the agent's working-tree diff in a split or tab, supports line comments, and drafts the notes into the source agent's prompt without submitting them. It runs on Bun or Node without external diff tools. |
 | [**VilfredSikker/easy-review · tools/herdr-easy-review**](https://github.com/VilfredSikker/easy-review/tree/main/tools/herdr-easy-review) | 3 | Opens Easy Review in Herdr TUI tabs for branch diffs or GitHub pull requests, including automatically for new worktrees. |
 | [**cell-observatory/oak-observatory**](https://github.com/cell-observatory/oak-observatory) | 3 | Runs a terminal review app with a Herdr TUI backend to inspect agent sessions and keep or undo individual edits. |
-| [**quantk/herdr-review**](https://github.com/quantk/herdr-review) | 3 | Opens the agent's working-tree diff in a split or tab, supports line comments, and drafts the notes into the source agent's prompt without submitting them. It runs on Bun or Node without external diff tools. |
-| [**Jenish-Shobhit/codeMap**](https://github.com/Jenish-Shobhit/codeMap) | 1 | Opens a popup over the agent pane that shows your code as a map and flowcharts. Reviews what coding agents changed in context. |
+| [**Jenish-Shobhit/codeMap**](https://github.com/Jenish-Shobhit/codeMap) | 2 | Opens a popup over the agent pane that shows your code as a map and flowcharts. Reviews what coding agents changed in context. |
 | [**aleslanger/herdr-strays**](https://github.com/aleslanger/herdr-strays) | 1 | Shows live changed files across Herdr TUI workspaces, opens diffs, and sends follow-up prompts to Claude. |
 | [**baotran01/herdr-agent-diff**](https://github.com/baotran01/herdr-agent-diff) | 1 | Shows Git changes and source files in a read-only Herdr TUI review pane. |
 | [**chasereyn/Vincent**](https://github.com/chasereyn/Vincent) | 1 | Reviews and edits agent-written code in a mouse-first terminal client. |
@@ -520,7 +520,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**osolmaz/ghzinga**](https://github.com/osolmaz/ghzinga) | 89 | Opens a GitHub issue or pull request in a terminal interface with review and comment actions from Herdr TUI links. |
-| [**plannotator/herdr-plannotator**](https://github.com/plannotator/herdr-plannotator) | 31 | Embeds Plannotator plan reviews in a dedicated Herdr browser pane so plans can be annotated, discussed, and approved beside active coding sessions. |
+| [**plannotator/herdr-plannotator**](https://github.com/plannotator/herdr-plannotator) | 32 | Embeds Plannotator plan reviews in a dedicated Herdr browser pane so plans can be annotated, discussed, and approved beside active coding sessions. |
 | [**elKei24/herdr-co-review**](https://github.com/elKei24/herdr-co-review) | 3 | Opens a split-screen pull-request review in Herdr TUI so a person can inspect agent findings against code and approve comments for posting. |
 | [**andschneider/roboherd**](https://github.com/andschneider/roboherd) | 1 | Integrates roborev into Herdr TUI to show review status, start reviews, and inspect or comment on completed reviews. |
 | [**mbillz/shep**](https://github.com/mbillz/shep) | 1 | Auto-launches principal-engineer PR reviews in herdr when you're tagged as a reviewer. |
@@ -547,16 +547,15 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 ### lazygit, gitui and other Git TUI launchers
 
-*8 projects. Plugins that open lazygit, gitui, gitty or a repo list in a Herdr split, popup or sidebar.*
+*7 projects. Plugins that open lazygit, gitui, gitty or a repo list in a Herdr split, popup or sidebar.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**Crokily/herdr-lazygit**](https://github.com/Crokily/herdr-lazygit) | 48 | Runs lazygit in a Herdr sidebar with shortcuts for opening, expanding, and staging changes, plus AI-assisted commit-message generation from the pending diff. |
-| [**VedangP57/gitty · herdr-plugin**](https://github.com/VedangP57/gitty/tree/main/herdr-plugin) | 17 | Opens the gitty Git TUI in a Herdr TUI popup for the focused pane repository. |
+| [**VedangP57/gitty · herdr-plugin**](https://github.com/VedangP57/gitty/tree/main/herdr-plugin) | 18 | Opens the gitty Git TUI in a Herdr TUI popup for the focused pane repository. |
 | [**JacquesvanWyk/herdr-lazygit**](https://github.com/JacquesvanWyk/herdr-lazygit) | 4 | Opens lazygit in a Herdr split or tab and intelligently opens, focuses, or closes it based on the current state, while preserving orientation and working directory. |
 | [**tareqmlx/herdr-lazygit-viewer**](https://github.com/tareqmlx/herdr-lazygit-viewer) | 2 | Opens lazygit at the files, branches, commits, or stash panel, in whichever Herdr surface suits the moment. |
 | [**Shi1xin/herdr-gitui**](https://github.com/Shi1xin/herdr-gitui) | 1 | Opens GitUI in a worktree-aware Herdr TUI sidebar pane with toggle and focus controls. |
-| [**chriopter/lazyherd**](https://github.com/chriopter/lazyherd) | 1 | Lists every Git repo in one directory with changes and ahead or behind counts, and opens the selected repo in lazygit beside it in a Herdr TUI tab. Adds a cross-repo changes timeline. |
 | [**alexeyco/herdr-git**](https://github.com/alexeyco/herdr-git) | 0 | Opens gitui or lazygit in a Herdr pane and reports to the agent what you changed after you quit. Detects which Git TUI is installed. |
 | [**beomjungil/herdr-lazygit-overlay**](https://github.com/beomjungil/herdr-lazygit-overlay) | 0 | Opens lazygit as an overlay using the focused pane's working directory, then restores the previous focus and zoom state when lazygit exits. |
 
@@ -566,7 +565,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**allient/git-graph-tui · integrations/herdr**](https://github.com/allient/git-graph-tui/tree/main/integrations/herdr) | 11 | Opens an interactive Git graph in a Herdr TUI tab to inspect commits and run Git operations with context menus. |
+| [**allient/git-graph-tui · integrations/herdr**](https://github.com/allient/git-graph-tui/tree/main/integrations/herdr) | 12 | Opens an interactive Git graph in a Herdr TUI tab to inspect commits and run Git operations with context menus. |
 | [**ExLuna-rs/herdr-git-tree**](https://github.com/ExLuna-rs/herdr-git-tree) | 2 | Shows an interactive git graph with colored branch lanes, live diffs and branch management in a Herdr pane. |
 | [**sjlee06/herdr-git-graph**](https://github.com/sjlee06/herdr-git-graph) | 2 | Shows a read-only Git branch and commit graph in the Herdr TUI sidebar. Expands commits to changed files and opens diffs, with a full view for branch filtering. |
 | [**jorge-huxley/herdr-git-graph**](https://github.com/jorge-huxley/herdr-git-graph) | 1 | Shows a read-only Git commit graph with filters, search, and diffs in a Herdr TUI pane. |
@@ -590,7 +589,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 ### Pull request and CI status tokens on workspaces
 
-*25 projects. Sidebar tokens and rows that show each branch pull request or merge request, review state and CI result.*
+*24 projects. Sidebar tokens and rows that show each branch pull request or merge request, review state and CI result.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -611,7 +610,6 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | [**woshahua/herdr-github-pr**](https://github.com/woshahua/herdr-github-pr) | 1 | Syncs GitHub PR status, checks, reviews, and comments. |
 | [**anthonykimm/herdr-pr-status**](https://github.com/anthonykimm/herdr-pr-status) | 0 | Shows each workspace's GitHub PR number, review state, and CI status as Herdr TUI sidebar tokens, refreshed every 60 seconds through gh. |
 | [**bonkey/herdr-pr-emoji**](https://github.com/bonkey/herdr-pr-emoji) | 0 | Shows pull request state on Herdr sidebar rows using emoji. |
-| [**firew0rks/herdr-ci-tokens**](https://github.com/firew0rks/herdr-ci-tokens) | 0 | Shows pull-request, CI, and review state for every worktree in the Herdr sidebar. |
 | [**hermanvulkers/herdr-pr-status-plugin**](https://github.com/hermanvulkers/herdr-pr-status-plugin) | 0 | Shows each worktree's PR approvals, CI status, and mergeability as colored sidebar tokens. |
 | [**shimonacarvalho/herdr-github-status**](https://github.com/shimonacarvalho/herdr-github-status) | 0 | Shows each Herdr TUI agent pane’s Git branch and repository or pull-request status in the sidebar. |
 | [**H3xept/git-shepherd**](https://github.com/H3xept/git-shepherd) | 0 | Shows draft, open, merged, or closed pull request status beside each Herdr space. |
@@ -626,10 +624,11 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**FlorisKr/herdr-openspec**](https://github.com/FlorisKr/herdr-openspec) | 35 | Shows OpenSpec change and task progress in the Herdr TUI sidebar and opens proposals, designs, and specs in a change browser. |
+| [**FlorisKr/herdr-openspec**](https://github.com/FlorisKr/herdr-openspec) | 36 | Shows OpenSpec change and task progress in the Herdr TUI sidebar and opens proposals, designs, and specs in a change browser. |
 | [**cdowell09/herdr-pr-board**](https://github.com/cdowell09/herdr-pr-board) | 4 | Combines open pull requests from several repositories and shows CI, review, and branch state beside agent workspaces. |
 | [**tferreira/herdr-pr-ops**](https://github.com/tferreira/herdr-pr-ops) | 2 | Shows your pull requests and review requests on one board in a popup over your panes, grouped by state and repo. One key starts a coding agent in its own Herdr pane to review, re-check or ship a PR. |
 | [**jakekroon/herdr-pr-tracker**](https://github.com/jakekroon/herdr-pr-tracker) | 2 | Shows authored pull requests and requests awaiting review in a Herdr TUI widget, with an optional branch PR sidebar token. |
+| [**optioni/herdr-openspec**](https://github.com/optioni/herdr-openspec) | 2 | Shows a read-only OpenSpec dashboard in a Herdr TUI pane with changes, their artifacts and task progress. Sits beside your agents. |
 | [**yelsed/herdr-pr**](https://github.com/yelsed/herdr-pr) | 1 | Provides a Todo of the pull requests waiting on you, in a herdr pane. Reads everything through the gh CLI. |
 | [**nolvane/herdr-git-panel**](https://github.com/nolvane/herdr-git-panel) | 1 | Lists GitLab merge requests and GitHub pull requests in a Herdr pane, grouped as yours, to review and all open. Uses the installed glab and gh. |
 | [**sebassdc/herdr-agent-prs**](https://github.com/sebassdc/herdr-agent-prs) | 1 | Docks a strip above an agent pane listing every pull request the agent opened or pushed to across repos, with live CI, review, and merge state. |
@@ -639,7 +638,6 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | [**NaturaAurum/herdr-gh-view**](https://github.com/NaturaAurum/herdr-gh-view) | 0 | Opens a right-side panel with the focused branch's GitHub pull request, stack, CI checks, and unresolved review comments. |
 | [**juninaba/herdr-pr-preview**](https://github.com/juninaba/herdr-pr-preview) | 0 | Opens a Herdr split showing the current branch’s GitHub pull request and CI checks. |
 | [**panuhorsmalahti/herdr-command-center**](https://github.com/panuhorsmalahti/herdr-command-center) | 0 | Opens a Herdr TUI pane that lists your open pull requests with their checks, review state, and merge conflicts marked. |
-| [**optioni/herdr-openspec**](https://github.com/optioni/herdr-openspec) | 0 | Shows a read-only OpenSpec dashboard in a Herdr TUI pane with changes, their artifacts and task progress. Sits beside your agents. |
 | [**cupsadarius/herdr-pr-glance**](https://github.com/cupsadarius/herdr-pr-glance) | 0 | Provides the current branch's pull request, CI checks, reviews and stack at a glance. |
 
 ### CI check and build run panes
@@ -671,12 +669,12 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**smarzban/herdr-file-viewer**](https://github.com/smarzban/herdr-file-viewer) | 727 | Opens a read-only file viewer in a Herdr TUI split with Git status, diffs, Markdown, and source previews. |
-| [**alexarthurs/herdr-sidebar**](https://github.com/alexarthurs/herdr-sidebar) | 565 | Opens a dockable file explorer and source-control panel with previews and AI-drafted commit messages in Herdr TUI. |
+| [**smarzban/herdr-file-viewer**](https://github.com/smarzban/herdr-file-viewer) | 731 | Opens a read-only file viewer in a Herdr TUI split with Git status, diffs, Markdown, and source previews. |
+| [**alexarthurs/herdr-sidebar**](https://github.com/alexarthurs/herdr-sidebar) | 568 | Opens a dockable file explorer and source-control panel with previews and AI-drafted commit messages in Herdr TUI. |
 | [**thuanlm215/advanced-herdr-file-viewer**](https://github.com/thuanlm215/advanced-herdr-file-viewer) | 11 | Opens a Git-aware file viewer in Herdr TUI with workspace search, previews, file icons, and actions for opening workspaces and panes. |
 | [**azizuysal/herdr-workbench**](https://github.com/azizuysal/herdr-workbench) | 9 | Opens a Herdr TUI sidebar with file browsing, text search, Git status, and previews. |
 | [**ismaelosuna7824/herdr-file-viewer**](https://github.com/ismaelosuna7824/herdr-file-viewer) | 7 | Browses files, views code, and manages Git from a keyboard-driven Herdr pane. |
-| [**jomarmontuya/herdr-file-viewer**](https://github.com/jomarmontuya/herdr-file-viewer) | 1 | Adds a right-side Herdr TUI file tree with expandable folders, file tabs, and a source-control list. |
+| [**jomarmontuya/herdr-file-viewer**](https://github.com/jomarmontuya/herdr-file-viewer) | 2 | Adds a right-side Herdr TUI file tree with expandable folders, file tabs, and a source-control list. |
 | [**aclima01/herdr-edit-windows**](https://github.com/aclima01/herdr-edit-windows) | 1 | Opens a Windows text editor in a Herdr split with a directory tree, syntax highlighting, and an uncommitted-diff tab. |
 | [**gcaudan/herdr-explorer**](https://github.com/gcaudan/herdr-explorer) | 1 | Adds a VS Code-style file explorer, preview, diff, and source-control panes beside your agents. Review notes on diff lines go into the agent's prompt, and the agent can open `file:line` in the preview through a bundled skill. |
 | [**saborrie/grove**](https://github.com/saborrie/grove) | 1 | Shows a file tree pinned to one root with live code and image previews in a single Herdr pane. Draws images through Herdr's pane graphics API. |
@@ -755,7 +753,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**slara/terminal-markdown-renderer**](https://github.com/slara/terminal-markdown-renderer) | 21 | Opens rendered Markdown in a terminal browser from a Herdr TUI plugin. |
+| [**slara/terminal-markdown-renderer**](https://github.com/slara/terminal-markdown-renderer) | 22 | Opens rendered Markdown in a terminal browser from a Herdr TUI plugin. |
 | [**arvindparmar-me/herdr-markdown-viewer**](https://github.com/arvindparmar-me/herdr-markdown-viewer) | 4 | Previews a selected Markdown file path in a right-hand Herdr split through a single shortcut. |
 | [**Trolzie/herdr-wherewasi**](https://github.com/Trolzie/herdr-wherewasi) | 3 | Shows a live rendered Markdown plan beside Herdr TUI agents and follows the focused repository or worktree. |
 | [**Freddy-system/file-editor-viewer**](https://github.com/Freddy-system/file-editor-viewer) | 1 | Views and edits files in a Herdr pane, rendering Markdown with Mermaid, Graphviz, and LaTeX, highlighting source code, and showing images. Also runs standalone as the fev command. |
@@ -799,7 +797,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**zenbu-labs/terminal-browser · herdr-plugin**](https://github.com/zenbu-labs/terminal-browser/tree/main/herdr-plugin) | 5,150 | Opens a terminal browser beside a Herdr TUI pane and supports agent-driven browser interaction. |
+| [**zenbu-labs/terminal-browser · herdr-plugin**](https://github.com/zenbu-labs/terminal-browser/tree/main/herdr-plugin) | 5,240 | Opens a terminal browser beside a Herdr TUI pane and supports agent-driven browser interaction. |
 | [**StructuPath/herdr-browser**](https://github.com/StructuPath/herdr-browser) | 34 | Opens a drivable Chromium browser in a Herdr pane for agent automation and manual inspection. |
 | [**g00rek/browsr**](https://github.com/g00rek/browsr) | 2 | Keeps a dedicated Chromium tab group for each Herdr workspace so the browser follows the workspace you switch to. Agents in a pane open pages in their own workspace group, and a Herdr panel shows what the browser is doing; Linux only. |
 | [**salamituns/herdr-browser**](https://github.com/salamituns/herdr-browser) | 2 | Shows the Chrome that Claude Code, Codex, Cursor, Droid or Antigravity drive through chrome-devtools-mcp or Playwright MCP in a Herdr pane beside the agent. You can click and type into the same page, and agents keep their existing browser tools. |
@@ -909,7 +907,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**shibayu36/herdr-equalize-panes**](https://github.com/shibayu36/herdr-equalize-panes) | 13 | Automatically equalizes Herdr TUI panes after splits and closures, with an optional manual action. |
+| [**shibayu36/herdr-equalize-panes**](https://github.com/shibayu36/herdr-equalize-panes) | 14 | Automatically equalizes Herdr TUI panes after splits and closures, with an optional manual action. |
 | [**jeph/herdr-pane-balancer**](https://github.com/jeph/herdr-pane-balancer) | 4 | Automatically retile and equalizes Herdr panes whenever a pane is created, closed, or exits. |
 | [**markhuot/herdr-equalize-splits**](https://github.com/markhuot/herdr-equalize-splits) | 4 | Balances all split dimensions in the current tab with one shortcut, equalizing panes by rows or columns after manual resizing or new splits. |
 | [**devoc09/herdr-equalize-vsplit**](https://github.com/devoc09/herdr-equalize-vsplit) | 3 | Splits the active pane vertically and immediately equalizes all column widths through Herdr's layout API. |
@@ -957,17 +955,15 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 ### Swap, rotate and rearrange panes in a tab
 
-*7 projects. Plugins that swap, rotate, join, re-split and tile the panes of the current tab without restarting them.*
+*5 projects. Plugins that swap, rotate, join, re-split and tile the panes of the current tab without restarting them.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**osamahbeig/herdr-pane-mover**](https://github.com/osamahbeig/herdr-pane-mover) | 14 | Moves, re-splits, and swaps Herdr panes through a clickable overlay. |
 | [**crierr/herdr-arrange**](https://github.com/crierr/herdr-arrange) | 10 | Rearranges Herdr TUI panes from a popup, including swaps, resizing, layouts, and transfers between tabs. |
 | [**Hon-Lu/herdr-pane-shift**](https://github.com/Hon-Lu/herdr-pane-shift) | 3 | Rearranges Herdr TUI panes with keyboard shortcuts to swap, rotate, move, or break them into tabs. |
-| [**geshido/herdr-column-layout**](https://github.com/geshido/herdr-column-layout) | 2 | Moves and arranges Herdr TUI panes in keyboard-driven columns without restarting processes. |
+| [**geshido/herdr-column-layout**](https://github.com/geshido/herdr-column-layout) | 1 | Moves and arranges Herdr TUI panes in keyboard-driven columns without restarting processes. |
 | [**y4le/herdr-mark**](https://github.com/y4le/herdr-mark) | 1 | Marks a pane in Herdr TUI, then joins it beside another pane or swaps the two, like tmux select-pane -m with join-pane and swap-pane. |
 | [**atm028/herdr-panes**](https://github.com/atm028/herdr-panes) | 0 | Swaps the active Herdr TUI pane with its neighbor, rotates panes, and applies tmux-style layouts such as even-horizontal, main-vertical, tiled, and golden-ratio from a popup picker. |
-| [**macintacos/herdr-reshape**](https://github.com/macintacos/herdr-reshape) | 0 | Moves the focused pane around its tab and arranges panes into an even grid. |
 
 ### Pane grids and visual layout editors
 
@@ -1007,7 +1003,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 ### Scratch shells and floating popup terminals
 
-*11 projects. Toggleable scratch panes and floating shells that keep state without changing the tiled layout.*
+*10 projects. Toggleable scratch panes and floating shells that keep state without changing the tiled layout.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1016,7 +1012,6 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | [**AkashJana18/herdr-scratch**](https://github.com/AkashJana18/herdr-scratch) | 7 | Maintains persistent scratch panes that can be shown or hidden without losing shell, note, or REPL state. Scratch areas may be global, workspace-specific, or directory-specific. |
 | [**meerzulee/herdr-float**](https://github.com/meerzulee/herdr-float) | 3 | Opens a floating shell for the current Herdr TUI space with Option-F or Alt-F, using Herdr's native popup placement so the tiled layout stays visible. Keeps one persistent shell session per space. |
 | [**jeromychu23/herdr-popupx**](https://github.com/jeromychu23/herdr-popupx) | 3 | Adds persistent floating terminal popups that can be toggled from any workspace without changing the tiled layout or losing scratchpad state. |
-| [**macintacos/herdr-scratch**](https://github.com/macintacos/herdr-scratch) | 1 | Provides a toggleable scratch shell popup for Herdr backed by tmux state preservation. |
 | [**iancharters/herdr-drawer**](https://github.com/iancharters/herdr-drawer) | 1 | Toggles a persistent multi-pane bottom terminal drawer in Herdr TUI with Ctrl+/ from Neovim or any pane. Keeps sibling panes unzoomed and visible. |
 | [**shadowfax92/herdr-scratch**](https://github.com/shadowfax92/herdr-scratch) | 1 | Gives each Herdr pane a persistent scratch overlay backed by a private tmux session, keeping notes, REPLs, and side commands tied to that pane. |
 | [**RooseveltAdvisors/herdr-floax-adapter**](https://github.com/RooseveltAdvisors/herdr-floax-adapter) | 0 | Provides tmux-floax-inspired retained floating scratch shell for Herdr. |
@@ -1025,14 +1020,13 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 ### Confirm-before-close prompts
 
-*6 projects. Plugins that ask for confirmation before closing a pane or tab, often only when something is still running.*
+*5 projects. Plugins that ask for confirmation before closing a pane or tab, often only when something is still running.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**poweroutlet2/herdr-confirm-close-pane**](https://github.com/poweroutlet2/herdr-confirm-close-pane) | 3 | Provides a herdr plugin that asks for confirmation before closing a pane, like tmux's prefix+x confirm-before. |
 | [**asumaran/asconfirmclose**](https://github.com/asumaran/asconfirmclose) | 1 | Closes an idle Herdr TUI pane immediately but asks for confirmation when a foreground process is running. |
 | [**RodrigoEspinosa/herdr-safe-close**](https://github.com/RodrigoEspinosa/herdr-safe-close) | 1 | Closes a Herdr TUI tab or pane right away when only idle shells run, and asks in a popup when an agent, dev server, or editor is still running. |
-| [**cheunglok97/close-guard**](https://github.com/cheunglok97/close-guard) | 0 | Asks for confirmation before closing a Herdr TUI tab or pane. |
 | [**dartyuhov/herdr-safe-close**](https://github.com/dartyuhov/herdr-safe-close) | 0 | Asks for confirmation before closing a Herdr TUI tab and restores the most recently closed tab. |
 | [**tajdien/herdr-confirm-close**](https://github.com/tajdien/herdr-confirm-close) | 0 | Requires confirmation before closing a Herdr pane or tab, reducing accidental termination of long-running agent work. |
 
@@ -1285,7 +1279,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**kriuchkov/herdr-scope**](https://github.com/kriuchkov/herdr-scope) | 11 | Shows Herdr TUI agent state in a project-grouped sidebar and jumps to agents waiting for input. |
+| [**kriuchkov/herdr-scope**](https://github.com/kriuchkov/herdr-scope) | 12 | Shows Herdr TUI agent state in a project-grouped sidebar and jumps to agents waiting for input. |
 | [**C0R0NELL/herdr-agents-sidebar**](https://github.com/C0R0NELL/herdr-agents-sidebar) | 1 | Adds grouped and priority layouts with per-mode colors to the native Herdr TUI Agents sidebar, with machine and project headings. Needs Linux and Python 3.11. |
 | [**albertocoletta/herdr-groups**](https://github.com/albertocoletta/herdr-groups) | 1 | Groups the Herdr TUI Agents panel by git repo with a header per group. Puts worktree agents under their main repo and non-git agents under their folder name. |
 | [**Sighthesia/herdr-parallel-sessions-display**](https://github.com/Sighthesia/herdr-parallel-sessions-display) | 0 | Lists parallel OpenCode, Codex, and Claude Code sessions in the Herdr TUI Agents sidebar, grouped by working directory. |
@@ -1404,13 +1398,13 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | [**panuhorsmalahti/herdr-space-topic**](https://github.com/panuhorsmalahti/herdr-space-topic) | 3 | Renames Herdr TUI spaces to match the active topic of their primary agent pane. |
 | [**ryanlewis/herdr-workspace-renamer**](https://github.com/ryanlewis/herdr-workspace-renamer) | 3 | Copies agent session names onto the corresponding Herdr workspace labels. |
 | [**toyamarinyon/herdr-thread-to-tab**](https://github.com/toyamarinyon/herdr-thread-to-tab) | 2 | Renames single-pane tabs from Claude Code or Codex thread titles through background session updates and the Herdr socket API. |
+| [**pauiglesias7/herdr-agent-workspace-names**](https://github.com/pauiglesias7/herdr-agent-workspace-names) | 2 | Names each Herdr TUI workspace after the session title of the coding agent inside it. Manual renames always win. |
 | [**ProjectAJ14/herdr-claude-title**](https://github.com/ProjectAJ14/herdr-claude-title) | 1 | Names Herdr TUI tabs, panes, and workspace rows after the work in them, and has Claude write each Claude Code session title through claude -p. |
 | [**ajaykumarMohite/herdr-agent-tab-titles**](https://github.com/ajaykumarMohite/herdr-agent-tab-titles) | 1 | Renames each Herdr TUI tab to the task its coding agent reports in the terminal title. Includes a Claude Code hook installer. |
 | [**oronbz/herdr-claude-tab-rename**](https://github.com/oronbz/herdr-claude-tab-rename) | 1 | Renames each Herdr TUI tab after the title of the Claude Code session in it, following /rename and auto titles. Tabs you named by hand keep their names. |
 | [**tmn73/herdr-claude-tab-title**](https://github.com/tmn73/herdr-claude-tab-title) | 1 | Uses Claude Code session events to replace generic Herdr tab numbers with active task descriptions. |
 | [**nengqi/herdr-session-sync**](https://github.com/nengqi/herdr-session-sync) | 1 | Synchronizes Claude Code and Codex session names across Herdr pane labels, terminal titles, and compatible mobile views. |
 | [**winoooops/herdr-agent-title-sync**](https://github.com/winoooops/herdr-agent-title-sync) | 1 | Synchronizes pane titles with active Claude Code, Codex, Kimi Code, and OpenCode sessions as their tasks or roles change. |
-| [**pauiglesias7/herdr-agent-workspace-names**](https://github.com/pauiglesias7/herdr-agent-workspace-names) | 1 | Names each Herdr TUI workspace after the session title of the coding agent inside it. Manual renames always win. |
 | [**Ivotter/herdr-tab-session-name-sync**](https://github.com/Ivotter/herdr-tab-session-name-sync) | 0 | Synchronizes agent session names with Herdr tab and pane titles. |
 | [**Tomyail/herdr-auto-agent-rename**](https://github.com/Tomyail/herdr-auto-agent-rename) | 0 | Mirrors Herdr TUI tab labels onto the agent rows in the sidebar, including CJK and mixed-case names. Works one way from tab to sidebar, so it pairs with tab auto-naming plugins. |
 | [**chappse6/herdr-agent-title**](https://github.com/chappse6/herdr-agent-title) | 0 | Labels Herdr TUI agent panes with the agent and its task title on the pane border and sidebar, in any language. Includes a Claude Code and Codex skill to pin titles. |
@@ -1453,7 +1447,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**qu8n/herdr-automatic-rename**](https://github.com/qu8n/herdr-automatic-rename) | 208 | Renames tabs from the active foreground process and icon, and prefixes workspaces, tabs, and agents with numbers 1 through 9 for quick visual and keyboard selection. |
+| [**qu8n/herdr-automatic-rename**](https://github.com/qu8n/herdr-automatic-rename) | 209 | Renames tabs from the active foreground process and icon, and prefixes workspaces, tabs, and agents with numbers 1 through 9 for quick visual and keyboard selection. |
 | [**aarsh21/herdr-tab-title**](https://github.com/aarsh21/herdr-tab-title) | 7 | Provides automatic tmux-style tab titles for Herdr. |
 | [**Angel-O/herdr-labels**](https://github.com/Angel-O/herdr-labels) | 3 | Numbers Herdr TUI tabs and names eligible tabs after their foreground processes while preserving manual labels. |
 | [**davidolrik/herdr-titles**](https://github.com/davidolrik/herdr-titles) | 2 | Builds tab and terminal-window titles from foreground processes, agent session names, and workspace status counts using HCL templates. Shell hooks support Bash, Zsh, and Fish, and manual tab names are preserved. |
@@ -1495,7 +1489,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | [**Only-Moon/herdr-nerd-font-tab-name-windows**](https://github.com/Only-Moon/herdr-nerd-font-tab-name-windows) | 2 | Adds contextual Nerd Font icons to tab titles based on directory, project type, or running tool, with support for Windows, macOS, and Linux. |
 | [**dvoets/herdr-tagr**](https://github.com/dvoets/herdr-tagr) | 2 | Replaces Herdr tab titles with an icon for the running app, the current folder and the git branch. Handles remote directories from the ssh title and ships a default config. |
 | [**gwenwindflower/heraldr**](https://github.com/gwenwindflower/heraldr) | 2 | Labels Herdr TUI tabs with the foreground program and an icon, and adds jump numbers, repository, and worktree tokens to sidebar rows. Manual tab names always win. |
-| [**hotnugs/herdr-emoji-time**](https://github.com/hotnugs/herdr-emoji-time) | 1 | Adds emoji to Herdr TUI space, agent, and tab names to make them easier to identify. |
+| [**hotnugs/herdr-emoji-time**](https://github.com/hotnugs/herdr-emoji-time) | 2 | Adds emoji to Herdr TUI space, agent, and tab names to make them easier to identify. |
 | [**barrychen38/herdr-assemble**](https://github.com/barrychen38/herdr-assemble) | 0 | Renames new Herdr TUI spaces and auto-numbered tabs with Marvel-hero codenames instead of numbers, leaving tabs you named yourself alone. |
 | [**yuhgo/herdr-tab-marker**](https://github.com/yuhgo/herdr-tab-marker) | 0 | Automatically adds a task-based title and repository-specific emoji to Claude Code and Codex tabs in Herdr. |
 
@@ -1519,7 +1513,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**rjyo/herdr-window-title-sync**](https://github.com/rjyo/herdr-window-title-sync) | 39 | Writes workspace, tab, and agent context to the outer terminal title. It uses pane metadata and status first, then falls back to recent prompts in local Claude Code or Codex session files. |
+| [**rjyo/herdr-window-title-sync**](https://github.com/rjyo/herdr-window-title-sync) | 40 | Writes workspace, tab, and agent context to the outer terminal title. It uses pane metadata and status first, then falls back to recent prompts in local Claude Code or Codex session files. |
 | [**wjarka/herdr-ghostty-tab-title**](https://github.com/wjarka/herdr-ghostty-tab-title) | 6 | Writes color-coded counts of working, blocked, done, and idle Herdr agents into Ghostty tab titles. |
 | [**aclima01/herdr-powershell-title-sync**](https://github.com/aclima01/herdr-powershell-title-sync) | 3 | Updates a Windows PowerShell terminal title from the focused Herdr workspace and agent state using native console escapes and event listeners. |
 | [**GladioFeng/herdr-ghostty-title-bridge**](https://github.com/GladioFeng/herdr-ghostty-title-bridge) | 0 | Synchronizes Herdr TUI agent names and states to Ghostty tab titles with a socket watcher. |
@@ -1533,17 +1527,16 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 ### Herdr TUI subscription quota gauges in the sidebar
 
-*21 projects. Sidebar rows that show five-hour and weekly rate-limit gauges for each agent or workspace.*
+*20 projects. Sidebar rows that show five-hour and weekly rate-limit gauges for each agent or workspace.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**levi-qiao/herdr-agent-usage**](https://github.com/levi-qiao/herdr-agent-usage) | 167 | Shows model, context and subscription quota for coding agents in the Herdr TUI agent sidebar. |
+| [**levi-qiao/herdr-agent-usage**](https://github.com/levi-qiao/herdr-agent-usage) | 169 | Shows model, context and subscription quota for coding agents in the Herdr TUI agent sidebar. |
 | [**pinkpixel-dev/quota · herdr-plugin**](https://github.com/pinkpixel-dev/quota/tree/main/herdr-plugin) | 39 | Shows per-pane AI provider usage in the Herdr TUI sidebar for accounts such as Claude Code and Codex. |
 | [**oszypczy/herdr-claude-usage**](https://github.com/oszypczy/herdr-claude-usage) | 5 | Shows the focused Claude agent’s context, five-hour usage, and seven-day usage bars in the Herdr TUI sidebar. |
 | [**Totopo27/hudr2**](https://github.com/Totopo27/hudr2) | 4 | Shows OpenCode and Pi agent context, usage, and repository information in a Herdr TUI sidebar. |
 | [**alejodelosrios/herdr-claude-usage**](https://github.com/alejodelosrios/herdr-claude-usage) | 3 | Shows live Claude plan usage for both the current session and the weekly limit in the Herdr sidebar. It reads Claude Code's own authentication and status data rather than estimating usage. |
 | [**PurrlyDigital/subscription-watcher**](https://github.com/PurrlyDigital/subscription-watcher) | 1 | Shows remaining Claude Code and Codex allowance in the Herdr TUI sidebar, refreshed hourly and themed to match. Read-only. |
-| [**agnostk/herdr-ai-usagebar**](https://github.com/agnostk/herdr-ai-usagebar) | 1 | Shows plan usage from ai-usagebar for Claude, Codex, Copilot, and other agents in the Herdr TUI sidebar. Each agent row shows its own plan and each workspace row sums its agents. |
 | [**jordanhawkes/herdr-metrics**](https://github.com/jordanhawkes/herdr-metrics) | 1 | Shows context occupancy, session tokens, and available account limits for Claude Code, Codex, and TraeX in the Herdr sidebar. |
 | [**DongHyunnn/ai-share-usage-herdr**](https://github.com/DongHyunnn/ai-share-usage-herdr) | 0 | Shows shared Codex account quota and an individual share in the Herdr TUI sidebar. |
 | [**EdTheBearded/herdr-usage**](https://github.com/EdTheBearded/herdr-usage) | 0 | Shows usage-limit gauges from OAuth logins in the Herdr TUI Agents sidebar, using numbers the provider reports rather than local estimates. |
@@ -1608,7 +1601,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**quaywin/agys**](https://github.com/quaywin/agys) | 11 | Isolates Antigravity account profiles in Herdr TUI panes and shows profile, context, and quota telemetry in the sidebar. |
+| [**quaywin/agys**](https://github.com/quaywin/agys) | 12 | Isolates Antigravity account profiles in Herdr TUI panes and shows profile, context, and quota telemetry in the sidebar. |
 | [**iamhouser/herdr-claude-usage-multi**](https://github.com/iamhouser/herdr-claude-usage-multi) | 2 | Adds session and weekly Claude rate-limit gauges, color thresholds, and unblock countdowns to workspace rows. It supports several accounts by matching pane directories to profile folders without using tokens. |
 | [**terry-li-hm/herdr-model-lanes**](https://github.com/terry-li-hm/herdr-model-lanes) | 0 | Shows Codex and Claude Max subscription capacity in a Herdr workspace row and supports quota-aware agent lanes. |
 | [**quinnjr/herdr-claude-profile**](https://github.com/quinnjr/herdr-claude-profile) | 0 | Manages and switches `claude-profile` profiles from a Herdr overlay palette. |
@@ -1634,7 +1627,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**fkiene/llmtrim-herdr**](https://github.com/fkiene/llmtrim-herdr) | 62 | Activates the llmtrim compression proxy in new Herdr workspaces, shows savings badges in pane rows, and opens llmtrim's dashboard in a split. It also warns when a pane did not inherit the proxy settings. |
-| [**Davidcreador/herdr-token-dashboard**](https://github.com/Davidcreador/herdr-token-dashboard) | 29 | Shows live token use and costs for Pi, OpenCode, Claude Code, and Codex in Herdr TUI, with completion notifications. |
+| [**Davidcreador/herdr-token-dashboard**](https://github.com/Davidcreador/herdr-token-dashboard) | 30 | Shows live token use and costs for Pi, OpenCode, Claude Code, and Codex in Herdr TUI, with completion notifications. |
 | [**hamidi-dev/herdr-opentab**](https://github.com/hamidi-dev/herdr-opentab) | 3 | Shows live per-agent AI spend from OpenTab in the Herdr sidebar. |
 | [**yuuta1219/herdr-gekiatsu-plugin**](https://github.com/yuuta1219/herdr-gekiatsu-plugin) | 3 | Tracks Claude Code token use with a pachislot-style counter, jackpot animations, and daily resets inside Herdr. |
 | [**nordz0r/herdr-opencodex**](https://github.com/nordz0r/herdr-opencodex) | 2 | Adds two plugins for OpenCodex users: a popup with token spend and estimated cost, and a sidebar panel with model, context and remaining 5h and 7d quota. README is in Russian with an English version. |
@@ -1672,9 +1665,9 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**getpipher/herdr-sysmon**](https://github.com/getpipher/herdr-sysmon) | 9 | Adds CPU, memory, battery, network, and disk measurements to Herdr sidebar tokens, with configurable refresh intervals and macOS-focused probes. |
-| [**thewtex/herdr-mem-cpu-load**](https://github.com/thewtex/herdr-mem-cpu-load) | 3 | Displays CPU, memory, and load averages in the Herdr TUI workspace sidebar or prints a tmux-compatible status line. |
+| [**thewtex/herdr-mem-cpu-load**](https://github.com/thewtex/herdr-mem-cpu-load) | 4 | Displays CPU, memory, and load averages in the Herdr TUI workspace sidebar or prints a tmux-compatible status line. |
+| [**jeffarese/herdr-stats**](https://github.com/jeffarese/herdr-stats) | 2 | Shows live CPU, memory, disk, temperature, GPU, power, and network stats in the Herdr TUI tab bar as braille graphs and gauges. |
 | [**gosuwtf/herdr-machine-memory**](https://github.com/gosuwtf/herdr-machine-memory) | 1 | Shows memory usage in the Herdr TUI tab bar for the local machine and every machine connected over SSH. |
-| [**jeffarese/herdr-stats**](https://github.com/jeffarese/herdr-stats) | 1 | Shows live CPU, memory, disk, temperature, GPU, power, and network stats in the Herdr TUI tab bar as braille graphs and gauges. |
 | [**oki2a24/herdr-mac-activity-monitor**](https://github.com/oki2a24/herdr-mac-activity-monitor) | 1 | Shows macOS memory use and battery level in a Herdr TUI popup and updates the window title. |
 | [**morphysh/herdr-battery**](https://github.com/morphysh/herdr-battery) | 0 | Shows battery, CPU, and memory widgets in the Herdr tab bar with a details popup. Reads Linux sysfs and has no dependencies. |
 | [**jrswab/herdr-status**](https://github.com/jrswab/herdr-status) | 0 | Displays live Linux machine status, including CPU, memory, load, date, and time, in a Herdr TUI pane. |
@@ -1765,7 +1758,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**furkankly/zoetrope · herdr-plugin**](https://github.com/furkankly/zoetrope/tree/main/herdr-plugin) | 1,220 | Shows Claude Code and Codex sessions as live flow graphs and opens the view beside a Herdr TUI pane. |
+| [**furkankly/zoetrope · herdr-plugin**](https://github.com/furkankly/zoetrope/tree/main/herdr-plugin) | 1,232 | Shows Claude Code and Codex sessions as live flow graphs and opens the view beside a Herdr TUI pane. |
 | [**blavka/agents-tree**](https://github.com/blavka/agents-tree) | 4 | Shows coding-agent sessions and nested subagents as a live Herdr TUI overlay with model, context, and status. |
 | [**m16khb-org/herdr-agents-graph**](https://github.com/m16khb-org/herdr-agents-graph) | 2 | Shows a live graph of the focused agent pane's session: main agent, spawned subagents, current tools, and failures. Reads Claude Code, Codex, and omp sessions. |
 | [**silencechung/herdr-subagent-watch**](https://github.com/silencechung/herdr-subagent-watch) | 1 | Watches Claude Code sub agents live in a popup viewer and a sidebar tree in Herdr TUI. Reads Claude Code transcripts and needs only Node.js. |
@@ -1831,7 +1824,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**plannotator/herdr-annotate**](https://github.com/plannotator/herdr-annotate) | 809 | Annotates terminal text, reviews documents and agent replies in Herdr, and returns feedback directly to the running agent. |
+| [**plannotator/herdr-annotate**](https://github.com/plannotator/herdr-annotate) | 822 | Annotates terminal text, reviews documents and agent replies in Herdr, and returns feedback directly to the running agent. |
 | [**JonasBaeumer/herdr-file-annotator**](https://github.com/JonasBaeumer/herdr-file-annotator) | 65 | Adds in-editor file annotations for reviewing code while working with agents in Herdr. |
 | [**jagzmz/herdr-annotations**](https://github.com/jagzmz/herdr-annotations) | 5 | Attaches local annotations to selected terminal text and groups them into reusable collections. Line-specific notes can be combined into one feedback prompt for an agent. |
 | [**worldnine/akapen**](https://github.com/worldnine/akapen) | 4 | Enables line-by-line commenting on rendered Markdown documents in a TUI and sends review notes back to agents. |
@@ -1931,7 +1924,7 @@ Herdr v1 (TUI) projects for domain 6, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**RodrigoEspinosa/herdr-agent-panes**](https://github.com/RodrigoEspinosa/herdr-agent-panes) | 1 | Sends agents' dev servers and watchers to visible Herdr panes, reusing a pane already running the same command. Ships as a Herdr plugin and Claude Code hook. |
-| [**chmouel/herdr-taskr**](https://github.com/chmouel/herdr-taskr) | 0 | Picks and runs Just, Make, Taskfile, npm, and Cargo tasks from a fuzzy finder and sends failing output to the agent. |
+| [**chmouel/herdr-taskr**](https://github.com/chmouel/herdr-taskr) | 1 | Picks and runs Just, Make, Taskfile, npm, and Cargo tasks from a fuzzy finder and sends failing output to the agent. |
 | [**dmytr0x/herdr-task-picker**](https://github.com/dmytr0x/herdr-task-picker) | 0 | Adds a Herdr plugin that fuzzy-searches and runs built-in or custom go-task commands in the focused workspace. |
 | [**massdo/herdr-npm**](https://github.com/massdo/herdr-npm) | 0 | Lists npm and pnpm scripts for the current package or workspace in a Herdr TUI sidebar column, with search and one-key run in script tabs. |
 | [**marvinosswald/herdr-run**](https://github.com/marvinosswald/herdr-run) | 0 | Discovers project run commands such as pnpm run dev from config files and runs the chosen or default one in a new Herdr TUI tab. |

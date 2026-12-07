@@ -1,7 +1,7 @@
 # Awesome Herdr v1 (Herdr TUI)
 
 > [!NOTE]
-> This archived index holds **2883 projects in 326 subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)** or search active v2 tools in the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)**.
+> This archived index holds **2868 projects in 326 subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)** or search active v2 tools in the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)**.
 
 ## Official Herdr v1 Links
 
@@ -11,14 +11,14 @@
 
 ## Domains and Subcategories
 
-### 1. [Run and orchestrate agents (531)](01-run-and-orchestrate.md)
+### 1. [Run and orchestrate agents (527)](01-run-and-orchestrate.md)
 
 - [Official Herdr v1 projects and skill (2)](01-run-and-orchestrate.md#official-herdr-v1-projects-and-skill)
 - [Skills that teach agents to operate Herdr (6)](01-run-and-orchestrate.md#skills-that-teach-agents-to-operate-herdr)
 - [Orchestration skills for lead agents (24)](01-run-and-orchestrate.md#orchestration-skills-for-lead-agents)
 - [Lead-agent coordinators with worker tabs (26)](01-run-and-orchestrate.md#lead-agent-coordinators-with-worker-tabs)
 - [Fleet control planes and CLI harnesses (36)](01-run-and-orchestrate.md#fleet-control-planes-and-cli-harnesses)
-- [Role-based agent teams with planners and reviewers (26)](01-run-and-orchestrate.md#role-based-agent-teams-with-planners-and-reviewers)
+- [Role-based agent teams with planners and reviewers (25)](01-run-and-orchestrate.md#role-based-agent-teams-with-planners-and-reviewers)
 - [Agent team definitions and role profiles (9)](01-run-and-orchestrate.md#agent-team-definitions-and-role-profiles)
 - [Swarm orchestrators for parallel agent waves (6)](01-run-and-orchestrate.md#swarm-orchestrators-for-parallel-agent-waves)
 - [Live panes for native Claude Code, Codex and OpenCode subagents (8)](01-run-and-orchestrate.md#live-panes-for-native-claude-code-codex-and-opencode-subagents)
@@ -32,7 +32,7 @@
 - [Side panels with worktree, PR and diff cards per agent (5)](01-run-and-orchestrate.md#side-panels-with-worktree-pr-and-diff-cards-per-agent)
 - [Durable mailboxes and message queues for agents (12)](01-run-and-orchestrate.md#durable-mailboxes-and-message-queues-for-agents)
 - [Peer messaging, mentions and relays between agent panes (11)](01-run-and-orchestrate.md#peer-messaging-mentions-and-relays-between-agent-panes)
-- [Shared chat rooms and group channels for agent teams (8)](01-run-and-orchestrate.md#shared-chat-rooms-and-group-channels-for-agent-teams)
+- [Shared chat rooms and group channels for agent teams (7)](01-run-and-orchestrate.md#shared-chat-rooms-and-group-channels-for-agent-teams)
 - [Agent networks and meshes across machines and people (6)](01-run-and-orchestrate.md#agent-networks-and-meshes-across-machines-and-people)
 - [Human-decision queues for blocked agents (5)](01-run-and-orchestrate.md#human-decision-queues-for-blocked-agents)
 - [Second-opinion reviewers in a split pane (9)](01-run-and-orchestrate.md#second-opinion-reviewers-in-a-split-pane)
@@ -59,14 +59,14 @@
 - [Usage-limit auto-resume and retry (9)](01-run-and-orchestrate.md#usage-limit-auto-resume-and-retry)
 - [Claude Code and Codex login switchers and auth monitors (9)](01-run-and-orchestrate.md#claude-code-and-codex-login-switchers-and-auth-monitors)
 - [Context compaction and agent memory (4)](01-run-and-orchestrate.md#context-compaction-and-agent-memory)
-- [Pi subagent tools that return results to the parent session (20)](01-run-and-orchestrate.md#pi-subagent-tools-that-return-results-to-the-parent-session)
+- [Pi subagent tools that return results to the parent session (19)](01-run-and-orchestrate.md#pi-subagent-tools-that-return-results-to-the-parent-session)
 - [Pi foremen and crews that coordinate and supervise several workers (20)](01-run-and-orchestrate.md#pi-foremen-and-crews-that-coordinate-and-supervise-several-workers)
 - [Pi planner, coder and reviewer teams (11)](01-run-and-orchestrate.md#pi-planner-coder-and-reviewer-teams)
 - [Pi extensions that control Herdr (9)](01-run-and-orchestrate.md#pi-extensions-that-control-herdr)
 - [Pi sidebars, trees and subagent viewers (4)](01-run-and-orchestrate.md#pi-sidebars-trees-and-subagent-viewers)
-- [Oh My Pi orchestration and viewers (9)](01-run-and-orchestrate.md#oh-my-pi-orchestration-and-viewers)
+- [Oh My Pi orchestration and viewers (8)](01-run-and-orchestrate.md#oh-my-pi-orchestration-and-viewers)
 
-### 3. [Connect through MCP and the socket API (289)](03-mcp-and-socket-api.md)
+### 3. [Connect through MCP and the socket API (288)](03-mcp-and-socket-api.md)
 
 - [MCP servers for controlling Herdr panes and agents (10)](03-mcp-and-socket-api.md#mcp-servers-for-controlling-herdr-panes-and-agents)
 - [MCP bridges for ChatGPT, Claude Desktop and web assistants (1)](03-mcp-and-socket-api.md#mcp-bridges-for-chatgpt-claude-desktop-and-web-assistants)
@@ -80,7 +80,7 @@
 - [DeepSeek Harness and Reasonix integrations (12)](03-mcp-and-socket-api.md#deepseek-harness-and-reasonix-integrations)
 - [Pi and Oh My Pi status reporters (8)](03-mcp-and-socket-api.md#pi-and-oh-my-pi-status-reporters)
 - [Hermes Agent status reporters and Claude Code bridges (3)](03-mcp-and-socket-api.md#hermes-agent-status-reporters-and-claude-code-bridges)
-- [Hermes Agent workflows, kanban and bot networks (9)](03-mcp-and-socket-api.md#hermes-agent-workflows-kanban-and-bot-networks)
+- [Hermes Agent workflows, kanban and bot networks (8)](03-mcp-and-socket-api.md#hermes-agent-workflows-kanban-and-bot-networks)
 - [Command Code, Cline and Freebuff status reporters (4)](03-mcp-and-socket-api.md#command-code-cline-and-freebuff-status-reporters)
 - [TraeX, MiMo Code, CodeBuddy, ZCode and MiniMax status reporters (7)](03-mcp-and-socket-api.md#traex-mimo-code-codebuddy-zcode-and-minimax-status-reporters)
 - [Mistral Vibe and Goose status reporters (5)](03-mcp-and-socket-api.md#mistral-vibe-and-goose-status-reporters)
@@ -133,7 +133,7 @@
 - [REPLs and task runners from the editor (4)](04-editors.md#repls-and-task-runners-from-the-editor)
 - [Dotfiles, starter kits and editor-plus-Herdr environments (6)](04-editors.md#dotfiles-starter-kits-and-editor-plus-herdr-environments)
 
-### 5. [Switch and restore sessions (313)](05-sessions.md)
+### 5. [Switch and restore sessions (311)](05-sessions.md)
 
 - [Fuzzy jump pickers for workspaces, tabs and agents (15)](05-sessions.md#fuzzy-jump-pickers-for-workspaces-tabs-and-agents)
 - [Tree and preview navigators for workspaces and panes (9)](05-sessions.md#tree-and-preview-navigators-for-workspaces-and-panes)
@@ -162,18 +162,18 @@
 - [tmuxinator-style project launchers (6)](05-sessions.md#tmuxinator-style-project-launchers)
 - [Saved layout snapshots and screen grids (4)](05-sessions.md#saved-layout-snapshots-and-screen-grids)
 - [Full workspace save and restore after restart (7)](05-sessions.md#full-workspace-save-and-restore-after-restart)
-- [Pane command relaunchers after restart (7)](05-sessions.md#pane-command-relaunchers-after-restart)
+- [Pane command relaunchers after restart (6)](05-sessions.md#pane-command-relaunchers-after-restart)
 - [Agent auto-resume after a server restart (12)](05-sessions.md#agent-auto-resume-after-a-server-restart)
 - [Idle agent parking and hibernation (13)](05-sessions.md#idle-agent-parking-and-hibernation)
 - [Stale and idle agent cleanup (5)](05-sessions.md#stale-and-idle-agent-cleanup)
-- [Workspace stash, suspend and archive (8)](05-sessions.md#workspace-stash-suspend-and-archive)
+- [Workspace stash, suspend and archive (7)](05-sessions.md#workspace-stash-suspend-and-archive)
 - [Undo close and reopen closed panes (6)](05-sessions.md#undo-close-and-reopen-closed-panes)
 - [Fork Claude Code, Codex and OpenCode conversations into a new pane (10)](05-sessions.md#fork-claude-code-codex-and-opencode-conversations-into-a-new-pane)
 - [Pi side conversations and session forks (8)](05-sessions.md#pi-side-conversations-and-session-forks)
 - [Moving sessions and workspaces to another machine or app (4)](05-sessions.md#moving-sessions-and-workspaces-to-another-machine-or-app)
 - [Crash-proof and always-on sessions (4)](05-sessions.md#crash-proof-and-always-on-sessions)
 
-### 6. [Worktrees and terminal experience (1059)](06-worktrees-and-terminal.md)
+### 6. [Worktrees and terminal experience (1052)](06-worktrees-and-terminal.md)
 
 - [Plugin collections you install one by one (32)](06-worktrees-and-terminal.md#plugin-collections-you-install-one-by-one)
 - [Fuzzy command palettes for Herdr actions and plugins (24)](06-worktrees-and-terminal.md#fuzzy-command-palettes-for-herdr-actions-and-plugins)
@@ -198,10 +198,10 @@
 - [tuicr, revdiff and lumen review launchers (7)](06-worktrees-and-terminal.md#tuicr-revdiff-and-lumen-review-launchers)
 - [Pull request, stacked-diff and plan review sessions (10)](06-worktrees-and-terminal.md#pull-request-stacked-diff-and-plan-review-sessions)
 - [Source-control panels with staging and commits (8)](06-worktrees-and-terminal.md#source-control-panels-with-staging-and-commits)
-- [lazygit, gitui and other Git TUI launchers (8)](06-worktrees-and-terminal.md#lazygit-gitui-and-other-git-tui-launchers)
+- [lazygit, gitui and other Git TUI launchers (7)](06-worktrees-and-terminal.md#lazygit-gitui-and-other-git-tui-launchers)
 - [Git graph and commit history panes (4)](06-worktrees-and-terminal.md#git-graph-and-commit-history-panes)
 - [Git branch and dirty-file counts in the sidebar (10)](06-worktrees-and-terminal.md#git-branch-and-dirty-file-counts-in-the-sidebar)
-- [Pull request and CI status tokens on workspaces (25)](06-worktrees-and-terminal.md#pull-request-and-ci-status-tokens-on-workspaces)
+- [Pull request and CI status tokens on workspaces (24)](06-worktrees-and-terminal.md#pull-request-and-ci-status-tokens-on-workspaces)
 - [Pull request, issue and spec boards (15)](06-worktrees-and-terminal.md#pull-request-issue-and-spec-boards)
 - [CI check and build run panes (4)](06-worktrees-and-terminal.md#ci-check-and-build-run-panes)
 - [Test and build runners that report back to agents (5)](06-worktrees-and-terminal.md#test-and-build-runners-that-report-back-to-agents)
@@ -223,12 +223,12 @@
 - [Pane equalizers and auto-resize (9)](06-worktrees-and-terminal.md#pane-equalizers-and-auto-resize)
 - [Focus-driven resizing, zen width and smart splits (9)](06-worktrees-and-terminal.md#focus-driven-resizing-zen-width-and-smart-splits)
 - [tmux-style layout presets and tiling layouts (13)](06-worktrees-and-terminal.md#tmux-style-layout-presets-and-tiling-layouts)
-- [Swap, rotate and rearrange panes in a tab (7)](06-worktrees-and-terminal.md#swap-rotate-and-rearrange-panes-in-a-tab)
+- [Swap, rotate and rearrange panes in a tab (5)](06-worktrees-and-terminal.md#swap-rotate-and-rearrange-panes-in-a-tab)
 - [Pane grids and visual layout editors (3)](06-worktrees-and-terminal.md#pane-grids-and-visual-layout-editors)
 - [Live tiled overviews of all panes (5)](06-worktrees-and-terminal.md#live-tiled-overviews-of-all-panes)
 - [Broadcast input to several panes (7)](06-worktrees-and-terminal.md#broadcast-input-to-several-panes)
-- [Scratch shells and floating popup terminals (11)](06-worktrees-and-terminal.md#scratch-shells-and-floating-popup-terminals)
-- [Confirm-before-close prompts (6)](06-worktrees-and-terminal.md#confirm-before-close-prompts)
+- [Scratch shells and floating popup terminals (10)](06-worktrees-and-terminal.md#scratch-shells-and-floating-popup-terminals)
+- [Confirm-before-close prompts (5)](06-worktrees-and-terminal.md#confirm-before-close-prompts)
 - [Which-key menus and keybinding cheat sheets (15)](06-worktrees-and-terminal.md#which-key-menus-and-keybinding-cheat-sheets)
 - [Keymap presets that mimic tmux, Chrome and Hyprland (7)](06-worktrees-and-terminal.md#keymap-presets-that-mimic-tmux-chrome-and-hyprland)
 - [Repeatable keys, key modes and extra keybindable actions (5)](06-worktrees-and-terminal.md#repeatable-keys-key-modes-and-extra-keybindable-actions)
@@ -260,7 +260,7 @@
 - [Tab icons, emoji and codename labels (7)](06-worktrees-and-terminal.md#tab-icons-emoji-and-codename-labels)
 - [Pane border labels and agent aliases (7)](06-worktrees-and-terminal.md#pane-border-labels-and-agent-aliases)
 - [Outer terminal and window title sync (11)](06-worktrees-and-terminal.md#outer-terminal-and-window-title-sync)
-- [Herdr TUI subscription quota gauges in the sidebar (21)](06-worktrees-and-terminal.md#herdr-tui-subscription-quota-gauges-in-the-sidebar)
+- [Herdr TUI subscription quota gauges in the sidebar (20)](06-worktrees-and-terminal.md#herdr-tui-subscription-quota-gauges-in-the-sidebar)
 - [Herdr TUI subscription quota in the tab bar (11)](06-worktrees-and-terminal.md#herdr-tui-subscription-quota-in-the-tab-bar)
 - [Herdr TUI quota popups and dashboard panes (18)](06-worktrees-and-terminal.md#herdr-tui-quota-popups-and-dashboard-panes)
 - [Herdr TUI quota trackers that compare several accounts and profiles (6)](06-worktrees-and-terminal.md#herdr-tui-quota-trackers-that-compare-several-accounts-and-profiles)
@@ -288,7 +288,7 @@
 - [Plugin SDKs, libraries and project starters (5)](06-worktrees-and-terminal.md#plugin-sdks-libraries-and-project-starters)
 - [Portable Herdr TUI setups and migration notes (8)](06-worktrees-and-terminal.md#portable-herdr-tui-setups-and-migration-notes)
 
-### 7. [Apps, companion integrations, and installation (577)](07-apps-and-installation.md)
+### 7. [Apps, companion integrations, and installation (576)](07-apps-and-installation.md)
 
 - [Native macOS terminal clients for Herdr (16)](07-apps-and-installation.md#native-macos-terminal-clients-for-herdr)
 - [Windows desktop clients and workbenches (3)](07-apps-and-installation.md#windows-desktop-clients-and-workbenches)
@@ -306,7 +306,7 @@
 - [Browser workbenches and control panels for desktop (12)](07-apps-and-installation.md#browser-workbenches-and-control-panels-for-desktop)
 - [Web boards showing every agent's state across sessions and machines (13)](07-apps-and-installation.md#web-boards-showing-every-agents-state-across-sessions-and-machines)
 - [Self-hosted web terminals for Herdr sessions (20)](07-apps-and-installation.md#self-hosted-web-terminals-for-herdr-sessions)
-- [Phone web dashboards that list agents and answer prompts (31)](07-apps-and-installation.md#phone-web-dashboards-that-list-agents-and-answer-prompts)
+- [Phone web dashboards that list agents and answer prompts (30)](07-apps-and-installation.md#phone-web-dashboards-that-list-agents-and-answer-prompts)
 - [Chat-style phone web apps with transcripts, approvals and voice input (9)](07-apps-and-installation.md#chat-style-phone-web-apps-with-transcripts-approvals-and-voice-input)
 - [Live session sharing, Cloudflare tunnels and cloud relays (8)](07-apps-and-installation.md#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
 - [Stream Deck, OpenDeck and Ulanzi agent key grids (12)](07-apps-and-installation.md#stream-deck-opendeck-and-ulanzi-agent-key-grids)

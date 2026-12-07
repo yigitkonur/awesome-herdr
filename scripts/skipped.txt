@@ -658,3 +658,27 @@ yeisme/dsh-fleet  # Herdr v1 (TUI) only
 zaki2993/nudge  # Herdr v1 (TUI) only
 zeelinkCN/ZeeAI_Term  # Herdr v1 (TUI) only
 zhenq-zq/one-person-lab  # Herdr v1 (TUI) only
+alexjpower74-create/rig  # repository returns 404
+wilbeibi/herdr-qq2000  # repository returns 404
+00xnova/holo-waifu  # repository returns 404
+oleg-koval/herdr-mods  # repository returns 404
+dacello/herdr-mods  # repository is archived
+jwandekoken/herdr-space-badges  # repository returns 404
+nico-mayer/herdr-lazygit  # repository returns 404
+ahmed-zhran/herdr-z-files  # repository is archived
+ahmed-zhran/herdr-md-previewer  # repository is archived
+gmakezig/ninjatronics-ai  # repository returns 404
+andybarilla/herdr-scuttlebutt  # repository returns 404
+vistyy/pi-herdr-agents  # repository is archived
+carrisharter/herdr-omp-attach-panes  # repository returns 404
+dando385/cockpit  # repository returns 404
+joao-carmassi/herdr-respawn  # repository returns 404
+andrijaskontra/herdr-stash  # repository returns 404
+chriopter/lazyherd  # repository returns 404
+firew0rks/herdr-ci-tokens  # repository is archived
+osamahbeig/herdr-pane-mover  # repository returns 404
+macintacos/herdr-reshape  # repository is archived
+macintacos/herdr-scratch  # repository is archived
+cheunglok97/close-guard  # repository returns 404
+agnostk/herdr-ai-usagebar  # repository is archived
+bartholomewtj/sightr  # repository returns 404

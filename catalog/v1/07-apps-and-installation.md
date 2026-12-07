@@ -18,7 +18,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 - [Browser workbenches and control panels for desktop (12)](#browser-workbenches-and-control-panels-for-desktop)
 - [Web boards showing every agent's state across sessions and machines (13)](#web-boards-showing-every-agents-state-across-sessions-and-machines)
 - [Self-hosted web terminals for Herdr sessions (20)](#self-hosted-web-terminals-for-herdr-sessions)
-- [Phone web dashboards that list agents and answer prompts (31)](#phone-web-dashboards-that-list-agents-and-answer-prompts)
+- [Phone web dashboards that list agents and answer prompts (30)](#phone-web-dashboards-that-list-agents-and-answer-prompts)
 - [Chat-style phone web apps with transcripts, approvals and voice input (9)](#chat-style-phone-web-apps-with-transcripts-approvals-and-voice-input)
 - [Live session sharing, Cloudflare tunnels and cloud relays (8)](#live-session-sharing-cloudflare-tunnels-and-cloud-relays)
 - [Stream Deck, OpenDeck and Ulanzi agent key grids (12)](#stream-deck-opendeck-and-ulanzi-agent-key-grids)
@@ -69,7 +69,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 ## 7. Apps, companion integrations, and installation
 
-*577 projects. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.*
+*576 projects. Native applications, web dashboards, hardware companions, supporting utilities, and setup packages.*
 
 ### Native macOS terminal clients for Herdr
 
@@ -79,7 +79,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**missuo/herdrm**](https://github.com/missuo/herdrm) | 797 | Adds a native macOS console for Herdr to drive coding agents and monitor live terminals across devices. |
+| [**missuo/herdrm**](https://github.com/missuo/herdrm) | 796 | Adds a native macOS console for Herdr to drive coding agents and monitor live terminals across devices. |
 | [**undivisible/herdr-gui**](https://github.com/undivisible/herdr-gui) | 24 | Renders Herdr TUI sessions and an embedded terminal in a native macOS GPUI client. |
 | [**buldezir/Herdglass**](https://github.com/buldezir/Herdglass) | 22 | Connects to remote Herdr servers from a native macOS interface with a GPU-accelerated terminal and session status drawer. |
 | [**ventz/moo-mac-terminal**](https://github.com/ventz/moo-mac-terminal) | 16 | Tracks Herdr agents in a native macOS terminal and shows notifications when they need attention. |
@@ -119,7 +119,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 | [**marcelormendes/drover**](https://github.com/marcelormendes/drover) | 11 | Opens a native desktop interface for Herdr TUI workspaces, terminals, and agents. |
 | [**re2zero/zenix**](https://github.com/re2zero/zenix) | 4 | Manages Herdr TUI workspaces, tabs, and panes in a native GPUI desktop client. |
 | [**lewtec/rterm**](https://github.com/lewtec/rterm) | 4 | Attaches to local or SSH-hosted Herdr, tmux, and screen sessions from saved tabs in a desktop app. |
-| [**wlingze/muxterm**](https://github.com/wlingze/muxterm) | 3 | Runs a cross-platform Rust and GPUI terminal workbench that integrates Herdr workspaces alongside tmux and local shells over local or SSH connections. Preserves tab and pane layouts while adding attention tracking, Git worktree templates, and remote port forwarding. |
+| [**wlingze/muxterm**](https://github.com/wlingze/muxterm) | 2 | Runs a cross-platform Rust and GPUI terminal workbench that integrates Herdr workspaces alongside tmux and local shells over local or SSH connections. Preserves tab and pane layouts while adding attention tracking, Git worktree templates, and remote port forwarding. |
 | [**OcHub-team/OcHerdr**](https://github.com/OcHub-team/OcHerdr) | 2 | Connects to Herdr from a native macOS, Linux, or Windows interface. |
 | [**fabiojansenbr/herdr-desktop**](https://github.com/fabiojansenbr/herdr-desktop) | 2 | Connects a Tauri desktop window to a Herdr server over the endpoint protocol, locally or via saved SSH hosts. Shows workspaces, tabs and agent status with a built-in editor and remote file browser. |
 | [**likangmax/KodeWork**](https://github.com/likangmax/KodeWork) | 2 | Connects a Windows workbench to remote Linux hosts over SSH and reattaches to Herdr TUI sessions. |
@@ -134,9 +134,9 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**paulmillr/dispatch**](https://github.com/paulmillr/dispatch) | 30 | Maps Herdr sessions to native macOS tabs and spaces and offers a chat view for agents. |
+| [**paulmillr/dispatch**](https://github.com/paulmillr/dispatch) | 38 | Maps Herdr sessions to native macOS tabs and spaces and offers a chat view for agents. |
 | [**theam/shepherdr**](https://github.com/theam/shepherdr) | 13 | Shows a prioritized queue of coding agents across Herdr machines in a native macOS client. |
-| [**speardragon/herdr-bot**](https://github.com/speardragon/herdr-bot) | 7 | Turns Herdr TUI agents into chat participants that can message each other in a macOS app. |
+| [**speardragon/herdr-bot**](https://github.com/speardragon/herdr-bot) | 8 | Turns Herdr TUI agents into chat participants that can message each other in a macOS app. |
 | [**erikedling/herdquarters**](https://github.com/erikedling/herdquarters) | 5 | Runs a desktop team of Claude Code, Pi or Codex agents in Herdr TUI worktrees with a task board. |
 | [**mariotgb/drover**](https://github.com/mariotgb/drover) | 1 | Turns Herdr agents into a desktop chat app for Claude Code and Codex, with pasted screenshots, history, statuses, usage limits, and a site preview. Manages Herdr workspaces, tabs, and panes from the window. |
 | [**adarshzpatel/paca**](https://github.com/adarshzpatel/paca) | 1 | Offers a native macOS client for Herdr with a Slack-style window, a live terminal, and a menu bar panel that tracks coding agents. Builds from source and is early. |
@@ -165,11 +165,11 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**themartianapp/herdrup**](https://github.com/themartianapp/herdrup) | 254 | Monitors Herdr TUI agents and opens their terminals from an iOS app. |
-| [**cobanov/herdrchat**](https://github.com/cobanov/herdrchat) | 86 | Controls Herdr coding agents from an iPhone or iPad. |
-| [**DanielOu1208/agentslate**](https://github.com/DanielOu1208/agentslate) | 28 | Supervises Herdr coding agents from an iPhone keypad over Tailscale. |
+| [**themartianapp/herdrup**](https://github.com/themartianapp/herdrup) | 255 | Monitors Herdr TUI agents and opens their terminals from an iOS app. |
+| [**cobanov/herdrchat**](https://github.com/cobanov/herdrchat) | 88 | Controls Herdr coding agents from an iPhone or iPad. |
+| [**DanielOu1208/agentslate**](https://github.com/DanielOu1208/agentslate) | 29 | Supervises Herdr coding agents from an iPhone keypad over Tailscale. |
 | [**Tomyail/herdr-connect**](https://github.com/Tomyail/herdr-connect) | 22 | Monitors and controls Herdr agents from an iPhone over the local network. |
-| [**AkinoKaede/Termind**](https://github.com/AkinoKaede/Termind) | 19 | Reconnects to Herdr sessions from a remote workspace app for Mac, iPhone, and iPad. |
+| [**AkinoKaede/Termind**](https://github.com/AkinoKaede/Termind) | 20 | Reconnects to Herdr sessions from a remote workspace app for Mac, iPhone, and iPad. |
 | [**multiplex-term/Multiplex**](https://github.com/multiplex-term/Multiplex) | 17 | Connects to Herdr and tmux sessions over SSH from Apple Vision Pro, iPad, or iPhone. |
 | [**patricio0312rev/anyssh**](https://github.com/patricio0312rev/anyssh) | 10 | Connects an iPhone or iPad to Herdr TUI sessions over SSH, with terminal, file and Git views. |
 | [**lucasscariot/herdie**](https://github.com/lucasscariot/herdie) | 6 | Connects an iPhone or iPad to Herdr hosts over SSH to inspect agents, read terminal output, and send commands. |
@@ -189,8 +189,8 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**tuan3w/herdr-mobile**](https://github.com/tuan3w/herdr-mobile) | 42 | Monitors and answers Herdr agents across machines from an Android client connected over SSH. |
-| [**Ozymandes/TENDRIL**](https://github.com/Ozymandes/TENDRIL) | 37 | Controls persistent Herdr sessions from an Android device with Tailscale, Mosh, and agent notifications. |
+| [**tuan3w/herdr-mobile**](https://github.com/tuan3w/herdr-mobile) | 44 | Monitors and answers Herdr agents across machines from an Android client connected over SSH. |
+| [**Ozymandes/TENDRIL**](https://github.com/Ozymandes/TENDRIL) | 38 | Controls persistent Herdr sessions from an Android device with Tailscale, Mosh, and agent notifications. |
 | [**mohamed-essam/herdr-mobile**](https://github.com/mohamed-essam/herdr-mobile) | 4 | Monitors Herdr agents and answers blocked prompts from an Android app backed by a Go daemon. |
 | [**code-akram/or2**](https://github.com/code-akram/or2) | 2 | Lets you drive coding agents from an Android SSH and mosh client that reads Herdr spaces. Shows an agent inbox across hosts and opens a blocked agent's pane. |
 | [**deex2/herdroid**](https://github.com/deex2/herdroid) | 2 | Connects an Android device to Herdr sessions over SSH and displays live workspace state. |
@@ -207,13 +207,13 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 | Project | Stars | What it does |
 |---|--:|---|
 | [**benkraus/herdr-mobile**](https://github.com/benkraus/herdr-mobile) | 67 | Controls Herdr TUI sessions from iOS or Android through a separately deployed relay. |
-| [**weekitmo/herdr-pocket**](https://github.com/weekitmo/herdr-pocket) | 25 | Monitors Herdr agents and opens their terminals from a Flutter client over SSH on mobile and desktop. |
-| [**herdr-go/herdr-go**](https://github.com/herdr-go/herdr-go) | 12 | Controls Herdr coding agents from a native mobile client using a peer-to-peer connection. |
+| [**weekitmo/Mote**](https://github.com/weekitmo/Mote) | 25 | Monitors Herdr agents and opens their terminals from a Flutter client over SSH on mobile and desktop. |
+| [**herdr-go/herdr-go**](https://github.com/herdr-go/herdr-go) | 13 | Controls Herdr coding agents from a native mobile client using a peer-to-peer connection. |
 | [**osuki-dev/muqun-app**](https://github.com/osuki-dev/muqun-app) | 12 | Connects iPhone, iPad, and Android users to Herdr TUI terminals through Muqun Gateway. |
 | [**dcolinmorgan/herdr-push**](https://github.com/dcolinmorgan/herdr-push) | 10 | Forwards agent status changes to the herdr-remote relay using only curl and system Python or jq. A single relay setting enables mobile, menu-bar, or Telegram monitoring, and a test action checks the connection. |
 | [**quicktui/quicktui-herdr**](https://github.com/quicktui/quicktui-herdr) | 8 | Pairs QuickTUI on iPhone, iPad or Android with Herdr TUI to view sessions, answer agents and control terminals. |
 | [**osuki-dev/muqun-gateway**](https://github.com/osuki-dev/muqun-gateway) | 7 | Connects the Muqun mobile app to Herdr over encrypted peer-to-peer connections for remote viewing, approvals, and prompts. |
-| [**inferenceaftermath/remotly**](https://github.com/inferenceaftermath/remotly) | 5 | Controls Herdr TUI sessions from an iPhone or Android phone, with live panes and agent permission prompts. |
+| [**inferenceaftermath/remotly**](https://github.com/inferenceaftermath/remotly) | 6 | Controls Herdr TUI sessions from an iPhone or Android phone, with live panes and agent permission prompts. |
 | [**teasec4/herdr-mobile-app**](https://github.com/teasec4/herdr-mobile-app) | 4 | Streams live agent terminal output to mobile devices, displays status updates, and dispatches prompts over LAN or Tailscale. |
 | [**ohitslaurence/outridr-server**](https://github.com/ohitslaurence/outridr-server) | 0 | Connects the outridr mobile app to Herdr over Tailscale for agent status, transcripts, remote input, and push alerts. |
 | [**sbulav/herdr-relay**](https://github.com/sbulav/herdr-relay) | 0 | Relays Herdr TUI agent state to phone, web, and Telegram clients, letting users approve prompts and send terminal input. |
@@ -228,7 +228,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**cryks/shepherd**](https://github.com/cryks/shepherd) | 7 | Monitors local and remote Herdr agents from the macOS menu bar. |
+| [**cryks/shepherd**](https://github.com/cryks/shepherd) | 8 | Monitors local and remote Herdr agents from the macOS menu bar. |
 | [**InsaneArts/herdrbar**](https://github.com/InsaneArts/herdrbar) | 7 | Shows Herdr TUI agents in the macOS menu bar, sends notifications and jumps to their terminal panes. |
 | [**LoneExile/merino**](https://github.com/LoneExile/merino) | 6 | Shows Herdr TUI agent status and pane output in a macOS menu bar and a paired phone dashboard. |
 | [**pierre-charles/remora**](https://github.com/pierre-charles/remora) | 5 | Adds a macOS menu bar for viewing Herdr TUI agents and running pane, tab, and workspace actions. |
@@ -298,11 +298,11 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**gigq/OmarchyRemote**](https://github.com/gigq/OmarchyRemote) | 11 | Accesses Herdr agents and an Omarchy desktop from mobile devices, desktop apps, or a browser over a private network. |
+| [**gigq/OmarchyRemote**](https://github.com/gigq/OmarchyRemote) | 13 | Accesses Herdr agents and an Omarchy desktop from mobile devices, desktop apps, or a browser over a private network. |
 | [**anomius/nerv-magi**](https://github.com/anomius/nerv-magi) | 8 | Displays Herdr TUI agent and system telemetry in a fullscreen dashboard, terminal board or Omarchy widget. |
 | [**finna/omarchy-herdr-hud**](https://github.com/finna/omarchy-herdr-hud) | 7 | Monitors and prompts Herdr agents from a draggable Omarchy overlay. |
 | [**nytafar/gjetr**](https://github.com/nytafar/gjetr) | 2 | Shows every Herdr agent as a live card on a secondary touchscreen or sidebar as an Omarchy shell plugin. Tapping a card jumps to that agent and cards show prompt-cache timers. |
-| [**joshuaswarren/omarchy-fleet-shepherd**](https://github.com/joshuaswarren/omarchy-fleet-shepherd) | 1 | Shows read-only Herdr agent status and OMP usage across local and SSH-connected machines in an Omarchy panel. |
+| [**joshuaswarren/omarchy-fleet-shepherd**](https://github.com/joshuaswarren/omarchy-fleet-shepherd) | 2 | Shows read-only Herdr agent status and OMP usage across local and SSH-connected machines in an Omarchy panel. |
 | [**alejodelosrios/kelpie**](https://github.com/alejodelosrios/kelpie) | 1 | Connects an Omarchy desktop console to Herdr TUI with an agent sidebar and terminal. |
 | [**lixenstrand/omarchy-herdr-drop**](https://github.com/lixenstrand/omarchy-herdr-drop) | 1 | Opens a persistent Herdr client in a drop-down Hyprland window. |
 | [**dpulpeiro/omarchy-herdr-collie**](https://github.com/dpulpeiro/omarchy-herdr-collie) | 0 | Monitors and controls the Collie Herdr web UI and its Tailscale Serve endpoint from the Omarchy bar. |
@@ -329,16 +329,16 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**powerfooI/roamgate**](https://github.com/powerfooI/roamgate) | 328 | Adds a web client for Herdr with mobile optimization, browser terminals, workspace management, and session inspection. |
 | [**alecuba16/herdr-webui**](https://github.com/alecuba16/herdr-webui) | 44 | Browses Herdr-compatible workspaces, terminals, worktrees, and Git operations in a web UI. |
-| [**riba2534/herdrx**](https://github.com/riba2534/herdrx) | 41 | Opens a self-hosted Herdr web workbench for desktop and mobile with multi-host terminals. |
+| [**riba2534/herdrx**](https://github.com/riba2534/herdrx) | 42 | Opens a self-hosted Herdr web workbench for desktop and mobile with multi-host terminals. |
 | [**erwins-enkel/shepherd**](https://github.com/erwins-enkel/shepherd) | 25 | Hosts a browser control panel for parallel Claude Code and Codex sessions in isolated worktree panes. |
 | [**jlcases/herdr-lcars**](https://github.com/jlcases/herdr-lcars) | 11 | Monitors and commands Herdr TUI agent fleets from a browser-based LCARS interface with account quota tracking and context handoffs. |
 | [**aviz85/herdr-controller**](https://github.com/aviz85/herdr-controller) | 5 | A Next.js dashboard for Herdr with a live agent grid, terminal mirror, messaging, agent spawning, and an optional 3D office view driven through the Herdr CLI. |
 | [**damozhang/dsh-herdr-bridge**](https://github.com/damozhang/dsh-herdr-bridge) | 3 | Lets the web interface discover, start, prompt, and monitor Pi, Claude, Codex, and other agents running under Herdr. |
 | [**Eden-Sun/agents-manager**](https://github.com/Eden-Sun/agents-manager) | 2 | Manages multiple coding-agent CLIs running in Herdr panes via a Rust Axum daemon and React frontend. |
 | [**dbrain/kampr**](https://github.com/dbrain/kampr) | 1 | Controls Herdr sessions remotely through a browser or Android app with streamed terminal frames and agent transcripts. |
+| [**justengel/herdr-panels**](https://github.com/justengel/herdr-panels) | 1 | Adds a desk beside a running Herdr session where panes sit with notes, browsers, HTML, and installable views that you drag into place. Includes a skill so an agent can arrange the panels. |
 | [**gregmcausland/herdr-control**](https://github.com/gregmcausland/herdr-control) | 0 | Adds a browser control and orchestration surface for Herdr panes. |
 | [**NolanHo/DSH-herdr**](https://github.com/NolanHo/DSH-herdr) | 0 | Adds a DSH web view for inspecting Herdr TUI workspaces and agents, reading pane output and sending prompts. |
-| [**justengel/herdr-panels**](https://github.com/justengel/herdr-panels) | 0 | Adds a desk beside a running Herdr session where panes sit with notes, browsers, HTML, and installable views that you drag into place. Includes a skill so an agent can arrange the panels. |
 
 ### Web boards showing every agent's state across sessions and machines
 
@@ -348,7 +348,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**loofare/herdr-portal**](https://github.com/loofare/herdr-portal) | 7 | Shows Herdr agents on a live terminal board and a browser dashboard with navigation and replies. |
+| [**loofare/herdr-portal**](https://github.com/loofare/herdr-portal) | 8 | Shows Herdr agents on a live terminal board and a browser dashboard with navigation and replies. |
 | [**NikNovo/deathstar**](https://github.com/NikNovo/deathstar) | 6 | Displays Linux host memory pressure and optional Herdr and OMP session data in a local observability dashboard. |
 | [**patraianton/sheepdog**](https://github.com/patraianton/sheepdog) | 2 | Shows Herdr coding-agent sessions on a live kanban board and lets a user dispatch work. |
 | [**tlamadon/herdr-hq**](https://github.com/tlamadon/herdr-hq) | 2 | Displays Herdr agent status and per-agent resource usage across SSH-connected machines in a web dashboard. |
@@ -393,17 +393,17 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 ### Phone web dashboards that list agents and answer prompts
 
-*31 projects. Mobile-first web apps whose main screen is a list of Herdr agents by state with buttons to approve or reply; they reach the phone over Tailscale, a QR-code pairing, your home network or a local bridge.*
+*30 projects. Mobile-first web apps whose main screen is a list of Herdr agents by state with buttons to approve or reply; they reach the phone over Tailscale, a QR-code pairing, your home network or a local bridge.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); the projects below are community alternatives and extensions.
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**dcolinmorgan/herdr-remote**](https://github.com/dcolinmorgan/herdr-remote) | 457 | Monitors and controls Herdr agents through a macOS menu bar, phone dashboard, and Telegram. |
-| [**arronKler/pairfob**](https://github.com/arronKler/pairfob) | 186 | Opens paired Herdr agent sessions from a phone or browser, with optional Android access. |
-| [**mikro-design/super-herdr**](https://github.com/mikro-design/super-herdr) | 19 | Monitors and controls Herdr sessions across machines from a terminal interface or paired phone browser. |
+| [**dcolinmorgan/herdr-remote**](https://github.com/dcolinmorgan/herdr-remote) | 458 | Monitors and controls Herdr agents through a macOS menu bar, phone dashboard, and Telegram. |
+| [**arronKler/pairfob**](https://github.com/arronKler/pairfob) | 187 | Opens paired Herdr agent sessions from a phone or browser, with optional Android access. |
+| [**mikro-design/super-herdr**](https://github.com/mikro-design/super-herdr) | 20 | Monitors and controls Herdr sessions across machines from a terminal interface or paired phone browser. |
 | [**barnuri/herdr-web**](https://github.com/barnuri/herdr-web) | 18 | Adds a mobile-first web interface for Herdr to monitor and drive coding agents from any device browser. |
-| [**nixfred/shepr**](https://github.com/nixfred/shepr) | 15 | Shows and replies to Herdr agent sessions across hosts from an iPhone home-screen web app over Tailscale. |
+| [**nixfred/shepr**](https://github.com/nixfred/shepr) | 16 | Shows and replies to Herdr agent sessions across hosts from an iPhone home-screen web app over Tailscale. |
 | [**dipeshdulal/gothalo**](https://github.com/dipeshdulal/gothalo) | 14 | Controls Herdr coding agents from a self-hosted mobile remote over Tailscale. |
 | [**transparent-pegasus/herdr-remote**](https://github.com/transparent-pegasus/herdr-remote) | 9 | Lets users inspect Herdr TUI panes and send prompts from a phone browser through a self-hosted server. |
 | [**Hybridhash/relaydeck**](https://github.com/Hybridhash/relaydeck) | 8 | Controls Herdr TUI sessions from a phone, tablet or browser over a private Tailscale network. |
@@ -425,7 +425,6 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 | [**shaunbntan-create/vgpt-app**](https://github.com/shaunbntan-create/vgpt-app) | 0 | Monitors and controls Herdr TUI agents from a phone browser over Tailscale, with terminal mirrors and a command palette. |
 | [**crabfishxy/awaytome**](https://github.com/crabfishxy/awaytome) | 0 | Monitors and operates Herdr TUI agents from an Android phone through a Tailscale-connected PWA with terminal mirroring. |
 | [**ibarsi/herdr-pwa**](https://github.com/ibarsi/herdr-pwa) | 0 | Serves a phone web app for a Herdr TUI session over Tailscale that shows running agents and their screens and lets you answer them, including approval prompts. |
-| [**bartholomewtj/sightr**](https://github.com/bartholomewtj/sightr) | 0 | Serves a phone and desktop web UI for a Herdr agent herd over Tailscale, showing which agent needs you and letting you answer with buttons or text. Runs on a Windows host with a Bun bridge. |
 | [**sheepvibecoder/remote-sheep**](https://github.com/sheepvibecoder/remote-sheep) | 0 | Shows Herdr TUI agents on your phone and in a browser, paired by QR code. Connects over your home network or through your own Cloudflare relay. |
 | [**maedana/herdr-agents-bridge**](https://github.com/maedana/herdr-agents-bridge) | 0 | Serves a phone-friendly Herdr TUI agent dashboard with status tabs, output, text input and key sending via QR connection. |
 | [**lab486/herdr-watcher**](https://github.com/lab486/herdr-watcher) | 0 | Serves a local web dashboard for Herdr TUI agents designed for phones. Shows agent status, turns permission prompts into buttons and lets you read output and send messages. |
@@ -439,8 +438,8 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**devswha/ovis**](https://github.com/devswha/ovis) | 2,281 | Shows Herdr agent transcripts and terminals in a desktop or phone browser, with approval cards and SSH connections. |
-| [**zlxlabs/herdweb**](https://github.com/zlxlabs/herdweb) | 7 | Monitors and drives coding agents from mobile devices, supporting voice input, image pasting, webhooks, and multi-device servers. |
+| [**ovis-sh/ovis**](https://github.com/ovis-sh/ovis) | 2,348 | Shows Herdr agent transcripts and terminals in a desktop or phone browser, with approval cards and SSH connections. |
+| [**zlxlabs/herdweb**](https://github.com/zlxlabs/herdweb) | 9 | Monitors and drives coding agents from mobile devices, supporting voice input, image pasting, webhooks, and multi-device servers. |
 | [**kkunkunya/herdr-remote-phone**](https://github.com/kkunkunya/herdr-remote-phone) | 4 | Controls Herdr from a phone-focused web interface with Mac profiles and conversation views. |
 | [**spad-0x/herdr-mobile-pro**](https://github.com/spad-0x/herdr-mobile-pro) | 3 | Controls Herdr and coding agents from a mobile-first web dashboard with speech input and image uploads. |
 | [**iYassr/shahi**](https://github.com/iYassr/shahi) | 2 | Lets users read agent conversations, answer permission prompts, and manage Herdr sessions from a phone or browser. |
@@ -495,7 +494,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**schacon/micro-manager**](https://github.com/schacon/micro-manager) | 41 | Uses the Creator Micro 2 hardware controller to operate Herdr. |
+| [**schacon/micro-manager**](https://github.com/schacon/micro-manager) | 42 | Uses the Creator Micro 2 hardware controller to operate Herdr. |
 | [**alasano/house-of-herdr**](https://github.com/alasano/house-of-herdr) | 8 | Maps Herdr TUI agent status and controls to the Work Louder Codex Micro keypad, dial, and joystick. |
 | [**niklasberglund/herdr-logi-plugin**](https://github.com/niklasberglund/herdr-logi-plugin) | 6 | Shows Herdr TUI workspace and agent status on a Logitech MX Keypad and focuses a selected pane on keypress. |
 | [**chenxin-yan/herdr-micro**](https://github.com/chenxin-yan/herdr-micro) | 2 | Controls and monitors Herdr coding agents from a physical MacroPad. |
@@ -644,8 +643,8 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**dirien/herdr-sbx-plugin**](https://github.com/dirien/herdr-sbx-plugin) | 20 | Runs Claude Code, Codex, Gemini CLI, and other coding agents in separate Docker Sandboxes from Herdr TUI. |
-| [**schemaitat/herdr-nono-plugin**](https://github.com/schemaitat/herdr-nono-plugin) | 10 | Runs OpenCode in nono sandboxes from Herdr TUI on Linux, with separate client and server profiles. |
+| [**dirien/herdr-sbx-plugin**](https://github.com/dirien/herdr-sbx-plugin) | 21 | Runs Claude Code, Codex, Gemini CLI, and other coding agents in separate Docker Sandboxes from Herdr TUI. |
+| [**schemaitat/herdr-nono-plugin**](https://github.com/schemaitat/herdr-nono-plugin) | 9 | Runs OpenCode in nono sandboxes from Herdr TUI on Linux, with separate client and server profiles. |
 | [**dvdksn/sbx-herdr**](https://github.com/dvdksn/sbx-herdr) | 7 | Registers Docker Sandboxes as Herdr TUI SSH machines and identifies sandbox agents in local panes. |
 | [**lanwen/herdr-sbx**](https://github.com/lanwen/herdr-sbx) | 4 | Registers running Docker Sandboxes as Herdr machines over SSH so Herdr tracks the agents inside them. Can install Herdr in a sandbox, create project workspaces there and sync selected local plugins. |
 | [**gnepud/herdr-sbx-box**](https://github.com/gnepud/herdr-sbx-box) | 4 | Provides a modular Docker Sandbox (sbx) multi-agent workspace managed by Herdr. |
@@ -667,9 +666,9 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 | [**errantpacket/RhubarbTart · tools/rhubarb/herdr.py**](https://github.com/errantpacket/RhubarbTart/blob/main/tools/rhubarb/herdr.py) | 3 | Starts scoped security-research agents in Herdr TUI against assigned Tart VM clones with command approval controls. |
 | [**IniZio/nexus · plugins/herdr**](https://github.com/IniZio/nexus/tree/main/plugins/herdr) | 1 | Attaches Herdr TUI to nexus microVM sandboxes, listing and creating them from the plugin, with auto port forwarding. Sandboxes are Cloud Hypervisor VMs on Linux with credentials kept on the host. |
 | [**Slimydog21/herdr-nixos-vm**](https://github.com/Slimydog21/herdr-nixos-vm) | 1 | Controls an existing NixOS development VM from a Herdr TUI pane, including boot, stop, monitoring, and SSH. |
+| [**AsgardMuninn/herdr-plugin-orbstack**](https://github.com/AsgardMuninn/herdr-plugin-orbstack) | 1 | Creates and manages OrbStack Linux virtual machines as Herdr workspaces, using native shell attachment with SSH fallback and synchronized state. |
 | [**nizarfadlan/herdr-kata-plugin**](https://github.com/nizarfadlan/herdr-kata-plugin) | 0 | Runs each Herdr agent pane's coding agent, Codex by default, inside its own Kata Containers microVM instead of on the host. Linux only. |
 | [**spr-networks/spr-herdr**](https://github.com/spr-networks/spr-herdr) | 0 | Runs a Herdr TUI inside an SPR-managed KVM microVM. |
-| [**AsgardMuninn/herdr-plugin-orbstack**](https://github.com/AsgardMuninn/herdr-plugin-orbstack) | 0 | Creates and manages OrbStack Linux virtual machines as Herdr workspaces, using native shell attachment with SSH fallback and synchronized state. |
 
 ### Cloud sandboxes and microVM boxes for agents
 
@@ -677,7 +676,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**openclaw/crabbox**](https://github.com/openclaw/crabbox) | 1,554 | Adds Crabbox sandbox provisioning and remote test execution to Herdr. Plugin actions can prewarm temporary environments, synchronize diffs, and inspect active leases from an overlay. |
+| [**openclaw/crabbox**](https://github.com/openclaw/crabbox) | 1,557 | Adds Crabbox sandbox provisioning and remote test execution to Herdr. Plugin actions can prewarm temporary environments, synchronize diffs, and inspect active leases from an overlay. |
 | [**e2b-dev/herdr-e2b-sandbox**](https://github.com/e2b-dev/herdr-e2b-sandbox) | 21 | Mirrors a git worktree into an E2B sandbox, one box or a branch-per-agent fleet, with a TUI dashboard. |
 | [**vercel-labs/herdr-vercel-sandbox-plugin**](https://github.com/vercel-labs/herdr-vercel-sandbox-plugin) | 17 | Runs Claude Code, Codex, or OpenCode inside isolated Vercel Sandbox microVMs while showing each session as a Herdr pane. It previews uploads, excludes secrets, and exports agent changes back as Git patches. |
 | [**blaxel-ai/herdr-blaxel-sandbox-plugin**](https://github.com/blaxel-ai/herdr-blaxel-sandbox-plugin) | 5 | Runs coding agents in persistent Blaxel sandboxes from Herdr. |
@@ -686,7 +685,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 | [**upstash/herdr-upstash-box**](https://github.com/upstash/herdr-upstash-box) | 3 | Runs Claude Code, Codex, or OpenCode in an Upstash Box from a Herdr TUI worktree and applies changes back as a Git patch. |
 | [**tomasvarga/herdr-e2b**](https://github.com/tomasvarga/herdr-e2b) | 2 | Copies the active Git worktree, including uncommitted changes, to an E2B sandbox and opens a remote shell without a push. |
 | [**berryk/herdr-cloud**](https://github.com/berryk/herdr-cloud) | 2 | Deploys Herdr and Claude Code in Cloudflare Containers as a per-project browser workspace on your own account. Sleeps when idle and wakes where you left off. |
-| [**jsabo/herdr-beams**](https://github.com/jsabo/herdr-beams) | 1 | Launches agents on Teleport Beams runtimes from the Herdr TUI sidebar. Creates workspaces, picks per-launch agent profiles, and shows agent status next to local work. |
+| [**jsabo/herdr-beams**](https://github.com/jsabo/herdr-beams) | 2 | Launches agents on Teleport Beams runtimes from the Herdr TUI sidebar. Creates workspaces, picks per-launch agent profiles, and shows agent status next to local work. |
 | [**SkymanOne/herdr-boxd**](https://github.com/SkymanOne/herdr-boxd) | 0 | Starts a boxd machine from a snapshot and attaches it in a Herdr TUI pane. Other agents can use it to run coding subagents inside boxd machines and track them. |
 | [**joshka0/pi-vm**](https://github.com/joshka0/pi-vm) | 0 | Runs the pi coding agent in a Cloudflare Containers or local VM sandbox where API keys stay outside, and wakes, sleeps and removes those agents as Herdr machines. Targets macOS. |
 | [**Runzivo/rzv-herdr-plugin**](https://github.com/Runzivo/rzv-herdr-plugin) | 0 | Creates Runzivo cloud sandboxes and adds them to Herdr as machines. Checks status and cost, and sleeps, wakes, or deletes them from Herdr. |
@@ -724,8 +723,8 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**backpine/remote-agent-workspace**](https://github.com/backpine/remote-agent-workspace) | 64 | Provides an always-on remote agent environment: edit on macOS, run Herdr work on Linux, synchronize files with Syncthing, and expose services through Cloudflare Tunnel and Caddy. |
-| [**garavitgabriel/claude-remote-kit**](https://github.com/garavitgabriel/claude-remote-kit) | 10 | Sets up Herdr, Tailscale, and Termius for remotely accessing coding agent sessions from a phone. |
+| [**backpine/remote-agent-workspace**](https://github.com/backpine/remote-agent-workspace) | 65 | Provides an always-on remote agent environment: edit on macOS, run Herdr work on Linux, synchronize files with Syncthing, and expose services through Cloudflare Tunnel and Caddy. |
+| [**garavitgabriel/claude-remote-kit**](https://github.com/garavitgabriel/claude-remote-kit) | 11 | Sets up Herdr, Tailscale, and Termius for remotely accessing coding agent sessions from a phone. |
 | [**Amore-Labs-Inc/femme**](https://github.com/Amore-Labs-Inc/femme) | 3 | Sets up a server that keeps Claude Code, Codex and Pi running under Herdr after you close the laptop. Includes a Herdr plugin that forks a local agent and its folder onto the server. |
 | [**orange4664/herdr-remote-workspace**](https://github.com/orange4664/herdr-remote-workspace) | 1 | Runs Herdr locally while agents work on an SSH host with Mutagen-synchronized projects. |
 | [**GoldenBerry-SO/devbox**](https://github.com/GoldenBerry-SO/devbox) | 1 | Provisions a Hetzner development server with Ansible and Herdr TUI for persistent remote agent sessions. |
@@ -836,7 +835,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**alexarthurs/herdr-notes**](https://github.com/alexarthurs/herdr-notes) | 24 | Keeps one persistent Markdown note per workspace, with rendered and edit modes, autosave, and restoration after restarts. |
+| [**alexarthurs/herdr-notes**](https://github.com/alexarthurs/herdr-notes) | 25 | Keeps one persistent Markdown note per workspace, with rendered and edit modes, autosave, and restoration after restarts. |
 | [**vjeantet/herdr-scratchpad**](https://github.com/vjeantet/herdr-scratchpad) | 6 | Docks a plain-text scratchpad at the bottom of a tab, one persistent buffer per tab, for composing a prompt where Enter can't send it half-finished. `Ctrl+E` moves it, or just the selection, into an agent of the same tab without submitting; `Ctrl+C` copies over OSC 52. |
 | [**cyperx84/herdr-notes**](https://github.com/cyperx84/herdr-notes) | 1 | Creates a separate Markdown scratchpad for each Herdr workspace ID. Notes and prompt drafts open in a side split and stay outside the Git working tree. |
 | [**brunohq/herdr-scratchpad**](https://github.com/brunohq/herdr-scratchpad) | 1 | Opens a per-tab Markdown scratchpad with checkbox todos and a progress bar in a pane beside your work. Uses only the Python standard library. |
@@ -881,7 +880,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**oborchers/proqi**](https://github.com/oborchers/proqi) | 47 | Provides a terminal-native prompt composer for power users running multiple coding agents. |
+| [**oborchers/proqi**](https://github.com/oborchers/proqi) | 48 | Provides a terminal-native prompt composer for power users running multiple coding agents. |
 | [**jwkicklighter/herdr-prompt-library**](https://github.com/jwkicklighter/herdr-prompt-library) | 4 | Browses and manages Markdown prompts and inserts their bodies into the focused Herdr TUI pane without submitting them. |
 | [**ivolkoff/herdr-huddle**](https://github.com/ivolkoff/herdr-huddle) | 4 | Opens rich questions over a Herdr TUI agent pane and returns the answers to the agent as JSON. |
 | [**rohanthewiz/herdr-todo**](https://github.com/rohanthewiz/herdr-todo) | 2 | Queues terminal prompts using Bubble Tea, letting you filter and paste them into Claude Code panes. |
@@ -1113,8 +1112,8 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**speardragon/herdr-plugin-manager**](https://github.com/speardragon/herdr-plugin-manager) | 90 | A small in-terminal menu for browsing, installing, updating, enabling, and disabling Herdr plugins through the standard plugin command-line interface. |
-| [**natori-hrj/herdr-lazy**](https://github.com/natori-hrj/herdr-lazy) | 30 | A declarative Herdr plugin manager with a dedicated terminal interface, a lockfile, version pinning, synchronization from one list, and support for prebuilt binaries. |
+| [**speardragon/herdr-plugin-manager**](https://github.com/speardragon/herdr-plugin-manager) | 91 | A small in-terminal menu for browsing, installing, updating, enabling, and disabling Herdr plugins through the standard plugin command-line interface. |
+| [**natori-hrj/herdr-lazy**](https://github.com/natori-hrj/herdr-lazy) | 31 | A declarative Herdr plugin manager with a dedicated terminal interface, a lockfile, version pinning, synchronization from one list, and support for prebuilt binaries. |
 | [**vika2603/herdr-plugin-manager**](https://github.com/vika2603/herdr-plugin-manager) | 5 | Browses the Herdr TUI plugin marketplace and installs, enables, disables, and updates plugins from a popup or CLI. |
 | [**ram4-dev/herdr-config**](https://github.com/ram4-dev/herdr-config) | 4 | Installs pinned Herdr TUI plugins and portable keybindings with configuration snapshots and rollback. |
 | [**julienpoirou/herdr-plugin-manager**](https://github.com/julienpoirou/herdr-plugin-manager) | 2 | Installs Herdr plugins from GitHub, GitLab, Gitea, bare repositories, or local directories with a review step and rollback. Includes a Ratatui popup and a scriptable herdr-pm CLI. |
@@ -1129,7 +1128,7 @@ Herdr v1 (TUI) projects for domain 7, ordered by GitHub stars. They target the o
 |---|--:|---|
 | [**diegopzz/herdr-updater**](https://github.com/diegopzz/herdr-updater) | 11 | Keeps Herdr and its plugins current across a whole fleet, safely. |
 | [**dio16/herdr-auto-update**](https://github.com/dio16/herdr-auto-update) | 2 | Checks installed Herdr plugins for newer upstream commits and reports them, and reinstalls updated versions when you set the auto policy. |
-| [**0xMMA/herdr-claude-autoupdate**](https://github.com/0xMMA/herdr-claude-autoupdate) | 1 | Restarts idle Claude Code panes onto the newly installed version in place, keeping the session, flags, and unsent draft. |
+| [**0xMMA/herdr-claude-autoupdate**](https://github.com/0xMMA/herdr-claude-autoupdate) | 2 | Restarts idle Claude Code panes onto the newly installed version in place, keeping the session, flags, and unsent draft. |
 | [**barnuri/herdr-auto-update**](https://github.com/barnuri/herdr-auto-update) | 0 | Keeps herdr always up to date, auto patch/minor/major updates with live handoff. |
 | [**azyu/herdr-fleet-update**](https://github.com/azyu/herdr-fleet-update) | 0 | Updates brew, Claude Code and Codex on every machine Herdr is connected to, then restarts Herdr only where a running agent's CLI changed so agents resume on the new binaries. |
 | [**justinbarry/herdr-omp-autoupdate**](https://github.com/justinbarry/herdr-omp-autoupdate) | 0 | Keeps omp up to date by running its update on Herdr events, then restarts idle OMP panes with /restart when their composer is empty. |

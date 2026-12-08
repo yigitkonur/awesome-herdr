@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
-  "v1_total": 2883,
+  "v2_total": 2124,
+  "v1_total": 2882,
   "v1_index": "catalog/v1/README.md",
   "domains": [
     {
@@ -9,7 +9,7 @@
       "title": "Run and orchestrate agents",
       "file": "catalog/01-run-and-orchestrate.md",
       "blurb": "Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents",
-      "count": 115,
+      "count": 116,
       "subcategories": [
         {
           "title": "Official Herdr projects and skill",
@@ -418,7 +418,7 @@
           "title": "Lead-agent coordinators with worker tabs",
           "slug": "lead-agent-coordinators-with-worker-tabs",
           "blurb": "Coordinators where a lead session dispatches parallel workers into Herdr tabs, Git worktrees, or guarded lanes",
-          "count": 7,
+          "count": 8,
           "projects": [
             {
               "label": "kunchenguid/firstmate",
@@ -456,6 +456,21 @@
                 "+text:hc_cmd",
                 "+text:herdr_core",
                 "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "vib-z/stampede",
+              "url": "https://github.com/vib-z/stampede",
+              "stars": 14,
+              "description": "Hands one plain-language task to a Claude Code or Codex lead that plans it, opens Codex, Cursor, or Claude Code workers in Herdr panes or herdr-core (hc) terminals when parallel work helps, and has a reviewer check the result. Asks before a merge, a push to main, a deploy, or spending, and takes the start and the answers from a Herdr chat, Grok Bot, or Moshi.",
+              "era": "both",
+              "pushed_at": "2026-12-08T11:23:05Z",
+              "evidence": [
+                "+topic:hc",
+                "+topic:herdr-core",
+                "-tree:herdr-plugin.toml",
+                "-text:herdr_tui_cmd",
+                "-topic:herdr-plugin"
               ]
             },
             {

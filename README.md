@@ -42,11 +42,11 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Contents
 
-1. [Run and orchestrate agents (115)](#1-run-and-orchestrate-agents)
+1. [Run and orchestrate agents (116)](#1-run-and-orchestrate-agents)
    - [Official Herdr projects and skill (3)](#official-herdr-projects-and-skill)
    - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
    - [Orchestration skills for lead agents (16)](#orchestration-skills-for-lead-agents)
-   - [Lead-agent coordinators with worker tabs (7)](#lead-agent-coordinators-with-worker-tabs)
+   - [Lead-agent coordinators with worker tabs (8)](#lead-agent-coordinators-with-worker-tabs)
    - [Fleet control planes and CLI harnesses (10)](#fleet-control-planes-and-cli-harnesses)
    - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
    - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
@@ -185,13 +185,13 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Client SDKs and mod or layout starter templates (4)](#client-sdks-and-mod-or-layout-starter-templates)
 7. [Resources](#resources)
 8. [Reference](#reference)
-9. [Herdr v1 (TUI) plugins (2883)](#herdr-v1-tui-plugins)
+9. [Herdr v1 (TUI) plugins (2882)](#herdr-v1-tui-plugins)
 
 ---
 
 ## 1. Run and orchestrate agents
 
-*115 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
+*116 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
 
 **Top 16 in this domain**:
 
@@ -257,16 +257,16 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### Lead-agent coordinators with worker tabs
 
-*7 projects. Coordinators where a lead session dispatches parallel workers into Herdr tabs, Git worktrees, or guarded lanes.*
+*8 projects. Coordinators where a lead session dispatches parallel workers into Herdr tabs, Git worktrees, or guarded lanes.*
 
 | Project | Stars | What it does | Agents | Isolation | Guards & Limits |
 |---|--:|---|---|---|---|
 | [**kunchenguid/firstmate**](https://github.com/kunchenguid/firstmate) | 9,242 | Spawns Claude Code, Pi, Codex, and OpenCode agents into Herdr/tmux tabs and treehouse/Orca worktrees via shell skills and ship/scout contracts. | Claude, Pi, Codex, OpenCode | Herdr/tmux + treehouse/Orca | No cap; no-mistakes & PR |
 | [**sisyphuslabs/dori-superagent**](https://github.com/sisyphuslabs/dori-superagent) | 276 | Drives oh-my-openagent lanes in Herdr tabs or headless hc sessions on Bun TypeScript with Slack/Discord/Telegram UI and 5-min verification. | oh-my-openagent (omo) | Herdr tabs / hc headless | Mem/disk/pane & merge gates |
 | [**petekp/coordinator**](https://github.com/petekp/coordinator) | 55 | Manages up to 3 Claude Code delegates in Git worktrees and Herdr tabs via /coordinator, fleet_watch.py (Python), gh CLI, and Markdown notes. | Claude Code | Git worktrees + Herdr tabs | Max 3; 24h idle cleanup |
-| [**selimdizer/lonca**](https://github.com/selimdizer/lonca) | 6 | Routes Claude Code, Codex, OpenCode, Copilot, and omp into Git worktrees and Herdr tabs with shims, git hooks, and cross-model/human PR gates. | Claude, Codex, OpenCode, +2 | Worktree/branch + Herdr tabs | Shims, hooks, human PR gate |
+| [**vib-z/stampede**](https://github.com/vib-z/stampede) | 14 | Hands one plain-language task to a Claude Code or Codex lead that plans it, opens Codex, Cursor, or Claude Code workers in Herdr panes or herdr-core (hc) terminals when parallel work helps, and has a reviewer check the result. Asks before a merge, a push to main, a deploy, or spending, and takes the start and the answers from a Herdr chat, Grok Bot, or Moshi. | — | — | — |
 
-**[All 7 projects →](catalog/01-run-and-orchestrate.md#lead-agent-coordinators-with-worker-tabs)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=lead-agent-coordinators-with-worker-tabs)
+**[All 8 projects →](catalog/01-run-and-orchestrate.md#lead-agent-coordinators-with-worker-tabs)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=lead-agent-coordinators-with-worker-tabs)
 
 ### Fleet control planes and CLI harnesses
 
@@ -2398,9 +2398,9 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Herdr v1 (TUI) plugins
 
-Classic **Herdr v1 (`herdr` 0.9.x TUI)** projects (2883 projects across 326 subcategories) were removed from the main Herdr v2 list and moved to **[catalog/v1/README.md](catalog/v1/README.md)** (frozen):
+Classic **Herdr v1 (`herdr` 0.9.x TUI)** projects (2882 projects across 326 subcategories) were removed from the main Herdr v2 list and moved to **[catalog/v1/README.md](catalog/v1/README.md)** (frozen):
 
-- **[1. Run and orchestrate agents (531)](catalog/v1/01-run-and-orchestrate.md)** — 52 subcategories
+- **[1. Run and orchestrate agents (530)](catalog/v1/01-run-and-orchestrate.md)** — 52 subcategories
 - **[3. Connect through MCP and the socket API (289)](catalog/v1/03-mcp-and-socket-api.md)** — 46 subcategories
 - **[4. Editor integrations (102)](catalog/v1/04-editors.md)** — 15 subcategories
 - **[5. Switch and restore sessions (313)](catalog/v1/05-sessions.md)** — 37 subcategories

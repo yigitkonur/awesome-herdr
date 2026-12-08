@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1245,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -18412,7 +18412,7 @@
           "title": "Herdr app prompt history, turn summaries and agent timelines",
           "slug": "herdr-app-prompt-history-turn-summaries-and-agent-timelines",
           "blurb": "Panels and overlays that map agent plans, jump to sent prompts, format conversation logs, or replay past runs",
-          "count": 12,
+          "count": 13,
           "projects": [
             {
               "label": "sodiumsun/agenttrail \u00b7 herdr/agenttrail",
@@ -18577,6 +18577,15 @@
                 "+tree:app_mod_files",
                 "+text:herdr_app"
               ]
+            },
+            {
+              "label": "IvanLutsenko/herdr-prompt-nav",
+              "url": "https://github.com/IvanLutsenko/herdr-prompt-nav",
+              "stars": 0,
+              "description": "Lists the prompts you sent in a Claude Code or Codex terminal in a Herdr app dialog and scrolls the terminal back to the one you pick. Pages fullscreen agents until the prompt is on screen and reads session logs on other machines too.",
+              "era": "v2",
+              "pushed_at": "",
+              "evidence": []
             }
           ]
         },

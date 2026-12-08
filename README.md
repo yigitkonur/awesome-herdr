@@ -77,7 +77,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (5)](#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Herdr app mods and panels (1244)](#3-herdr-app-mods-and-panels)
+3. [Herdr app mods and panels (1245)](#3-herdr-app-mods-and-panels)
    - [Herdr app developer workbench suites with Git, PR and file panels (38)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
    - [Herdr app agent inbox, session, quota and workspace suites (29)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
    - [Herdr app small standalone mod packs without layouts (34)](#herdr-app-small-standalone-mod-packs-without-layouts)
@@ -109,7 +109,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Herdr app machine vitals and resource monitors (18)](#herdr-app-machine-vitals-and-resource-monitors)
    - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
    - [Herdr app chat views for agent terminals (16)](#herdr-app-chat-views-for-agent-terminals)
-   - [Herdr app prompt history, turn summaries and agent timelines (12)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
+   - [Herdr app prompt history, turn summaries and agent timelines (13)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
    - [Herdr app Git sidebar for staging, stashing and branch switching (32)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
    - [Herdr app branch-graph overlays with merge and rebase actions (9)](#herdr-app-branch-graph-overlays-with-merge-and-rebase-actions)
    - [Herdr app code-review panes with inline comments and threads (33)](#herdr-app-code-review-panes-with-inline-comments-and-threads)
@@ -742,7 +742,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 3. Herdr app mods and panels
 
-*1244 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
+*1245 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1270,7 +1270,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### Herdr app prompt history, turn summaries and agent timelines
 
-*12 projects. Panels and overlays that map agent plans, jump to sent prompts, format conversation logs, or replay past runs.*
+*13 projects. Panels and overlays that map agent plans, jump to sent prompts, format conversation logs, or replay past runs.*
 
 | Project | Stars | What it does | Views | Agents | Data Source |
 |---|--:|---|---|---|---|
@@ -1280,7 +1280,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 | [**doominkim/herdr-prompt-jump**](https://github.com/doominkim/herdr-prompt-jump) | 1 | Lists user prompts oldest-first in a side panel with multi-word search, reply hover previews, and click or Cmd-Shift-Up/Down terminal jumps. | Prompt list, reply preview | Claude Code, Codex, omp | Sessions + terminal screen |
 | [**doanhthong/herdr-atd-convo-readmode**](https://github.com/doanhthong/herdr-atd-convo-readmode) | 1 | Renders conversations as Markdown in an overlay or docked sidebar with a click-to-jump prompt TOC, collapsed tool logs, and clipboard reflow. | Prompt TOC, Markdown, tools | Claude Code, any terminal | Session, hc read, clipboard |
 
-**[All 12 projects →](catalog/03-herdr-app-mods.md#herdr-app-prompt-history-turn-summaries-and-agent-timelines)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-prompt-history-turn-summaries-and-agent-timelines)
+**[All 13 projects →](catalog/03-herdr-app-mods.md#herdr-app-prompt-history-turn-summaries-and-agent-timelines)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-prompt-history-turn-summaries-and-agent-timelines)
 
 ### Herdr app Git sidebar for staging, stashing and branch switching
 

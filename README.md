@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Contents
 
-1. [Run and orchestrate agents (115)](#1-run-and-orchestrate-agents)
+1. [Run and orchestrate agents (116)](#1-run-and-orchestrate-agents)
    - [Official Herdr projects and skill (3)](#official-herdr-projects-and-skill)
    - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
    - [Orchestration skills for lead agents (16)](#orchestration-skills-for-lead-agents)
@@ -51,7 +51,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
    - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
    - [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
-   - [Fleet monitoring dashboards and human-decision queues (4)](#fleet-monitoring-dashboards-and-human-decision-queues)
+   - [Fleet monitoring dashboards and human-decision queues (5)](#fleet-monitoring-dashboards-and-human-decision-queues)
    - [Task pipelines, code review and approval gates (10)](#task-pipelines-code-review-and-approval-gates)
    - [Issue, PR and tracker-driven agent launchers (6)](#issue-pr-and-tracker-driven-agent-launchers)
    - [Kanban and shared task boards for agents (4)](#kanban-and-shared-task-boards-for-agents)
@@ -191,7 +191,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 1. Run and orchestrate agents
 
-*115 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
+*116 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
 
 **Top 16 in this domain**:
 
@@ -324,7 +324,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### Fleet monitoring dashboards and human-decision queues
 
-*4 projects. Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions.*
+*5 projects. Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions.*
 
 | Project | Stars | What it does | Interface | States Tracked | Reply / Approve |
 |---|--:|---|---|---|---|
@@ -332,7 +332,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 | [**orascope/herdr-tower**](https://github.com/orascope/herdr-tower) | 0 | Groups Claude Code, Codex, Gemini, and opencode sessions by machine, workspace, tab, and pane in Herdr TUI with a resizable output preview. | Herdr TUI workspace/popup | working, idle/waiting, done | — |
 | [**timjonez/herd-orchestrator-cli**](https://github.com/timjonez/herd-orchestrator-cli) | 0 | Watches Herdr TUI and hc Claude Code sessions without an LLM, queues decisions in queue.json for ack/dismiss, and sends desktop or Herdr toasts. | CLI + desktop/Herdr toasts | needs_decision, settled | Ack/dismiss via CLI |
 
-**[All 4 projects →](catalog/01-run-and-orchestrate.md#fleet-monitoring-dashboards-and-human-decision-queues)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=fleet-monitoring-dashboards-and-human-decision-queues)
+**[All 5 projects →](catalog/01-run-and-orchestrate.md#fleet-monitoring-dashboards-and-human-decision-queues)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=fleet-monitoring-dashboards-and-human-decision-queues)
 
 ### Task pipelines, code review and approval gates
 

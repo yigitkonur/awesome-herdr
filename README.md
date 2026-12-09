@@ -160,7 +160,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Sidebar agent grouping, attention and approval overlays (9)](#sidebar-agent-grouping-attention-and-approval-overlays)
    - [Automatic tab and workspace namers (6)](#automatic-tab-and-workspace-namers)
    - [Quota, context and system resource monitors (7)](#quota-context-and-system-resource-monitors)
-6. [Apps, clients and installation (158)](#6-apps-clients-and-installation)
+6. [Apps, clients and installation (159)](#6-apps-clients-and-installation)
    - [Native macOS terminal clients (6)](#native-macos-terminal-clients)
    - [Herdr app forks and custom builds (5)](#herdr-app-forks-and-custom-builds)
    - [Desktop agent-team and chat apps (5)](#desktop-agent-team-and-chat-apps)
@@ -182,7 +182,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Pane utilities, simulators and service monitors (4)](#pane-utilities-simulators-and-service-monitors)
    - [Nix flakes and system modules (4)](#nix-flakes-and-system-modules)
    - [Environment setups, shell tools and plugin directories (6)](#environment-setups-shell-tools-and-plugin-directories)
-   - [Client SDKs and mod or layout starter templates (4)](#client-sdks-and-mod-or-layout-starter-templates)
+   - [Client SDKs and mod or layout starter templates (5)](#client-sdks-and-mod-or-layout-starter-templates)
 7. [Resources](#resources)
 8. [Reference](#reference)
 9. [Herdr v1 (TUI) plugins (2883)](#herdr-v1-tui-plugins)
@@ -2031,7 +2031,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 6. Apps, clients and installation
 
-*158 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
+*159 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
 
 **Top 19 in this domain**:
 
@@ -2363,15 +2363,15 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### Client SDKs and mod or layout starter templates
 
-*4 projects. Client SDKs for the herdr-core JSON-RPC socket and starter templates for building Herdr layouts and app mods.*
+*5 projects. Client SDKs for the herdr-core JSON-RPC socket and starter templates for building Herdr layouts and app mods.*
 
 | Project | Stars | What it does | Type & Surface | Language | Install |
 |---|--:|---|---|---|---|
+| [**krishnaagrawal-dev/hc-client**](https://github.com/krishnaagrawal-dev/hc-client) | 0 | Connects TypeScript apps in Node or the browser to herdr-core with typed calls for all 39 hc methods, generated from hc.openrpc.json. Adds attach streams with credit flow control, a live terminal map, and Unix socket, `hc connect` and WebSocket transports, tested in CI against a real hc. | — | — | — |
 | [**marcelomendoncasoares/hc_client**](https://github.com/marcelomendoncasoares/hc_client) | 0 | Connects Dart apps to herdr-core via typed hc JSON-RPC calls, a 15s-heartbeat HcGateway mirror, attach streams, and FakeHcCore test fakes. | Client SDK (hc JSON-RPC) | Dart (pure Dart SDK) | dart pub add hc_client |
 | [**oleg-koval/herdr-layout-starter**](https://github.com/oleg-koval/herdr-layout-starter) | 0 | Scaffolds starter-layout.json with a 220px sidebar, Spaces, Agents, and shipped work tabs, plus HERDR_APP_HOME staging, Charter, and Gitleaks. | Layout starter (0.1.16) | JavaScript (Node 24+) | npm ci & install:herdr |
-| [**oleg-koval/herdr-mod-starter**](https://github.com/oleg-koval/herdr-mod-starter) | 0 | Scaffolds an agent-status starter-panel mod (main.js, mod.json, domain/summary.js) with HERDR_APP_HOME staging, check:herdr, and Gitleaks. | Mod starter (0.1.16) | JavaScript (Node 24+) | npm ci & install:herdr |
 
-**[All 4 projects →](catalog/06-apps-and-installation.md#client-sdks-and-mod-or-layout-starter-templates)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=client-sdks-and-mod-or-layout-starter-templates)
+**[All 5 projects →](catalog/06-apps-and-installation.md#client-sdks-and-mod-or-layout-starter-templates)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=client-sdks-and-mod-or-layout-starter-templates)
 
 ---
 

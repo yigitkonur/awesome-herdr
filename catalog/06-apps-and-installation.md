@@ -23,13 +23,13 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 - [Pane utilities, simulators and service monitors (4)](#pane-utilities-simulators-and-service-monitors)
 - [Nix flakes and system modules (4)](#nix-flakes-and-system-modules)
 - [Environment setups, shell tools and plugin directories (6)](#environment-setups-shell-tools-and-plugin-directories)
-- [Client SDKs and mod or layout starter templates (4)](#client-sdks-and-mod-or-layout-starter-templates)
+- [Client SDKs and mod or layout starter templates (5)](#client-sdks-and-mod-or-layout-starter-templates)
 
 ---
 
 ## 6. Apps, clients and installation
 
-*158 projects. Desktop, mobile and web clients, companion apps and installers for herdr-core.*
+*159 projects. Desktop, mobile and web clients, companion apps and installers for herdr-core.*
 
 ### Native macOS terminal clients
 
@@ -364,10 +364,11 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 
 ### Client SDKs and mod or layout starter templates
 
-*4 projects. Client SDKs for the herdr-core JSON-RPC socket and starter templates for building Herdr layouts and app mods.*
+*5 projects. Client SDKs for the herdr-core JSON-RPC socket and starter templates for building Herdr layouts and app mods.*
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**krishnaagrawal-dev/hc-client**](https://github.com/krishnaagrawal-dev/hc-client) | 0 | Connects TypeScript apps in Node or the browser to herdr-core with typed calls for all 39 hc methods, generated from hc.openrpc.json. Adds attach streams with credit flow control, a live terminal map, and Unix socket, `hc connect` and WebSocket transports, tested in CI against a real hc. |
 | [**marcelomendoncasoares/hc_client**](https://github.com/marcelomendoncasoares/hc_client) | 0 | Connects Dart apps to herdr-core via typed hc JSON-RPC calls, a 15s-heartbeat HcGateway mirror, attach streams, and FakeHcCore test fakes. |
 | [**oleg-koval/herdr-layout-starter**](https://github.com/oleg-koval/herdr-layout-starter) | 0 | Scaffolds starter-layout.json with a 220px sidebar, Spaces, Agents, and shipped work tabs, plus HERDR_APP_HOME staging, Charter, and Gitleaks. |
 | [**oleg-koval/herdr-mod-starter**](https://github.com/oleg-koval/herdr-mod-starter) | 0 | Scaffolds an agent-status starter-panel mod (main.js, mod.json, domain/summary.js) with HERDR_APP_HOME staging, check:herdr, and Gitleaks. |

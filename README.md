@@ -146,9 +146,9 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
    - [Chat bots, messaging bridges and webhook alerts (9)](#chat-bots-messaging-bridges-and-webhook-alerts)
    - [Voice control, dictation and audio alerts (5)](#voice-control-dictation-and-audio-alerts)
    - [Remote access and SSH helpers (4)](#remote-access-and-ssh-helpers)
-5. [Worktrees, sessions, editors and terminal (88)](#5-worktrees-sessions-editors-and-terminal)
+5. [Worktrees, sessions, editors and terminal (89)](#5-worktrees-sessions-editors-and-terminal)
    - [Neovim, Vim and terminal-editor setups (6)](#neovim-vim-and-terminal-editor-setups)
-   - [VS Code, Emacs, Obsidian and prompt-editor bridges (5)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
+   - [VS Code, Emacs, Obsidian and prompt-editor bridges (6)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
    - [Workspace pickers, launchers and session managers (10)](#workspace-pickers-launchers-and-session-managers)
    - [Workspace restore, agent resume and session forks (14)](#workspace-restore-agent-resume-and-session-forks)
    - [Multi-plugin bundles, icons and themes (4)](#multi-plugin-bundles-icons-and-themes)
@@ -1838,7 +1838,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
+*89 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
 
 **Top 14 in this domain**:
 
@@ -1874,15 +1874,16 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ### VS Code, Emacs, Obsidian and prompt-editor bridges
 
-*5 projects. Editor plugins and prompt apps that embed, monitor, or drive Herdr agents and spaces from outside the terminal.*
+*6 projects. Editor plugins and prompt apps that embed, monitor, or drive Herdr agents and spaces from outside the terminal.*
 
 | Project | Stars | What it does | Target App | Direction | Herdr Support |
 |---|--:|---|---|---|---|
 | [**oatiz/herdr-sanctum**](https://github.com/oatiz/herdr-sanctum) | 4 | Embeds Herdr in Emacs via ghostel, vterm, or eat, showing live herdr.sock agent states, spaces, and Overview, Changes, and Files views. | Emacs | Two-Way | Herdr app (herdr.sock) |
 | [**exviolet/sendoff**](https://github.com/exviolet/sendoff) | 2 | Composes multi-line prompts in a Tauri Linux AppImage and sends them as single Ctrl+Enter blocks to Herdr, tmux, or Orca without telemetry. | Prompt Editor (Linux) | Editor->Herdr | Herdr (also tmux, Orca) |
 | [**nytafar/obsidian-herdr**](https://github.com/nytafar/obsidian-herdr) | 2 | Docks a Herdr sidebar in Obsidian to launch local or SSH agents as live terminal tabs or Markdown Claude Code views with prompt queueing. | Obsidian | Two-Way | Both (herdr & herdr-core) |
+| [**mxprshn/herdr_vsx**](https://github.com/mxprshn/herdr_vsx) | 1 | Brings Herdr spaces, `herdr-core` terminals, and live coding agents into the VS Code sidebar and Explorer. Attaches persistent agent terminals as editor tabs, surfaces attention badges and macOS notifications, and launches new spaces and agents from the editor. | — | — | — |
 
-**[All 5 projects →](catalog/05-worktrees-sessions-and-editors.md#vs-code-emacs-obsidian-and-prompt-editor-bridges)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=vs-code-emacs-obsidian-and-prompt-editor-bridges)
+**[All 6 projects →](catalog/05-worktrees-sessions-and-editors.md#vs-code-emacs-obsidian-and-prompt-editor-bridges)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=vs-code-emacs-obsidian-and-prompt-editor-bridges)
 
 ### Workspace pickers, launchers and session managers
 

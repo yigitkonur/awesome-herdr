@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -26894,7 +26894,7 @@
       "title": "Worktrees, sessions, editors and terminal",
       "file": "catalog/05-worktrees-sessions-and-editors.md",
       "blurb": "Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app",
-      "count": 88,
+      "count": 89,
       "subcategories": [
         {
           "title": "Neovim, Vim and terminal-editor setups",
@@ -26999,7 +26999,7 @@
           "title": "VS Code, Emacs, Obsidian and prompt-editor bridges",
           "slug": "vs-code-emacs-obsidian-and-prompt-editor-bridges",
           "blurb": "Editor plugins and prompt apps that embed, monitor, or drive Herdr agents and spaces from outside the terminal",
-          "count": 5,
+          "count": 6,
           "projects": [
             {
               "label": "oatiz/herdr-sanctum",
@@ -27052,6 +27052,20 @@
                 "+text:herdr_core",
                 "+text:herdr_app",
                 "-text:herdr_tui_cmd"
+              ]
+            },
+            {
+              "label": "ChyuWei/herdrel",
+              "url": "https://github.com/ChyuWei/herdrel",
+              "stars": 1,
+              "description": "Attaches live Herdr Core terminals in Emacs through Ghostel and groups agents by workspace or priority. Sends code selections and drafted prompts to running agents.",
+              "era": "v2",
+              "pushed_at": "2026-12-09T15:30:33Z",
+              "evidence": [
+                "+text:hc_cmd",
+                "+text:hc_env",
+                "+text:herdr_core",
+                "+text:herdr_app"
               ]
             },
             {

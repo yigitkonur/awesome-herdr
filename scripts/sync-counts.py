@@ -454,9 +454,13 @@ def _menu_item(row: str, era_map: dict, dom_enr: dict | None, extra: dict | None
     if era.get("pushed_at"):
         item["pushed"] = era["pushed_at"][:10]
     item["does"] = info["desc"]
-    if agents := _menu_agents(enr.get("supported_agents")):
+    agents = _menu_agents(enr.get("supported_agents"))
+    if agents:
         item["agents"] = agents
-    facts = {k: v for k, v in (enr.get("metrics") or {}).items() if str(v).strip() not in ("", "—", "-", "N/A")}
+    facts = {
+        k: v for k, v in (enr.get("metrics") or {}).items()
+        if str(v).strip() not in ("", "—", "-", "N/A") and not (agents and re.fullmatch(r"supported agents?", k.strip(), re.I))
+    }
     if facts:
         item["facts"] = facts
     return {**item, **(extra or {})}
@@ -638,7 +642,7 @@ def render_frompt_block(guide: dict, v2_total: int, n_lists: int) -> str:
     if frame:
         lines += ["```text", frame, "```", ""]
     lines += [
-        f"The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document]({doc}), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: {guide['id']} v{guide['version']}` before the first menu. The menu reads catalog data only and installs nothing; `0` or `disown {guide['id']}` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).",
+        f"The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document]({doc}), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: {guide['id']} v{guide['version']}` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. The menu reads catalog data only and installs nothing; `0` or `disown {guide['id']}` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).",
         "",
         FROMPT_END,
     ]

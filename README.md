@@ -65,7 +65,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-fetches-catalog-data
  > _
 ```
 
-The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document](prompts/awesome-herdr-guide/1.0.0.frompt.md), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: awesome-herdr-guide v1.0.0` before the first menu. The menu reads catalog data only and installs nothing; `0` or `disown awesome-herdr-guide` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).
+The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document](prompts/awesome-herdr-guide/1.0.0.frompt.md), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: awesome-herdr-guide v1.0.0` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. The menu reads catalog data only and installs nothing; `0` or `disown awesome-herdr-guide` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).
 
 <!-- frompt:end -->
 

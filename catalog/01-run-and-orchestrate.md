@@ -9,7 +9,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 - [Fleet control planes and CLI harnesses (10)](#fleet-control-planes-and-cli-harnesses)
 - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
 - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
-- [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
+- [Peer messaging, mailboxes and context handoffs (9)](#peer-messaging-mailboxes-and-context-handoffs)
 - [Fleet monitoring dashboards and human-decision queues (4)](#fleet-monitoring-dashboards-and-human-decision-queues)
 - [Task pipelines, code review and approval gates (10)](#task-pipelines-code-review-and-approval-gates)
 - [Issue, PR and tracker-driven agent launchers (6)](#issue-pr-and-tracker-driven-agent-launchers)
@@ -22,7 +22,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ## 1. Run and orchestrate agents
 
-*115 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*116 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr projects and skill
 
@@ -139,7 +139,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Peer messaging, mailboxes and context handoffs
 
-*8 projects. Peer relays, durable mailboxes, and context bridges connect coding agents for messaging and session handovers.*
+*9 projects. Peer relays, durable mailboxes, and context bridges connect coding agents for messaging and session handovers.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -151,6 +151,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**avery20024/herdr-async-message-relay**](https://github.com/avery20024/herdr-async-message-relay) | 1 | Queues messages between Herdr agents in SQLite and delivers each one when the recipient role is idle. Routes by stable role name and includes a terminal UI for message history. |
 | [**mrsono0/gjc-herdr**](https://github.com/mrsono0/gjc-herdr) | 0 | Adds a Gajae Code (GJC) plugin for herdr-core (hc) terminals that provides /herdr-send prompt forwarding, /herdr-call local agent invocation, and file-based mailbox tools. Includes optional team-setup hooks for coordinating Claude Code, Antigravity CLI, and Codex panes. |
 | [**Lu7h0r/herdr-mention**](https://github.com/Lu7h0r/herdr-mention) | 0 | Adds a Herdr app popup for @-mentioning panes in the current space or @@-mentioning agents across every space and machine. Inserts an hc send reference into your prompt or delivers a message directly to the target pane via hc. |
+| [**pySilver/herdr-letters**](https://github.com/pySilver/herdr-letters) | 0 | Sends letters between Claude Code and Codex agents in herdr-core (hc) terminals, and wakes the recipient through a Claude Code hook or Codex's native queue, never by typing into its input box. Keeps letters in Core documents, with read, ack and reply, delivery-key retries, and replies across connected Cores. |
 
 ### Fleet monitoring dashboards and human-decision queues
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -9,7 +9,7 @@
       "title": "Run and orchestrate agents",
       "file": "catalog/01-run-and-orchestrate.md",
       "blurb": "Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents",
-      "count": 115,
+      "count": 116,
       "subcategories": [
         {
           "title": "Official Herdr projects and skill",
@@ -927,7 +927,7 @@
           "title": "Peer messaging, mailboxes and context handoffs",
           "slug": "peer-messaging-mailboxes-and-context-handoffs",
           "blurb": "Peer relays, durable mailboxes, and context bridges connect coding agents for messaging and session handovers",
-          "count": 8,
+          "count": 9,
           "projects": [
             {
               "label": "nicobailon/pi-intercom",
@@ -1051,6 +1051,18 @@
                 "+text:hc_cmd",
                 "+text:herdr_core",
                 "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "pySilver/herdr-letters",
+              "url": "https://github.com/pySilver/herdr-letters",
+              "stars": 0,
+              "description": "Sends letters between Claude Code and Codex agents in herdr-core (hc) terminals, and wakes the recipient through a Claude Code hook or Codex's native queue, never by typing into its input box. Keeps letters in Core documents, with read, ack and reply, delivery-key retries, and replies across connected Cores.",
+              "era": "v2",
+              "pushed_at": "2026-12-10T22:15:46Z",
+              "evidence": [
+                "+topic:herdr-core",
+                "+text:hc_cmd"
               ]
             }
           ]

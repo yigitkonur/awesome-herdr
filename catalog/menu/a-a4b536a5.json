@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-a4b536a5",
+"domain":6,
+"title":"Menu bar, notch and desk widgets",
+"lists":[
+{"id":"l-fdfb1cdf","title":"macOS menu bar agent trackers","blurb":"Swift macOS menu bar trackers that surface Herdr agent states and jump straight to agent panes","projects":8},
+{"id":"l-26878ab5","title":"macOS notch panels and floating widgets","blurb":"MacBook notch panels and floating overlays for watching, focusing, and answering Herdr agents","projects":6},
+{"id":"l-7988c1f1","title":"Hardware controllers, wearables and desk displays","blurb":"Monitor and steer Herdr agents from desk displays, mice, game controllers, and wearables","projects":7},
+{"id":"l-c9b030b8","title":"Desktop pets and game-world agent viewers","blurb":"Animate live Herdr agents as desktop pets, terminal pixel monsters, and 2D/3D village worlds","projects":4}
+]
+}

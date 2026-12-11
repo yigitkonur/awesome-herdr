@@ -1,0 +1,19 @@
+{
+"schema":1,
+"id":"l-c7ebe5ab",
+"domain":3,
+"title":"Herdr app file and content search dialogs",
+"blurb":"Fuzzy and ripgrep dialogs that search the active terminal folder, preview hits, and open matches in editors or panes",
+"projects":7,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-file-and-content-search-dialogs",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-file-and-content-search-dialogs",
+"items":[
+{"name":"napalmpapalam/herdr-find-in-files","url":"https://github.com/napalmpapalam/herdr-find-in-files","stars":2,"pushed":"2026-11-04","does":"Queries the active git root or folder with ripgrep, regex/glob toggles, and VS Code ±5-line previews, opening $EDITOR in a right split.","facts":{"Search Modes (Filename/Ripgrep Content)":"Ripgrep content (literal, regex, glob)","Fuzzy Matching & Preview":"No fuzzy; syntax-colored ±5-line preview","Open Target (Editor/Pane/Terminal)":"$EDITOR at line in right split","Ignore Rules (.gitignore)":"Respects .gitignore, hidden & binary"}},
+{"name":"Mantiq-com/herdr-telescope","url":"https://github.com/Mantiq-com/herdr-telescope","stars":2,"pushed":"2026-11-08","does":"Searches filenames and ripgrep hits via fzf, exact, or regex, previews code, PDF, media, and hex, and opens 6 CLI editors, Zed, or VS Code.","facts":{"Search Modes (Filename/Ripgrep Content)":"Filename & ripgrep content search","Fuzzy Matching & Preview":"Fuzzy match; rich code/media/PDF preview","Open Target (Editor/Pane/Terminal)":"New pane (CLI editors) or Zed / VS Code"}},
+{"name":"arjunmahishi/herdr-file-picker","url":"https://github.com/arjunmahishi/herdr-file-picker","stars":1,"pushed":"2026-11-06","does":"Invokes fzf on Cmd+O in the active folder with your config and runs file-picker.json {file} key maps in an auto-closing split or popup.","facts":{"Search Modes (Filename/Ripgrep Content)":"Filename search via fzf","Fuzzy Matching & Preview":"User fzf fuzzy match & fzf previews","Open Target (Editor/Pane/Terminal)":"Command in right/down split or popup","Default Shortcut":"Cmd+O"}},
+{"name":"andre0xFF/herdr-mods","url":"https://github.com/andre0xFF/herdr-mods","stars":0,"pushed":"2026-11-02","does":"Streams file-grouped ripgrep on Ctrl+Shift+F with history, glob toggles, diff previews, and $1/${name} replace/undo, opening a viewer pane.","facts":{"Search Modes (Filename/Ripgrep Content)":"Ripgrep content search & replace","Fuzzy Matching & Preview":"No fuzzy; grouped live & diff preview","Open Target (Editor/Pane/Terminal)":"Viewer pane beside shell","Ignore Rules (.gitignore)":"Skips ignored/hidden by default (toggle)","Default Shortcut":"Ctrl+Shift+F"}},
+{"name":"JohnMunozR/herdr-files-search","url":"https://github.com/JohnMunozR/herdr-files-search","stars":0,"pushed":"2026-11-12","does":"Extends the Herdr app Files panel with an IntelliJ-style Search Everywhere floating dialog supporting All, Files, and Text (rg and git grep) tabs. Includes a live code preview pane, keyboard navigation, and a draggable, resizable window."},
+{"name":"Shyrogan/herdr-fff","url":"https://github.com/Shyrogan/herdr-fff","stars":0,"pushed":"2026-11-23","does":"Embeds the fff fuzzy file finder into the Herdr app via a background Rust index server and overlay mod, ranking repository and git-changed files by fuzzy match and fff.nvim frecency. Opens the chosen file in the tab's Neovim instance or a new split."},
+{"name":"ReidenXerx/herdr-quick-open","url":"https://github.com/ReidenXerx/herdr-quick-open","stars":0,"pushed":"2026-11-16","does":"Opens a Cmd+O fuzzy file-finder popup in the Herdr app over the focused local or remote repository. Press Enter to insert @path into an agent terminal, Cmd+Enter to view or edit beside the terminal, or Shift+Enter to open in an external editor."}
+]
+}

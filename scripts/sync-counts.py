@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the catalog counts, catalog/index.json, catalog/v1/README.md, and README.md.
+"""Rebuild the catalog counts, catalog/index.json, catalog/menu/, catalog/v1/README.md, and README.md.
 
 catalog/NN-*.md hold the Herdr v2 tables; catalog/v1/NN-*.md hold the frozen Herdr v1 (TUI)
 tables. Edit those files, never README.md or catalog/index.json directly. This script:
@@ -8,10 +8,15 @@ tables. Edit those files, never README.md or catalog/index.json directly. This s
   - regenerates README.md (showing 3-20 top deduplicated Herdr v2 rows per domain and
     subcategory, plus a brief footer linking to catalog/v1/README.md)
   - emits catalog/index.json for agents and the web explorer
+  - emits catalog/menu/*.json, the small files the agent guide (prompts/) fetches one menu at a
+    time, grouped into areas by scripts/menu-areas.json
+  - rewrites prompts/README.md and the README "Find a Tool with Your Agent" block with the
+    SHA-256 of the guide document, and refuses to continue when a published version changed
 
 Usage: python3 scripts/sync-counts.py [--check]
 --check exits 1 if anything is stale, malformed, duplicated, unsorted, or oversized.
 """
+import hashlib
 import json
 import math
 import re
@@ -32,6 +37,29 @@ HEADER_ROW = re.compile(r"^\| Project \|(?: Stars \|)? What it does \|$")
 SEP_ROW = re.compile(r"^\|---\|(?:--:\|)?---\|$")
 V1_START = "<!-- herdr-v1:start -->"
 V1_END = "<!-- herdr-v1:end -->"
+REPO_URL = "https://github.com/yigitkonur/awesome-herdr"
+RAW_URL = "https://raw.githubusercontent.com/yigitkonur/awesome-herdr/main"
+MENU_DIR = ROOT / "catalog" / "menu"
+MENU_ITEMS = 8
+MAX_MENU_BYTES = 9000
+MAX_MENU_LINES = 200
+APP_DOMAINS = {2, 3}
+INSTALL_PROMPTS = {
+    "app": "Read ~/.config/herdr-app/AGENTS.md, inspect {url}, and install it if safe.",
+    "hc": "Run hc --skill, inspect {url}, and set it up for this workspace.",
+}
+AGENT_NAMES = [
+    (r"claude", "Claude Code"), (r"codex", "Codex"), (r"opencode", "OpenCode"),
+    (r"oh[- ]my[- ]pi|\bomp\b", "OMP"), (r"^pi\b", "Pi"), (r"gemini", "Gemini CLI"),
+    (r"antigravity|\bagy\b", "Antigravity"), (r"cursor", "Cursor"), (r"copilot", "Copilot"),
+    (r"grok", "Grok"),
+]
+PROMPTS_DIR = ROOT / "prompts"
+GUIDE_ID = "awesome-herdr-guide"
+FROMPT_MARKER = "<!-- FOREIGN-PROMPT v2 -->"
+FROMPT_START = "<!-- frompt:start -->"
+FROMPT_END = "<!-- frompt:end -->"
+LEDGER_ROW = re.compile(r"^\| \[([a-z0-9-]+)\]\(\S+?\) \| (\d[\w.+-]*) \| `([0-9a-f]{64})` \|")
 STOP = {
     "the", "and", "for", "with", "that", "this", "from", "into", "each",
     "herdr", "app", "agent", "agents", "adds", "shows", "lets", "your",
@@ -385,6 +413,238 @@ def render_specialized_sub_table(
     return [header, sep, *rows_out]
 
 
+def _menu_json(obj: dict) -> str:
+    """One key per line and one array item per line: valid JSON with short lines and few of them,
+    so an agent whose tool output is capped still receives every file whole."""
+    c = lambda v: json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+    out, keys = ["{"], list(obj)
+    for i, k in enumerate(keys):
+        v, end = obj[k], "," if i < len(keys) - 1 else ""
+        if isinstance(v, list) and v and all(isinstance(x, dict) for x in v):
+            out.append(f"{c(k)}:[")
+            out += [c(x) + ("," if j < len(v) - 1 else "") for j, x in enumerate(v)]
+            out.append("]" + end)
+        else:
+            out.append(f"{c(k)}:{c(v)}{end}")
+    out.append("}")
+    text = "\n".join(out) + "\n"
+    json.loads(text)
+    return text
+
+
+def _menu_agents(values) -> list[str]:
+    out = []
+    for v in values or []:
+        low = str(v).strip().lower()
+        if not low or low.startswith("herdr"):
+            continue
+        name = "any agent" if low.startswith("any ") else next(
+            (n for pat, n in AGENT_NAMES if re.search(pat, low)), str(v).strip())
+        if name not in out:
+            out.append(name)
+    return out[:6]
+
+
+def _menu_item(row: str, era_map: dict, dom_enr: dict | None, extra: dict | None = None) -> dict:
+    info = _row_info(row)
+    parts = _canonical_key(info["url"]).removeprefix("gh:").split("/")
+    era = era_map.get(("/".join(parts[:2]), "/".join(parts[2:])), {})
+    enr = ((dom_enr or {}).get("projects") or {}).get(info["label"]) or {}
+    item = {"name": info["label"], "url": info["url"], "stars": None if info["stars"] < 0 else info["stars"]}
+    if era.get("pushed_at"):
+        item["pushed"] = era["pushed_at"][:10]
+    item["does"] = info["desc"]
+    if agents := _menu_agents(enr.get("supported_agents")):
+        item["agents"] = agents
+    facts = {k: v for k, v in (enr.get("metrics") or {}).items() if str(v).strip() not in ("", "—", "-", "N/A")}
+    if facts:
+        item["facts"] = facts
+    return {**item, **(extra or {})}
+
+
+def build_menu(v2_domains, enriched: dict, era_map: dict) -> tuple[dict[Path, str], list[str]]:
+    """catalog/menu/: index.json (domains and areas), one file per area (its subcategories), one per
+    subcategory (its top rows), and top-N.json per domain. The agent guide in prompts/ reads them."""
+    cfg_path = ROOT / "scripts" / "menu-areas.json"
+    areas_cfg = json.loads(cfg_path.read_text()) if cfg_path.exists() else {}
+    mid = lambda prefix, *parts: f"{prefix}-{hashlib.sha1('/'.join(map(str, parts)).encode()).hexdigest()[:8]}"
+    objs: dict[str, dict] = {}
+    notes: list[str] = []
+    dom_rows, area_rows = [], []
+    for d in v2_domains:
+        n, enr, cat = d["n"], enriched.get(d["n"]), f"{REPO_URL}/blob/main/catalog/{d['file']}"
+        by_slug = {slug(s["title"]): s for s in d["subs"]}
+        cfg = areas_cfg.get(str(n)) or [{"title": d["title"], "blurb": d["blurb"], "lists": list(by_slug)}]
+        placed: set[str] = set()
+        areas = []
+        for a in cfg:
+            subs = []
+            for sl in a["lists"]:
+                if sl not in by_slug or sl in placed:
+                    notes.append(f"menu: scripts/menu-areas.json domain {n} names {sl}, which is gone or listed twice")
+                    continue
+                placed.add(sl)
+                subs.append(by_slug[sl])
+            if subs:
+                areas.append((a["title"], a.get("blurb", ""), subs))
+        rest = [s for sl, s in by_slug.items() if sl not in placed]
+        if rest:
+            notes += [f"menu: no area for {slug(s['title'])} (domain {n}); add it to scripts/menu-areas.json" for s in rest]
+            areas.append(("More in this domain", "Subcategories not yet sorted into an area", rest))
+
+        for title, blurb, subs in areas:
+            aid = mid("a", n, title)
+            area_rows.append({
+                "id": aid, "domain": n, "title": title, "blurb": blurb,
+                "projects": sum(len(s["rows"]) for s in subs),
+            })
+            objs[aid] = {
+                "schema": 1, "id": aid, "domain": n, "title": title,
+                "lists": [
+                    {"id": mid("l", n, slug(s["title"])), "title": s["title"], "blurb": s["blurb"], "projects": len(s["rows"])}
+                    for s in subs
+                ],
+            }
+        for s in d["subs"]:
+            sl = slug(s["title"])
+            picked, _ = pick(s["rows"], MENU_ITEMS, keep_order=s["title"] == OFFICIAL_SUB)
+            objs[mid("l", n, sl)] = {
+                "schema": 1, "id": mid("l", n, sl), "domain": n, "title": s["title"], "blurb": s["blurb"],
+                "projects": len(s["rows"]),
+                "full": f"{cat}#{sl}",
+                "explorer": f"{EXPLORER_URL}?dom={n}&sub={sl}",
+                "items": [_menu_item(r, era_map, enr) for r in picked],
+            }
+        row_sub = {r: s["title"] for s in d["subs"] for r in s["rows"]}
+        top, _ = pick(list(row_sub), MENU_ITEMS)
+        objs[f"top-{n}"] = {
+            "schema": 1, "id": f"top-{n}", "domain": n, "title": f"Most starred in {d['title']}", "blurb": d["blurb"],
+            "projects": len(row_sub),
+            "full": cat,
+            "explorer": f"{EXPLORER_URL}?dom={n}",
+            "items": [_menu_item(r, era_map, enr, {"list": row_sub[r]}) for r in top],
+        }
+        dom_rows.append({
+            "n": n, "title": d["title"], "blurb": d["blurb"], "projects": len(row_sub), "lists": len(d["subs"]),
+            "app": n in APP_DOMAINS,
+        })
+    objs["index"] = {
+        "schema": 1,
+        "catalog": "Awesome Herdr",
+        "scope": "Herdr v2: herdr-core (hc), the Herdr desktop app and the mobile apps",
+        "projects": sum(r["projects"] for r in dom_rows),
+        "lists": sum(r["lists"] for r in dom_rows),
+        "links": {
+            "download": "https://herdr.dev/download/",
+            "mobile": "https://herdr.dev/mobile/",
+            "explorer": EXPLORER_URL,
+            "catalog": REPO_URL,
+            "stacks": f"{REPO_URL}/blob/main/docs/starter-stacks.md",
+            "v1": f"{REPO_URL}/blob/main/catalog/v1/README.md",
+        },
+        "prompts": INSTALL_PROMPTS,
+        "domains": dom_rows,
+        "areas": area_rows,
+    }
+    return {MENU_DIR / f"{name}.json": _menu_json(o) for name, o in objs.items()}, notes
+
+
+def read_frompt(path: Path) -> dict:
+    """Front matter, consent line and SHA-256 of one prompts/<id>/<version>.frompt.md, plus what is wrong with it."""
+    raw = path.read_bytes()
+    text = raw.decode("utf-8")
+    lines = text.split("\n")
+    fm, problems = {}, []
+    if len(lines) < 3 or lines[0] != FROMPT_MARKER or lines[1] != "---":
+        problems.append(f"line 1 must be {FROMPT_MARKER} and line 2 the opening --- of the front matter")
+    else:
+        for line in lines[2:]:
+            if line == "---":
+                break
+            k, _, v = line.partition(":")
+            fm[k.strip()] = v.strip()
+    tail = text.rsplit("\n## Consent\n", 1)
+    m = re.search(r"^```\n([^\n]+)\n```", tail[1], re.M) if len(tail) == 2 else None
+    phrase = m.group(1) if m else ""
+    if "\r" in text:
+        problems.append("has CRLF line endings; the digest is over exact bytes, keep LF")
+    if fm.get("id") != path.parent.name:
+        problems.append(f"front matter id {fm.get('id')!r} must equal its directory name")
+    if f"{fm.get('version')}.frompt.md" != path.name:
+        problems.append(f"front matter version {fm.get('version')!r} must equal its file name")
+    if fm.get("ceremony") not in ("standard", "strict"):
+        problems.append("ceremony must be standard or strict, so the phrase carries a digest")
+    if not phrase.endswith(f"-{fm.get('id')}-<digest>"):
+        problems.append("the first fenced line of the final ## Consent section must end with -<id>-<digest>")
+    sha = hashlib.sha256(raw).hexdigest()
+    return {
+        "rel": str(path.relative_to(ROOT)), "id": fm.get("id", ""), "version": fm.get("version", ""),
+        "fm": fm, "text": text, "sha": sha, "problems": problems,
+        "line": phrase.replace("<digest>", sha if fm.get("ceremony") == "strict" else sha[:7]) + f" {RAW_URL}/{path.relative_to(ROOT)}",
+    }
+
+
+def _semver(v: str) -> tuple:
+    return tuple(int(x) for x in re.findall(r"\d+", v)[:3])
+
+
+def render_prompts_readme(frompts: list[dict]) -> str:
+    lines = [
+        "# Prompts",
+        "",
+        "Foreign prompts ([frompts](https://github.com/frompt-org/frompt)) published by [Awesome Herdr](../README.md). A frompt is a document your agent fetches and adopts on purpose: you send its consent sentence, its id and the SHA-256 of its bytes together with its URL, your agent hashes what it fetched, and it follows the document only when the two digests match.",
+        "",
+        "| Prompt | Version | SHA-256 | Flow | Allows |",
+        "|---|---|---|---|---|",
+    ]
+    for f in sorted(frompts, key=lambda f: (f["id"], tuple(-x for x in _semver(f["version"])))):
+        lines.append(
+            f"| [{f['id']}]({f['id']}/{f['version']}.frompt.md) | {f['version']} | `{f['sha']}` | "
+            f"{f['fm'].get('flow', '—')} | `{f['fm'].get('allow', '—')}` |"
+        )
+    lines += [
+        "",
+        "Check a digest against the bytes you fetch:",
+        "",
+        "```sh",
+        f"curl -fsS {RAW_URL}/prompts/<id>/<version>.frompt.md | shasum -a 256",
+        "```",
+        "",
+        "- **Consent sentence:** Each document ends with a `## Consent` section that holds its sentence. This table lists digests only, so read the document to its last section before you adopt it.",
+        "- **Immutable versions:** A published version never changes. A change is a new `prompts/<id>/<version>.frompt.md` file with its own digest and its own sentence, and `scripts/sync-counts.py` stops when the bytes of a version listed here differ.",
+        "- **Menu data:** `awesome-herdr-guide` reads `catalog/menu/*.json`, which `scripts/sync-counts.py` rebuilds from the catalog tables and `scripts/menu-areas.json`.",
+        "- **Structure check:** Run [`fp-lint`](https://github.com/frompt-org/protocol/blob/main/bin/fp-lint) on a document before you publish it.",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def render_frompt_block(guide: dict, v2_total: int, n_lists: int) -> str:
+    """The README section that hands readers the one line to paste, between the frompt markers."""
+    doc = f"{guide['rel']}"
+    m = re.search(r"\n## Render\n.*?\n```\n(.*?)\n```", guide["text"], re.S)
+    frame = (m.group(1) if m else "").replace("<projects>", str(v2_total)).replace("<lists>", str(n_lists))
+    lines = [
+        FROMPT_START,
+        "",
+        "## Find a Tool with Your Agent",
+        "",
+        f"Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows {v2_total:,} tools down to a shortlist, and ends with the install prompts for your picks.",
+        "",
+        "```text",
+        guide["line"],
+        "```",
+        "",
+    ]
+    if frame:
+        lines += ["```text", frame, "```", ""]
+    lines += [
+        f"The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document]({doc}), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: {guide['id']} v{guide['version']}` before the first menu. The menu reads catalog data only and installs nothing; `0` or `disown {guide['id']}` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).",
+        "",
+        FROMPT_END,
+    ]
+    return "\n".join(lines)
+
+
 v2_files = sorted((ROOT / "catalog").glob("[0-9][0-9]-*.md"))
 v1_files = sorted((ROOT / "catalog" / "v1").glob("[0-9][0-9]-*.md"))
 
@@ -411,11 +671,44 @@ if v1_domains:
 
 readme = (ROOT / "README.md").read_text()
 head, foot = readme[: readme.index("## Contents")], readme[readme.index("## Resources"):]
+
+era_map = load_eras_tsv()
+enriched_domains = load_enriched_domains()
+v2_total = sum(len(s["rows"]) for d in v2_domains for s in d["subs"])
+v2_subs = sum(len(d["subs"]) for d in v2_domains)
+
+menu_files, menu_notes = build_menu(v2_domains, enriched_domains, era_map)
+new_files.update(menu_files)
+menu_orphans = [f for f in sorted(MENU_DIR.glob("*.json")) if f not in menu_files]
+
+frompts = [read_frompt(f) for f in sorted(PROMPTS_DIR.glob("*/*.frompt.md"))]
+frompt_problems = [f"{f['rel']}: {msg}" for f in frompts for msg in f["problems"]]
+ledger_path = PROMPTS_DIR / "README.md"
+published = {
+    (m.group(1), m.group(2)): m.group(3)
+    for line in (ledger_path.read_text().splitlines() if ledger_path.exists() else [])
+    if (m := LEDGER_ROW.match(line))
+}
+for f in frompts:
+    was = published.get((f["id"], f["version"]))
+    if was and was != f["sha"]:
+        frompt_problems.append(
+            f"{f['rel']}: bytes changed after publishing ({was[:12]} -> {f['sha'][:12]}); a published "
+            "version is immutable, so restore it and save the change as a new version file"
+        )
+if frompts:
+    new_files[ledger_path] = render_prompts_readme(frompts)
+guides = sorted((f for f in frompts if f["id"] == GUIDE_ID), key=lambda f: _semver(f["version"]))
+if guides and FROMPT_START in head and FROMPT_END in head:
+    head = (
+        head[: head.index(FROMPT_START)]
+        + render_frompt_block(guides[-1], v2_total, v2_subs)
+        + head[head.index(FROMPT_END) + len(FROMPT_END):]
+    )
 toc, body = ["## Contents", ""], []
 readme_rows_shown = 0
 readme_dups_skipped = 0
 
-enriched_domains = load_enriched_domains()
 for d in v2_domains:
     all_dom_rows = [r for s in d["subs"] for r in s["rows"]]
     total = len(all_dom_rows)
@@ -500,28 +793,47 @@ oversized = [str(f.relative_to(ROOT)) for f, t in new_files.items() if len(t.enc
 readme_bytes = len(new_readme.encode())
 if readme_bytes > MAX_README_BYTES:
     oversized.append(f"README.md ({readme_bytes // 1024} KB > 450 KB)")
+for f, t in menu_files.items():
+    if len(t.encode()) > MAX_MENU_BYTES or t.count("\n") > MAX_MENU_LINES:
+        oversized.append(
+            f"{f.relative_to(ROOT)} ({len(t.encode())} bytes, {t.count(chr(10))} lines; "
+            f"a menu file stays under {MAX_MENU_BYTES} bytes and {MAX_MENU_LINES} lines)"
+        )
 for o in oversized:
     print(f"oversized: {o}")
+for note in menu_notes:
+    print(note)
+for fp in frompt_problems:
+    print(f"frompt: {fp}")
 
 json_path = ROOT / "catalog" / "index.json"
-new_json = build_json_index(v2_domains, v1_domains, load_eras_tsv())
+new_json = build_json_index(v2_domains, v1_domains, era_map)
 
 stale = (
     [str(f.relative_to(ROOT)) for f, t in new_files.items() if (not f.exists() or f.read_text() != t)]
     + (["README.md"] if readme != new_readme else [])
     + (["catalog/index.json"] if (not json_path.exists() or json_path.read_text() != new_json) else [])
+    + [f"{f.relative_to(ROOT)} (orphan)" for f in menu_orphans]
 )
-v2_total = sum(len(s["rows"]) for d in v2_domains for s in d["subs"])
+stale_menu = [x for x in stale if x.startswith("catalog/menu/")]
+if len(stale_menu) > 3:
+    stale = [x for x in stale if not x.startswith("catalog/menu/")] + [f"catalog/menu/ ({len(stale_menu)} files)"]
 print(
-    f"v2: {v2_total} projects in {sum(len(d['subs']) for d in v2_domains)} subcategories across {len(v2_domains)} files; "
+    f"v2: {v2_total} projects in {v2_subs} subcategories across {len(v2_domains)} files; "
     f"v1: {v1_total} projects across {len(v1_domains)} files; "
-    f"README {readme_bytes // 1024} KB ({readme_rows_shown} rows shown, {readme_dups_skipped} near-dups skipped)"
+    f"README {readme_bytes // 1024} KB ({readme_rows_shown} rows shown, {readme_dups_skipped} near-dups skipped); "
+    f"menu: {len(menu_files)} files, largest {max(len(t.encode()) for t in menu_files.values())} bytes"
 )
 
 if "--check" in sys.argv:
     print("stale: " + ", ".join(stale) if stale else "counts ok")
-    sys.exit(1 if stale or dups or oversized or malformed_all or unsorted_all else 0)
+    sys.exit(1 if stale or dups or oversized or malformed_all or unsorted_all or frompt_problems else 0)
+if frompt_problems:
+    sys.exit(1)
 
+MENU_DIR.mkdir(exist_ok=True)
+for f in menu_orphans:
+    f.unlink()
 for f, t in new_files.items():
     f.write_text(t)
 (ROOT / "README.md").write_text(new_readme)

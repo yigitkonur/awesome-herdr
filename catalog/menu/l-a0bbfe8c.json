@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-a0bbfe8c",
+"domain":4,
+"title":"Voice control, dictation and audio alerts",
+"blurb":"Steer agents by voice, dictate into panes, and play spoken updates or audio alerts on status changes",
+"projects":5,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/04-status-mcp-and-notifications.md#voice-control-dictation-and-audio-alerts",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=4&sub=voice-control-dictation-and-audio-alerts",
+"items":[
+{"name":"kccarlos/herdr-sheepdog","url":"https://github.com/kccarlos/herdr-sheepdog","stars":26,"pushed":"2026-12-01","does":"Links a 340px Herdr panel and TestFlight iPhone app via a Go orchestrator to speak updates and steer Claude Code, Codex, or DeepSeek by voice.","agents":["Claude Code","Codex","DeepSeek"],"facts":{"Mode (Voice Control/Dictation/TTS/SFX)":"Voice Control & Spoken Status","Speech Engine (Local Whisper/Cloud/OS)":"Gemini Live, GPT Live","Agents / Surfaces Supported":"Herdr panel & iPhone; Claude, Codex","OS Support":"macOS, Linux, iOS (TestFlight)"}},
+{"name":"LCubero/tehablo","url":"https://github.com/LCubero/tehablo","stars":11,"pushed":"2026-11-22","does":"Speaks offline Spanish TTS alerts on CPU via a Herdr TUI plugin, status-bar mod, Pi extension, and OpenCode plugin, plus remote audio over SSH.","agents":["Pi","OpenCode"],"facts":{"Mode (Voice Control/Dictation/TTS/SFX)":"TTS & Spoken Status Alerts","Speech Engine (Local Whisper/Cloud/OS)":"Local CPU (Kyutai Pocket TTS, Phonon)","Agents / Surfaces Supported":"Herdr TUI/app, Pi, OpenCode, SSH","OS Support":"macOS, Linux, Windows"}},
+{"name":"shanev/herdr-voice","url":"https://github.com/shanev/herdr-voice","stars":1,"pushed":"2026-11-13","does":"Steers Herdr agents by voice via Hermes or Vux, spawns isolated git worktrees, and ships TUI/herdr-core skills plus a desk-alerts plugin.","agents":["Claude Code","Codex","OMP","Grok","Pi","OpenCode"],"facts":{"Mode (Voice Control/Dictation/TTS/SFX)":"Voice Control & Desk Alerts","Agents / Surfaces Supported":"Herdr TUI/core; all Herdr agents"}},
+{"name":"danieluntiedt/herdr-mods","url":"https://github.com/danieluntiedt/herdr-mods","stars":0,"pushed":"2026-12-01","does":"Plays Age of Empires II Barracks and Siege Workshop sound effects when Herdr agents block or finish. Includes a panel to preview each sound and apply the audio paths to settings.json."},
+{"name":"2Steaks/herdr-narrator","url":"https://github.com/2Steaks/herdr-narrator","stars":0,"pushed":"2026-12-01","does":"Speaks one-sentence audio summaries aloud via Kokoro or Qwen3-TTS when coding agents in Herdr TUI or Herdr app panes finish, block, or gain focus. Includes a Herdr app overlay mod for replaying lines, muting, and controlling the daemon."}
+]
+}

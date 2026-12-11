@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-2e88bdcb",
+"domain":3,
+"title":"Keys, navigation and launchers",
+"lists":[
+{"id":"l-ba487b1d","title":"Herdr app go-to popups and number shortcuts for spaces, tabs and agents","blurb":"Jump between Herdr spaces, tabs, panes, agents, and marked terminals with go-to popups, boards, and number shortcuts","projects":13},
+{"id":"l-b4c2df75","title":"Herdr app pane focus, movement and resize keys","blurb":"Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history","projects":29},
+{"id":"l-cf52db50","title":"Herdr app dialogs that open a repository or branch as a new space","blurb":"Dialogs, presets, and menu mods that pick Git repositories, worktrees, or coding agents to launch new spaces","projects":18},
+{"id":"l-4ffdaab6","title":"Herdr app docks, floating terminals and command launchers","blurb":"Floating windows, icon rails, pinned panes, and launchers that run saved commands, tools, and layouts in Herdr","projects":21}
+]
+}

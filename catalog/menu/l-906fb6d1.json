@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-906fb6d1",
+"domain":6,
+"title":"Pane utilities, simulators and service monitors",
+"blurb":"Run simulators, cluster job monitors, and audio or service utilities directly inside Herdr panes",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#pane-utilities-simulators-and-service-monitors",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=pane-utilities-simulators-and-service-monitors",
+"items":[
+{"name":"takemo101/wave-tui","url":"https://github.com/takemo101/wave-tui","stars":5,"pushed":"2026-11-10","does":"Plays MP3/AAC radio in Rust without ffplay or mpv, with a 6-mode FFT visualizer, Signal View, and Herdr 0.7+ Agent Planets view.","facts":{"Tool Category (Simulators/Cluster Jobs/Services/Launchers)":"Services (Radio & visualizer)","Herdr Integration":"Plugin (0.7+), socket agent view","Interactive Controls":"Keys (v/z/a/q), station search","Target Stack / OS":"Rust (reqwest/symphonia/cpal)"}},
+{"name":"ivanvykopal/herdr-slurm","url":"https://github.com/ivanvykopal/herdr-slurm","stars":2,"pushed":"2026-11-17","does":"Polls Slurm/PBS clusters over SSH every 20s with a split-pane job table, log/GPU/action side panel, and $scheduler/$slurm sidebar tokens.","facts":{"Tool Category (Simulators/Cluster Jobs/Services/Launchers)":"Cluster Jobs (Slurm & PBS)","Herdr Integration":"Pane, side panel, sidebar token","Interactive Controls":"r/q keys, click job actions","Target Stack / OS":"Rust; Slurm/PBS; Linux/macOS/Win","Install Method":"herdr plugin install / link"}},
+{"name":"MattJColes/herdr-ios-simulator","url":"https://github.com/MattJColes/herdr-ios-simulator","stars":2,"pushed":"2026-12-01","does":"Embeds an iOS Simulator split pane without Simulator.app, forwarding input and exposing a herdr-ios agent CLI to build, launch, and read logs.","agents":["Claude Code"],"facts":{"Tool Category (Simulators/Cluster Jobs/Services/Launchers)":"Simulators (iOS Simulator)","Herdr Integration":"Split pane, + menu, CLI","Interactive Controls":"Tap, drag/wheel scroll, buttons","Target Stack / OS":"Rust; macOS, Xcode, AXe","Install Method":"herdr plugin install (+ AXe/Cargo)"}},
+{"name":"thefahien/herdeck","url":"https://github.com/thefahien/herdeck","stars":1,"pushed":"2026-11-07","does":"Turns commands, processes, health checks, JSON APIs, and Prometheus queries into live tabs in a Herdr pane, declared in a TOML file. Also ships a native Herdr app mod that shows the same dashboards."}
+]
+}

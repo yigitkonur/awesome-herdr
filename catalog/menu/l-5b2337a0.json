@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-5b2337a0",
+"domain":6,
+"title":"Web workbenches and agent boards",
+"blurb":"Browser status boards and web workbenches for tracking, answering, and jumping to local or remote Herdr agent sessions",
+"projects":5,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#web-workbenches-and-agent-boards",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=web-workbenches-and-agent-boards",
+"items":[
+{"name":"IvoryHeart/herdr-world","url":"https://github.com/IvoryHeart/herdr-world","stars":92,"pushed":"2026-12-01","does":"Aggregates local and SSH Herdr hosts on desktop or phone to monitor and answer agents across Town, Board, Spaces, Files, Changes, and Chat.","facts":{"Core Views (Terminal/Board/Files/Diffs)":"Town, Board, Terminal, Files, Changes","Multi-Host Support":"Local + SSH (Unix & Windows)","Self-Host Stack (Docker/Node/Go/Rust)":"TypeScript / Node.js 22+ / Bin","Mobile Friendly?":"Yes (desktop & phone)"}},
+{"name":"fivetaku/whosup","url":"https://github.com/fivetaku/whosup","stars":41,"pushed":"2026-11-30","does":"Tracks local Herdr, Ovis, and Claude Code panes on a board, flagging needs-input, active, quiet, or finished states to jump to a pane on click.","agents":["Ovis","Claude Code"],"facts":{"Core Views (Terminal/Board/Files/Diffs)":"Status board (jumps to Herdr panes)","Multi-Host Support":"Local only (this computer)","Self-Host Stack (Docker/Node/Go/Rust)":"JavaScript / Node.js"}},
+{"name":"ChrisSku/briardr","url":"https://github.com/ChrisSku/briardr","stars":2,"pushed":"2026-12-01","does":"Steers Herdr, Claude Code, and Codex agents in a PWA with live terminal peeking, file/PDF views, Git diff comments, dev Preview, and Web Push.","agents":["Claude Code","Codex"],"facts":{"Core Views (Terminal/Board/Files/Diffs)":"Board, Terminal, Files, Diffs, Preview","Multi-Host Support":"Single host (Mac or Linux + Herdr)","Self-Host Stack (Docker/Node/Go/Rust)":"Rust + Svelte (PWA)","Mobile Friendly?":"Yes (PWA: phone, tablet, desktop)"}},
+{"name":"ezjones/repodash","url":"https://github.com/ezjones/repodash","stars":0,"pushed":"2026-11-16","does":"Shows all git repositories as live cards with status, unpushed commits, GitHub issues, and waiting agents, in the terminal or browser. Opens as its own tab in Herdr and jumps into a repo."},
+{"name":"jan5o7o/hc-watchtower","url":"https://github.com/jan5o7o/hc-watchtower","stars":0,"pushed":"2026-11-30","does":"Runs a self-hosted Bun web board that tracks projects, worktree cards, and Pi coding agents across every machine connected to herdr-core (hc). Lets you watch runs and attach to live terminals from a desktop or phone browser."}
+]
+}

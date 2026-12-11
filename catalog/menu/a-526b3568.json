@@ -1,0 +1,14 @@
+{
+"schema":1,
+"id":"a-526b3568",
+"domain":3,
+"title":"Agent boards, inboxes and alerts",
+"lists":[
+{"id":"l-c1714aa8","title":"Herdr app inboxes of agents waiting on you","blurb":"Inboxes, unread marks, and reply panels inside the Herdr app for tracking waiting agents and answering questions","projects":41},
+{"id":"l-182ff1f0","title":"Herdr app desktop and phone alerts for finished agents","blurb":"Herdr mods send desktop, Telegram, or in-app alerts when agents finish, error, or need input, with DND and click-to-focus","projects":10},
+{"id":"l-dfd4652c","title":"Herdr app status-column boards such as Needs you, Working and Done","blurb":"Herdr layouts and mods grouping agent cards in status columns like Needs you, Working, and Done, often across machines","projects":21},
+{"id":"l-c37571d5","title":"Herdr app multi-agent orchestration and supervisor panels","blurb":"Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr","projects":43},
+{"id":"l-4e7e9753","title":"Herdr app panels for external agent supervisors","blurb":"Sidebars, task boards, and dashboards connecting the Herdr app to standalone external agent supervisors","projects":8},
+{"id":"l-692f0821","title":"Herdr app live diagrams of agents and their helpers","blurb":"Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists","projects":17}
+]
+}

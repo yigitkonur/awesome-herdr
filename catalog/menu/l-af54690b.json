@@ -1,0 +1,19 @@
+{
+"schema":1,
+"id":"l-af54690b",
+"domain":4,
+"title":"MCP and ACP bridges for AI clients",
+"blurb":"Expose local or remote Herdr panes, workspaces, and coding agents to ChatGPT, Claude, Grok, and other MCP clients",
+"projects":8,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/04-status-mcp-and-notifications.md#mcp-and-acp-bridges-for-ai-clients",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=4&sub=mcp-and-acp-bridges-for-ai-clients",
+"items":[
+{"name":"whshang/herdr-mcp","url":"https://github.com/whshang/herdr-mcp","stars":11,"pushed":"2026-12-01","does":"Exposes 18 FS, patch, Git, and test tools over an OAuth Cloudflare Worker endpoint to manage local Herdr workspaces and dispatch coding agents.","agents":["ChatGPT","Claude Code","Grok","Codex","Pi","Cline"],"facts":{"Protocol (MCP/ACP)":"MCP (+ OAuth)","AI Clients Supported":"ChatGPT, Claude, Grok","Tools / Resources Exposed":"18 MCP tools (FS, Patch, Git, test)","Transport (stdio/HTTP/SSE)":"HTTPS /mcp (Cloudflare Worker)","Runtime / Install":"Rust + CF Worker (GitHub Release)"}},
+{"name":"ryanthedev/herderp","url":"https://github.com/ryanthedev/herderp","stars":7,"pushed":"2026-11-12","does":"Wraps ~35 herdr CLI commands in 7 stdio tools to manage local or remote herdr TUI and hc agents, plus 5 read-only transcript search tools.","agents":["Claude Code"],"facts":{"Protocol (MCP/ACP)":"MCP","AI Clients Supported":"Claude Code","Tools / Resources Exposed":"7 herdr_* + 5 necromancy_* tools","Transport (stdio/HTTP/SSE)":"stdio","Runtime / Install":"TypeScript / Bun (Claude plugin)"}},
+{"name":"kshvidler/peerband-cli","url":"https://github.com/kshvidler/peerband-cli","stars":3,"pushed":"2026-12-01","does":"Connects MCP clients to Herdr and hc agents via a hosted outbound WebSocket relay with zero inbound ports to stream status and message them.","agents":["ChatGPT","Claude Code","Codex","Gemini CLI","OpenCode"],"facts":{"Protocol (MCP/ACP)":"MCP","AI Clients Supported":"ChatGPT, Claude, Claude Code","Tools / Resources Exposed":"List/read/message agents, wait_for_agent","Transport (stdio/HTTP/SSE)":"Hosted relay + outbound WebSocket","Runtime / Install":"Node.js ≥22.13 (npm: peerband)"}},
+{"name":"nytafar/herdr-spawn","url":"https://github.com/nytafar/herdr-spawn","stars":1,"pushed":"2026-11-12","does":"Starts coding agents in hc spaces or herdr panes via MCP with an optional web UI, returning Claude Code Remote Control links or live terminals.","agents":["Claude Code"],"facts":{"Protocol (MCP/ACP)":"MCP","Tools / Resources Exposed":"spawn_agent, agent_session, list_agents…","Runtime / Install":"Python / uv (pyproject.toml)"}},
+{"name":"ArnoChenFx/rovloom","url":"https://github.com/ArnoChenFx/rovloom","stars":1,"pushed":"2026-11-03","does":"Exposes local Herdr, herdr-core, and Luvus sessions across multiple machines through a self-hosted MCP gateway and outbound device connectors. Provides explicit device, runtime, and session targeting with Bearer-token access controls and a browser management page."},
+{"name":"yonatangross/herdr-desktop-bridge","url":"https://github.com/yonatangross/herdr-desktop-bridge","stars":0,"pushed":"2026-11-02","does":"Runs a stdio MCP server that lets Claude Desktop or any MCP client read a Herdr floor and leave messages for agents. Gives the client a mailbox and a doorbell without control of the panes."},
+{"name":"polpo666/herdr-core-mcp","url":"https://github.com/polpo666/herdr-core-mcp","stars":0,"pushed":"2026-11-11","does":"Exposes local and federated herdr-core terminals to ChatGPT web as a remote MCP server over Streamable HTTP with OAuth 2.1 authentication. Supports listing, reading, waiting on, messaging, and interrupting terminals while logging all writes."}
+]
+}

@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-3203fdb4",
+"domain":3,
+"title":"Sessions, history and chat views",
+"lists":[
+{"id":"l-76e3e42a","title":"Herdr app agent restart, resume and session restore","blurb":"Mods and tools that restore agent sessions after restarts, suspend idle agents, or import Herdr TUI workspaces","projects":26},
+{"id":"l-32ccb162","title":"Herdr app past-session search and history browsers","blurb":"Popups and panels that search, browse, and resume earlier coding-agent sessions in the Herdr app","projects":18},
+{"id":"l-5fc27f0d","title":"Herdr app chat views for agent terminals","blurb":"Herdr app mods that turn coding-agent terminals into chat interfaces with tool cards, side panes, or reply composers","projects":16},
+{"id":"l-ae7daf4e","title":"Herdr app prompt history, turn summaries and agent timelines","blurb":"Panels and overlays that map agent plans, jump to sent prompts, format conversation logs, or replay past runs","projects":12}
+]
+}

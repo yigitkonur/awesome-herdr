@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-e8a1d6d0",
+"domain":5,
+"title":"Multi-plugin bundles, icons and themes",
+"blurb":"Multi-plugin suites, color themes, and icon packs extend and style Herdr terminal and desktop workspaces",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/05-worktrees-sessions-and-editors.md#multi-plugin-bundles-icons-and-themes",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=multi-plugin-bundles-icons-and-themes",
+"items":[
+{"name":"JacobAtchley/herdr-plugins","url":"https://github.com/JacobAtchley/herdr-plugins","stars":3,"pushed":"2026-11-02","does":"Bundles 5 Rust TUI plugins sharing a herdr-client socket API: agent inbox, fzf/commands.toml palette, git-glance popup, runner, and zen mode.","facts":{"Bundle Contents (Plugins/Icons/Themes)":"TUI plugins (inbox, palette, git, run, zen)","Herdr Surface (hc/App/Both)":"Herdr TUI","Selective Install?":"Yes (just dev-one <plugin>)","Customization":"Keybindings & commands.toml","Install Method":"just (build & link via plugins.py)"}},
+{"name":"nertzy/herdr-flexoki","url":"https://github.com/nertzy/herdr-flexoki","stars":2,"pushed":"2026-11-25","does":"Provides Flexoki light and dark JSON themes for Herdr desktop (v0.1.18) plus auto, light, and dark 19-token TOML palettes for the TUI (v0.9.0).","facts":{"Bundle Contents (Plugins/Icons/Themes)":"2 App JSON + 3 TUI TOML themes","Herdr Surface (hc/App/Both)":"Both (App 0.1.18, TUI 0.9.0)","Selective Install?":"Yes (make install / install-tui / cp)","Customization":"Light/Dark/Auto; 19 TUI tokens","Install Method":"git clone + make install / install-tui"}},
+{"name":"wellavelino/gaucho","url":"https://github.com/wellavelino/gaucho","stars":1,"pushed":"2026-11-03","does":"Unifies 8 bash plugins (hub, inbox, dispatch, fleet, landing, second opinion, stuck detector, cleanup) with live counts and desktop app mods.","facts":{"Bundle Contents (Plugins/Icons/Themes)":"8 bash plugins + desktop app mods","Herdr Surface (hc/App/Both)":"Both (Terminal + Desktop App)","Selective Install?":"Yes (per-plugin or all-at-once)","Customization":"Keybinds, tab bar, custom sources/forges","Install Method":"herdr plugin install / link"}},
+{"name":"programmarchy/herdr-config","url":"https://github.com/programmarchy/herdr-config","stars":0,"pushed":"2026-11-17","does":"Collects two standalone Herdr TUI plugins, Ambient Sound for macOS Claude Code and Codex audio cues and Email Bridge for routing AgentMail messages into panes. Also includes shareable Herdr app program icons for Claude and Codex."}
+]
+}

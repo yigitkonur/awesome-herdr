@@ -1,0 +1,13 @@
+{
+"schema":1,
+"id":"a-779343d6",
+"domain":2,
+"title":"Layout packs and working layouts",
+"lists":[
+{"id":"l-e30da3ea","title":"Herdr app multi-layout packs","blurb":"Collections of complete Herdr app layouts and companion mods packaged for standalone installation","projects":18},
+{"id":"l-091b48c2","title":"Herdr app compact sidebar and borderless window layouts","blurb":"Herdr app layouts rearrange window chrome into compact sidebars, rails, horizontal strips, portrait bars, and card panes","projects":32},
+{"id":"l-9ee24970","title":"Herdr app layouts with built-in usage and system panels","blurb":"Whole-window Herdr app layouts embedding plan usage gauges, system metrics, or workflow panels beside agents","projects":14},
+{"id":"l-92372e63","title":"Herdr app layouts that look like a code editor","blurb":"Editor-style Herdr app layouts with explorer sidebars, file and diff panels, tab strips, and status lines","projects":22},
+{"id":"l-6c771b8c","title":"Herdr app layouts with Files, Changes and Git panels","blurb":"Herdr app layouts pairing terminals with file trees, Git diff and staging panels, commit graphs, and PR views","projects":46}
+]
+}

@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-f15688cd",
+"domain":5,
+"title":"Pane navigation, tiled overviews and keybinding helpers",
+"blurb":"Utilities for navigating panes and workspaces, focusing pane links, and learning Herdr shortcuts",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/05-worktrees-sessions-and-editors.md#pane-navigation-tiled-overviews-and-keybinding-helpers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=pane-navigation-tiled-overviews-and-keybinding-helpers",
+"items":[
+{"name":"floAr/herdr-hotkeys","url":"https://github.com/floAr/herdr-hotkeys","stars":1,"pushed":"2026-11-11","does":"Tracks Herdr key-vs-mouse usage with missed-hotkey toasts, a Learn these progress panel, one-click key binding, and a collapsed shortcut sheet.","facts":{"Function (Navigation/Tiled Grid/Shortcut Cheatsheet)":"Shortcut coach & cheatsheet","Herdr Surface (hc/App/Both)":"App","Keybinding Overlay":"Toasts, panel & shortcut sheet","Language / Install":"JavaScript · Herdr mod"}},
+{"name":"shoaibkhanz/herdr-nav-plus","url":"https://github.com/shoaibkhanz/herdr-nav-plus","stars":0,"pushed":"2026-11-13","does":"Maps Ctrl+H/J/K/L for prefix-free pane jumps, wraps Ctrl+J/K from grid edges into sidebar workspaces, and shows a top-right position toast.","facts":{"Function (Navigation/Tiled Grid/Shortcut Cheatsheet)":"Pane & workspace navigation","Language / Install":"JS · herdr plugin install"}},
+{"name":"CodeForBreakfast/herdr-pane-links","url":"https://github.com/CodeForBreakfast/herdr-pane-links","stars":0,"pushed":"2026-11-26","does":"Focuses panes across tabs and workspaces when you Ctrl-click herdr.invalid URLs from HERDR_PANE_ID, with host/session scope and error toasts.","facts":{"Function (Navigation/Tiled Grid/Shortcut Cheatsheet)":"Ctrl-click pane link focus","Herdr Surface (hc/App/Both)":"Both","Language / Install":"Shell, Python · herdr-plugin"}},
+{"name":"jlapenna/dev · herdr/overview","url":"https://github.com/jlapenna/dev/tree/main/herdr/overview","stars":0,"pushed":"2026-12-01","does":"Shows a live grid of every Herdr TUI agent in one tab, across the local session and saved machines, in overview or live-attach mode. Installs with herdr plugin install jlapenna/dev/herdr/overview."}
+]
+}

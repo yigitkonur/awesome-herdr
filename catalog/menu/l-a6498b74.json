@@ -1,0 +1,18 @@
+{
+"schema":1,
+"id":"l-a6498b74",
+"domain":1,
+"title":"Subagent spawning, routing and task delegation",
+"blurb":"Route tasks, spawn or mirror subagent panes, and return worker results to a parent coding session",
+"projects":6,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#subagent-spawning-routing-and-task-delegation",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=subagent-spawning-routing-and-task-delegation",
+"items":[
+{"name":"sorrellabs/brgr","url":"https://github.com/sorrellabs/brgr","stars":5,"pushed":"2026-11-17","does":"Spawns eight worker CLIs from Codex or Claude Code in Herdr split-pane git worktrees, auto-answering prompts and sealing accept/reject reports.","agents":["Claude Code","Codex","Gemini CLI","Copilot","OpenCode","Pi"],"facts":{"Parent Harnesses":"Codex, Claude Code","Spawn Mechanism":"Herdr split panes via brgr CLI","Result Return Path":"Sealed report + FROM BRGR notice","Context Scoping":"Per-worker git worktree","Language / Format":"Rust CLI + Herdr/Claude plugin"}},
+{"name":"arvkonstantin/herdr-codex-subagents","url":"https://github.com/arvkonstantin/herdr-codex-subagents","stars":4,"pushed":"2026-11-30","does":"Opens a temporary read-only Herdr pane for each parallel Codex subagent via hook scripts and closes each pane when its work finishes.","agents":["Codex"],"facts":{"Parent Harnesses":"Codex","Spawn Mechanism":"Temporary read-only Herdr panes","Language / Format":"Python / Codex plugin + hooks"}},
+{"name":"sirkirby/routr","url":"https://github.com/sirkirby/routr","stars":4,"pushed":"2026-12-01","does":"Evaluates briefs with Jev, Clef, Ollama, or GPT-6 Luna to route five CLIs into Herdr panes, tabs, or headless git worktrees with hc/wait/check.","agents":["Claude Code","Codex","Cursor","Antigravity","Kiro"],"facts":{"Parent Harnesses":"Terminal lead coding agent","Spawn Mechanism":"routr launch (Herdr/tab/headless)","Result Return Path":"hc / routr wait + routr check","Context Scoping":"Task brief + per-worker git worktree","Language / Format":"JavaScript (Bun) CLI + skills"}},
+{"name":"moonquddus/lookout","url":"https://github.com/moonquddus/lookout","stars":1,"pushed":"2026-11-18","does":"Mirrors Claude Code subagents and background shells via hooks into live herdr-core peek or tab panes showing prompts, tool calls, and replies.","agents":["Claude Code"],"facts":{"Parent Harnesses":"Claude Code only","Spawn Mechanism":"Claude hooks -> herdr-core panes","Language / Format":"JavaScript Herdr mod + hooks"}},
+{"name":"buurzx/hc-a","url":"https://github.com/buurzx/hc-a","stars":0,"pushed":"2026-11-06","does":"Provides an agent-friendly CLI wrapper over herdr-core (hc) that prints compact TOON status tables and delegates tasks to child agents with report-back lines. Supports Claude Code, Codex, OpenCode, Pi, and omp without polling."},
+{"name":"yuriti/herdr-delegate","url":"https://github.com/yuriti/herdr-delegate","stars":0,"pushed":"2026-11-27","does":"Lets a Claude Code or Codex session in Herdr delegate subtasks to cheaper or faster helper sessions through hc-delegate, hc-tell, and a delegate skill. Enforces concurrency and model-rank limits, supports interactive question sessions, and logs helper token costs in a journal."}
+]
+}

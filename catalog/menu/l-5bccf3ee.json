@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-5bccf3ee",
+"domain":3,
+"title":"Herdr app Linear issue panels",
+"blurb":"Herdr panels, boards, and overlays to browse, filter, and edit Linear issues and launch coding agents on them",
+"projects":9,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-linear-issue-panels",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-linear-issue-panels",
+"items":[
+{"name":"dantech99/herdr-linear","url":"https://github.com/dantech99/herdr-linear","stars":3,"pushed":"2026-10-31","does":"Ships 2 mods to filter assigned Linear issues by state or ID via personal API key and run Claude Code, Codex, OpenCode, or Pi in worktrees.","agents":["Claude Code","Codex","OpenCode","Pi"],"facts":{"Issue Actions (List/Filter/Edit/Comment)":"List, filter (state/text), open URL","Start Agent on Issue":"Yes (Agent button + dialog)","Worktree / Branch Auto-Name":"Yes (worktree on Linear branch)","Auth Method (API Key/OAuth/CLI)":"Personal API key (JSON or env)","UI Placement":"Popup (ctrl-shift-y) / side panel"}},
+{"name":"jenthous/herdr-app-linear","url":"https://github.com/jenthous/herdr-app-linear","stars":1,"pushed":"2026-11-27","does":"Displays Linear issues via API key with token search, filter presets, GitHub PR status, images, threaded comments, and 1-key tab launch.","facts":{"Issue Actions (List/Filter/Edit/Comment)":"List, filter, search, comment/react","Start Agent on Issue":"Yes (1-key launch in new tab)","Auth Method (API Key/OAuth/CLI)":"API key","UI Placement":"Floating overlay window (cmd-i)"}},
+{"name":"nu0ma/herdr-linear-board","url":"https://github.com/nu0ma/herdr-linear-board","stars":1,"pushed":"2026-10-31","does":"Fetches Linear issues via claude -p and Linear MCP without an API key into a cached Kanban board with project filters and live agent status.","agents":["Claude Code"],"facts":{"Issue Actions (List/Filter/Edit/Comment)":"Board list, project/text filter, open","Start Agent on Issue":"Yes (Agent button + live status)","Worktree / Branch Auto-Name":"Yes (worktree on Linear branch)","Auth Method (API Key/OAuth/CLI)":"Linear MCP via claude -p (no key)","UI Placement":"Popup overlay (ctrl-shift-y)"}},
+{"name":"benbugraer/lineardr","url":"https://github.com/benbugraer/lineardr","stars":0,"pushed":"2026-11-04","does":"Connects to Linear GraphQL via TypeScript/Effect TS and an API key to search, create, edit, and comment on issues with 1-minute refresh.","facts":{"Issue Actions (List/Filter/Edit/Comment)":"List, filter, create, edit, comment","Start Agent on Issue":"Yes (via linear-agent mod)","Worktree / Branch Auto-Name":"Via linear-agent (branch/worktree)","Auth Method (API Key/OAuth/CLI)":"Personal API key (GraphQL)","UI Placement":"Overlay (640x760) or right panel"}},
+{"name":"lucasprag/herdr-linear-panel","url":"https://github.com/lucasprag/herdr-linear-panel","stars":0,"pushed":"2026-11-12","does":"Groups Linear issues via schpet/linear-cli by status with query view tabs (@me, #ENG, s:triage, pri:) and status/priority/assignee edits.","facts":{"Issue Actions (List/Filter/Edit/Comment)":"List, query views, edit status/pri/user","Auth Method (API Key/OAuth/CLI)":"linear CLI (schpet/linear-cli)","UI Placement":"Side panel (layout panel-body)"}}
+]
+}

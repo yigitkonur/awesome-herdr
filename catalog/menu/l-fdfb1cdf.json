@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-fdfb1cdf",
+"domain":6,
+"title":"macOS menu bar agent trackers",
+"blurb":"Swift macOS menu bar trackers that surface Herdr agent states and jump straight to agent panes",
+"projects":8,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#macos-menu-bar-agent-trackers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=macos-menu-bar-agent-trackers",
+"items":[
+{"name":"JinJieBeWater/herdling","url":"https://github.com/JinJieBeWater/herdling","stars":5,"pushed":"2026-11-04","does":"Tracks Herdr TUI and herdr-core streams in a SwiftUI/AppKit menu bar app, rolling up sub-agents and jumping to Herdr, Ghostty 1.4+, or Kero.","facts":{"States Surfaced":"Blocked, done, working, idle","Click-to-Jump / Quick Reply":"Click to open/focus pane","Tech Stack (Swift/Electron)":"Swift (SwiftUI / AppKit)","Install (Brew/DMG/Source)":"GitHub Release / Source"}},
+{"name":"Jrecos/HerdrBar","url":"https://github.com/Jrecos/HerdrBar","stars":1,"pushed":"2026-11-13","does":"Displays braille spinner, !N, and ✓N indicators on macOS 14+ with 5 grouped states, remote machine/task/age rows, and Reduce Motion support.","facts":{"States Surfaced":"Blocked, done, running, idle, unknown","Click-to-Jump / Quick Reply":"Click row to open agent in Herdr","Tech Stack (Swift/Electron)":"Swift 6 (SwiftUI)","Install (Brew/DMG/Source)":"Release ZIP / Source"}},
+{"name":"akiarostami/herdbar","url":"https://github.com/akiarostami/herdbar","stars":1,"pushed":"2026-11-25","does":"Tracks Claude Code on macOS 15+ with color-coded counts, expandable messages, custom banners, per-kind sounds, and per-agent mute rules.","agents":["Claude Code"],"facts":{"States Surfaced":"Needs you, working, done, idle","Click-to-Jump / Quick Reply":"Click/shortcut jumps; read-only","Sound / Native Alerts":"Banners, macOS alerts, sounds","Tech Stack (Swift/Electron)":"Swift (SwiftUI)","Install (Brew/DMG/Source)":"Source (build-app.sh)"}},
+{"name":"olohmann/herdr-core-bar","url":"https://github.com/olohmann/herdr-core-bar","stars":1,"pushed":"2026-11-30","does":"Subscribes to local and remote herdr-core events on macOS 27+ for 8 agents with Copilot credits, shared read state, and Recent/By Space sort.","agents":["Copilot","Claude Code","Codex","Gemini CLI","Cursor","OpenCode"],"facts":{"States Surfaced":"Blocked, error, finished, working","Click-to-Jump / Quick Reply":"Click to focus pane & terminal","Sound / Native Alerts":"Sends notifications","Tech Stack (Swift/Electron)":"Swift 6.4 (SwiftUI)","Install (Brew/DMG/Source)":"GitHub Release / Source"}},
+{"name":"alex-devdone/raycast-herdr-status-bar","url":"https://github.com/alex-devdone/raycast-herdr-status-bar","stars":0,"pushed":"2026-11-26","does":"Shows Herdr agent states, token use, and session duration in the Raycast menu bar."},
+{"name":"nedzib/herdr-corner","url":"https://github.com/nedzib/herdr-corner","stars":0,"pushed":"2026-11-12","does":"Monitors herdr-core coding agents from the macOS menu bar with a color-coded status dot and agent count. Opens a popover listing each agent's task, project, state, and recent terminal output with quick copy and folder actions."},
+{"name":"koszcz/flip","url":"https://github.com/koszcz/flip","stars":0,"pushed":"2026-12-01","does":"Replaces Command+Tab on macOS with a filterable window switcher in the menu bar that queries herdr-core (hc) to show blocked, done, or working agent status per Herdr window. Supports pinning and launching named Herdr app instances."},
+{"name":"reeeeeee-dev/herdr-menubar","url":"https://github.com/reeeeeee-dev/herdr-menubar","stars":0,"pushed":"2026-11-16","does":"Monitors Herdr app and herdr-core agents from a native macOS menu bar item with working and blocked counts. Lists spaces and agents to jump straight to a pane, opens new tabs, and starts or stops herdr-core."}
+]
+}

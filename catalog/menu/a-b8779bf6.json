@@ -1,0 +1,10 @@
+{
+"schema":1,
+"id":"a-b8779bf6",
+"domain":1,
+"title":"Fleet control and monitoring",
+"lists":[
+{"id":"l-546ec169","title":"Fleet control planes and CLI harnesses","blurb":"Control planes and CLI harnesses for launching, routing, and supervising multi-agent fleets","projects":10},
+{"id":"l-c0cc8919","title":"Fleet monitoring dashboards and human-decision queues","blurb":"Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions","projects":4}
+]
+}

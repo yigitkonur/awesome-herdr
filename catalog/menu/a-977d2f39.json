@@ -1,0 +1,11 @@
+{
+"schema":1,
+"id":"a-977d2f39",
+"domain":2,
+"title":"Minimal looks, color palettes and glass",
+"lists":[
+{"id":"l-f03c97a8","title":"Herdr app dark and monochrome minimal layouts","blurb":"Whole-window Herdr layouts in near-black or graphite tones with restrained palettes, reduced chrome, and quiet sidebars","projects":16},
+{"id":"l-f78c2c58","title":"Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula","blurb":"Herdr layouts recolor the window in named palettes like Catppuccin, Dracula, Tokyo Night, or custom color schemes","projects":35},
+{"id":"l-f926a80b","title":"Herdr app glass, islands and floating-card layouts","blurb":"Herdr app layouts that draw sidebars, tabs, and panes as rounded floating cards, islands, or translucent glass","projects":29}
+]
+}

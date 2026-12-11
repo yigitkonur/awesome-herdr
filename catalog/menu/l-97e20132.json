@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-97e20132",
+"domain":6,
+"title":"Herdr app forks and custom builds",
+"blurb":"Downstream Herdr forks and patched builds add custom workspace panes, native previews, code review, or new OS targets",
+"projects":5,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#herdr-app-forks-and-custom-builds",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=herdr-app-forks-and-custom-builds",
+"items":[
+{"name":"NakiriYuuzu/Yuzora","url":"https://github.com/NakiriYuuzu/Yuzora","stars":8,"pushed":"2026-11-25","does":"Runs persistent Claude Code, Codex, and Pi sessions with yuzora-shell-tabs splits for IntelliJ-style Git, editing, databases, and SSH/SFTP.","agents":["Claude Code","Codex","Pi"],"facts":{"Key Changes vs Upstream":"Adds Git, editor, DB & SSH/SFTP splits","Bundled Mods / Defaults":"yuzora-shell-tabs; Git/Files/DB/SSH modes","Target OS":"macOS, Windows, Linux (experimental)","Install / Build":"GitHub Releases (v0.1.4)"}},
+{"name":"ruchira-edirisinghe/zendr","url":"https://github.com/ruchira-edirisinghe/zendr","stars":3,"pushed":"2026-11-28","does":"Packages a Herdr desktop app, daemon, and TUI adding an agent status sidebar, notifications drawer for waiting agents, and code reviewer.","agents":["Claude Code","Codex"],"facts":{"Key Changes vs Upstream":"Notifications drawer, code review, Win ARM64","Bundled Mods / Defaults":"Herdr-compatible mods/layouts; code review","Target OS":"Windows (x64, ARM64), macOS (ARM64)","Install / Build":"Release zip + install.ps1; build.ps1"}},
+{"name":"obqyuxi/herdr-universal-preview","url":"https://github.com/obqyuxi/herdr-universal-preview","stars":1,"pushed":"2026-11-10","does":"Patches Herdr v0.1.14 with nativeView previews (PDFKit/Quick Look/AVKit), CEF Chromium browser, tabs-plus, and an encrypted HarmonyOS bridge.","agents":["Claude Code","Codex"],"facts":{"Key Changes vs Upstream":"Adds nativeView mod API & ddup-bridge","Bundled Mods / Defaults":"files-plus, browser, tabs-plus, dd-up layout","Sync Status with Upstream":"Pinned to Herdr v0.1.14; manual re-patch","Target OS":"macOS (Apple Silicon)","Install / Build":"Build from source only (no binary release)"}},
+{"name":"nirmitpatel9714-hue/Bubble","url":"https://github.com/nirmitpatel9714-hue/Bubble","stars":0,"pushed":"2026-11-29","does":"Runs a GPUI desktop terminal and coding-agent client forked from herdr-app on top of herdr-core (hc), supporting all Herdr app layouts and mods. Ports Bubble's bundled code editor, Git, AI chat, preview, diagnostics, tiled tabs, and webhook features."},
+{"name":"ryg40/tenant-herdr","url":"https://github.com/ryg40/tenant-herdr","stars":0,"pushed":"2026-12-01","does":"Maintains a telemetry-free, build-from-source fork of the Herdr desktop app with opt-in release downloads via HERDR_RELEASES_URL. Bundles two local layouts and a suite of custom mods for owner task rails, agent timelines, artifacts, an embedded browser, and quota meters."}
+]
+}

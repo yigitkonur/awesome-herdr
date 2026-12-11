@@ -1,0 +1,11 @@
+{
+"schema":1,
+"id":"a-f1421b0a",
+"domain":5,
+"title":"Git, worktrees and review",
+"lists":[
+{"id":"l-fe29bc35","title":"Git worktree and multi-repo workspace tools","blurb":"Helpers that automate Git worktree setup, dependency prep, PR checkouts, and Herdr workspaces","projects":5},
+{"id":"l-0e03a7cb","title":"Live diff reviewers and turn checkpoints","blurb":"Live diff reviewers and turn checkpoints for inspecting, annotating, and sending feedback on agent edits","projects":4},
+{"id":"l-2263450f","title":"Git status, pull request and issue panels","blurb":"Monitor multi-repo Git status, edit and stage diffs, manage PRs and issues, and badge session PRs in Herdr","projects":7}
+]
+}

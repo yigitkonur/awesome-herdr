@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-0eb14709",
+"domain":3,
+"title":"Herdr app embedded browsers and window viewers",
+"blurb":"Mods that embed Chromium, terminal browsers, or live agent-browser sessions inside Herdr panes, tabs, and overlays",
+"projects":14,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-embedded-browsers-and-window-viewers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-embedded-browsers-and-window-viewers",
+"items":[
+{"name":"Abrahamism/herdr-browser","url":"https://github.com/Abrahamism/herdr-browser","stars":7,"pushed":"2026-11-12","does":"Launches an isolated Chromium window (Brave default) for CDP automation, screenshots, and HAR 1.2, plus a read-only browser-tabs Herdr panel.","facts":{"Engine (Chromium/Webview/Terminal/Window Capture)":"Chromium via CDP (Brave default)","DevTools / Console / Screenshot":"CDP screenshots & HAR 1.2 network","Agent Integration (Send Errors/DOM)":"CDP clicks/typing/screenshots","Tabs & URL Bar":"Tab list/switch panel; no URL bar","OS Support":"macOS, Linux, Windows"}},
+{"name":"DeevsDeevs/deevs-herdr-kit","url":"https://github.com/DeevsDeevs/deevs-herdr-kit","stars":7,"pushed":"2026-11-30","does":"Bundles 4 Herdr mods (agent-browser, agent-files, agent-images, agent-tower) to watch/take over local/remote sessions and copy zoomed images.","facts":{"Agent Integration (Send Errors/DOM)":"Watch/take over agent-browser"}},
+{"name":"vedovato/terminal-browser-qa-walk","url":"https://github.com/vedovato/terminal-browser-qa-walk","stars":2,"pushed":"2026-11-04","does":"Opens terminal-browser in a right/bottom split, tab, or float via a saved-state URL popup, exposing herdr-app do and CLI snapshot commands.","facts":{"Engine (Chromium/Webview/Terminal/Window Capture)":"terminal-browser (in-terminal)","Agent Integration (Send Errors/DOM)":"herdr-app do + CLI snapshot","Tabs & URL Bar":"Popup URL input; split/tab/float"}},
+{"name":"Stormxftw/herdr-webtab","url":"https://github.com/Stormxftw/herdr-webtab","stars":2,"pushed":"2026-11-26","does":"Renders Chromium/Chrome/Brave/Edge in a GPUI tab with console/HTTP strip, observe-only toggle, and CDP/MCP for Claude Code, Codex, and Pi.","agents":["Claude Code","Codex","Pi"],"facts":{"Engine (Chromium/Webview/Terminal/Window Capture)":"Chromium via CDP, GPUI-drawn","DevTools / Console / Screenshot":"Live console/error/HTTP strip","Agent Integration (Send Errors/DOM)":"CDP + chrome-devtools-mcp","Tabs & URL Bar":"Tab strip + URL/search/nav bar"}},
+{"name":"jeffarese/chrome-pane","url":"https://github.com/jeffarese/chrome-pane","stars":1,"pushed":"2026-11-30","does":"Bridges signed-in macOS Chrome into a Herdr, Rex, Tern, Ghostty, or kitty pane via remote debugging with URL/nav bar, CLI, and an agent skill.","facts":{"Engine (Chromium/Webview/Terminal/Window Capture)":"macOS Chrome remote debugging","Agent Integration (Send Errors/DOM)":"CLI text commands + agent skill","Tabs & URL Bar":"Tab count/controls + URL/nav bar","OS Support":"macOS"}},
+{"name":"JohnWom/herdr-link-peek","url":"https://github.com/JohnWom/herdr-link-peek","stars":1,"pushed":"2026-11-19","does":"Displays double-clicked terminal URLs in a 70%x75% terminal-browser float or curl card without stealing focus, plus keep-as-tab and a Peek chip.","facts":{"Engine (Chromium/Webview/Terminal/Window Capture)":"terminal-browser + curl card","Tabs & URL Bar":"1 float + keep-as-tab; URL label"}},
+{"name":"stardino2lab/herdr-kb-browser","url":"https://github.com/stardino2lab/herdr-kb-browser","stars":1,"pushed":"2026-11-13","does":"Adds a Herdr app layout with a browser address bar under the tabs that opens URLs in a live kb terminal browser pane beside the agent terminal. Lets users watch agent browser actions and pin page notes that the agent can read through kb commands."},
+{"name":"ohzw/herdr-window-monitor","url":"https://github.com/ohzw/herdr-window-monitor","stars":0,"pushed":"2026-11-08","does":"Shows another macOS window live inside a Herdr app pane, picked from a dialog and refreshed at a rate you choose. Display only, with no input sent to the watched window."}
+]
+}

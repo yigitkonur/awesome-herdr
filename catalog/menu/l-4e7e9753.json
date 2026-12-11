@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-4e7e9753",
+"domain":3,
+"title":"Herdr app panels for external agent supervisors",
+"blurb":"Sidebars, task boards, and dashboards connecting the Herdr app to standalone external agent supervisors",
+"projects":8,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-panels-for-external-agent-supervisors",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-panels-for-external-agent-supervisors",
+"items":[
+{"name":"w4rc0n/herdrig","url":"https://github.com/w4rc0n/herdrig","stars":4,"pushed":"2026-11-29","does":"Embeds an OpenRig sidebar, rig graph, and Scopes in Herdr with pulsing seat status and tabs to answer requests, message seats, or edit specs.","facts":{"External Supervisor Supported":"OpenRig","Actions Exposed in Panel":"Answer requests, message/attach seats","Live Status Updates":"Live topology & pulsing seat status","Setup Prerequisite":"OpenRig & connected Herdr machine"}},
+{"name":"FlitCatz/herdr-firstmate","url":"https://github.com/FlitCatz/herdr-firstmate","stars":0,"pushed":"2026-12-01","does":"Adds a Firstmate Kanban board, Focus mode, Chains inspector, and read-only Files/Changes viewers in Herdr to draft answers and open workers.","facts":{"External Supervisor Supported":"Firstmate","Sync Transport (Socket/API/CLI)":"Firstmate scripts, hc CLI, local files","Actions Exposed in Panel":"Draft answers, open worker, RO Files view","Setup Prerequisite":"Herdr >=0.1.18, Firstmate home, hc"}},
+{"name":"chrisggraham/herdr-firstmate-bearings","url":"https://github.com/chrisggraham/herdr-firstmate-bearings","stars":0,"pushed":"2026-11-26","does":"Adds a Firstmate sidebar in Herdr polling every 30s with six collapsible sections and Done, Defer, Drop, Stop, Start, and Discuss actions.","facts":{"External Supervisor Supported":"Firstmate","Sync Transport (Socket/API/CLI)":"Firstmate CLI scripts (snapshot/inbox)","Actions Exposed in Panel":"Done, Defer, Drop, Stop, Start, Discuss","Live Status Updates":"Polls every 30s + manual Refresh","Setup Prerequisite":"Firstmate home with bin/ scripts"}},
+{"name":"trailboss-ai/trailboss-herdr","url":"https://github.com/trailboss-ai/trailboss-herdr","stars":0,"pushed":"2026-11-22","does":"Adds a 320px Trailboss status block, dashboard, Insights, thread pane, and agent-aware Files/editor/Changes panels for Claude Code and Codex.","agents":["Claude Code","Codex"],"facts":{"External Supervisor Supported":"Trailboss","Sync Transport (Socket/API/CLI)":"trailboss CLI (--json output)","Actions Exposed in Panel":"Dashboard, Insights, thread, CLI install","Setup Prerequisite":"Trailboss CLI in ~/.local/bin"}},
+{"name":"ssk090/herdr-pi-superagent","url":"https://github.com/ssk090/herdr-pi-superagent","stars":0,"pushed":"2026-11-26","does":"Adds a top-bar button and docked Superagent sidebar to the Herdr app, bundled with a Pi Superagent extension and bridge. Inspects GitHub pull-request queues, runs work items, and cleans up completed Superagent worktrees."},
+{"name":"Thurbeen/herdr-fleetlens","url":"https://github.com/Thurbeen/herdr-fleetlens","stars":0,"pushed":"2026-11-26","does":"Adds a Fleet Lens floating browser and a Fleet Sessions sidebar layout to the Herdr app for inspecting Fleet resource kinds. Displays live agent status per Task and wakes paused Fleet sessions."},
+{"name":"Bigous/smartmate","url":"https://github.com/Bigous/smartmate","stars":0,"pushed":"2026-11-30","does":"Adds a compact, task-centered Herdr app workspace for Firstmate tasks, remote development, code review, and delivery artifacts. Keeps machine-grouped spaces and agents on the left beside a unified tab bar and a focused right-hand panel."},
+{"name":"thilob97/heddle-herdr","url":"https://github.com/thilob97/heddle-herdr","stars":0,"pushed":"2026-12-01","does":"Adds Herdr app mods and layouts for the heddle orchestrator, featuring a Fabric window for tickets, Kanban boards, inboxes, pipelines, and metrics. Includes a Fabric sidebar with subagent trees and orchestrator launch, toast notifications, and a filtered agents list."}
+]
+}

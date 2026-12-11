@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-05acceca",
+"domain":6,
+"title":"Sandboxes, remote hosts and system setup",
+"lists":[
+{"id":"l-c30d018a","title":"Agent sandboxes, microVMs and remote hosts","blurb":"Run and isolate Herdr agents in local containers, cloud sandboxes, and remote server images","projects":7},
+{"id":"l-08ced2fc","title":"Keep-awake and sleep control helpers","blurb":"Herdr plugins and app mods that prevent system or display sleep via agent watchers, toggles, timers, or schedules","projects":9},
+{"id":"l-88f68099","title":"Nix flakes and system modules","blurb":"Nix flakes, overlays, Home Manager, and NixOS modules that package, install, and configure Herdr","projects":4},
+{"id":"l-5786710b","title":"Environment setups, shell tools and plugin directories","blurb":"Workspace environment installers, shell helpers, and browsable plugin directories for Herdr","projects":6}
+]
+}

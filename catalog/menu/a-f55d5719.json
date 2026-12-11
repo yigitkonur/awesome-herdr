@@ -1,0 +1,13 @@
+{
+"schema":1,
+"id":"a-f55d5719",
+"domain":6,
+"title":"Desktop clients and apps",
+"lists":[
+{"id":"l-fe38e8d8","title":"Native macOS terminal clients","blurb":"Native macOS apps for Herdr and herdr-core terminal sessions with attention tracking, host switching, and workspace tools","projects":6},
+{"id":"l-97e20132","title":"Herdr app forks and custom builds","blurb":"Downstream Herdr forks and patched builds add custom workspace panes, native previews, code review, or new OS targets","projects":5},
+{"id":"l-65761637","title":"Desktop agent-team and chat apps","blurb":"Desktop clients for managing Herdr agent chats, attention queues, Kanban boards, and team dockets","projects":5},
+{"id":"l-2dbd8a76","title":"Windows, Linux and cross-platform desktop clients","blurb":"Desktop, browser, and TUI clients run Herdr and herdr-core workspaces across Windows, Linux, macOS, and phones","projects":11},
+{"id":"l-e4d17544","title":"Desktop tray and Linux bar widgets","blurb":"System-tray, overlay, and Linux bar widgets that surface live Herdr agent states and jump to active panes","projects":4}
+]
+}

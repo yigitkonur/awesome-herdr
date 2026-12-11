@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-e30da3ea",
+"domain":2,
+"title":"Herdr app multi-layout packs",
+"blurb":"Collections of complete Herdr app layouts and companion mods packaged for standalone installation",
+"projects":18,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/02-herdr-app-layouts.md#herdr-app-multi-layout-packs",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-multi-layout-packs",
+"items":[
+{"name":"herunan/herdr-over9k","url":"https://github.com/herunan/herdr-over9k","stars":44,"pushed":"2026-12-01","does":"Turns Herdr into multi-project mission control with CLI/chat views, iOS/Android simulator and web previews, and six mods via install.sh/.ps1.","agents":["Claude Code","Codex","Pi","Kimi Code","Antigravity","Local models"],"facts":{"Layout Count":"1 (Over9k)","Visual Styles Included":"Over9k mission control, chat view","Bundled Mods":"Yes (launcher, sidebar, switcher, etc.)","Install Format":"install.sh / install.ps1 + folders"}},
+{"name":"jkuepker/herdr-layouts","url":"https://github.com/jkuepker/herdr-layouts","stars":18,"pushed":"2026-11-13","does":"Adds LCARS, Slate, and Board layouts plus a Shepherdr theme, surfacing agents via status pills, task graphs, or kanban columns with Focus (F).","facts":{"Layout Count":"3 (+1 Shepherdr theme)","Visual Styles Included":"LCARS, Slate, Board","Bundled Mods":"Yes (mods/<name>/ per layout)","Install Format":"layouts/<name>.json, mods/, RECIPE.md"}},
+{"name":"vib-z/herdr-layouts","url":"https://github.com/vib-z/herdr-layouts","stars":7,"pushed":"2026-10-30","does":"Adds seven Herdr 0.1.7 layouts (Crew Board, Night City, Falling Code, Queue, Noir Office, Control Panel, Fleet Tab) with mods and 12s demos.","facts":{"Layout Count":"7","Visual Styles Included":"Crew Board, Night City, Noir, +4","Bundled Mods":"Yes (one mod per layout)","Install Format":"layouts/, themes/, mods/, RECIPE.md"}},
+{"name":"isaacin42/herdr-layouts","url":"https://github.com/isaacin42/herdr-layouts","stars":4,"pushed":"2026-10-30","does":"Adds eight whole-window layouts (Bloomberg, Desk, Pass, Mixtape, Orienteering, Orrery, Darkroom, Neon) with mods, keys.json, and SIL OFL fonts.","agents":["Claude Code"],"facts":{"Layout Count":"8","Visual Styles Included":"Bloomberg, Desk, Pass, Mixtape, +4","Bundled Mods":"Yes (mods/<name>/ per layout)","Install Format":"layouts/*.json, themes/, mods/, RECIPE.md"}},
+{"name":"jpe0824/herdr-layouts","url":"https://github.com/jpe0824/herdr-layouts","stars":3,"pushed":"2026-11-16","does":"Adds kanbandrawer (bottom git-worktree kanban drawer with Claude Code PostToolUse hook) and termchat (right-panel Termchat with unread badges).","agents":["Claude Code"],"facts":{"Layout Count":"2","Visual Styles Included":"Kanban drawer, Termchat right panel","Bundled Mods":"Yes (mods/ + support scripts)","Install Format":"layouts/*.json, mods/, keys, RECIPE.md"}},
+{"name":"lamngockhuong/termote-herdr-layouts","url":"https://github.com/lamngockhuong/termote-herdr-layouts","stars":2,"pushed":"2026-11-04","does":"Adds three system light/dark Termote layouts with ctrl-shift-l cycling, pane open/link/QR actions, and file-browser and git-changes panels.","facts":{"Layout Count":"3","Visual Styles Included":"Termote neutral, terminal, native","Bundled Mods":"Yes (termote, files, changes)","Light / Dark Support":"Light & dark (follows system)","Install Format":"termote/{layouts,themes,mods}"}},
+{"name":"eiwe/herdr-layouts","url":"https://github.com/eiwe/herdr-layouts","stars":2,"pushed":"2026-11-23","does":"Collects Herdr app layouts, each installable on its own with an install script, including a Star Trek bridge console and a DOS-style bunker terminal."},
+{"name":"xdays/herdr-app","url":"https://github.com/xdays/herdr-app","stars":1,"pushed":"2026-11-04","does":"Collects personal Herdr app layouts and mods, including a buddy-list window where coding agents appear as teammates you message."}
+]
+}

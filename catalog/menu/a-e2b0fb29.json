@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-e2b0fb29",
+"domain":2,
+"title":"Pixel art, pets and scene layouts",
+"lists":[
+{"id":"l-c17c7be6","title":"Herdr app pixel-art RPG, retro game and franchise layouts","blurb":"Restyle Herdr as pixel-art RPGs, retro games, or franchise worlds with agents rendered as heroes and party cards","projects":44},
+{"id":"l-d51bb1ed","title":"Herdr app pixel-art offices, buildings and coworker scenes","blurb":"Herdr layouts and mods depict coding agents as coworkers, pets, or workers in pixel-art offices, buildings, and towns","projects":27},
+{"id":"l-9c76273f","title":"Herdr app animated pets, creatures and farm scenes","blurb":"Layouts and mods that render Herdr agents or panels as animated pets, Pokémon, RPG heroes, plants, koi, or sheep","projects":38},
+{"id":"l-6c5ae2a4","title":"Herdr app airport, sports and ship scene layouts","blurb":"Scene layouts map Herdr agents onto airport boards, ATC towers, football and tennis stadiums, and a medieval galley","projects":15}
+]
+}

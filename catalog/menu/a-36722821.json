@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"a-36722821",
+"domain":3,
+"title":"Sidebars, spaces and tabs",
+"lists":[
+{"id":"l-1901c3f2","title":"Herdr app Spaces sidebars with worktrees, branches and agent status","blurb":"Herdr Spaces sidebar layouts and mods that organize repos and worktrees with branch, agent, PR, and CI status","projects":33},
+{"id":"l-ba4666e4","title":"Herdr app one-list sidebars merging Spaces, tabs and agents","blurb":"Layouts and mods that combine separate Spaces, Agents, and tab lists into one unified Herdr app sidebar","projects":28},
+{"id":"l-c9a01da5","title":"Herdr app sidebars grouped by machine and host","blurb":"Herdr app layouts and sidebar mods grouping spaces and agents under the local, SSH, or WSL host they run on","projects":12},
+{"id":"l-edb92ed9","title":"Herdr app automatic tab and space namers","blurb":"Mods that automatically name Herdr app tabs, spaces, and panes from terminal titles, programs, or Claude sessions","projects":16},
+{"id":"l-cb00776d","title":"Herdr app space folders, groups and tab groups","blurb":"Mods and layouts that organize Herdr spaces into foldable folders, workspaces, project groups, and tab trees","projects":35},
+{"id":"l-2424e18f","title":"Herdr app space icons, avatars and sidebar branding","blurb":"Mods that replace Herdr letter space tiles with pixel art, favicons, Git avatars, custom images, emoji, or icon packs","projects":18},
+{"id":"l-d6f51824","title":"Herdr app pane headers, terminal IDs and agent labels","blurb":"Mods that display terminal IDs, session titles, agent status and info cards in Herdr pane headers, tabs and rows","projects":15},
+{"id":"l-600f36f3","title":"Herdr app closing, pinning and archiving spaces and tabs","blurb":"Mods that confirm closes, reopen closed tabs and spaces, pin items, and add click shortcuts to open or close tabs","projects":20},
+{"id":"l-37097f50","title":"Herdr app interface tweaks and translations","blurb":"Mods that mask screenshots, smooth scrolling, hide or rename sidebar items, persist panel state, or translate Herdr","projects":14}
+]
+}

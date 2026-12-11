@@ -1,0 +1,10 @@
+{
+"schema":1,
+"id":"a-d51014e3",
+"domain":2,
+"title":"Color themes and file icons",
+"lists":[
+{"id":"l-0b34f8e0","title":"Herdr app color themes and theme generators","blurb":"Color themes, layout palettes, and system-synced or interactive theme editors and generators for the Herdr app","projects":29},
+{"id":"l-921ba68f","title":"Herdr app file-icon themes for the Files panel","blurb":"Herdr app mods that replace the Files panel with VS Code Material and Symbols file and folder icon themes","projects":5}
+]
+}

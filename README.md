@@ -38,6 +38,37 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 > [!IMPORTANT]
 > **This main catalog covers ONLY Herdr v2** (`herdr-core` `hc`, the Herdr desktop app, and the official mobile apps). **Search and filter every entry in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)** (`catalog/index.json`), or browse the full domain tables in [catalog/](catalog/) and [Field Guides](docs/README.md). **All classic Herdr v1 (`herdr` 0.9.x TUI) projects, skills, and socket clients have been removed from the main list and moved to [catalog/v1/README.md](catalog/v1/README.md)** (linked in the [footer](#herdr-v1-tui-plugins)).
 
+<!-- frompt:start -->
+
+## Find a Tool with Your Agent
+
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+
+```text
+i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-fetches-catalog-data-and-installs-nothing-awesome-herdr-guide-a9585d7d1c5652b3e9b2a9bf3691c8eb677f01d405b6d833100d6f4737b41197 https://raw.githubusercontent.com/yigitkonur/awesome-herdr/main/prompts/awesome-herdr-guide/1.0.0.frompt.md
+```
+
+```text
+┌─ AWESOME HERDR · guide ─────────────────────────────────────
+│ start · 2123 tools in 135 lists · Herdr v2
+├─────────────────────────────────────────────────────────────
+│ Which Herdr do you run?
+│
+│  [1] The Herdr desktop app (it brings herdr-core along)
+│  [2] herdr-core (hc) only, in a terminal or on a server
+│  [3] The Herdr app on a phone or tablet
+│  [4] Nothing yet, show me how to get it
+│  [5] The older Herdr TUI (herdr 0.9.x)
+├─────────────────────────────────────────────────────────────
+│ [0] finish · or say what you need in your own words
+└─────────────────────────────────────────────────────────────
+ > _
+```
+
+The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document](prompts/awesome-herdr-guide/1.0.0.frompt.md), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: awesome-herdr-guide v1.0.0` before the first menu. The menu reads catalog data only and installs nothing; `0` or `disown awesome-herdr-guide` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).
+
+<!-- frompt:end -->
+
 ---
 
 ## Contents

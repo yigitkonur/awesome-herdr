@@ -1,0 +1,15 @@
+{
+"schema":1,
+"id":"l-01f432a0",
+"domain":1,
+"title":"Official Herdr projects and skill",
+"blurb":"Official Herdr tools run persistent desktop workspaces, manage headless hc terminals, and supply starter layouts and mods",
+"projects":3,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#official-herdr-projects-and-skill",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=official-herdr-projects-and-skill",
+"items":[
+{"name":"herdrdev/herdr-app","url":"https://github.com/herdrdev/herdr-app","stars":3746,"pushed":"2026-12-01","does":"Runs the Rust desktop app with per-machine spaces, a sidebar for agent states and worker peeks, and herdr-core persistence across window closes.","facts":{"Product Layer":"Desktop app","Target OS":"macOS, Linux, Windows","Install Channel":"Homebrew cask, DMG, install.sh / .ps1","Protocol / CLI":"OSC 7577, SSH, herdr-core","License":"Apache-2.0"}},
+{"name":"herdrdev/herdr-core","url":"https://github.com/herdrdev/herdr-core","stars":1019,"pushed":"2026-12-01","does":"Manages headless persistent terminals via the Rust hc CLI (run --bg, --keep, ls, attach, read, server) that survive disconnects and hc update.","facts":{"Product Layer":"Core runtime & CLI","Target OS":"macOS, Linux, Windows","Install Channel":"install.sh, install.ps1","Protocol / CLI":"hc CLI (run, ls, attach, read)","License":"Apache-2.0"}},
+{"name":"herdrdev/herdr-layout-examples","url":"https://github.com/herdrdev/herdr-layout-examples","stars":35,"pushed":"2026-11-01","does":"Provides seven layouts (Board, Call, Chat, Code, Mission, Pasture, Threads), a Ctrl+B tmux-prefix mod, and keys.json for ~/.config/herdr-app.","facts":{"Product Layer":"Example layouts & mods","Install Channel":"Copy to ~/.config/herdr-app","Protocol / CLI":"JSON layouts, mods, keys.json","License":"Apache-2.0"}}
+]
+}

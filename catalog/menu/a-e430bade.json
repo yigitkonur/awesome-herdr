@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-e430bade",
+"domain":6,
+"title":"Phone and tablet clients",
+"lists":[
+{"id":"l-fd056b6b","title":"iPhone and iPad clients","blurb":"Native iOS and iPadOS apps connect to Herdr agents over SSH, Tailscale, or LAN for chat and terminal control","projects":9},
+{"id":"l-c9778e19","title":"Android clients","blurb":"Android apps that monitor Herdr and herdr-core workspaces, inspect terminals or chat feeds, and answer prompts remotely","projects":15},
+{"id":"l-a8cc90f7","title":"Cross-platform mobile clients and relays","blurb":"iOS and Android clients with optional desktop or web views that reach coding agents via direct links, tunnels, or relays","projects":9},
+{"id":"l-eb92a6d7","title":"Phone web dashboards and chat apps","blurb":"Phone-friendly web dashboards, chat UIs, and control pads for monitoring Herdr agents and replying to prompts remotely","projects":17}
+]
+}

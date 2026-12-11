@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-660efcc3",
+"domain":5,
+"title":"Workspaces and sessions",
+"lists":[
+{"id":"l-968e5d97","title":"Workspace pickers, launchers and session managers","blurb":"Searchable pickers, launchers, and cross-multiplexer managers for opening and switching Herdr workspaces and sessions","projects":10},
+{"id":"l-74bb3172","title":"Workspace restore, agent resume and session forks","blurb":"Save and restore Herdr workspaces, hibernate idle agents, and auto-resume coding sessions across restarts","projects":14},
+{"id":"l-8db91da3","title":"Automatic tab and workspace namers","blurb":"Tools that rename Herdr tabs, panes, and workspaces from Git branches, processes, session titles, or AI summaries","projects":6},
+{"id":"l-e8a1d6d0","title":"Multi-plugin bundles, icons and themes","blurb":"Multi-plugin suites, color themes, and icon packs extend and style Herdr terminal and desktop workspaces","projects":4}
+]
+}

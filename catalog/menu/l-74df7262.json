@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-74df7262",
+"domain":1,
+"title":"Pi subagents and Herdr control extensions",
+"blurb":"Pi extensions that spawn subagents in Herdr panes or terminals and expose pane, terminal, or worktree controls",
+"projects":5,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#pi-subagents-and-herdr-control-extensions",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=pi-subagents-and-herdr-control-extensions",
+"items":[
+{"name":"giuseppecrj/pi-herdr-agents","url":"https://github.com/giuseppecrj/pi-herdr-agents","stars":86,"pushed":"2026-11-18","does":"Runs parallel Pi subagents in legacy Herdr panes or Herdr Core terminals with a live turn widget, single-turn interrupt, and /worktree handoff.","agents":["Pi"],"facts":{"Pi Integration Type":"Extension (subagent, /worktree)","Herdr Actions Exposed":"subagent, /worktree, sidebar focus","Subagent Spawning":"Async parallel (legacy pane & hc)","Dependencies":"Pi, Herdr / Herdr Core"}},
+{"name":"July24/pier","url":"https://github.com/July24/pier","stars":9,"pushed":"2026-11-23","does":"Adds todo_write, subagent, terminal, and ask_user_question plus /todos to Pi, using herdr-core terminal.run and pipe-channel sockets.","agents":["Pi"],"facts":{"Pi Integration Type":"Extension (4 tools, /todos, widget)","Herdr Actions Exposed":"terminal tool (hc run/read/send/kill)","Subagent Spawning":"Interactive workers via hc terminal.run","Dependencies":"Pi, hc >= 0.1.16 (herdr-app optional)"}},
+{"name":"andrewfung729/pi-herdr-subagents","url":"https://github.com/andrewfung729/pi-herdr-subagents","stars":0,"pushed":"2026-11-24","does":"Spawns parallel Pi subagents in right-hand herdr-app/hc or herdr TUI splits, renaming each pane, keeping main focus, and steering results back.","agents":["Pi"],"facts":{"Pi Integration Type":"Pi extension (subagent tool & widget)","Herdr Actions Exposed":"pane.split/close/rename/focus, hc, TUI","Subagent Spawning":"Async parallel splits (app/hc & TUI)","Dependencies":"Pi, herdr-app + hc or herdr TUI"}},
+{"name":"asantos00/pi-herdr-fork-tab","url":"https://github.com/asantos00/pi-herdr-fork-tab","stars":0,"pushed":"2026-11-28","does":"Forks a running Pi conversation from any earlier prompt into a new focused Herdr tab in the same space using hc and herdr-app, even while the current agent is still working. Preserves a linked session branch and automatically submits the selected prompt in the new tab."},
+{"name":"podkovyrin/pi-herdr-side","url":"https://github.com/podkovyrin/pi-herdr-side","stars":0,"pushed":"2026-11-23","does":"Extends Pi with a /side command that forks the active session into a resumable side chat in a new Herdr app or Herdr TUI pane and merges the transcript or summary back."}
+]
+}

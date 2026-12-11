@@ -1,0 +1,10 @@
+{
+"schema":1,
+"id":"a-c9ee669f",
+"domain":1,
+"title":"Pi agent extensions",
+"lists":[
+{"id":"l-74df7262","title":"Pi subagents and Herdr control extensions","blurb":"Pi extensions that spawn subagents in Herdr panes or terminals and expose pane, terminal, or worktree controls","projects":5},
+{"id":"l-91c01f05","title":"Pi foremen and crews that coordinate workers","blurb":"Pi foremen and supervisors that dispatch, isolate, and monitor multi-agent worker crews in Herdr","projects":4}
+]
+}

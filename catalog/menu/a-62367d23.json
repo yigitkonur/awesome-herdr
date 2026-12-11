@@ -1,0 +1,10 @@
+{
+"schema":1,
+"id":"a-62367d23",
+"domain":1,
+"title":"Official tools and skills that teach agents Herdr",
+"lists":[
+{"id":"l-01f432a0","title":"Official Herdr projects and skill","blurb":"Official Herdr tools run persistent desktop workspaces, manage headless hc terminals, and supply starter layouts and mods","projects":3},
+{"id":"l-47307ba3","title":"Skills that teach agents to operate Herdr","blurb":"Installable skills and rule sets teaching coding agents to control Herdr sessions, peers, layouts, and mods","projects":9}
+]
+}

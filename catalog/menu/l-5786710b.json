@@ -1,0 +1,18 @@
+{
+"schema":1,
+"id":"l-5786710b",
+"domain":6,
+"title":"Environment setups, shell tools and plugin directories",
+"blurb":"Workspace environment installers, shell helpers, and browsable plugin directories for Herdr",
+"projects":6,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#environment-setups-shell-tools-and-plugin-directories",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=environment-setups-shell-tools-and-plugin-directories",
+"items":[
+{"name":"MIDO-ruby7/herdr-plugins-directory","url":"https://github.com/MIDO-ruby7/herdr-plugins-directory","stars":13,"pushed":"2026-12-01","does":"Indexes 981 herdr-plugin GitHub repos every 6 hours into a 19-category browsable directory, with PR overrides in data/overrides.json.","facts":{"Category (Installer/Shell Helper/Reloader/Directory)":"Directory","Key Automation":"6h auto-index of 981 plugins"}},
+{"name":"Marie673/herdr-env","url":"https://github.com/Marie673/herdr-env","stars":3,"pushed":"2026-11-28","does":"Maps each git branch to a gwq worktree, Herdr workspace, and Claude Code agent, with a ghq branch-blocking hook and zsh gwt helper.","agents":["Claude Code"],"facts":{"Category (Installer/Shell Helper/Reloader/Directory)":"Installer / Shell Helper","Shells / OS Supported":"zsh, bash / macOS","Herdr Surface (hc/App/Both)":"Both","Key Automation":"ghq/gwq worktree & agent hooks","Install Method":"Brewfile + ./install.sh"}},
+{"name":"spfr/tuidev","url":"https://github.com/spfr/tuidev","stars":3,"pushed":"2026-11-28","does":"Installs a Starship/tmux setup with an optional Herdr SSH pack, agents session monitor, and sbx file sandbox for Claude Code and Codex.","agents":["Claude Code","Codex"],"facts":{"Category (Installer/Shell Helper/Reloader/Directory)":"Installer / Shell Helper","Shells / OS Supported":"zsh, bash / macOS, Linux","Key Automation":"Agent TUI, sbx sandbox & SSH","Install Method":"curl | bash (get.sh)"}},
+{"name":"TH571/herdr-project-toolkit","url":"https://github.com/TH571/herdr-project-toolkit","stars":1,"pushed":"2026-11-16","does":"Splits work from machine-partitioned stores, creates/trashes Herdr app spaces, and syncs skills, AGENTS.md, and Claude Code permissions.","agents":["Claude Code","Codex"],"facts":{"Category (Installer/Shell Helper/Reloader/Directory)":"Shell Helper / Installer","Shells / OS Supported":"bash 3.2+ / macOS","Herdr Surface (hc/App/Both)":"App","Key Automation":"Work/store split & skills sync","Install Method":"git clone + ./install.sh"}},
+{"name":"mkelk/skills","url":"https://github.com/mkelk/skills","stars":0,"pushed":"2026-11-25","does":"Provides the herdr-reload skill and Python CLI to restart stale idle Claude Code sessions onto the newest installed claude binary across local and remote herdr-core (hc) or Herdr TUI terminals. Preserves conversations via claude --resume and leaves busy sessions untouched."},
+{"name":"Leoglez10/herdr-zsh-autosuggestions","url":"https://github.com/Leoglez10/herdr-zsh-autosuggestions","stars":0,"pushed":"2026-11-15","does":"Adds local zsh history and literal-path autosuggestions inside local herdr-core (HC_TERMINAL_ID) interactive shells without modifying the Herdr app. Fetches and SHA-256-verifies zsh-autosuggestions, installs cleanly into .zshrc, and leaves existing setups untouched."}
+]
+}

@@ -1,0 +1,15 @@
+{
+"schema":1,
+"id":"l-88f68099",
+"domain":6,
+"title":"Nix flakes and system modules",
+"blurb":"Nix flakes, overlays, Home Manager, and NixOS modules that package, install, and configure Herdr",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#nix-flakes-and-system-modules",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=nix-flakes-and-system-modules",
+"items":[
+{"name":"numtide/llm-agents.nix","url":"https://github.com/numtide/llm-agents.nix","stars":2350,"pushed":"2026-12-01","does":"Installs daily-updated Herdr app, herdr-core, and TUI alongside Claude Code, Codex, and Amp on macOS and Linux via Nix packages and a devshell.","agents":["Claude Code","Amp","Codex","Antigravity","Agentty","bb-app"],"facts":{"Outputs (Flake/Home Manager/NixOS/nix-darwin)":"Flake packages, overlays","Packages Included (app/core/TUI/agents)":"herdr app, core, TUI + agents","Update Cadence / Binary Cache":"Daily auto-update; cache —","Flake URL / Usage":"github:numtide/llm-agents.nix"}},
+{"name":"kevinpita/herdr-nix","url":"https://github.com/kevinpita/herdr-nix","stars":6,"pushed":"2026-11-24","does":"Builds herdr-app from source without telemetry or self-update, compiles static musl hc on Linux, and validates 211 TUI settings at build time.","facts":{"Outputs (Flake/Home Manager/NixOS/nix-darwin)":"Flake, Home Manager, NixOS, overlay","Packages Included (app/core/TUI/agents)":"herdr, herdr-core (hc), herdr-tui","Declarative Config Options":"programs.herdr (211 TUI settings)","Flake URL / Usage":"github:kevinpita/herdr-nix"}},
+{"name":"rodeyseijkens/herdr-app-nix","url":"https://github.com/rodeyseijkens/herdr-app-nix","stars":1,"pushed":"2026-12-01","does":"Wraps prebuilt Linux x86-64/ARM64 herdr-app releases with hc on PATH, updates every 6h via GitHub Actions, and enables Vulkan and EGL on NixOS.","facts":{"Outputs (Flake/Home Manager/NixOS/nix-darwin)":"Flake, NixOS, Home Manager, overlay","Packages Included (app/core/TUI/agents)":"herdr-app, herdr-core (hc); no TUI","Update Cadence / Binary Cache":"Every 6h via GHA; no cache noted","Declarative Config Options":"NixOS enables hardware.graphics","Flake URL / Usage":"github:rodeyseijkens/herdr-app-nix"}}
+]
+}

@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-91b95a67",
+"domain":1,
+"title":"Pipelines, task boards and triggers",
+"lists":[
+{"id":"l-8f79e31a","title":"Task pipelines, code review and approval gates","blurb":"Run structured coding pipelines, cross-model reviews, and approval gates that guide tasks from spec to pull request","projects":10},
+{"id":"l-7e003f58","title":"Issue, PR and tracker-driven agent launchers","blurb":"Issue browsers, PR managers, and poll daemons that launch coding agents in Git worktrees from GitHub, Linear, or trackers","projects":6},
+{"id":"l-6922823d","title":"Kanban and shared task boards for agents","blurb":"Shared Kanban boards and mission ledgers track agent claims, dependencies, progress, and blocked work","projects":4},
+{"id":"l-830460b0","title":"Scheduled routines, prompt queues and event triggers","blurb":"Schedulers, heartbeats, workflow runners, and event watchers that launch or prompt Herdr agents","projects":10}
+]
+}

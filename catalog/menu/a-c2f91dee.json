@@ -1,0 +1,11 @@
+{
+"schema":1,
+"id":"a-c2f91dee",
+"domain":5,
+"title":"Editors and file tools",
+"lists":[
+{"id":"l-3f10c0cb","title":"Neovim, Vim and terminal-editor setups","blurb":"Neovim and Vim plugins, pane navigators, and daemons connecting editors to Herdr panes and coding agents","projects":6},
+{"id":"l-d65f8e00","title":"VS Code, Emacs, Obsidian and prompt-editor bridges","blurb":"Editor plugins and prompt apps that embed, monitor, or drive Herdr agents and spaces from outside the terminal","projects":5},
+{"id":"l-55b3172b","title":"File managers, link openers and in-pane previews","blurb":"Extract paths and links from panes or transcripts, embed split-pane browsers, and preview diagrams or images","projects":7}
+]
+}

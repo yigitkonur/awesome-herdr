@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-c9b030b8",
+"domain":6,
+"title":"Desktop pets and game-world agent viewers",
+"blurb":"Animate live Herdr agents as desktop pets, terminal pixel monsters, and 2D/3D village worlds",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#desktop-pets-and-game-world-agent-viewers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=desktop-pets-and-game-world-agent-viewers",
+"items":[
+{"name":"abhishek944/pet-town","url":"https://github.com/abhishek944/pet-town","stars":7,"pushed":"2026-11-01","does":"Animates live Herdr, Claude Code, Codex, and 4 other agent sessions as 2D Pet Street citizens with Three.js 3D and optional Godot worlds.","agents":["Claude Code","Codex","OpenCode","Pi","Factory Droid","Cursor"],"facts":{"World / Pet Theme":"2D Pet Street & 3D village citizens","Platform (macOS/Win/Linux/Web)":"macOS (DMG); Web (Three.js 3D)","Interactive Controls":"Settings/tray toggle; 3D explore & build","Tech Stack / Install":"Tauri v2 (Rust/TS), Godot; macOS DMG"}},
+{"name":"hmu332233/herdr-pets","url":"https://github.com/hmu332233/herdr-pets","stars":4,"pushed":"2026-11-22","does":"Renders 16 click-through macOS pets across 5 Herdr states, running to your pointer with ! when blocked and celebrating done with ✓.","agents":["Claude Code","Codex","Pi","Antigravity"],"facts":{"World / Pet Theme":"16 macOS desktop pets above Dock","Platform (macOS/Win/Linux/Web)":"macOS","Agent States Animated":"blocked, working, done, idle, unknown","Interactive Controls":"Click-through; menu bar settings & home","Tech Stack / Install":"Swift; herdr plugin install"}},
+{"name":"fabandrade88/tamagoxtix · herdr","url":"https://github.com/fabandrade88/tamagoxtix/tree/main/herdr","stars":4,"pushed":"2026-11-14","does":"Draws a procedural terminal pixel monster across 91 work, 77 idle, and 36 cheer scenes with git/repo status, token popups, and 12 palettes.","agents":["Claude Code"],"facts":{"World / Pet Theme":"Terminal pixel monster (38x7, 12 palettes)","Agent States Animated":"Work (91), idle (77), cheer (36) scenes","Interactive Controls":"herdr actions (stats, theme); slash cmds","Tech Stack / Install":"Node.js 18+; herdr / claude plugin"}},
+{"name":"jsyrovy/buddr","url":"https://github.com/jsyrovy/buddr","stars":1,"pushed":"2026-11-19","does":"Shows a pixel-art macOS desktop buddy (sheep, corgi, dino, UFO, and more) that animates live blocked, done, working, and idle agent states across local and remote Herdr, herdr-core, and Rex sessions. Includes a menu-bar list of agents grouped by machine and workspace."}
+]
+}

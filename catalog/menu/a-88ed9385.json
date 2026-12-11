@@ -1,0 +1,13 @@
+{
+"schema":1,
+"id":"a-88ed9385",
+"domain":1,
+"title":"Lead agents, teams and delegation",
+"lists":[
+{"id":"l-d3ba8a04","title":"Orchestration skills for lead agents","blurb":"Agent skills and runbooks that let a lead session spawn, steer, and verify worker agents via Herdr","projects":16},
+{"id":"l-a9dab701","title":"Lead-agent coordinators with worker tabs","blurb":"Coordinators where a lead session dispatches parallel workers into Herdr tabs, Git worktrees, or guarded lanes","projects":7},
+{"id":"l-05a3cc4a","title":"Role-based agent teams and crew profiles","blurb":"Multi-agent workflows and role-profile kits split tasks across planners, managers, workers, and reviewers","projects":13},
+{"id":"l-a6498b74","title":"Subagent spawning, routing and task delegation","blurb":"Route tasks, spawn or mirror subagent panes, and return worker results to a parent coding session","projects":6},
+{"id":"l-f2c7955a","title":"Peer messaging, mailboxes and context handoffs","blurb":"Peer relays, durable mailboxes, and context bridges connect coding agents for messaging and session handovers","projects":8}
+]
+}

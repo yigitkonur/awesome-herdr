@@ -15,3 +15,5 @@ scratch/
 !.gemini/**/*.json
 CLAUDE.md
 __pycache__/
+!scripts/menu-areas.json
+!catalog/menu/*.json

@@ -1,0 +1,19 @@
+{
+"schema":1,
+"id":"l-08ced2fc",
+"domain":6,
+"title":"Keep-awake and sleep control helpers",
+"blurb":"Herdr plugins and app mods that prevent system or display sleep via agent watchers, toggles, timers, or schedules",
+"projects":9,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#keep-awake-and-sleep-control-helpers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=keep-awake-and-sleep-control-helpers",
+"items":[
+{"name":"andymartinezot/avocado-keep-awake","url":"https://github.com/andymartinezot/avocado-keep-awake","stars":2,"pushed":"2026-11-30","does":"Prevents macOS idle sleep via caffeinate -i in zsh for Herdr TUI and app, offering On, Agent, Off, and Schedule modes via panel, badge, or CLI.","facts":{"OS Support (macOS/Linux/Win)":"macOS only","Trigger (Auto on Active Agent vs Manual Toggle)":"Auto (agent/schedule) + manual","Surface (Menu Bar/CLI/Herdr Mod)":"Herdr plugin (panel/badge) + CLI","Install Method":"herdr plugin install"}},
+{"name":"jrobertojunior/herdr-caffe","url":"https://github.com/jrobertojunior/herdr-caffe","stars":1,"pushed":"2026-11-13","does":"Places a 76px tab-bar button blocking display/idle sleep via caffeinate -d -i, gnome-session-inhibit, or systemd-inhibit until clicked or quit.","facts":{"OS Support (macOS/Linux/Win)":"macOS, Linux (no Windows)","Trigger (Auto on Active Agent vs Manual Toggle)":"Manual click toggle","Surface (Menu Bar/CLI/Herdr Mod)":"Herdr app tab-bar button","Install Method":"Manual mod copy / agent prompt"}},
+{"name":"Lapis0875/herdr-caffeinate","url":"https://github.com/Lapis0875/herdr-caffeinate","stars":1,"pushed":"2026-11-21","does":"Runs PID-watched caffeinate in Agent (30s linger), Timer, On/Off, and AC modes, adding pmset closed-lid mode with thermal and battery cutoffs.","facts":{"OS Support (macOS/Linux/Win)":"macOS only","Trigger (Auto on Active Agent vs Manual Toggle)":"Auto (agent/AC) + manual/timer","Surface (Menu Bar/CLI/Herdr Mod)":"Herdr toolbar chip/menu, keys, CLI","Battery / Lid-Close Handling":"Closed-lid (<20%/<10% battery, AC)"}},
+{"name":"amuif/herdr-keep-awake","url":"https://github.com/amuif/herdr-keep-awake","stars":0,"pushed":"2026-11-12","does":"Blocks sleep on macOS, Linux, and Windows without external dependencies via a status-bar dropdown with Always, When agents run, and Off modes.","facts":{"OS Support (macOS/Linux/Win)":"macOS, Linux, Windows","Trigger (Auto on Active Agent vs Manual Toggle)":"Auto (agents run) + manual","Surface (Menu Bar/CLI/Herdr Mod)":"Herdr app status-bar dropdown","Install Method":"Herdr agent mod prompt"}},
+{"name":"Umupa/herdr-better-awake","url":"https://github.com/Umupa/herdr-better-awake","stars":0,"pushed":"2026-11-18","does":"Adds a 32px status-bar cup blocking system or display+system sleep via caffeinate, systemd-inhibit, or PowerShell in click, agent, or 24h modes.","facts":{"OS Support (macOS/Linux/Win)":"macOS (Win/Linux untested)","Trigger (Auto on Active Agent vs Manual Toggle)":"Auto (agents) + manual/timer","Surface (Menu Bar/CLI/Herdr Mod)":"Herdr status-bar cup, cmds/keys","Battery / Lid-Close Handling":"Closing lid still sleeps","Install Method":"Manual git clone + mod copy"}},
+{"name":"giagara/herdr-mods","url":"https://github.com/giagara/herdr-mods","stars":0,"pushed":"2026-12-01","does":"Adds a coffee-cup button to the Herdr app status bar that keeps a Mac awake with caffeinate while long coding-agent runs finish. Clicking the toggle again restores normal system and display sleep settings."},
+{"name":"reeeeeee-dev/herdr-espresso-switch","url":"https://github.com/reeeeeee-dev/herdr-espresso-switch","stars":0,"pushed":"2026-11-16","does":"Adds a one-click Espresso and caffeinate switch to the top of the Herdr app sidebar to keep macOS and its display awake while agents work."}
+]
+}

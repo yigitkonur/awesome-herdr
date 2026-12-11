@@ -1,0 +1,10 @@
+{
+"schema":1,
+"id":"a-b803a7dd",
+"domain":6,
+"title":"Web workbenches and shared terminals",
+"lists":[
+{"id":"l-5b2337a0","title":"Web workbenches and agent boards","blurb":"Browser status boards and web workbenches for tracking, answering, and jumping to local or remote Herdr agent sessions","projects":5},
+{"id":"l-bd720fbd","title":"Self-hosted web terminals and session sharing","blurb":"Self-hosted web terminals and mobile relays share and control Herdr and herdr-core sessions remotely","projects":6}
+]
+}

@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-8c4da9c1",
+"domain":4,
+"title":"Remote access and SSH helpers",
+"blurb":"Forward ports and OAuth logins over SSH, view remote files, bridge herdr-core via Dev Tunnels, and control remote Linux GUIs",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/04-status-mcp-and-notifications.md#remote-access-and-ssh-helpers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=4&sub=remote-access-and-ssh-helpers",
+"items":[
+{"name":"jeffarese/herdr-remote-open","url":"https://github.com/jeffarese/herdr-remote-open","stars":1,"pushed":"2026-11-24","does":"Forwards localhost ports and OAuth callbacks over SSH to a Mac browser and shows remote images, Markdown, and screenshots in a floating viewer.","facts":{"Transport (SSH/Tailscale/QUIC/Mosh)":"SSH","Key Features (Share/Forward/Reconnect)":"Port & OAuth forwarding, image viewer","OS Support":"macOS"}},
+{"name":"Syndim/herdr-devtunnel","url":"https://github.com/Syndim/herdr-devtunnel","stars":1,"pushed":"2026-12-01","does":"Bridges remote hc sessions to loopback over owner-only Microsoft Dev Tunnels without SSH, registering and reconnecting Herdr client machines.","facts":{"Transport (SSH/Tailscale/QUIC/Mosh)":"Microsoft Dev Tunnels","Key Features (Share/Forward/Reconnect)":"Bridge hc, register machine, reconnect","Auth / Encryption":"Owner-only Dev Tunnel (same identity)","OS Support":"Linux, macOS, Windows","Install Method":"mise / cargo install"}},
+{"name":"TolemyW/bash-screen","url":"https://github.com/TolemyW/bash-screen","stars":0,"pushed":"2026-11-30","does":"Drives remote Ubuntu 22.04+ or Debian 12+ GUI apps over SSH via accessibility-tree refs, screenshot fallback, and a live Herdr preview pane.","agents":["Claude Code"],"facts":{"Transport (SSH/Tailscale/QUIC/Mosh)":"SSH","Key Features (Share/Forward/Reconnect)":"Remote GUI control, live Herdr preview","OS Support":"Remote: Ubuntu 22.04+ / Debian 12+","Install Method":"herdr plugin / GitHub release binary"}},
+{"name":"ovestokke/herdr-app-ssh-links","url":"https://github.com/ovestokke/herdr-app-ssh-links","stars":0,"pushed":"2026-11-28","does":"Opens remote localhost HTTP and HTTPS links in your local browser when Cmd-clicked on macOS or Ctrl-clicked on Linux in a remote Herdr app terminal, preserving path, query, and fragment over an SSH tunnel. Bundles a native Go tunnel helper and exposes active tunnels in the command palette."}
+]
+}

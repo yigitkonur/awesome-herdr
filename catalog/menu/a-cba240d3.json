@@ -1,0 +1,11 @@
+{
+"schema":1,
+"id":"a-cba240d3",
+"domain":6,
+"title":"Helpers, SDKs and starter templates",
+"lists":[
+{"id":"l-bee4d923","title":"Prompt helpers, auto-approvers and credential dialogs","blurb":"Helpers that save prompt templates, sync instruction files, auto-approve permissions, and hand off interactive prompts","projects":7},
+{"id":"l-906fb6d1","title":"Pane utilities, simulators and service monitors","blurb":"Run simulators, cluster job monitors, and audio or service utilities directly inside Herdr panes","projects":4},
+{"id":"l-8938c61f","title":"Client SDKs and mod or layout starter templates","blurb":"Client SDKs for the herdr-core JSON-RPC socket and starter templates for building Herdr layouts and app mods","projects":4}
+]
+}

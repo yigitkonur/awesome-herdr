@@ -1,0 +1,10 @@
+{
+"schema":1,
+"id":"a-8f7e734c",
+"domain":2,
+"title":"Layouts that imitate other software and devices",
+"lists":[
+{"id":"l-51d9c8b3","title":"Herdr app layouts that imitate operating systems and desktops","blurb":"Layouts that restyle the Herdr app after operating systems and desktops such as macOS, NeXTSTEP, BeOS, Omarchy, and dwm","projects":19},
+{"id":"l-8fd6354e","title":"Herdr app layouts that imitate apps, websites and hardware devices","blurb":"Custom layouts restyle Herdr after desktop apps, web portals, paper stationery, and hardware devices","projects":18}
+]
+}

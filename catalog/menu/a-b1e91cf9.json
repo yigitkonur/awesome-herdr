@@ -1,0 +1,18 @@
+{
+"schema":1,
+"id":"a-b1e91cf9",
+"domain":3,
+"title":"DevOps, developer tools and leisure panels",
+"lists":[
+{"id":"l-6a7647a3","title":"Herdr app deployment, CI and monitoring panels","blurb":"Panels and alerts tracking cloud deploys, CI pipelines, n8n workflows, databases, and Sentry issues","projects":10},
+{"id":"l-197f5764","title":"Herdr app container, database and cloud browsers","blurb":"Panels and mods to inspect and control Docker containers, sandboxes, Orbit runtimes, Postgres, and ClickHouse","projects":17},
+{"id":"l-8b121869","title":"Herdr app task runners, simulators and device launchers","blurb":"Herdr mods for running build tasks, launch configs, mobile simulators, emulators, and device flows","projects":9},
+{"id":"l-83f131f0","title":"Herdr app dialogs for connecting spaces to other machines","blurb":"Dialogs and sidebars connect Herdr spaces to other machines via SSH, SFTP, Wake-on-LAN, microVMs, and live migration","projects":22},
+{"id":"l-ba4d66d7","title":"Herdr app panels for design, API and developer tools","blurb":"Herdr app panels for Figma designs, dependency trees, security scans, scheduled automations, and LaTeX builds","projects":14},
+{"id":"l-3b734f03","title":"Herdr app skills, MCP and agent config panels","blurb":"Herdr panels and modals for browsing, editing, auditing, and syncing agent skills, MCP servers, hooks, and templates","projects":11},
+{"id":"l-ab88c5e5","title":"Herdr app listening-port viewers","blurb":"Sidebar chips, panels, and windows that list listening ports so you can open, SSH-forward, or stop them","projects":9},
+{"id":"l-5d242605","title":"Herdr app now-playing bars and media players","blurb":"Embed now-playing bars, OS media remotes, skinned players, and LED visualizers inside the Herdr app window","projects":9},
+{"id":"l-a6d6542d","title":"Herdr app games, timers and break-time extras","blurb":"In-window games, chess, timers, reminders, and tech feeds built into Herdr for use while coding agents run","projects":15},
+{"id":"l-d5bec957","title":"Herdr app mail, calendar, chat and watchlist panels","blurb":"Herdr panels beside terminals for stock and crypto watchlists, paper trading, Mattermost chat, and project tasks","projects":13}
+]
+}

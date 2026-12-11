@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-fe29bc35",
+"domain":5,
+"title":"Git worktree and multi-repo workspace tools",
+"blurb":"Helpers that automate Git worktree setup, dependency prep, PR checkouts, and Herdr workspaces",
+"projects":5,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/05-worktrees-sessions-and-editors.md#git-worktree-and-multi-repo-workspace-tools",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=git-worktree-and-multi-repo-workspace-tools",
+"items":[
+{"name":"kimsuhan/herdr-worktree-hook","url":"https://github.com/kimsuhan/herdr-worktree-hook","stars":3,"pushed":"2026-11-20","does":"Registers a JS/Python3 git post-checkout hook (preserving Husky) to copy .env/.vscode/, run async setup commands, and add a Herdr app panel.","facts":{"Scope (Single-Repo Worktree vs Multi-Repo)":"Single-repo worktree hook","Auto-Setup (Copy .env/Hooks/Agent)":"post-checkout: copy .env + run cmds","Herdr Workspace Creation":"No (companion Herdr panel)","Cleanup / Merge Helpers":"Hook uninstall only","Language / Install":"JS/Python3 · git clone + symlink"}},
+{"name":"bfreed/herdr-corral","url":"https://github.com/bfreed/herdr-corral","stars":1,"pushed":"2026-11-05","does":"Provisions worktrees via Python with .env, CoW deps, 4100-4199 port leases, and 3 Herdr TUI tabs for Hermes, Claude Code, Codex, and OpenCode.","agents":["Hermes","Claude Code","Codex","OpenCode"],"facts":{"Scope (Single-Repo Worktree vs Multi-Repo)":"Single-repo worktrees across repos-root","Auto-Setup (Copy .env/Hooks/Agent)":"Copy .env, CoW/pkg deps, start agent","Herdr Workspace Creation":"Opens agent, shell, server tabs","Cleanup / Merge Helpers":"hwt cleanup (merge check / --abandon)","Language / Install":"Python 3.11+ · install.py / plugin"}},
+{"name":"cirdes/herdr-reviewq","url":"https://github.com/cirdes/herdr-reviewq","stars":1,"pushed":"2026-11-24","does":"Polls GitHub via gh every 60s (Rust/launchd) to create per-PR worktrees, run setup, and open a Herdr workspace and Portuguese review/CI panel.","agents":["Claude Code","Codex"],"facts":{"Scope (Single-Repo Worktree vs Multi-Repo)":"PR-driven worktrees across repos","Auto-Setup (Copy .env/Hooks/Agent)":"Per-repo setup cmds (mise/pnpm/etc.)","Herdr Workspace Creation":"Spawns Herdr workspace + review panel","Cleanup / Merge Helpers":"Auto-removes after 15m grace if clean","Language / Install":"Rust (macOS launchd LaunchAgent)"}},
+{"name":"steig/worktender","url":"https://github.com/steig/worktender","stars":1,"pushed":"2026-11-04","does":"Creates an isolated Git worktree and Herdr agent session for a GitHub issue. One command handles the branch, worktree, agent launch, and final cleanup."},
+{"name":"multiversectl/herdr-plugin","url":"https://github.com/multiversectl/herdr-plugin","stars":1,"pushed":"2026-11-22","does":"Connects `multiversectl` multi-repository universes to both the Herdr app (a Universes side panel with gem rings and service controls) and Herdr TUI (universe picker, status popup, and sidebar tokens). Opens each universe as a workspace and individual repositories as tabs."}
+]
+}

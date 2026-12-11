@@ -5,3 +5,4 @@ node_modules/
 .agents/
 .claude/
 .gemini/
+prompts/**/*.frompt.md

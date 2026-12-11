@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"a-de14d88d",
+"domain":3,
+"title":"Files, editors, notes and previews",
+"lists":[
+{"id":"l-c1fab443","title":"Herdr app file explorers and Files panel upgrades","blurb":"Replace or extend the Herdr Files panel with trees, tabs, previews, git marks, SSH transfers, line wrap, and context menus","projects":31},
+{"id":"l-0d28eb33","title":"Herdr app Markdown readers and file previewers","blurb":"Panes, panels, and overlays that render Markdown, PDFs, images, HTML, and agent artifacts in Herdr","projects":33},
+{"id":"l-c7ebe5ab","title":"Herdr app file and content search dialogs","blurb":"Fuzzy and ripgrep dialogs that search the active terminal folder, preview hits, and open matches in editors or panes","projects":7},
+{"id":"l-5aba9dc9","title":"Herdr app editors and open-in-editor actions","blurb":"Herdr mods that embed an editor pane, target Neovim panes, or open folders and files in external editors and apps","projects":15},
+{"id":"l-27a0d47a","title":"Herdr app note-taking panes and scratchpads","blurb":"Note-taking mods add Obsidian vaults, Markdown folder editors, scoped scratchpads, and agent reading lists to Herdr","projects":15},
+{"id":"l-0eb14709","title":"Herdr app embedded browsers and window viewers","blurb":"Mods that embed Chromium, terminal browsers, or live agent-browser sessions inside Herdr panes, tabs, and overlays","projects":14},
+{"id":"l-c3691f15","title":"Herdr app diagram, drawing and generated-UI panes","blurb":"Render Mermaid flowcharts, codebase maps, shared whiteboards, and agent-built UI inside Herdr app panes","projects":15},
+{"id":"l-9d8a6aea","title":"Herdr app copy, quote, selection and dictation helpers","blurb":"Herdr mods that copy terminal text, edit multi-line prompts, sync pane typing, dictate speech, or read agent replies","projects":28}
+]
+}

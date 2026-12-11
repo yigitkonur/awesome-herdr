@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-91c01f05",
+"domain":1,
+"title":"Pi foremen and crews that coordinate workers",
+"blurb":"Pi foremen and supervisors that dispatch, isolate, and monitor multi-agent worker crews in Herdr",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#pi-foremen-and-crews-that-coordinate-workers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=pi-foremen-and-crews-that-coordinate-workers",
+"items":[
+{"name":"tobi/pi-herdr-workers","url":"https://github.com/tobi/pi-herdr-workers","stars":17,"pushed":"2026-11-29","does":"Coordinates Pi workers in neighboring Herdr panes using /team, CreateAgentPanel, /split-handoff, and /split-fork with XDG inboxes.","agents":["Pi"],"facts":{"Crew Topology (Foreman/Swarm)":"Orchestrator + neighboring Herdr panes","Worker Isolation":"Separate Herdr panes + per-pane inbox","Task Dispatch & Collection":"CreateAgentPanel, SendToAgent inbox","Progress Monitoring":"/team list, /loop, hc monitors","Install Command":"pi install …/tobi/pi-herdr-workers"}},
+{"name":"MikkelKappelPersson/shepherd","url":"https://github.com/MikkelKappelPersson/shepherd","stars":9,"pushed":"2026-11-19","does":"Spawns specialized Pi and OpenCode agents in visible Herdr or hc panes with narrow prompts, granular context, and durable session fieldnotes.","agents":["Pi","OpenCode"],"facts":{"Crew Topology (Foreman/Swarm)":"Shepherd main session + Herdr/hc panes","Worker Isolation":"Visible Herdr/hc panes + narrow context","Task Dispatch & Collection":"/shepherd spawn + shared fieldnotes","Progress Monitoring":"Inspectable panes + /shepherd agents","Install Command":"pi install npm:@luminascale/shepherd"}},
+{"name":"zzjcool/pi-legion","url":"https://github.com/zzjcool/pi-legion","stars":2,"pushed":"2026-11-26","does":"Supervises recursive centurion, worker, and scout Pi squads with worktree hc terminals, legion_mail, legion_phase, and SQLite WAL state.","agents":["Pi"],"facts":{"Crew Topology (Foreman/Swarm)":"Recursive centurion/worker/scout tree","Worker Isolation":"In-process children; worktree centurion","Task Dispatch & Collection":"legion_mail inbox + upward branch MRs","Progress Monitoring":"legion.db SQLite + 3-layer /legion UI"}},
+{"name":"nekomorph-woo/hapilon","url":"https://github.com/nekomorph-woo/hapilon","stars":0,"pushed":"2026-11-27","does":"Runs a Pi-based terminal coding agent with model tiers, project rules, safety gates, and Herdr worker and reviewer role panes. Reports semantic agent status to Herdr TUI and herdr-core via OSC 7501, auto-names session tabs, and registers a launcher in the Herdr app."}
+]
+}

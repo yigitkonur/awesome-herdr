@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-e4d17544",
+"domain":6,
+"title":"Desktop tray and Linux bar widgets",
+"blurb":"System-tray, overlay, and Linux bar widgets that surface live Herdr agent states and jump to active panes",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#desktop-tray-and-linux-bar-widgets",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=desktop-tray-and-linux-bar-widgets",
+"items":[
+{"name":"jankeesvw/omarchy-herdr","url":"https://github.com/jankeesvw/omarchy-herdr","stars":62,"pushed":"2026-11-16","does":"Displays an urgency-colored server badge in the QML Omarchy bar, listing local and saved SSH sessions so clicking any row opens that agent.","facts":{"Target OS / Bar (Waybar/Polybar/macOS/Linux Tray)":"Omarchy bar (QML)","Agent States Shown":"needs you, done, working, idle (ready)","Click-to-Jump Pane":"Yes (click row/agent to open)"}},
+{"name":"shu-go/hcagents","url":"https://github.com/shu-go/hcagents","stars":0,"pushed":"2026-11-28","does":"Renders an always-on-top Wails v3 overlay and tray for herdr-app and hc agents with pinned groups and subagent trees to switch tabs or peek.","facts":{"Target OS / Bar (Waybar/Polybar/macOS/Linux Tray)":"Win/macOS/Linux system tray","Agent States Shown":"Pinned, Needs you, Done, Working, Idle","Click-to-Jump Pane":"Yes (space/tab; peek subagent)","Always-on-Top / Overlay":"Yes (frameless, always-on-top, tray)","Install Method":"task build / go build (Go 1.27+)"}},
+{"name":"jmmaranan/omarchy-herdr-core","url":"https://github.com/jmmaranan/omarchy-herdr-core","stars":0,"pushed":"2026-11-26","does":"Tracks claude, codex, agy, and pi across herdr-app and hc terminals in an Omarchy Quickshell bar, jumping to split panes with Hyprland focus.","agents":["Claude Code","Codex","Antigravity","Pi"],"facts":{"Target OS / Bar (Waybar/Polybar/macOS/Linux Tray)":"Omarchy bar (Quickshell / Hyprland)","Agent States Shown":"Blocked/error, Working, Done, Idle","Click-to-Jump Pane":"Yes (space/tab/pane + Hyprland focus)","Install Method":"omarchy plugin add ... --enable"}},
+{"name":"Mor-dev/herdr-agent-monitor","url":"https://github.com/Mor-dev/herdr-agent-monitor","stars":0,"pushed":"2026-11-01","does":"Shows live Herdr TUI and Herdr app agent states in a DankMaterialShell bar widget and focuses an agent on click."}
+]
+}

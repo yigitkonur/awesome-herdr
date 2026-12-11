@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-921ba68f",
+"domain":2,
+"title":"Herdr app file-icon themes for the Files panel",
+"blurb":"Herdr app mods that replace the Files panel with VS Code Material and Symbols file and folder icon themes",
+"projects":5,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/02-herdr-app-layouts.md#herdr-app-file-icon-themes-for-the-files-panel",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-file-icon-themes-for-the-files-panel",
+"items":[
+{"name":"amster93/herdr-file-icons","url":"https://github.com/amster93/herdr-file-icons","stars":3,"pushed":"2026-10-30","does":"Swaps the Files panel for 1,184 Material icons and open-folder states, keeping pane tracking, git marks, live refresh, and read-only preview.","facts":{"Icon Set Origin":"VS Code Material Icon Theme","File / Folder Coverage":"1,184 icons; named & open folders","Theme Variants (Dark/Light)":"Dark + light theme variants","Target Panel":"Replaces Files panel","Install Method":"Copy mod + edit layout JSON"}},
+{"name":"s16777216/herdr-pierre-tree-files","url":"https://github.com/s16777216/herdr-pierre-tree-files","stars":2,"pushed":"2026-11-20","does":"Bundles 3 mods replacing Files (plus optional editor and tabs) with a Pierre-style tree, Material icons, compact paths, and Ctrl/Cmd+F search.","facts":{"Icon Set Origin":"VS Code Material Icon Theme","File / Folder Coverage":"Files, extensions, named folders","Theme Variants (Dark/Light)":"Adapts to light & dark themes","Target Panel":"Files + optional editor & tabs","Install Method":"Copy 3 mods + edit layout JSON"}},
+{"name":"jmoren2/herdr-files-icons","url":"https://github.com/jmoren2/herdr-files-icons","stars":1,"pushed":"2026-11-04","does":"Replaces the Herdr Files panel with VS Code Material file and open/closed folder icons in dark and light variants.","facts":{"Icon Set Origin":"VS Code Material Icon Theme","File / Folder Coverage":"Exact names, longest ext, open/closed folders","Theme Variants (Dark/Light)":"Dark + Light variants","Target Panel":"Files panel (replaces id: files)","Install Method":"Copy mods/files-icons + layout JSON"}},
+{"name":"atleugim/herdr-symbols-icons","url":"https://github.com/atleugim/herdr-symbols-icons","stars":1,"pushed":"2026-11-03","does":"Replaces the Files panel with 317 full-color Symbols icons resolved by name, extension, or language ID, keeping pane tracking and git marks.","facts":{"Icon Set Origin":"VS Code Symbols (by M. Solorio)","File / Folder Coverage":"317 icons; named folders","Theme Variants (Dark/Light)":"No light-theme variants","Target Panel":"Replaces Files panel","Install Method":"Copy mod + edit layout JSON"}},
+{"name":"matridev/herdr-iconfiles","url":"https://github.com/matridev/herdr-iconfiles","stars":0,"pushed":"2026-11-16","does":"Adds VS Code Material Icon Theme icons for files, folders, and compound extensions to the Herdr app Files panel, with light and dark theme support. Dims files and folders ignored by .gitignore and ships a companion main-file-icons layout."}
+]
+}

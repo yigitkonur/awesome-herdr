@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-8938c61f",
+"domain":6,
+"title":"Client SDKs and mod or layout starter templates",
+"blurb":"Client SDKs for the herdr-core JSON-RPC socket and starter templates for building Herdr layouts and app mods",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#client-sdks-and-mod-or-layout-starter-templates",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=client-sdks-and-mod-or-layout-starter-templates",
+"items":[
+{"name":"marcelomendoncasoares/hc_client","url":"https://github.com/marcelomendoncasoares/hc_client","stars":0,"pushed":"2026-11-30","does":"Connects Dart apps to herdr-core via typed hc JSON-RPC calls, a 15s-heartbeat HcGateway mirror, attach streams, and FakeHcCore test fakes.","facts":{"Type (Client SDK vs Starter Template)":"Client SDK","Language / Framework":"Dart (pure Dart SDK)","API / Surface Covered (hc Socket/Mods/Layouts)":"hc JSON-RPC socket & attach streams","Typed Schema / Examples":"Typed calls/errors, example/, test fakes","Package Registry / Usage":"pub.dev (dart pub add hc_client)"}},
+{"name":"oleg-koval/herdr-layout-starter","url":"https://github.com/oleg-koval/herdr-layout-starter","stars":0,"pushed":"2026-11-18","does":"Scaffolds starter-layout.json with a 220px sidebar, Spaces, Agents, and shipped work tabs, plus HERDR_APP_HOME staging, Charter, and Gitleaks.","facts":{"Type (Client SDK vs Starter Template)":"Starter Template","Language / Framework":"JavaScript (Node 24+) / Layout JSON","API / Surface Covered (hc Socket/Mods/Layouts)":"Herdr Layouts (baseline 0.1.16)","Typed Schema / Examples":"starter-layout.json, RECIPE.md, tests/","Package Registry / Usage":"GitHub template (npm ci & install:herdr)"}},
+{"name":"oleg-koval/herdr-mod-starter","url":"https://github.com/oleg-koval/herdr-mod-starter","stars":0,"pushed":"2026-11-18","does":"Scaffolds an agent-status starter-panel mod (main.js, mod.json, domain/summary.js) with HERDR_APP_HOME staging, check:herdr, and Gitleaks.","facts":{"Type (Client SDK vs Starter Template)":"Starter Template","Language / Framework":"JavaScript (Node 24+) / Herdr Mod","API / Surface Covered (hc Socket/Mods/Layouts)":"Herdr Mods (API baseline 0.1.16)","Typed Schema / Examples":"starter-panel mod, RECIPE.md, tests/","Package Registry / Usage":"GitHub template (npm ci & install:herdr)"}},
+{"name":"stateforge-labs/herdr-sdk","url":"https://github.com/stateforge-labs/herdr-sdk","stars":0,"pushed":"2026-11-29","does":"Provides a zero-dependency TypeScript client for Bun and Node covering both the herdr-core (hc) socket via its /core entry point and the Herdr socket API, with read-only, admin, Effect error, schema, and test-kit exports. Includes the herdr-drift schema checker and herdr-skill installer."}
+]
+}

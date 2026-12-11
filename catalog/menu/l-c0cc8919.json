@@ -1,0 +1,16 @@
+{
+"schema":1,
+"id":"l-c0cc8919",
+"domain":1,
+"title":"Fleet monitoring dashboards and human-decision queues",
+"blurb":"Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions",
+"projects":4,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#fleet-monitoring-dashboards-and-human-decision-queues",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=fleet-monitoring-dashboards-and-human-decision-queues",
+"items":[
+{"name":"zyrre/corgi","url":"https://github.com/zyrre/corgi","stars":1,"pushed":"2026-11-30","does":"Runs Git worktree supervisors for Claude Code and Codex with a Herdr sidebar card, Omarchy widget, context and plan usage, and click-to-merge.","agents":["Claude Code","Codex"],"facts":{"Attention States Tracked":"WORKING, BLOCKED, DONE, IDLE","Human Reply / Approve":"Click-to-merge in Herdr list","Interface Type (TUI/Web/App)":"Herdr app plugin + Omarchy widget","Supported Agents":"Claude Code, Codex"}},
+{"name":"orascope/herdr-tower","url":"https://github.com/orascope/herdr-tower","stars":0,"pushed":"2026-11-19","does":"Groups Claude Code, Codex, Gemini, and opencode sessions by machine, workspace, tab, and pane in Herdr TUI with a resizable output preview.","agents":["Claude Code","Codex","Gemini CLI","OpenCode"],"facts":{"Attention States Tracked":"working, idle/waiting, done","Multi-Machine Scope":"Grouped by machine in Herdr","Interface Type (TUI/Web/App)":"TUI (Herdr TUI workspace/popup)","Supported Agents":"Claude Code, Codex, Gemini, opencode"}},
+{"name":"timjonez/herd-orchestrator-cli","url":"https://github.com/timjonez/herd-orchestrator-cli","stars":0,"pushed":"2026-11-24","does":"Watches Herdr TUI and hc Claude Code sessions without an LLM, queues decisions in queue.json for ack/dismiss, and sends desktop or Herdr toasts.","agents":["Claude Code"],"facts":{"Attention States Tracked":"needs_decision, settled","Human Reply / Approve":"Ack/dismiss queue items via CLI","Interface Type (TUI/Web/App)":"CLI + desktop/Herdr toasts","Supported Agents":"Claude Code"}},
+{"name":"simlf/captain-cards","url":"https://github.com/simlf/captain-cards","stars":0,"pushed":"2026-11-30","does":"Splits long firstmate replies into answerable decision cards, TL;DR summaries, and user-run shell commands inside a Herdr TUI or Herdr app popup before sending consolidated answers back. Also includes an interactive Herdr shortcut cheat sheet and flashcard trainer."}
+]
+}

@@ -1,0 +1,18 @@
+{
+"schema":1,
+"id":"l-2f2bd14d",
+"domain":3,
+"title":"Herdr app multi-account switchers and profile launchers",
+"blurb":"Herdr mods switch between Claude Code or Codex accounts and launch isolated sessions from panels, chips, or dialogs",
+"projects":9,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-multi-account-switchers-and-profile-launchers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-multi-account-switchers-and-profile-launchers",
+"items":[
+{"name":"maskshell/herdr-provider-menu","url":"https://github.com/maskshell/herdr-provider-menu","stars":2,"pushed":"2026-11-28","does":"Opens Claude Code and Codex terminals using cc-switch SQLite provider IDs via a 280px panel or + menu and copies sessions to remote machines.","agents":["Claude Code","Codex"],"facts":{"Providers Supported (Claude/Codex)":"Claude Code, Codex","Profile Isolation Method":"Per-terminal cc-switch provider ID","Quick Switch UI":"+ submenu & 280px docked panel"}},
+{"name":"gabriel-mend/herdr-claude-accounts","url":"https://github.com/gabriel-mend/herdr-claude-accounts","stars":2,"pushed":"2026-12-01","does":"Adds a Claude Code Accounts sidebar with initial avatars and top-bar badge to run claude auth login, open agents, or remove profiles.","agents":["Claude Code"],"facts":{"Providers Supported (Claude/Codex)":"Claude Code","Profile Isolation Method":"Separate CLAUDE_CONFIG_DIR folders","Quick Switch UI":"Sidebar section & top-bar badge"}},
+{"name":"hdoria/herdr-cc-accounts","url":"https://github.com/hdoria/herdr-cc-accounts","stars":1,"pushed":"2026-12-01","does":"Adds a tab-bar button and 360px side panel grouping Claude Code accounts by status to track panes, fork sessions, and remove Keychain logins.","agents":["Claude Code"],"facts":{"Providers Supported (Claude/Codex)":"Claude Code","Profile Isolation Method":"Separate CLAUDE_CONFIG_DIR folders","Quick Switch UI":"Tab-bar button & 360px side panel"}},
+{"name":"MrBullet/herdr-accounts","url":"https://github.com/MrBullet/herdr-accounts","stars":0,"pushed":"2026-11-30","does":"Opens Codex and Claude Code panes from 0700 profiles via a 560px dialog or Python CLI and polls usage limit bars and Codex reset credits.","agents":["Codex","Claude Code"],"facts":{"Providers Supported (Claude/Codex)":"Codex, Claude Code","Profile Isolation Method":"Separate 0700 profile directories","Quick Switch UI":"560px dialog & sidebar status row","Quota Awareness":"Usage limit bars & Codex reset credits"}},
+{"name":"saefty/herdr-corgi-accounts","url":"https://github.com/saefty/herdr-corgi-accounts","stars":0,"pushed":"2026-12-01","does":"Maps spaces and worktrees to Claude Code accounts by folder or Git remote rules, adding sidebar filter chips and shared state for Corgi mods.","agents":["Claude Code"],"facts":{"Providers Supported (Claude/Codex)":"Claude Code","Profile Isolation Method":"CLAUDE_CONFIG_DIR per space/worktree","Quick Switch UI":"All · Account sidebar filter chips","Per-Space Account Pinning":"Folder/remote rules + manual pin"}},
+{"name":"youmin1017/herdr-claude-account","url":"https://github.com/youmin1017/herdr-claude-account","stars":0,"pushed":"2026-12-01","does":"Adds a Claude Code account-switcher chip and Usage panel to the Herdr app tab bar using aisw and Nushell. Switches active credentials across running sessions without restarting or optionally resumes them, while displaying 5-hour and weekly plan limits."}
+]
+}

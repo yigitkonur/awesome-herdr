@@ -1,0 +1,13 @@
+{
+"schema":1,
+"id":"a-8ef0019b",
+"domain":3,
+"title":"Usage, quota and cost monitors",
+"lists":[
+{"id":"l-e8786ffc","title":"Herdr app plan-usage gauges in the status bar","blurb":"Status-bar gauges and panels tracking Claude, Codex, and other plan quotas, reset countdowns, pace, and spend","projects":30},
+{"id":"l-1004576e","title":"Herdr app per-provider quota and rate-limit panels","blurb":"Panels, popups, and sidebar blocks monitor per-provider quota windows, reset countdowns, and gateway limits","projects":35},
+{"id":"l-2f2bd14d","title":"Herdr app multi-account switchers and profile launchers","blurb":"Herdr mods switch between Claude Code or Codex accounts and launch isolated sessions from panels, chips, or dialogs","projects":9},
+{"id":"l-6afc1584","title":"Herdr app token, cost and context usage dashboards","blurb":"Herdr app dashboards, overlays, and panels that track agent tokens, cost, prompt-cache status, and context usage","projects":28},
+{"id":"l-1391a175","title":"Herdr app machine vitals and resource monitors","blurb":"Panels, status bars, and popups tracking CPU, memory, GPU, disk, and network load across local or remote machines","projects":18}
+]
+}

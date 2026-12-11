@@ -1,0 +1,12 @@
+{
+"schema":1,
+"id":"a-1aabe1ac",
+"domain":3,
+"title":"Issues, specs and task boards",
+"lists":[
+{"id":"l-5bccf3ee","title":"Herdr app Linear issue panels","blurb":"Herdr panels, boards, and overlays to browse, filter, and edit Linear issues and launch coding agents on them","projects":9},
+{"id":"l-43d5c699","title":"Herdr app GitHub, Jira and self-hosted issue panels","blurb":"Panels that surface GitHub, GitLab, Jira, Fizzy, Codebase HQ, and Tuix issues in Herdr and start agents on tickets","projects":22},
+{"id":"l-29203c56","title":"Herdr app spec, plan-file and ticket-file panels","blurb":"Herdr panels display and act on repo specs, plans, and file-based tickets such as OpenSpec, Concord, kata, and Wayfinder","projects":18},
+{"id":"l-cd3b84aa","title":"Herdr app project task boards and to-do lists","blurb":"Manage project tasks in Kanban boards, Markdown to-do lists, and agent panels with status tracking and agent handoffs","projects":34}
+]
+}

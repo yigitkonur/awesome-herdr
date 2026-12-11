@@ -1,0 +1,18 @@
+{
+"schema":1,
+"id":"l-26878ab5",
+"domain":6,
+"title":"macOS notch panels and floating widgets",
+"blurb":"MacBook notch panels and floating overlays for watching, focusing, and answering Herdr agents",
+"projects":6,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#macos-notch-panels-and-floating-widgets",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=macos-notch-panels-and-floating-widgets",
+"items":[
+{"name":"ixjosemi/Moonglade","url":"https://github.com/ixjosemi/Moonglade","stars":31,"pushed":"2026-11-28","does":"Displays running, waiting, and blocked counts in a liquid-glass notch or pill with Metal ripple, Herdr/Ghostty/tmux focus, rename, and kill.","agents":["Claude Code","OpenCode","Codex","Pi","Convoy"],"facts":{"Anchor (Notch/Dynamic Island/Floating HUD)":"Notch drop / pill (no-notch)","Interactive Reply / Approve":"No (focuses pane; kill/rename)","Visual Animations":"Metal ripple, liquid glass, spinner"}},
+{"name":"speardragon/herdr-island","url":"https://github.com/speardragon/herdr-island","stars":5,"pushed":"2026-11-09","does":"Expands in 0.1s from a macOS 13+ notch or menu bar with breathing edge glows to approve permissions and answer AskUserQuestion prompts.","agents":["Claude Code"],"facts":{"Anchor (Notch/Dynamic Island/Floating HUD)":"Notch Dynamic Island / menu-bar drop","Interactive Reply / Approve":"Yes (approve, multi-select, custom)","Visual Animations":"0.1s hover expand, breathing edge glow","macOS Requirement":"macOS 13+"}},
+{"name":"Hariketsu/herdr-perch","url":"https://github.com/Hariketsu/herdr-perch","stars":0,"pushed":"2026-10-31","does":"Colors a macOS 14+ Apple-silicon notch pixel by urgency, peeks stacked cards, groups 4 states on hover, and focuses Herdr TUI or app on click.","agents":["Claude Code","Codex"],"facts":{"Anchor (Notch/Dynamic Island/Floating HUD)":"Notch / top-edge notch panel","Interactive Reply / Approve":"No (one-click focus pane/app)","Visual Animations":"Peek cards, hover expand, urgency color","macOS Requirement":"macOS 14+ (Apple silicon)","Install Method":"DMG (GitHub Releases)"}},
+{"name":"cagriy/herdr-notch-releases","url":"https://github.com/cagriy/herdr-notch-releases","stars":0,"pushed":"2026-11-29","does":"Distributes Herdr Notch macOS DMG installers via GitHub Releases (latest v2.3.0) and hosts appcast.xml and appcast-v2.xml update feeds.","facts":{"Install Method":"DMG (GitHub Releases) + appcast"}},
+{"name":"mkdir-run-dev/herdr-status-notch","url":"https://github.com/mkdir-run-dev/herdr-status-notch","stars":0,"pushed":"2026-11-24","does":"Displays Herdr TUI and Herdr app workspace bottleneck chips in the macOS menu bar alongside a floating notch panel listing spaces, tabs, and active models. Clicking any chip or row brings Herdr.app or Rex forward and focuses the target workspace."},
+{"name":"vietdv277/alfred-herdr","url":"https://github.com/vietdv277/alfred-herdr","stars":0,"pushed":"2026-11-25","does":"Adds an Alfred 6 workflow for macOS to list Herdr app agents by attention state, jump straight to blocked panes, and send quick replies without leaving the current app. Includes a floating live-updating panel and optional macOS notification banners."}
+]
+}

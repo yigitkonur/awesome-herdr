@@ -1,0 +1,19 @@
+{
+"schema":1,
+"id":"l-2263450f",
+"domain":5,
+"title":"Git status, pull request and issue panels",
+"blurb":"Monitor multi-repo Git status, edit and stage diffs, manage PRs and issues, and badge session PRs in Herdr",
+"projects":7,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/05-worktrees-sessions-and-editors.md#git-status-pull-request-and-issue-panels",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=git-status-pull-request-and-issue-panels",
+"items":[
+{"name":"affromero/gitpane","url":"https://github.com/affromero/gitpane","stars":144,"pushed":"2026-11-29","does":"Monitors multi-repo branches, worktrees, diffs, and stashes in a Rust ratatui TUI or VS Code extension, opening or focusing live Herdr panes.","facts":{"Features (Git Status/PRs/Issues/Diffs)":"Multi-repo status, diffs, stashes","Interactive Actions":"Focus/open Herdr panes & tabs","In-Pane Embedding":"TUI / VS Code ext; detects Herdr","Language / Install":"Rust (crates.io / install.sh)"}},
+{"name":"ChmaraX/herdr-gitview","url":"https://github.com/ChmaraX/herdr-gitview","stars":65,"pushed":"2026-12-01","does":"Replaces Herdr's Changes panel with grouped Git status, syntax-highlighted diffs, inline staging and commits, branch logs, and Neovim editing.","agents":["any agent"],"facts":{"Features (Git Status/PRs/Issues/Diffs)":"Git status, diffs, log, MD/img diff","Interactive Actions":"Stage, discard, commit, nvim, notes","In-Pane Embedding":"Herdr Changes panel & TUI split pane","Auth / CLI Dependencies":"nvim (for inline editing)","Language / Install":"Rust (Herdr plugin / install.sh)"}},
+{"name":"luongnv89/herdr-github","url":"https://github.com/luongnv89/herdr-github","stars":2,"pushed":"2026-12-01","does":"Lists open GitHub, GitLab, and self-hosted PRs/MRs and issues with checks in a Herdr side pane to merge, close, or run agent review and fixes.","agents":["Devin"],"facts":{"Features (Git Status/PRs/Issues/Diffs)":"Open PRs/MRs & issues (GitHub/GitLab)","Interactive Actions":"Open, merge, close, agent resolve/review","In-Pane Embedding":"Herdr side pane (TUI & desktop app)","Language / Install":"JavaScript (Herdr plugin)"}},
+{"name":"baleen37/herdr-sim","url":"https://github.com/baleen37/herdr-sim","stars":1,"pushed":"2026-11-28","does":"Marks Claude Code and Codex sidebar rows with open, merged, or closed PR icons via gh and adds a Changes PR split and workspace/session tree.","agents":["Claude Code","Codex"],"facts":{"Features (Git Status/PRs/Issues/Diffs)":"Session PR badges & Changes PR list","Interactive Actions":"View PR status in sidebar & split","In-Pane Embedding":"Herdr sidebar tokens & right split","Auth / CLI Dependencies":"gh (signed in), git, Herdr 0.9+","Language / Install":"Rust (herdr plugin install / Nix)"}},
+{"name":"inlet/herdr-issue-progress","url":"https://github.com/inlet/herdr-issue-progress","stars":1,"pushed":"2026-11-30","does":"Draws a live GitHub issue acceptance-criteria progress bar and herdr-core (hc) agent status in a split pane above a Claude Code session in the Herdr app. Links worktree branches to GitHub issues and updates progress as criteria are checked off."},
+{"name":"hamzahraihan/herdr-git-tab","url":"https://github.com/hamzahraihan/herdr-git-tab","stars":0,"pushed":"2026-11-23","does":"Opens a Herdr TUI tab with a GitHub terminal UI that shows seven panes in one view."},
+{"name":"ldangelo/herdr-dash","url":"https://github.com/ldangelo/herdr-dash","stars":0,"pushed":"2026-11-20","does":"Opens gh-dash in a popup dialog scoped to the focused pane's repository in both Herdr TUI and the Herdr app. Reuses the running gh-dash session on repeat presses and closes cleanly when exited."}
+]
+}

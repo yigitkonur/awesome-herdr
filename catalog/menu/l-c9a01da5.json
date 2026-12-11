@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-c9a01da5",
+"domain":3,
+"title":"Herdr app sidebars grouped by machine and host",
+"blurb":"Herdr app layouts and sidebar mods grouping spaces and agents under the local, SSH, or WSL host they run on",
+"projects":12,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-sidebars-grouped-by-machine-and-host",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-sidebars-grouped-by-machine-and-host",
+"items":[
+{"name":"emoss08/herdr-wsl","url":"https://github.com/emoss08/herdr-wsl","stars":8,"pushed":"2026-11-01","does":"Connects a main-wsl layout and 2 mods to WSL 2 over OpenSSH ed25519 with herdr-core, routing '+' and Ctrl+Shift+N to WSL spaces.","facts":{"Host Grouping (SSH/WSL/Local)":"Local Windows + WSL 2 via SSH","Host Status Indicators":"WSL connection status & reconnect","Multi-Machine Actions":"Open WSL space; redirect_local","Layout vs Mod-only":"Layout + 2 mods (main-wsl)"}},
+{"name":"VedangP57/herdr-tui-layout","url":"https://github.com/VedangP57/herdr-tui-layout","stars":3,"pushed":"2026-11-03","does":"Adds a layout, mods, and theme grouping Local/SSH spaces and Claude Code into foldable worktree blocks with a 40px rail and ctrl-b keys.","agents":["Claude Code"],"facts":{"Host Grouping (SSH/WSL/Local)":"Local + SSH machines (folded blocks)","Host Status Indicators":"Green, reconnecting, red unreachable","Multi-Machine Actions":"Fold blocks, drag spaces, ctrl-b jump","Layout vs Mod-only":"Layout + mods + theme"}},
+{"name":"jenthous/herdr-machine-rail","url":"https://github.com/jenthous/herdr-machine-rail","stars":3,"pushed":"2026-11-29","does":"Adds a layout and mods grouping herdr-core sessions into a Slack-style computer rail with filter chips and a Cmd+Shift+S Sessions window.","facts":{"Host Grouping (SSH/WSL/Local)":"Computer rail by host + hc sessions","Host Status Indicators":"Agent dots, offline preview, CPU/mem","Multi-Machine Actions":"Switch hosts/sessions, connect/rm hc","Layout vs Mod-only":"Layout + mods"}},
+{"name":"azaeldrm/harns","url":"https://github.com/azaeldrm/harns","stars":2,"pushed":"2026-12-01","does":"Groups hosts by OS in a harns layout and mods with CPU/RAM/per-GPU rings, Home launcher, Past Sessions, and Claude Code, Codex, Pi, OpenCode.","agents":["Claude Code","Codex","Pi","OpenCode"],"facts":{"Host Grouping (SSH/WSL/Local)":"Herdr machines (Win/macOS/Linux)","Host Status Indicators":"Live CPU, RAM, per-GPU rings & disks","Multi-Machine Actions":"Launch agent/term, jump/reopen hosts","Layout vs Mod-only":"Layout + mods (harns)"}},
+{"name":"jwu/herdr-sidebar-mods","url":"https://github.com/jwu/herdr-sidebar-mods","stars":2,"pushed":"2026-12-01","does":"Replaces Spaces and Agents panels with sidebar-spaces and sidebar-agents mods adding draggable host bands, Git status, CPU/mem, and ports.","facts":{"Host Grouping (SSH/WSL/Local)":"Local & remote machine header bands","Host Status Indicators":"Per-machine CPU, mem, ports, Dock","Multi-Machine Actions":"Drag headers, copy remote addr/ports","Layout vs Mod-only":"Mod-only (sidebar + pane mods)"}},
+{"name":"jeffarese/herdr-agents-sidebar","url":"https://github.com/jeffarese/herdr-agents-sidebar","stars":2,"pushed":"2026-11-29","does":"Adds a Herdr app sidebar that lists every agent, shell, and running program across local and remote machines, grouped by host and attention state. Shows host CPU, memory, and disk usage alongside nested Claude Code subagents and background work."},
+{"name":"chanyang721/herdr-theme","url":"https://github.com/chanyang721/herdr-theme","stars":1,"pushed":"2026-12-01","does":"Adds a Herdr app sidebar and terminal layout that tracks agents, shared projects and messages across computers, with tools and usage limits beside the terminals."},
+{"name":"gig3m/herdr-rocinante","url":"https://github.com/gig3m/herdr-rocinante","stars":1,"pushed":"2026-11-14","does":"Folds spaces and agents into one Herdr app sidebar grouped by machine, with a needs-attention list and a terminal right-click menu."}
+]
+}

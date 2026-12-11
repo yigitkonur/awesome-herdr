@@ -1,0 +1,11 @@
+{
+"schema":1,
+"id":"a-6f3b7c79",
+"domain":5,
+"title":"Panes, sidebars and monitors",
+"lists":[
+{"id":"l-f15688cd","title":"Pane navigation, tiled overviews and keybinding helpers","blurb":"Utilities for navigating panes and workspaces, focusing pane links, and learning Herdr shortcuts","projects":4},
+{"id":"l-12a0d625","title":"Sidebar agent grouping, attention and approval overlays","blurb":"Sidebar trees, fleet overlays, and monitors group agents by workspace and surface waiting, failed, or approval prompts","projects":9},
+{"id":"l-5eeb68e7","title":"Quota, context and system resource monitors","blurb":"Sidebar meters, status bars, and panes track agent context, provider quotas, API spend, and system CPU, RAM, or disk","projects":7}
+]
+}

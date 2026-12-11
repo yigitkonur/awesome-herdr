@@ -1,0 +1,327 @@
+{
+  "1": [
+    {
+      "title": "Official tools and skills that teach agents Herdr",
+      "blurb": "The official app, runtime and examples, plus skills that teach an agent the hc commands",
+      "lists": [
+        "official-herdr-projects-and-skill",
+        "skills-that-teach-agents-to-operate-herdr"
+      ]
+    },
+    {
+      "title": "Lead agents, teams and delegation",
+      "blurb": "Orchestration skills, worker-tab coordinators, role-based crews, subagent routing and agent messaging",
+      "lists": [
+        "orchestration-skills-for-lead-agents",
+        "lead-agent-coordinators-with-worker-tabs",
+        "role-based-agent-teams-and-crew-profiles",
+        "subagent-spawning-routing-and-task-delegation",
+        "peer-messaging-mailboxes-and-context-handoffs"
+      ]
+    },
+    {
+      "title": "Fleet control and monitoring",
+      "blurb": "Control planes, CLI harnesses, dashboards and queues for decisions that need a human",
+      "lists": [
+        "fleet-control-planes-and-cli-harnesses",
+        "fleet-monitoring-dashboards-and-human-decision-queues"
+      ]
+    },
+    {
+      "title": "Pipelines, task boards and triggers",
+      "blurb": "Review and approval pipelines, issue and PR launchers, kanban boards, schedules and prompt queues",
+      "lists": [
+        "task-pipelines-code-review-and-approval-gates",
+        "issue-pr-and-tracker-driven-agent-launchers",
+        "kanban-and-shared-task-boards-for-agents",
+        "scheduled-routines-prompt-queues-and-event-triggers"
+      ]
+    },
+    {
+      "title": "Pi agent extensions",
+      "blurb": "Subagents, control extensions, foremen and crews for the Pi coding agent",
+      "lists": [
+        "pi-subagents-and-herdr-control-extensions",
+        "pi-foremen-and-crews-that-coordinate-workers"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "title": "Layout packs and working layouts",
+      "blurb": "Multi-layout packs, compact sidebars, editor-style layouts and layouts with Files, Git and usage panels",
+      "lists": [
+        "herdr-app-multi-layout-packs",
+        "herdr-app-compact-sidebar-and-borderless-window-layouts",
+        "herdr-app-layouts-with-built-in-usage-and-system-panels",
+        "herdr-app-layouts-that-look-like-a-code-editor",
+        "herdr-app-layouts-with-files-changes-and-git-panels"
+      ]
+    },
+    {
+      "title": "Minimal looks, color palettes and glass",
+      "blurb": "Dark and monochrome layouts, Catppuccin, Nord and Dracula palettes, glass islands and floating cards",
+      "lists": [
+        "herdr-app-dark-and-monochrome-minimal-layouts",
+        "herdr-app-layouts-in-named-color-palettes-such-as-catppuccin-nord-and-dracula",
+        "herdr-app-glass-islands-and-floating-card-layouts"
+      ]
+    },
+    {
+      "title": "Layouts that imitate other software and devices",
+      "blurb": "Layouts styled after operating systems, desktops, apps, websites and hardware",
+      "lists": [
+        "herdr-app-layouts-that-imitate-operating-systems-and-desktops",
+        "herdr-app-layouts-that-imitate-apps-websites-and-hardware-devices"
+      ]
+    },
+    {
+      "title": "Sci-fi, cyberpunk and neon layouts",
+      "blurb": "Space, anime and tactical HUDs, Matrix rain and neon",
+      "lists": [
+        "herdr-app-sci-fi-space-anime-and-tactical-hud-layouts",
+        "herdr-app-cyberpunk-matrix-and-neon-layouts"
+      ]
+    },
+    {
+      "title": "Pixel art, pets and scene layouts",
+      "blurb": "RPG and retro game worlds, pixel offices, animated pets, farms, airports and ships",
+      "lists": [
+        "herdr-app-pixel-art-rpg-retro-game-and-franchise-layouts",
+        "herdr-app-pixel-art-offices-buildings-and-coworker-scenes",
+        "herdr-app-animated-pets-creatures-and-farm-scenes",
+        "herdr-app-airport-sports-and-ship-scene-layouts"
+      ]
+    },
+    {
+      "title": "Color themes and file icons",
+      "blurb": "Color themes, theme generators and icon sets for the Files panel",
+      "lists": [
+        "herdr-app-color-themes-and-theme-generators",
+        "herdr-app-file-icon-themes-for-the-files-panel"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "title": "Mod suites, packs and mod managers",
+      "blurb": "Bundles that add many mods at once, and tools that install and update mods",
+      "lists": [
+        "herdr-app-developer-workbench-suites-with-git-pr-and-file-panels",
+        "herdr-app-agent-inbox-session-quota-and-workspace-suites",
+        "herdr-app-small-standalone-mod-packs-without-layouts",
+        "herdr-app-windows-wsl-remote-and-tui-bridged-mod-suites",
+        "herdr-app-mod-managers-updaters-and-launchers"
+      ]
+    },
+    {
+      "title": "Agent boards, inboxes and alerts",
+      "blurb": "Inboxes of waiting agents, desktop and phone alerts, status boards, supervisor panels and agent diagrams",
+      "lists": [
+        "herdr-app-inboxes-of-agents-waiting-on-you",
+        "herdr-app-desktop-and-phone-alerts-for-finished-agents",
+        "herdr-app-status-column-boards-such-as-needs-you-working-and-done",
+        "herdr-app-multi-agent-orchestration-and-supervisor-panels",
+        "herdr-app-panels-for-external-agent-supervisors",
+        "herdr-app-live-diagrams-of-agents-and-their-helpers"
+      ]
+    },
+    {
+      "title": "Sidebars, spaces and tabs",
+      "blurb": "Spaces sidebars, tab namers, folders and groups, icons, pane headers, pinning and interface tweaks",
+      "lists": [
+        "herdr-app-spaces-sidebars-with-worktrees-branches-and-agent-status",
+        "herdr-app-one-list-sidebars-merging-spaces-tabs-and-agents",
+        "herdr-app-sidebars-grouped-by-machine-and-host",
+        "herdr-app-automatic-tab-and-space-namers",
+        "herdr-app-space-folders-groups-and-tab-groups",
+        "herdr-app-space-icons-avatars-and-sidebar-branding",
+        "herdr-app-pane-headers-terminal-ids-and-agent-labels",
+        "herdr-app-closing-pinning-and-archiving-spaces-and-tabs",
+        "herdr-app-interface-tweaks-and-translations"
+      ]
+    },
+    {
+      "title": "Keys, navigation and launchers",
+      "blurb": "Go-to popups, pane focus and resize keys, open-repository dialogs, docks and floating terminals",
+      "lists": [
+        "herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents",
+        "herdr-app-pane-focus-movement-and-resize-keys",
+        "herdr-app-dialogs-that-open-a-repository-or-branch-as-a-new-space",
+        "herdr-app-docks-floating-terminals-and-command-launchers"
+      ]
+    },
+    {
+      "title": "Sessions, history and chat views",
+      "blurb": "Agent resume and session restore, past-session search, chat views and prompt timelines",
+      "lists": [
+        "herdr-app-agent-restart-resume-and-session-restore",
+        "herdr-app-past-session-search-and-history-browsers",
+        "herdr-app-chat-views-for-agent-terminals",
+        "herdr-app-prompt-history-turn-summaries-and-agent-timelines"
+      ]
+    },
+    {
+      "title": "Usage, quota and cost monitors",
+      "blurb": "Plan-usage gauges, provider quota panels, account switchers, token cost and machine vitals",
+      "lists": [
+        "herdr-app-plan-usage-gauges-in-the-status-bar",
+        "herdr-app-per-provider-quota-and-rate-limit-panels",
+        "herdr-app-multi-account-switchers-and-profile-launchers",
+        "herdr-app-token-cost-and-context-usage-dashboards",
+        "herdr-app-machine-vitals-and-resource-monitors"
+      ]
+    },
+    {
+      "title": "Git, code review and pull requests",
+      "blurb": "Git sidebars, branch graphs, review panes with inline comments, pull request panels and worktree helpers",
+      "lists": [
+        "herdr-app-git-sidebar-for-staging-stashing-and-branch-switching",
+        "herdr-app-branch-graph-overlays-with-merge-and-rebase-actions",
+        "herdr-app-code-review-panes-with-inline-comments-and-threads",
+        "herdr-app-plannotator-roborev-and-plan-review-panes",
+        "herdr-app-github-and-gitlab-pull-request-panels",
+        "herdr-app-worktree-setup-and-per-worktree-helpers"
+      ]
+    },
+    {
+      "title": "Files, editors, notes and previews",
+      "blurb": "File explorers, Markdown readers, search, editors, notes, browsers, diagrams and copy helpers",
+      "lists": [
+        "herdr-app-file-explorers-and-files-panel-upgrades",
+        "herdr-app-markdown-readers-and-file-previewers",
+        "herdr-app-file-and-content-search-dialogs",
+        "herdr-app-editors-and-open-in-editor-actions",
+        "herdr-app-note-taking-panes-and-scratchpads",
+        "herdr-app-embedded-browsers-and-window-viewers",
+        "herdr-app-diagram-drawing-and-generated-ui-panes",
+        "herdr-app-copy-quote-selection-and-dictation-helpers"
+      ]
+    },
+    {
+      "title": "Issues, specs and task boards",
+      "blurb": "Linear, GitHub and Jira issue panels, spec and plan files, task boards and to-do lists",
+      "lists": [
+        "herdr-app-linear-issue-panels",
+        "herdr-app-github-jira-and-self-hosted-issue-panels",
+        "herdr-app-spec-plan-file-and-ticket-file-panels",
+        "herdr-app-project-task-boards-and-to-do-lists"
+      ]
+    },
+    {
+      "title": "DevOps, developer tools and leisure panels",
+      "blurb": "Deploy and CI panels, container and database browsers, remote machines, ports, media, games and mail",
+      "lists": [
+        "herdr-app-deployment-ci-and-monitoring-panels",
+        "herdr-app-container-database-and-cloud-browsers",
+        "herdr-app-task-runners-simulators-and-device-launchers",
+        "herdr-app-dialogs-for-connecting-spaces-to-other-machines",
+        "herdr-app-panels-for-design-api-and-developer-tools",
+        "herdr-app-skills-mcp-and-agent-config-panels",
+        "herdr-app-listening-port-viewers",
+        "herdr-app-now-playing-bars-and-media-players",
+        "herdr-app-games-timers-and-break-time-extras",
+        "herdr-app-mail-calendar-chat-and-watchlist-panels"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "title": "Editors and file tools",
+      "blurb": "Neovim and Vim setups, VS Code, Emacs and Obsidian bridges, file managers and link openers",
+      "lists": [
+        "neovim-vim-and-terminal-editor-setups",
+        "vs-code-emacs-obsidian-and-prompt-editor-bridges",
+        "file-managers-link-openers-and-in-pane-previews"
+      ]
+    },
+    {
+      "title": "Workspaces and sessions",
+      "blurb": "Workspace pickers and launchers, restore and resume, automatic namers and plugin bundles",
+      "lists": [
+        "workspace-pickers-launchers-and-session-managers",
+        "workspace-restore-agent-resume-and-session-forks",
+        "automatic-tab-and-workspace-namers",
+        "multi-plugin-bundles-icons-and-themes"
+      ]
+    },
+    {
+      "title": "Git, worktrees and review",
+      "blurb": "Worktree and multi-repo tools, live diff reviewers, Git status, pull request and issue panels",
+      "lists": [
+        "git-worktree-and-multi-repo-workspace-tools",
+        "live-diff-reviewers-and-turn-checkpoints",
+        "git-status-pull-request-and-issue-panels"
+      ]
+    },
+    {
+      "title": "Panes, sidebars and monitors",
+      "blurb": "Pane navigation and overviews, sidebar grouping and approval overlays, quota and resource monitors",
+      "lists": [
+        "pane-navigation-tiled-overviews-and-keybinding-helpers",
+        "sidebar-agent-grouping-attention-and-approval-overlays",
+        "quota-context-and-system-resource-monitors"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "title": "Desktop clients and apps",
+      "blurb": "Native macOS clients, Herdr app forks, team and chat apps, Windows and Linux clients, tray widgets",
+      "lists": [
+        "native-macos-terminal-clients",
+        "herdr-app-forks-and-custom-builds",
+        "desktop-agent-team-and-chat-apps",
+        "windows-linux-and-cross-platform-desktop-clients",
+        "desktop-tray-and-linux-bar-widgets"
+      ]
+    },
+    {
+      "title": "Phone and tablet clients",
+      "blurb": "iPhone, iPad and Android clients, cross-platform mobile apps and phone web dashboards",
+      "lists": [
+        "iphone-and-ipad-clients",
+        "android-clients",
+        "cross-platform-mobile-clients-and-relays",
+        "phone-web-dashboards-and-chat-apps"
+      ]
+    },
+    {
+      "title": "Menu bar, notch and desk widgets",
+      "blurb": "macOS menu bar trackers, notch panels, hardware controllers, wearables and desktop pets",
+      "lists": [
+        "macos-menu-bar-agent-trackers",
+        "macos-notch-panels-and-floating-widgets",
+        "hardware-controllers-wearables-and-desk-displays",
+        "desktop-pets-and-game-world-agent-viewers"
+      ]
+    },
+    {
+      "title": "Web workbenches and shared terminals",
+      "blurb": "Browser workbenches, agent boards, self-hosted web terminals and session sharing",
+      "lists": [
+        "web-workbenches-and-agent-boards",
+        "self-hosted-web-terminals-and-session-sharing"
+      ]
+    },
+    {
+      "title": "Sandboxes, remote hosts and system setup",
+      "blurb": "Agent sandboxes and microVMs, keep-awake helpers, Nix modules and environment setups",
+      "lists": [
+        "agent-sandboxes-microvms-and-remote-hosts",
+        "keep-awake-and-sleep-control-helpers",
+        "nix-flakes-and-system-modules",
+        "environment-setups-shell-tools-and-plugin-directories"
+      ]
+    },
+    {
+      "title": "Helpers, SDKs and starter templates",
+      "blurb": "Prompt helpers and auto-approvers, pane utilities, client SDKs and mod or layout templates",
+      "lists": [
+        "prompt-helpers-auto-approvers-and-credential-dialogs",
+        "pane-utilities-simulators-and-service-monitors",
+        "client-sdks-and-mod-or-layout-starter-templates"
+      ]
+    }
+  ]
+}

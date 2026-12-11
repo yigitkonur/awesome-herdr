@@ -1,0 +1,13 @@
+{
+"schema":1,
+"id":"a-562b1d01",
+"domain":3,
+"title":"Mod suites, packs and mod managers",
+"lists":[
+{"id":"l-0135f5b4","title":"Herdr app developer workbench suites with Git, PR and file panels","blurb":"Multi-mod Herdr workbench suites combining Git diffs, pull requests, file panels, worktrees, CI, and issue boards","projects":38},
+{"id":"l-03e2ddc9","title":"Herdr app agent inbox, session, quota and workspace suites","blurb":"Herdr mod suites bundle agent attention inboxes, session recovery, quota tracking, and workspace or sidebar layouts","projects":29},
+{"id":"l-65f13bb3","title":"Herdr app small standalone mod packs without layouts","blurb":"Standalone Herdr app mod packs adding panels, previews, and utilities to existing layouts without platform bridges","projects":34},
+{"id":"l-219ffb28","title":"Herdr app Windows, WSL, remote and TUI-bridged mod suites","blurb":"Mod suites adapt the Herdr app for Windows, remote machines, TUI bridges, and non-English setups","projects":17},
+{"id":"l-3b1014eb","title":"Herdr app mod managers, updaters and launchers","blurb":"Tools that list, install, update, toggle, configure, and launch Herdr app mods and layouts","projects":17}
+]
+}

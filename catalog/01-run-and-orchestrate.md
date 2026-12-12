@@ -5,7 +5,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 - [Official Herdr projects and skill (3)](#official-herdr-projects-and-skill)
 - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
 - [Orchestration skills for lead agents (16)](#orchestration-skills-for-lead-agents)
-- [Lead-agent coordinators with worker tabs (7)](#lead-agent-coordinators-with-worker-tabs)
+- [Lead-agent coordinators with worker tabs (8)](#lead-agent-coordinators-with-worker-tabs)
 - [Fleet control planes and CLI harnesses (10)](#fleet-control-planes-and-cli-harnesses)
 - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
 - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
@@ -22,7 +22,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ## 1. Run and orchestrate agents
 
-*115 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*116 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr projects and skill
 
@@ -75,13 +75,14 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Lead-agent coordinators with worker tabs
 
-*7 projects. Coordinators where a lead session dispatches parallel workers into Herdr tabs, Git worktrees, or guarded lanes.*
+*8 projects. Coordinators where a lead session dispatches parallel workers into Herdr tabs, Git worktrees, or guarded lanes.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**kunchenguid/firstmate**](https://github.com/kunchenguid/firstmate) | 9,242 | Spawns Claude Code, Pi, Codex, and OpenCode agents into Herdr/tmux tabs and treehouse/Orca worktrees via shell skills and ship/scout contracts. |
 | [**sisyphuslabs/dori-superagent**](https://github.com/sisyphuslabs/dori-superagent) | 276 | Drives oh-my-openagent lanes in Herdr tabs or headless hc sessions on Bun TypeScript with Slack/Discord/Telegram UI and 5-min verification. |
 | [**petekp/coordinator**](https://github.com/petekp/coordinator) | 55 | Manages up to 3 Claude Code delegates in Git worktrees and Herdr tabs via /coordinator, fleet_watch.py (Python), gh CLI, and Markdown notes. |
+| [**vib-z/stampede**](https://github.com/vib-z/stampede) | 14 | Hands one plain-language task to a Claude Code or Codex lead that plans it, opens Codex, Cursor, or Claude Code workers in Herdr panes or herdr-core (hc) terminals when parallel work helps, and has a reviewer check the result. Asks before a merge, a push to main, a deploy, or spending, and takes the start and the answers from a Herdr chat, Grok Bot, or Moshi. |
 | [**selimdizer/lonca**](https://github.com/selimdizer/lonca) | 6 | Routes Claude Code, Codex, OpenCode, Copilot, and omp into Git worktrees and Herdr tabs with shims, git hooks, and cross-model/human PR gates. |
 | [**Kvmyk/herdr-foreman**](https://github.com/Kvmyk/herdr-foreman) | 6 | Splits one plain-language task across your installed coding agents, with a lead agent that picks the agent and model for each part and runs each worker in its own Herdr pane and git worktree. Workers only propose changes until you approve a numbered list. |
 | [**alexjpower74-create/rig**](https://github.com/alexjpower74-create/rig) | 0 | Orchestrates parallel Claude Code slices from a PLAN.md file-ownership contract in separate Herdr tabs or herdr-core (hc) tabs and isolated Git worktrees. Enforces slice boundaries with pre-commit guards and gates completion on fresh-eyes diff reviews and clean-worktree QA checks. |

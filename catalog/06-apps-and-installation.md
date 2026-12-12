@@ -4,7 +4,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 
 - [Native macOS terminal clients (6)](#native-macos-terminal-clients)
 - [Herdr app forks and custom builds (5)](#herdr-app-forks-and-custom-builds)
-- [Desktop agent-team and chat apps (5)](#desktop-agent-team-and-chat-apps)
+- [Desktop agent-team and chat apps (6)](#desktop-agent-team-and-chat-apps)
 - [Windows, Linux and cross-platform desktop clients (11)](#windows-linux-and-cross-platform-desktop-clients)
 - [Desktop tray and Linux bar widgets (4)](#desktop-tray-and-linux-bar-widgets)
 - [iPhone and iPad clients (9)](#iphone-and-ipad-clients)
@@ -29,7 +29,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 
 ## 6. Apps, clients and installation
 
-*158 projects. Desktop, mobile and web clients, companion apps and installers for herdr-core.*
+*159 projects. Desktop, mobile and web clients, companion apps and installers for herdr-core.*
 
 ### Native macOS terminal clients
 
@@ -62,7 +62,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 
 ### Desktop agent-team and chat apps
 
-*5 projects. Desktop clients for managing Herdr agent chats, attention queues, Kanban boards, and team dockets.*
+*6 projects. Desktop clients for managing Herdr agent chats, attention queues, Kanban boards, and team dockets.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -71,6 +71,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 | [**minchenlee/flockbook**](https://github.com/minchenlee/flockbook) | 75 | Turns Claude, Codex, pi, Antigravity, and Grok tabs into Markdown chats with a Needs-you queue, Overview grid, and a Tailscale mobile page. |
 | [**jjyr/canban**](https://github.com/jjyr/canban) | 42 | Runs Claude, Codex, Cursor, agy, and pi in restart-safe herdr-core PTYs from Kanban cards with Git worktrees, YAML workflows, and diff review. |
 | [**captjt/wheelhouse**](https://github.com/captjt/wheelhouse) | 3 | Records Claude, Codex, Antigravity, and Pi on Herdr and Rex as signed dockets with phone chat, blind PR reviews, and Linear-triggered builds. |
+| [**donovan-ratefison/toko**](https://github.com/donovan-ratefison/toko) | 2 | Sends cards from a local-first Tauri board to Claude Code, pi, Codex, and other agents in herdr-core (hc) or Herdr 1 terminals, and brings each answer back as a linked reply card. Adds a send queue with Send later, hc machine setup from Settings, and a phone page. |
 | [**adari-app/adari**](https://github.com/adari-app/adari) | 1 | Provides an open-source Apple Silicon macOS desktop app with a Ghostty terminal and native Chat view for Claude Code, Codex, and Antigravity CLI sessions across local and SSH-connected Herdr hosts. Includes interactive question cards, model and effort selectors, and built-in herdr-core backend support. |
 | [**fermat0118/TACT**](https://github.com/fermat0118/TACT) | 0 | Directs a Claude Code supervisor and subagent team across Codex, Gemini, Antigravity, Ollama, and OpenCode inside herdr-core (hc) terminals from a Windows desktop app. Displays live agent progress, supports drag-and-drop file or video inputs, and presents one-click approval cards in Japanese. |
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -28386,7 +28386,7 @@
       "title": "Apps, clients and installation",
       "file": "catalog/06-apps-and-installation.md",
       "blurb": "Desktop, mobile and web clients, companion apps and installers for herdr-core",
-      "count": 158,
+      "count": 159,
       "subcategories": [
         {
           "title": "Native macOS terminal clients",
@@ -28551,7 +28551,7 @@
           "title": "Desktop agent-team and chat apps",
           "slug": "desktop-agent-team-and-chat-apps",
           "blurb": "Desktop clients for managing Herdr agent chats, attention queues, Kanban boards, and team dockets",
-          "count": 5,
+          "count": 6,
           "projects": [
             {
               "label": "minchenlee/flockbook",
@@ -28589,6 +28589,22 @@
               "evidence": [
                 "+topic:herdr-app",
                 "+topic:herdr-core",
+                "+text:hc_cmd",
+                "+text:herdr_core"
+              ]
+            },
+            {
+              "label": "donovan-ratefison/toko",
+              "url": "https://github.com/donovan-ratefison/toko",
+              "stars": 2,
+              "description": "Sends cards from a local-first Tauri board to Claude Code, pi, Codex, and other agents in herdr-core (hc) or Herdr 1 terminals, and brings each answer back as a linked reply card. Adds a send queue with Send later, hc machine setup from Settings, and a phone page.",
+              "era": "v2",
+              "pushed_at": "2026-12-06T17:02:59Z",
+              "evidence": [
+                "+topic:hc",
+                "+topic:herdr-app",
+                "+topic:herdr-core",
+                "+tree:app_mod_files",
                 "+text:hc_cmd",
                 "+text:herdr_core"
               ]

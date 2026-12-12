@@ -108,7 +108,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (5)](#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Herdr app mods and panels (1244)](#3-herdr-app-mods-and-panels)
+3. [Herdr app mods and panels (1247)](#3-herdr-app-mods-and-panels)
    - [Herdr app developer workbench suites with Git, PR and file panels (38)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
    - [Herdr app agent inbox, session, quota and workspace suites (29)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
    - [Herdr app small standalone mod packs without layouts (34)](#herdr-app-small-standalone-mod-packs-without-layouts)
@@ -122,10 +122,10 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app automatic tab and space namers (16)](#herdr-app-automatic-tab-and-space-namers)
    - [Herdr app space folders, groups and tab groups (35)](#herdr-app-space-folders-groups-and-tab-groups)
    - [Herdr app space icons, avatars and sidebar branding (18)](#herdr-app-space-icons-avatars-and-sidebar-branding)
-   - [Herdr app pane headers, terminal IDs and agent labels (15)](#herdr-app-pane-headers-terminal-ids-and-agent-labels)
+   - [Herdr app pane headers, terminal IDs and agent labels (16)](#herdr-app-pane-headers-terminal-ids-and-agent-labels)
    - [Herdr app closing, pinning and archiving spaces and tabs (20)](#herdr-app-closing-pinning-and-archiving-spaces-and-tabs)
    - [Herdr app interface tweaks and translations (14)](#herdr-app-interface-tweaks-and-translations)
-   - [Herdr app inboxes of agents waiting on you (41)](#herdr-app-inboxes-of-agents-waiting-on-you)
+   - [Herdr app inboxes of agents waiting on you (42)](#herdr-app-inboxes-of-agents-waiting-on-you)
    - [Herdr app desktop and phone alerts for finished agents (10)](#herdr-app-desktop-and-phone-alerts-for-finished-agents)
    - [Herdr app go-to popups and number shortcuts for spaces, tabs and agents (13)](#herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents)
    - [Herdr app pane focus, movement and resize keys (29)](#herdr-app-pane-focus-movement-and-resize-keys)
@@ -135,7 +135,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app past-session search and history browsers (18)](#herdr-app-past-session-search-and-history-browsers)
    - [Herdr app plan-usage gauges in the status bar (30)](#herdr-app-plan-usage-gauges-in-the-status-bar)
    - [Herdr app per-provider quota and rate-limit panels (35)](#herdr-app-per-provider-quota-and-rate-limit-panels)
-   - [Herdr app multi-account switchers and profile launchers (9)](#herdr-app-multi-account-switchers-and-profile-launchers)
+   - [Herdr app multi-account switchers and profile launchers (10)](#herdr-app-multi-account-switchers-and-profile-launchers)
    - [Herdr app token, cost and context usage dashboards (28)](#herdr-app-token-cost-and-context-usage-dashboards)
    - [Herdr app machine vitals and resource monitors (18)](#herdr-app-machine-vitals-and-resource-monitors)
    - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
@@ -773,7 +773,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 3. Herdr app mods and panels
 
-*1244 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
+*1247 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1017,7 +1017,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app pane headers, terminal IDs and agent labels
 
-*15 projects. Mods that display terminal IDs, session titles, agent status and info cards in Herdr pane headers, tabs and rows.*
+*16 projects. Mods that display terminal IDs, session titles, agent status and info cards in Herdr pane headers, tabs and rows.*
 
 | Project | Stars | What it does | Metadata Shown | Placement | Quick Actions |
 |---|--:|---|---|---|---|
@@ -1028,7 +1028,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**cszhe/herdr-terminal-id-header**](https://github.com/cszhe/herdr-terminal-id-header) | 1 | Prepends each terminal's $HC_TERMINAL_ID (such as t16) before framed pane titles for hc scripting and includes a RECIPE.md rebuild brief. | Terminal ID & pane title | Each framed pane header | — |
 | [**prillcode/rotom**](https://github.com/prillcode/rotom) | 1 | Adds pane headers with folder, git branch and machine badges plus pinnable agent info cards ordered by Need you, Done, Working and Idle. | Dir, branch, machine, state | Pane, cards, tab, status bar | Pin, fold, login, copy path |
 
-**[All 15 projects →](catalog/03-herdr-app-mods.md#herdr-app-pane-headers-terminal-ids-and-agent-labels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-pane-headers-terminal-ids-and-agent-labels)
+**[All 16 projects →](catalog/03-herdr-app-mods.md#herdr-app-pane-headers-terminal-ids-and-agent-labels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-pane-headers-terminal-ids-and-agent-labels)
 
 ### Herdr app closing, pinning and archiving spaces and tabs
 
@@ -1063,7 +1063,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app inboxes of agents waiting on you
 
-*41 projects. Inboxes, unread marks, and reply panels inside the Herdr app for tracking waiting agents and answering questions.*
+*42 projects. Inboxes, unread marks, and reply panels inside the Herdr app for tracking waiting agents and answering questions.*
 
 | Project | Stars | What it does | Waiting Detection | Answer / Approve | UI Placement |
 |---|--:|---|---|---|---|
@@ -1078,7 +1078,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**sgomez/herdr-triage**](https://github.com/sgomez/herdr-triage) | 9 | Pins blocked/failed local and remote agents with a 40-line Reply panel, ⌘⇧J jump to next, worktrees, Git history, PRs/CI, and issues. | Blocked/failed, wait, Seen | Reply box, Enter, Interrupt | Inbox sidebar + Reply panel |
 | [**sachin-philip/herdr-marks-as-unread**](https://github.com/sachin-philip/herdr-marks-as-unread) | 8 | Flags agents with a red unread badge via Cmd+Shift+M, hover icon, or hc label for desktop mod and TUI plugin, clearing on focus or click. | Manual flag; clears on focus | — | Red badge in Agents sidebar |
 
-**[All 41 projects →](catalog/03-herdr-app-mods.md#herdr-app-inboxes-of-agents-waiting-on-you)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-inboxes-of-agents-waiting-on-you)
+**[All 42 projects →](catalog/03-herdr-app-mods.md#herdr-app-inboxes-of-agents-waiting-on-you)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-inboxes-of-agents-waiting-on-you)
 
 ### Herdr app desktop and phone alerts for finished agents
 
@@ -1225,7 +1225,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app multi-account switchers and profile launchers
 
-*9 projects. Herdr mods switch between Claude Code or Codex accounts and launch isolated sessions from panels, chips, or dialogs.*
+*10 projects. Herdr mods switch between Claude Code or Codex accounts and launch isolated sessions from panels, chips, or dialogs.*
 
 | Project | Stars | What it does | Agents | Isolation | Quick Switch UI |
 |---|--:|---|---|---|---|
@@ -1235,7 +1235,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**MrBullet/herdr-accounts**](https://github.com/MrBullet/herdr-accounts) | 0 | Opens Codex and Claude Code panes from 0700 profiles via a 560px dialog or Python CLI and polls usage limit bars and Codex reset credits. | Codex, Claude Code | 0700 profile directories | 560px dialog & sidebar row |
 | [**saefty/herdr-corgi-accounts**](https://github.com/saefty/herdr-corgi-accounts) | 0 | Maps spaces and worktrees to Claude Code accounts by folder or Git remote rules, adding sidebar filter chips and shared state for Corgi mods. | Claude Code | Per-space CLAUDE_CONFIG_DIR | Sidebar filter chips |
 
-**[All 9 projects →](catalog/03-herdr-app-mods.md#herdr-app-multi-account-switchers-and-profile-launchers)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-multi-account-switchers-and-profile-launchers)
+**[All 10 projects →](catalog/03-herdr-app-mods.md#herdr-app-multi-account-switchers-and-profile-launchers)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-multi-account-switchers-and-profile-launchers)
 
 ### Herdr app token, cost and context usage dashboards
 

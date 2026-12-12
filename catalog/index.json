@@ -5197,10 +5197,10 @@
               ]
             },
             {
-              "label": "wilbeibi/herdr-qq2000",
-              "url": "https://github.com/wilbeibi/herdr-qq2000",
+              "label": "wilbeibi/herdr-qq2006",
+              "url": "https://github.com/wilbeibi/herdr-qq2006",
               "stars": 1,
-              "description": "Skins the Herdr app as an early-2000s Tencent QQ messenger with metallic beveled buddy lists, classic pixel avatars that bounce when agents wait, chat-style pane title bars, bundled 12px CJK pixel fonts, and classic QQ alert sounds.",
+              "description": "Skins the Herdr app as the QQ 2006 messenger, listing agents in a metallic beveled buddy list and wrapping each terminal in a QQ chat window. Bundles classic pixel avatars that bounce when agents wait, 12px CJK pixel fonts, and the classic QQ alert sounds.",
               "era": "v2",
               "pushed_at": "2026-12-01T19:26:51Z",
               "evidence": [

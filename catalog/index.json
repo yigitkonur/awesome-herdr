@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -26894,7 +26894,7 @@
       "title": "Worktrees, sessions, editors and terminal",
       "file": "catalog/05-worktrees-sessions-and-editors.md",
       "blurb": "Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app",
-      "count": 88,
+      "count": 89,
       "subcategories": [
         {
           "title": "Neovim, Vim and terminal-editor setups",
@@ -27809,8 +27809,20 @@
           "title": "File managers, link openers and in-pane previews",
           "slug": "file-managers-link-openers-and-in-pane-previews",
           "blurb": "Extract paths and links from panes or transcripts, embed split-pane browsers, and preview diagrams or images",
-          "count": 7,
+          "count": 8,
           "projects": [
+            {
+              "label": "qu8n/mddog",
+              "url": "https://github.com/qu8n/mddog",
+              "stars": 378,
+              "description": "Renders Markdown as a GitHub-style page in a Herdr app pane, with real fonts, images, Mermaid diagrams, math, and live reload. Runs on macOS and Linux, including in a space on a remote machine.",
+              "era": "v2",
+              "pushed_at": "2026-12-08T00:40:46Z",
+              "evidence": [
+                "+topic:herdr-app",
+                "+topic:herdr-core"
+              ]
+            },
             {
               "label": "iurysza/termscope",
               "url": "https://github.com/iurysza/termscope",

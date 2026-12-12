@@ -177,7 +177,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Chat bots, messaging bridges and webhook alerts (9)](#chat-bots-messaging-bridges-and-webhook-alerts)
    - [Voice control, dictation and audio alerts (5)](#voice-control-dictation-and-audio-alerts)
    - [Remote access and SSH helpers (4)](#remote-access-and-ssh-helpers)
-5. [Worktrees, sessions, editors and terminal (88)](#5-worktrees-sessions-editors-and-terminal)
+5. [Worktrees, sessions, editors and terminal (89)](#5-worktrees-sessions-editors-and-terminal)
    - [Neovim, Vim and terminal-editor setups (6)](#neovim-vim-and-terminal-editor-setups)
    - [VS Code, Emacs, Obsidian and prompt-editor bridges (5)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
    - [Workspace pickers, launchers and session managers (10)](#workspace-pickers-launchers-and-session-managers)
@@ -186,7 +186,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Git worktree and multi-repo workspace tools (5)](#git-worktree-and-multi-repo-workspace-tools)
    - [Live diff reviewers and turn checkpoints (4)](#live-diff-reviewers-and-turn-checkpoints)
    - [Git status, pull request and issue panels (7)](#git-status-pull-request-and-issue-panels)
-   - [File managers, link openers and in-pane previews (7)](#file-managers-link-openers-and-in-pane-previews)
+   - [File managers, link openers and in-pane previews (8)](#file-managers-link-openers-and-in-pane-previews)
    - [Pane navigation, tiled overviews and keybinding helpers (4)](#pane-navigation-tiled-overviews-and-keybinding-helpers)
    - [Sidebar agent grouping, attention and approval overlays (9)](#sidebar-agent-grouping-attention-and-approval-overlays)
    - [Automatic tab and workspace namers (6)](#automatic-tab-and-workspace-namers)
@@ -1869,7 +1869,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
+*89 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
 
 **Top 14 in this domain**:
 
@@ -1877,6 +1877,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 |---|--:|---|
 | [**umputun/revdiff**](https://github.com/umputun/revdiff) | 974 | Annotates Git, jj, and hg diffs, files, and plans in a Go TUI with word-diff, blame gutter, and Claude Code, Codex, OpenCode, and Pi plugins. |
 | [**ChmaraX/herdr-nvim**](https://github.com/ChmaraX/herdr-nvim) | 397 | Toggles a persistent per-tab Neovim sidebar with a LazyVim-keyed tree, fuzzy picker, and review annotations sent to Pi, Claude Code, or Codex. |
+| [**qu8n/mddog**](https://github.com/qu8n/mddog) | 378 | Renders Markdown as a GitHub-style page in a Herdr app pane, with real fonts, images, Mermaid diagrams, math, and live reload. Runs on macOS and Linux, including in a space on a remote machine. |
 | [**kryptamine/herdr-auto-title**](https://github.com/kryptamine/herdr-auto-title) | 308 | Derives Herdr tab and pane titles via a Go plugin from Git branches, processes, or agent topics for 6 agents with no LLM, keeping custom names. |
 | [**hhdebb/herdr-radar**](https://github.com/hhdebb/herdr-radar) | 212 | Groups Claude Code and Codex CLI sessions under workspace and worktree trees in a JS sidebar with sticky done/question cues and 3 idle tiers. |
 | [**affromero/gitpane**](https://github.com/affromero/gitpane) | 144 | Monitors multi-repo branches, worktrees, diffs, and stashes in a Rust ratatui TUI or VS Code extension, opening or focusing live Herdr panes. |
@@ -1888,7 +1889,6 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**senna-lang/herdr-agent-usage**](https://github.com/senna-lang/herdr-agent-usage) | 69 | Tracks pane context %, cache hit rates, 5h/7d/30d quotas, toast warnings, and PAYG API spend in Go from local logs every 15s or per turn. |
 | [**ChmaraX/herdr-gitview**](https://github.com/ChmaraX/herdr-gitview) | 65 | Replaces Herdr's Changes panel with grouped Git status, syntax-highlighted diffs, inline staging and commits, branch logs, and Neovim editing. |
 | [**fullerzz/herdr-plugin-sesh**](https://github.com/fullerzz/herdr-plugin-sesh) | 53 | Merges active workspaces, Sesh-style TOML sessions, and zoxide history to launch local or remote spaces with previews and sesh/sesh-last mods. |
-| [**pattont/RexAgentRestore**](https://github.com/pattont/RexAgentRestore) | 52 | Imports Herdr tabs, splits, folders, and chats into Rex and auto-resumes 17 coding agents after server restarts (Shell, Homebrew). |
 
 ### Neovim, Vim and terminal-editor setups
 
@@ -1995,16 +1995,16 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### File managers, link openers and in-pane previews
 
-*7 projects. Extract paths and links from panes or transcripts, embed split-pane browsers, and preview diagrams or images.*
+*8 projects. Extract paths and links from panes or transcripts, embed split-pane browsers, and preview diagrams or images.*
 
 | Project | Stars | What it does | Preview Types | Pane Behavior | Dependencies |
 |---|--:|---|---|---|---|
+| [**qu8n/mddog**](https://github.com/qu8n/mddog) | 378 | Renders Markdown as a GitHub-style page in a Herdr app pane, with real fonts, images, Mermaid diagrams, math, and live reload. Runs on macOS and Linux, including in a space on a remote machine. | — | — | — |
 | [**iurysza/termscope**](https://github.com/iurysza/termscope) | 71 | Scans Herdr, tmux, or Rex viewports for disk-verified file:line paths and URLs, picking targets in a Television popup to open in a side split. | Files in tv (optional bat) | Modal popup -> side split | Python 3.11+, fd, nvim, tv |
 | [**MattJColes/herdr-web-browser**](https://github.com/MattJColes/herdr-web-browser) | 50 | Embeds a Rust Chrome split for Claude Code, Codex, OpenCode, or Pi, intercepting local/LAN links and exposing console, network, and screenshots. | Web pages (live view & tabs) | Opens as split beside agent | Herdr >=0.9, Chrome/Chromium |
 | [**wraithyy/herdr-openr**](https://github.com/wraithyy/herdr-openr) | 8 | Pulls paths and URLs from panes or Claude Code JSONL transcripts into an fzf popup or herdr-app mod to open in browsers, editors, or Finder. | Files in fzf (optional bat) | Popup picker -> tab or GUI | zsh, fzf, jq (optional bat) |
-| [**Volpestyle/herdr-plugin-mermaid-preview**](https://github.com/Volpestyle/herdr-plugin-mermaid-preview) | 5 | Watches Claude Code and Codex transcripts to render live Mermaid diagrams and images offline via Kitty graphics or Chromium with zoom and pan. | Mermaid diagrams, images | Plugin tab, split, browser | Node 22.12+, Herdr/Kitty gfx |
 
-**[All 7 projects →](catalog/05-worktrees-sessions-and-editors.md#file-managers-link-openers-and-in-pane-previews)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=file-managers-link-openers-and-in-pane-previews)
+**[All 8 projects →](catalog/05-worktrees-sessions-and-editors.md#file-managers-link-openers-and-in-pane-previews)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=file-managers-link-openers-and-in-pane-previews)
 
 ### Pane navigation, tiled overviews and keybinding helpers
 

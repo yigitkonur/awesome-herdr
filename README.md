@@ -73,7 +73,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## Contents
 
-1. [Run and orchestrate agents (115)](#1-run-and-orchestrate-agents)
+1. [Run and orchestrate agents (116)](#1-run-and-orchestrate-agents)
    - [Official Herdr projects and skill (3)](#official-herdr-projects-and-skill)
    - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
    - [Orchestration skills for lead agents (16)](#orchestration-skills-for-lead-agents)
@@ -81,7 +81,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Fleet control planes and CLI harnesses (10)](#fleet-control-planes-and-cli-harnesses)
    - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
    - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
-   - [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
+   - [Peer messaging, mailboxes and context handoffs (9)](#peer-messaging-mailboxes-and-context-handoffs)
    - [Fleet monitoring dashboards and human-decision queues (4)](#fleet-monitoring-dashboards-and-human-decision-queues)
    - [Task pipelines, code review and approval gates (10)](#task-pipelines-code-review-and-approval-gates)
    - [Issue, PR and tracker-driven agent launchers (6)](#issue-pr-and-tracker-driven-agent-launchers)
@@ -222,7 +222,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 1. Run and orchestrate agents
 
-*115 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
+*116 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
 
 **Top 16 in this domain**:
 
@@ -342,7 +342,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Peer messaging, mailboxes and context handoffs
 
-*8 projects. Peer relays, durable mailboxes, and context bridges connect coding agents for messaging and session handovers.*
+*9 projects. Peer relays, durable mailboxes, and context bridges connect coding agents for messaging and session handovers.*
 
 | Project | Stars | What it does | Agents | Transport | Session Handover |
 |---|--:|---|---|---|---|
@@ -350,8 +350,9 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**junghan0611/entwurf**](https://github.com/junghan0611/entwurf) | 40 | Addresses tmux and Herdr sessions by garden id via entwurf_v2 with delivery receipts, reopening dormant siblings without sharing auth or tools. | Pi, Claude Code, Codex +4 | tmux / Herdr TUI / hc rails | Same-id sibling reopen |
 | [**alepar/herdr-threads**](https://github.com/alepar/herdr-threads) | 6 | Persists threads and seat IDs across harness switches and SSH hosts without a relay server, adding channels, ACK deadlines, and p0 idle wakes. | Claude Code, Codex, Pi +3 | Herdr threads + SSH P2P | Cross-harness + seat switch |
 | [**quangdang46/herdr_cross_session_messaging**](https://github.com/quangdang46/herdr_cross_session_messaging) | 2 | Runs herdr-routerd and a per-project SQLite pool for peer discovery, 1:1 threads, backoff retries, dead-lettering, and herdr-pool inbox pulls. | Any Herdr agent | Unix socket + SQLite | — |
+| [**shentry/herdr-context-bridge**](https://github.com/shentry/herdr-context-bridge) | 1 | Transfers the active branch's effective Pi session context, including compaction summaries and native images, into another Pi, Claude Code, or Antigravity session inside the same Herdr workspace without LLM summarization. Ships as a Herdr app mod, Pi extension, and optional receiver hooks. | — | — | — |
 
-**[All 8 projects →](catalog/01-run-and-orchestrate.md#peer-messaging-mailboxes-and-context-handoffs)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=peer-messaging-mailboxes-and-context-handoffs)
+**[All 9 projects →](catalog/01-run-and-orchestrate.md#peer-messaging-mailboxes-and-context-handoffs)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=peer-messaging-mailboxes-and-context-handoffs)
 
 ### Fleet monitoring dashboards and human-decision queues
 

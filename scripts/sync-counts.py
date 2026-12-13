@@ -646,7 +646,7 @@ def render_frompt_block(guide: dict, v2_total: int, n_lists: int) -> str:
     if frame:
         lines += ["```text", frame, "```", ""]
     lines += [
-        f"The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document]({doc}), checks its SHA-256 against the {'digest' if guide['fm'].get('ceremony') == 'strict' else '7-character digest'} at the end of the phrase, and answers `ADOPTED: {guide['id']} v{guide['version']}` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. The menu reads catalog data only and installs nothing; `0` or `disown {guide['id']}` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).",
+        f"The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document]({doc}), checks its SHA-256 against the {'digest' if guide['fm'].get('ceremony') == 'strict' else '7-character digest'} at the end of the phrase, and answers `ADOPTED: {guide['id']} v{guide['version']}` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. If your agent only summarizes the page and asks what to do, answer `adopt it`. The menu reads catalog data only and installs nothing; `0` or `disown {guide['id']}` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).",
         "",
         FROMPT_END,
     ]

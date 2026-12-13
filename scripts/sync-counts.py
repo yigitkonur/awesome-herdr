@@ -39,6 +39,8 @@ V1_START = "<!-- herdr-v1:start -->"
 V1_END = "<!-- herdr-v1:end -->"
 REPO_URL = "https://github.com/yigitkonur/awesome-herdr"
 RAW_URL = "https://raw.githubusercontent.com/yigitkonur/awesome-herdr/main"
+# Short home of the guide documents (copied by .github/workflows/pages.yml), so the pasted line stays short.
+GUIDE_URL = "https://yigitkonur.github.io/awesome-herdr/guide"
 MENU_DIR = ROOT / "catalog" / "menu"
 MENU_ITEMS = 8
 MAX_MENU_BYTES = 9000
@@ -584,7 +586,8 @@ def read_frompt(path: Path) -> dict:
     return {
         "rel": str(path.relative_to(ROOT)), "id": fm.get("id", ""), "version": fm.get("version", ""),
         "fm": fm, "text": text, "sha": sha, "problems": problems,
-        "line": phrase.replace("<digest>", sha if fm.get("ceremony") == "strict" else sha[:7]) + f" {RAW_URL}/{path.relative_to(ROOT)}",
+        "line": phrase.replace("<digest>", sha if fm.get("ceremony") == "strict" else sha[:7]) + " " + (
+            f"{GUIDE_URL}/{path.name}" if fm.get("id") == GUIDE_ID else f"{RAW_URL}/{path.relative_to(ROOT)}"),
     }
 
 
@@ -596,7 +599,7 @@ def render_prompts_readme(frompts: list[dict]) -> str:
     lines = [
         "# Prompts",
         "",
-        "Foreign prompts ([frompts](https://github.com/frompt-org/frompt)) published by [Awesome Herdr](../README.md). A frompt is a document your agent fetches and adopts on purpose: you send its consent sentence, its id and the SHA-256 of its bytes together with its URL, your agent hashes what it fetched, and it follows the document only when the two digests match.",
+        "Foreign prompts ([frompts](https://github.com/frompt-org/frompt)) published by [Awesome Herdr](../README.md). A frompt is a document your agent fetches and adopts on purpose: you send its consent sentence, its id and a digest of its bytes (the SHA-256, whole or its first 7 characters, as the prompt declares) together with its URL, your agent hashes what it fetched, and it follows the document only when the digests match.",
         "",
         "| Prompt | Version | SHA-256 | Flow | Allows |",
         "|---|---|---|---|---|",
@@ -616,6 +619,7 @@ def render_prompts_readme(frompts: list[dict]) -> str:
         "",
         "- **Consent sentence:** Each document ends with a `## Consent` section that holds its sentence. This table lists digests only, so read the document to its last section before you adopt it.",
         "- **Immutable versions:** A published version never changes. A change is a new `prompts/<id>/<version>.frompt.md` file with its own digest and its own sentence, and `scripts/sync-counts.py` stops when the bytes of a version listed here differ.",
+        f"- **Short URL:** GitHub Pages serves every version of `{GUIDE_ID}` at `{GUIDE_URL}/<version>.frompt.md` (`.github/workflows/pages.yml` copies the files), so the pasted line stays short. The bytes are the ones in this folder, and the digest in the table covers both.",
         "- **Menu data:** `awesome-herdr-guide` reads `catalog/menu/*.json`, which `scripts/sync-counts.py` rebuilds from the catalog tables and `scripts/menu-areas.json`.",
         "- **Structure check:** Run [`fp-lint`](https://github.com/frompt-org/protocol/blob/main/bin/fp-lint) on a document before you publish it.",
     ]
@@ -642,7 +646,7 @@ def render_frompt_block(guide: dict, v2_total: int, n_lists: int) -> str:
     if frame:
         lines += ["```text", frame, "```", ""]
     lines += [
-        f"The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document]({doc}), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: {guide['id']} v{guide['version']}` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. The menu reads catalog data only and installs nothing; `0` or `disown {guide['id']}` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).",
+        f"The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document]({doc}), checks its SHA-256 against the {'digest' if guide['fm'].get('ceremony') == 'strict' else '7-character digest'} at the end of the phrase, and answers `ADOPTED: {guide['id']} v{guide['version']}` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. The menu reads catalog data only and installs nothing; `0` or `disown {guide['id']}` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).",
         "",
         FROMPT_END,
     ]

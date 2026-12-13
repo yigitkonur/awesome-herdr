@@ -45,7 +45,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
-i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-fetches-catalog-data-and-installs-nothing-awesome-herdr-guide-a9585d7d1c5652b3e9b2a9bf3691c8eb677f01d405b6d833100d6f4737b41197 https://raw.githubusercontent.com/yigitkonur/awesome-herdr/main/prompts/awesome-herdr-guide/1.0.0.frompt.md
+i-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-515359a https://yigitkonur.github.io/awesome-herdr/guide/1.1.0.frompt.md
 ```
 
 ```text
@@ -65,7 +65,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-fetches-catalog-data
  > _
 ```
 
-The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document](prompts/awesome-herdr-guide/1.0.0.frompt.md), checks its SHA-256 against the digest at the end of the phrase, and answers `ADOPTED: awesome-herdr-guide v1.0.0` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. The menu reads catalog data only and installs nothing; `0` or `disown awesome-herdr-guide` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).
+The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt you adopt on purpose: your agent fetches [the document](prompts/awesome-herdr-guide/1.1.0.frompt.md), checks its SHA-256 against the 7-character digest at the end of the phrase, and answers `ADOPTED: awesome-herdr-guide v1.1.0` before the first menu. Approve the `curl` and `shasum` commands when your agent asks for them, because it needs the exact bytes to check the digest. The menu reads catalog data only and installs nothing; `0` or `disown awesome-herdr-guide` ends it. Read the document before you paste, and find every version with its digest in [prompts/](prompts/README.md).
 
 <!-- frompt:end -->
 

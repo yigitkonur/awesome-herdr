@@ -4,6 +4,7 @@ Foreign prompts ([frompts](https://github.com/frompt-org/frompt)) published by [
 
 | Prompt | Version | SHA-256 | Flow | Allows |
 |---|---|---|---|---|
+| [awesome-herdr-guide](awesome-herdr-guide/1.1.1.frompt.md) | 1.1.1 | `853098c3ddf56c12ffba9d2a20a9187d9bc15ec3e289053f9fd2f1a3ee65298b` | interpreter | `read:conversation, net:get` |
 | [awesome-herdr-guide](awesome-herdr-guide/1.1.0.frompt.md) | 1.1.0 | `515359a5f30e84c6997151e1d93485c375d74c80865cd0fb423e33610484b6db` | interpreter | `read:conversation, net:get` |
 | [awesome-herdr-guide](awesome-herdr-guide/1.0.0.frompt.md) | 1.0.0 | `a9585d7d1c5652b3e9b2a9bf3691c8eb677f01d405b6d833100d6f4737b41197` | interpreter | `read:conversation, net:get` |
 

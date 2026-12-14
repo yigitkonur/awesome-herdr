@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -28386,7 +28386,7 @@
       "title": "Apps, clients and installation",
       "file": "catalog/06-apps-and-installation.md",
       "blurb": "Desktop, mobile and web clients, companion apps and installers for herdr-core",
-      "count": 158,
+      "count": 159,
       "subcategories": [
         {
           "title": "Native macOS terminal clients",
@@ -30668,8 +30668,17 @@
           "title": "Client SDKs and mod or layout starter templates",
           "slug": "client-sdks-and-mod-or-layout-starter-templates",
           "blurb": "Client SDKs for the herdr-core JSON-RPC socket and starter templates for building Herdr layouts and app mods",
-          "count": 4,
+          "count": 5,
           "projects": [
+            {
+              "label": "krishnaagrawal-dev/hc-client",
+              "url": "https://github.com/krishnaagrawal-dev/hc-client",
+              "stars": 0,
+              "description": "Connects TypeScript apps in Node or the browser to herdr-core with typed calls for all 39 hc methods, generated from hc.openrpc.json. Adds attach streams with credit flow control, a live terminal map, and Unix socket, `hc connect` and WebSocket transports, tested in CI against a real hc.",
+              "era": "v2",
+              "pushed_at": "",
+              "evidence": []
+            },
             {
               "label": "marcelomendoncasoares/hc_client",
               "url": "https://github.com/marcelomendoncasoares/hc_client",

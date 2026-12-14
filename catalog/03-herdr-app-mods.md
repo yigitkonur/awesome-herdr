@@ -50,7 +50,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app copy, quote, selection and dictation helpers (28)](#herdr-app-copy-quote-selection-and-dictation-helpers)
 - [Herdr app Linear issue panels (9)](#herdr-app-linear-issue-panels)
 - [Herdr app GitHub, Jira and self-hosted issue panels (22)](#herdr-app-github-jira-and-self-hosted-issue-panels)
-- [Herdr app spec, plan-file and ticket-file panels (18)](#herdr-app-spec-plan-file-and-ticket-file-panels)
+- [Herdr app spec, plan-file and ticket-file panels (19)](#herdr-app-spec-plan-file-and-ticket-file-panels)
 - [Herdr app project task boards and to-do lists (34)](#herdr-app-project-task-boards-and-to-do-lists)
 - [Herdr app deployment, CI and monitoring panels (10)](#herdr-app-deployment-ci-and-monitoring-panels)
 - [Herdr app container, database and cloud browsers (17)](#herdr-app-container-database-and-cloud-browsers)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1456,7 +1456,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app spec, plan-file and ticket-file panels
 
-*18 projects. Herdr panels display and act on repo specs, plans, and file-based tickets such as OpenSpec, Concord, kata, and Wayfinder.*
+*19 projects. Herdr panels display and act on repo specs, plans, and file-based tickets such as OpenSpec, Concord, kata, and Wayfinder.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1478,6 +1478,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**johannesschaefer101/mattpocock-skills-extensions**](https://github.com/johannesschaefer101/mattpocock-skills-extensions) | 0 | Provides tickets and wayfinder Herdr app pane mods alongside Claude Code plugins for /to-tickets issue boards and /wayfinder task maps. Lets users browse ready, claimed, and blocked items and launch agents on selected tickets. |
 | [**sergigp/openspec-reader**](https://github.com/sergigp/openspec-reader) | 0 | Browses the focused terminal's OpenSpec folder read-only in a Herdr app side panel, floating window, or tab across Active, Specs, and Archived views, including over remote SSH. Renders Markdown proposals, foldable task groups, requirement cards, and Mermaid diagrams while letting you send comments back to the agent. |
 | [**shaurgon/conport-herdr**](https://github.com/shaurgon/conport-herdr) | 0 | Lists a ConPort project's epics, specs, ideas, and proposals by spec-driven development stage in a Herdr app panel. Launches brainstorm, plan-and-build, or epic lead sessions for Claude Code, Codex, or Cursor in dedicated worktrees. |
+| [**koscoder/herdr-powertrack**](https://github.com/koscoder/herdr-powertrack) | 0 | Tracks every Superpowers spec in a Herdr app side panel from brainstorming to merge, with its plans, ledger task states, Claude Code sessions, Linear issue and pull requests. Jumps to a session's terminal, opens specs and plans as rendered Markdown, and records events through Claude Code hooks. |
 
 ### Herdr app project task boards and to-do lists
 

@@ -4,7 +4,7 @@
 "domain":3,
 "title":"Herdr app spec, plan-file and ticket-file panels",
 "blurb":"Herdr panels display and act on repo specs, plans, and file-based tickets such as OpenSpec, Concord, kata, and Wayfinder",
-"projects":18,
+"projects":19,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-spec-plan-file-and-ticket-file-panels",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-spec-plan-file-and-ticket-file-panels",
 "items":[

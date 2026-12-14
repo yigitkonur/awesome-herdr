@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -108,7 +108,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (5)](#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Herdr app mods and panels (1244)](#3-herdr-app-mods-and-panels)
+3. [Herdr app mods and panels (1245)](#3-herdr-app-mods-and-panels)
    - [Herdr app developer workbench suites with Git, PR and file panels (38)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
    - [Herdr app agent inbox, session, quota and workspace suites (29)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
    - [Herdr app small standalone mod packs without layouts (34)](#herdr-app-small-standalone-mod-packs-without-layouts)
@@ -157,7 +157,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app copy, quote, selection and dictation helpers (28)](#herdr-app-copy-quote-selection-and-dictation-helpers)
    - [Herdr app Linear issue panels (9)](#herdr-app-linear-issue-panels)
    - [Herdr app GitHub, Jira and self-hosted issue panels (22)](#herdr-app-github-jira-and-self-hosted-issue-panels)
-   - [Herdr app spec, plan-file and ticket-file panels (18)](#herdr-app-spec-plan-file-and-ticket-file-panels)
+   - [Herdr app spec, plan-file and ticket-file panels (19)](#herdr-app-spec-plan-file-and-ticket-file-panels)
    - [Herdr app project task boards and to-do lists (34)](#herdr-app-project-task-boards-and-to-do-lists)
    - [Herdr app deployment, CI and monitoring panels (10)](#herdr-app-deployment-ci-and-monitoring-panels)
    - [Herdr app container, database and cloud browsers (17)](#herdr-app-container-database-and-cloud-browsers)
@@ -773,7 +773,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 3. Herdr app mods and panels
 
-*1244 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
+*1245 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1565,7 +1565,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app spec, plan-file and ticket-file panels
 
-*18 projects. Herdr panels display and act on repo specs, plans, and file-based tickets such as OpenSpec, Concord, kata, and Wayfinder.*
+*19 projects. Herdr panels display and act on repo specs, plans, and file-based tickets such as OpenSpec, Concord, kata, and Wayfinder.*
 
 | Project | Stars | What it does | Spec Format | Read / Edit | Agent Handoff |
 |---|--:|---|---|---|---|
@@ -1575,8 +1575,9 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**CorrectRoadH/Concord · concord**](https://github.com/CorrectRoadH/Concord/tree/master/concord) | 0 | Displays Concord spec groups with linked tests and code across local or remote hosts, plus inline edits, concord check, and prompt copying. | Concord spec groups | Inline edit + concord check | Copy-to-clipboard prompts |
 | [**gadenbuie/herdr-mod-kata**](https://github.com/gadenbuie/herdr-mod-kata) | 0 | Shows kata CLI issues as a read-only folding tree refreshing every 15s, with status, branch, and text/semantic filters plus a tab-host button. | kata issue CLI | Read-only tree + detail | — |
 | [**josedugu/sdd-focused**](https://github.com/josedugu/sdd-focused) | 0 | Groups `docs/specs/<status>/*.md` files into status lists with pinning, rendered panes, 1-click Claude Code launch, and live agent state. | `docs/specs/<status>/*.md` | Rendered + pin/mark status | 1-click Claude Code + state |
+| [**lgranie/herdr-pocock-layout**](https://github.com/lgranie/herdr-pocock-layout) | 0 | Shows a repo's .scratch issue tracker as a status board in a right-hand panel of the Herdr app. Adds a grill-input mod and idea-oriented tab and space lists. | — | — | — |
 
-**[All 18 projects →](catalog/03-herdr-app-mods.md#herdr-app-spec-plan-file-and-ticket-file-panels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-spec-plan-file-and-ticket-file-panels)
+**[All 19 projects →](catalog/03-herdr-app-mods.md#herdr-app-spec-plan-file-and-ticket-file-panels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-spec-plan-file-and-ticket-file-panels)
 
 ### Herdr app project task boards and to-do lists
 

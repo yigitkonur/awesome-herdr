@@ -21,7 +21,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app inboxes of agents waiting on you (41)](#herdr-app-inboxes-of-agents-waiting-on-you)
 - [Herdr app desktop and phone alerts for finished agents (10)](#herdr-app-desktop-and-phone-alerts-for-finished-agents)
 - [Herdr app go-to popups and number shortcuts for spaces, tabs and agents (13)](#herdr-app-go-to-popups-and-number-shortcuts-for-spaces-tabs-and-agents)
-- [Herdr app pane focus, movement and resize keys (29)](#herdr-app-pane-focus-movement-and-resize-keys)
+- [Herdr app pane focus, movement and resize keys (30)](#herdr-app-pane-focus-movement-and-resize-keys)
 - [Herdr app dialogs that open a repository or branch as a new space (18)](#herdr-app-dialogs-that-open-a-repository-or-branch-as-a-new-space)
 - [Herdr app docks, floating terminals and command launchers (21)](#herdr-app-docks-floating-terminals-and-command-launchers)
 - [Herdr app agent restart, resume and session restore (26)](#herdr-app-agent-restart-resume-and-session-restore)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -652,7 +652,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app pane focus, movement and resize keys
 
-*29 projects. Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history.*
+*30 projects. Mods that control pane focus, hover targeting, Neovim splits, resizing, moving panes, and focus history.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -664,6 +664,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**islee23520/herdr-move-to**](https://github.com/islee23520/herdr-move-to) | 1 | Opens a 560px filterable picker via alt-m or context menu to move a running pane or tab into an existing or new tab or space. |
 | [**sahksas/herdr-pane-equalize**](https://github.com/sahksas/herdr-pane-equalize) | 1 | Equalizes widths across all panes in a row via pane.resize when double-clicking within 6px of a header gap while keeping the 30px pane header. |
 | [**dawidope/herdr-nav-history**](https://github.com/dawidope/herdr-nav-history) | 1 | Tracks up to 50 focus steps across panes, tabs, spaces, and Files/Changes panels for mouse/key back-forward and a Ctrl+Shift+H search overlay. |
+| [**Pra3t0r5/herdr-glide**](https://github.com/Pra3t0r5/herdr-glide) | 0 | Lets cmd+option+arrows keep moving focus past the edge of a tab's panes into the sidebar (spaces, then agents) and the tab bar, with no mode to switch. Adds cmd+shift+t to reopen the last closed terminal in its folder, cmd+shift+s to toggle the sidebar, and cmd+shift+c to copy the focused terminal, tab or space with its folder. |
 | [**jonleesy/herdr-auto-orient**](https://github.com/jonleesy/herdr-auto-orient) | 0 | Restacks the panes of each tab to match the Herdr app window shape, so moving the window to a vertical monitor stacks panes top to bottom. Running programs stay untouched. |
 | [**todayporton/herdr-desktop-follow**](https://github.com/todayporton/herdr-desktop-follow) | 0 | Links each Herdr app space to a macOS desktop so switching spaces brings the linked desktop into view. Shows the linked desktop in the status bar and uses deskman to switch. |
 | [**Hypercubed/herdr-app-focus-window**](https://github.com/Hypercubed/herdr-app-focus-window) | 0 | Pins a Herdr app window to one space so only that space is selectable in the sidebar and the Agents panel lists only its agents. Opens a second window on the same space from the space menu. |

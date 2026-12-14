@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1245,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -23132,7 +23132,7 @@
           "title": "Herdr app spec, plan-file and ticket-file panels",
           "slug": "herdr-app-spec-plan-file-and-ticket-file-panels",
           "blurb": "Herdr panels display and act on repo specs, plans, and file-based tickets such as OpenSpec, Concord, kata, and Wayfinder",
-          "count": 18,
+          "count": 19,
           "projects": [
             {
               "label": "MomoChenisMe/speclink",
@@ -23370,6 +23370,20 @@
               "evidence": [
                 "+topic:herdr-mod",
                 "+tree:app_mod_files",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "koscoder/herdr-powertrack",
+              "url": "https://github.com/koscoder/herdr-powertrack",
+              "stars": 0,
+              "description": "Tracks every Superpowers spec in a Herdr app side panel from brainstorming to merge, with its plans, ledger task states, Claude Code sessions, Linear issue and pull requests. Jumps to a session's terminal, opens specs and plans as rendered Markdown, and records events through Claude Code hooks.",
+              "era": "v2",
+              "pushed_at": "2026-12-14T12:15:11Z",
+              "evidence": [
+                "+topic:herdr-mod",
+                "+tree:app_mod_files",
+                "+text:hc_env",
                 "+text:herdr_app"
               ]
             }

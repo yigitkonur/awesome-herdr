@@ -1634,6 +1634,7 @@ sudashannon/workflow		03-herdr-app-mods.md	Herdr app spec, plan-file and ticket-
 johannesschaefer101/mattpocock-skills-extensions		03-herdr-app-mods.md	Herdr app spec, plan-file and ticket-file panels	v2	content	2026-11-12T11:10:37Z	false	+text:herdr_app
 sergigp/openspec-reader		03-herdr-app-mods.md	Herdr app spec, plan-file and ticket-file panels	v2	content	2026-11-15T09:48:47Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 shaurgon/conport-herdr		03-herdr-app-mods.md	Herdr app spec, plan-file and ticket-file panels	v2	content	2026-12-01T12:07:38Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+koscoder/herdr-powertrack		03-herdr-app-mods.md	Herdr app spec, plan-file and ticket-file panels	v2	content	2026-12-14T12:15:11Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_env,+text:herdr_app
 mjanjic01/herdr-kelpie		03-herdr-app-mods.md	Herdr app project task boards and to-do lists	v2	content	2026-12-01T17:13:23Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 softspike-io/kanbaa		03-herdr-app-mods.md	Herdr app project task boards and to-do lists	v2	content	2026-11-12T20:50:47Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 imaknas/brunna	integrations/herdr	03-herdr-app-mods.md	Herdr app project task boards and to-do lists	both	content	2026-12-01T19:05:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app,-text:herdr_tui_cmd

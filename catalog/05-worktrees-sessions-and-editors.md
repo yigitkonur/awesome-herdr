@@ -3,7 +3,7 @@
 The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-editors-and-terminal), ordered by GitHub stars. Browse interactively in the [Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
 
 - [Neovim, Vim and terminal-editor setups (6)](#neovim-vim-and-terminal-editor-setups)
-- [VS Code, Emacs, Obsidian and prompt-editor bridges (5)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
+- [VS Code, Emacs, Obsidian and prompt-editor bridges (6)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
 - [Workspace pickers, launchers and session managers (10)](#workspace-pickers-launchers-and-session-managers)
 - [Workspace restore, agent resume and session forks (14)](#workspace-restore-agent-resume-and-session-forks)
 - [Multi-plugin bundles, icons and themes (4)](#multi-plugin-bundles-icons-and-themes)
@@ -20,7 +20,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
+*89 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
 
 ### Neovim, Vim and terminal-editor setups
 
@@ -37,7 +37,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ### VS Code, Emacs, Obsidian and prompt-editor bridges
 
-*5 projects. Editor plugins and prompt apps that embed, monitor, or drive Herdr agents and spaces from outside the terminal.*
+*6 projects. Editor plugins and prompt apps that embed, monitor, or drive Herdr agents and spaces from outside the terminal.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -45,6 +45,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 | [**exviolet/sendoff**](https://github.com/exviolet/sendoff) | 2 | Composes multi-line prompts in a Tauri Linux AppImage and sends them as single Ctrl+Enter blocks to Herdr, tmux, or Orca without telemetry. |
 | [**nytafar/obsidian-herdr**](https://github.com/nytafar/obsidian-herdr) | 2 | Docks a Herdr sidebar in Obsidian to launch local or SSH agents as live terminal tabs or Markdown Claude Code views with prompt queueing. |
 | [**mxprshn/herdr_vsx**](https://github.com/mxprshn/herdr_vsx) | 1 | Brings Herdr spaces, `herdr-core` terminals, and live coding agents into the VS Code sidebar and Explorer. Attaches persistent agent terminals as editor tabs, surfaces attention badges and macOS notifications, and launches new spaces and agents from the editor. |
+| [**ChyuWei/herdrel**](https://github.com/ChyuWei/herdrel) | 1 | Attaches live Herdr Core terminals in Emacs through Ghostel and groups agents by workspace or priority. Sends code selections and drafted prompts to running agents. |
 | [**vmpartner/airherdr**](https://github.com/vmpartner/airherdr) | 0 | Brings herdr-core (hc) agent sessions and collapsible subagent trees into GoLand and other JetBrains IDEs as editor tabs. Provides customizable session launchers, status indicators, sound alerts, and right-click message, interrupt, and kill actions. |
 
 ### Workspace pickers, launchers and session managers

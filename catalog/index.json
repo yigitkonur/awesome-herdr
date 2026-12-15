@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -9,7 +9,7 @@
       "title": "Run and orchestrate agents",
       "file": "catalog/01-run-and-orchestrate.md",
       "blurb": "Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents",
-      "count": 115,
+      "count": 116,
       "subcategories": [
         {
           "title": "Official Herdr projects and skill",
@@ -1132,7 +1132,7 @@
           "title": "Task pipelines, code review and approval gates",
           "slug": "task-pipelines-code-review-and-approval-gates",
           "blurb": "Run structured coding pipelines, cross-model reviews, and approval gates that guide tasks from spec to pull request",
-          "count": 10,
+          "count": 11,
           "projects": [
             {
               "label": "aimpact-inc/repo-harness",
@@ -1196,6 +1196,18 @@
                 "+topic:herdr-mod",
                 "+text:hc_cmd",
                 "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "wangsoft/drover",
+              "url": "https://github.com/wangsoft/drover",
+              "stars": 1,
+              "description": "Routes a coding task by difficulty to builder agents in their own Git worktrees through herdr-core (hc), then has reviewers from a different model family check the diff until every finding is fixed. Works with Claude Code, Codex, Pi, Gemini, OpenCode and others, with best-of-N tries, model councils, and an auto mode with a budget and model escalation.",
+              "era": "v2",
+              "pushed_at": "2026-12-11T09:47:13Z",
+              "evidence": [
+                "+text:hc_cmd",
+                "+text:herdr_core"
               ]
             },
             {

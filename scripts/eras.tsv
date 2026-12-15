@@ -1411,6 +1411,7 @@ galvaolucas/herdr-workbench		03-herdr-app-mods.md	Herdr app GitHub and GitLab pu
 iammerlijn/herdr-pr-status		03-herdr-app-mods.md	Herdr app GitHub and GitLab pull request panels	v2	content	2026-11-25T13:52:41Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 sajjadrabiee/mergewise-herdr		03-herdr-app-mods.md	Herdr app GitHub and GitLab pull request panels	v2	content	2026-12-01T09:02:48Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 xautjzd/herdr-github-prs		03-herdr-app-mods.md	Herdr app GitHub and GitLab pull request panels	v2	content	2026-11-29T06:13:13Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
+mfahad1/herdr-github-prs		03-herdr-app-mods.md	Herdr app GitHub and GitLab pull request panels	v2	content	2026-12-15T12:33:10Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 bowgartfield/herdr-layout-worktree-bootstrap		03-herdr-app-mods.md	Herdr app worktree setup and per-worktree helpers	both	content	2026-11-03T19:11:51Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app,-text:herdr_tui_env
 saefty/herdr-corgi-worktrees		03-herdr-app-mods.md	Herdr app worktree setup and per-worktree helpers	v2	content	2026-12-01T09:52:32Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 sentiolabs/herdr-wt		03-herdr-app-mods.md	Herdr app worktree setup and per-worktree helpers	v2	content	2026-11-26T17:32:51Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app

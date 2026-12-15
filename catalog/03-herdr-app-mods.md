@@ -38,7 +38,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app branch-graph overlays with merge and rebase actions (9)](#herdr-app-branch-graph-overlays-with-merge-and-rebase-actions)
 - [Herdr app code-review panes with inline comments and threads (33)](#herdr-app-code-review-panes-with-inline-comments-and-threads)
 - [Herdr app Plannotator, Roborev and plan-review panes (7)](#herdr-app-plannotator-roborev-and-plan-review-panes)
-- [Herdr app GitHub and GitLab pull request panels (38)](#herdr-app-github-and-gitlab-pull-request-panels)
+- [Herdr app GitHub and GitLab pull request panels (39)](#herdr-app-github-and-gitlab-pull-request-panels)
 - [Herdr app worktree setup and per-worktree helpers (16)](#herdr-app-worktree-setup-and-per-worktree-helpers)
 - [Herdr app file explorers and Files panel upgrades (31)](#herdr-app-file-explorers-and-files-panel-upgrades)
 - [Herdr app Markdown readers and file previewers (33)](#herdr-app-markdown-readers-and-file-previewers)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1129,7 +1129,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app GitHub and GitLab pull request panels
 
-*38 projects. Panels, status strips, and tabs that track GitHub pull requests and GitLab merge requests with CI, diffs, and actions.*
+*39 projects. Panels, status strips, and tabs that track GitHub pull requests and GitLab merge requests with CI, diffs, and actions.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1171,6 +1171,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**iammerlijn/herdr-pr-status**](https://github.com/iammerlijn/herdr-pr-status) | 0 | Displays a GitHub pull-request state icon at the right end of each space row in the Herdr app Spaces sidebar using gh. Works across local and remote machines and highlights failed checks, drafts, approvals, and merged PRs. |
 | [**sajjadRabiee/mergewise-herdr**](https://github.com/sajjadRabiee/mergewise-herdr) | 0 | Displays the local mergewise code-review service status, active review, waiting GitLab merge requests and GitHub pull requests, and recent verdicts in a floating Herdr app panel. Lets you trigger full or incremental reviews, open items in a browser, and jump to a running review terminal. |
 | [**xautjzd/herdr-github-prs**](https://github.com/xautjzd/herdr-github-prs) | 0 | Tracks open GitHub pull requests and review requests for the current repository in a Herdr app tab. Uses your GitHub CLI session to create, approve, comment on, merge, or close pull requests. |
+| [**mfahad1/herdr-github-prs**](https://github.com/mfahad1/herdr-github-prs) | 0 | Lists open GitHub pull requests for the repos you name in a Herdr app side panel, with your branch's PR and review requests first and optional Jira grouping. Opens a full-window unified or split diff with text selection and draft line comments that post as one GitHub review. |
 
 ### Herdr app worktree setup and per-worktree helpers
 

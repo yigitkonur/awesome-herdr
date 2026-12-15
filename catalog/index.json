@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1245,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -19724,7 +19724,7 @@
           "title": "Herdr app GitHub and GitLab pull request panels",
           "slug": "herdr-app-github-and-gitlab-pull-request-panels",
           "blurb": "Panels, status strips, and tabs that track GitHub pull requests and GitLab merge requests with CI, diffs, and actions",
-          "count": 38,
+          "count": 39,
           "projects": [
             {
               "label": "jjangsky/herdr-pr-flow",
@@ -20228,6 +20228,20 @@
               "era": "v2",
               "pushed_at": "2026-11-29T06:13:13Z",
               "evidence": [
+                "+topic:herdr-mod",
+                "+tree:app_mod_files",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "mfahad1/herdr-github-prs",
+              "url": "https://github.com/mfahad1/herdr-github-prs",
+              "stars": 0,
+              "description": "Lists open GitHub pull requests for the repos you name in a Herdr app side panel, with your branch's PR and review requests first and optional Jira grouping. Opens a full-window unified or split diff with text selection and draft line comments that post as one GitHub review.",
+              "era": "v2",
+              "pushed_at": "2026-12-15T12:33:10Z",
+              "evidence": [
+                "+topic:herdr-app",
                 "+topic:herdr-mod",
                 "+tree:app_mod_files",
                 "+text:herdr_app"

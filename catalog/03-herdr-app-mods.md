@@ -33,7 +33,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app machine vitals and resource monitors (18)](#herdr-app-machine-vitals-and-resource-monitors)
 - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
 - [Herdr app chat views for agent terminals (16)](#herdr-app-chat-views-for-agent-terminals)
-- [Herdr app prompt history, turn summaries and agent timelines (12)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
+- [Herdr app prompt history, turn summaries and agent timelines (13)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
 - [Herdr app Git sidebar for staging, stashing and branch switching (32)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
 - [Herdr app branch-graph overlays with merge and rebase actions (9)](#herdr-app-branch-graph-overlays-with-merge-and-rebase-actions)
 - [Herdr app code-review panes with inline comments and threads (33)](#herdr-app-code-review-panes-with-inline-comments-and-threads)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1001,7 +1001,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app prompt history, turn summaries and agent timelines
 
-*12 projects. Panels and overlays that map agent plans, jump to sent prompts, format conversation logs, or replay past runs.*
+*13 projects. Panels and overlays that map agent plans, jump to sent prompts, format conversation logs, or replay past runs.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1017,6 +1017,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**AlanWanco/herdr-app-mod-quests**](https://github.com/AlanWanco/herdr-app-mod-quests) | 0 | Shows short summaries of finished agent turns as a board in the Herdr app, covering what was asked, what was done and what still needs your confirmation. Pairs an omp extension that writes the summaries with the mod that displays them. |
 | [**speardragon/herdr-app-agent-dash**](https://github.com/speardragon/herdr-app-agent-dash) | 0 | Opens a control room in the Herdr app that reads Claude Code and Codex transcripts and shows each tool call, diff, link, and sub-agent in its own view. Renders Jira, Notion, and Slack MCP results like the original pages; the interface text is Korean. |
 | [**The-Pixel-Boys/kya-herdr-mod**](https://github.com/The-Pixel-Boys/kya-herdr-mod) | 0 | Shows what Shield KYA recorded for your coding agents beside the Herdr app terminals: each tool call with its verdict, grouped by space. Read-only, with a toast when KYA denies a call. |
+| [**IvanLutsenko/herdr-prompt-nav**](https://github.com/IvanLutsenko/herdr-prompt-nav) | 0 | Lists the prompts you sent in a Claude Code or Codex terminal in a Herdr app dialog and scrolls the terminal back to the one you pick. Pages fullscreen agents until the prompt is on screen and reads session logs on other machines too. |
 
 ### Herdr app Git sidebar for staging, stashing and branch switching
 

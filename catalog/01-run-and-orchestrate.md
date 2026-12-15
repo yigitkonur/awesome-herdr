@@ -11,7 +11,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
 - [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
 - [Fleet monitoring dashboards and human-decision queues (4)](#fleet-monitoring-dashboards-and-human-decision-queues)
-- [Task pipelines, code review and approval gates (10)](#task-pipelines-code-review-and-approval-gates)
+- [Task pipelines, code review and approval gates (11)](#task-pipelines-code-review-and-approval-gates)
 - [Issue, PR and tracker-driven agent launchers (6)](#issue-pr-and-tracker-driven-agent-launchers)
 - [Kanban and shared task boards for agents (4)](#kanban-and-shared-task-boards-for-agents)
 - [Scheduled routines, prompt queues and event triggers (10)](#scheduled-routines-prompt-queues-and-event-triggers)
@@ -22,7 +22,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ## 1. Run and orchestrate agents
 
-*115 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*116 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr projects and skill
 
@@ -165,7 +165,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Task pipelines, code review and approval gates
 
-*10 projects. Run structured coding pipelines, cross-model reviews, and approval gates that guide tasks from spec to pull request.*
+*11 projects. Run structured coding pipelines, cross-model reviews, and approval gates that guide tasks from spec to pull request.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -174,6 +174,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**captjt/rex-reviewer**](https://github.com/captjt/rex-reviewer) | 11 | Runs parallel blind Codex and Claude Code PR reviews in worktrees on herdr-core or Rex, plus a checker agent and macOS menu bar queue. |
 | [**robi42/factory**](https://github.com/robi42/factory) | 4 | Pairs Claude Code planning and building with Codex in Herdr TUI panes, enforcing dual approval, Beads tasks, and test and branch guardrails. |
 | [**DanielFGray/foreman**](https://github.com/DanielFGray/foreman) | 2 | Routes backlog tasks through user-drawn block pipelines with on/ask/off gates, model-ladder Reviewer escalation, and a Herdr app pane. |
+| [**wangsoft/drover**](https://github.com/wangsoft/drover) | 1 | Routes a coding task by difficulty to builder agents in their own Git worktrees through herdr-core (hc), then has reviewers from a different model family check the diff until every finding is fixed. Works with Claude Code, Codex, Pi, Gemini, OpenCode and others, with best-of-N tries, model councils, and an auto mode with a budget and model escalation. |
 | [**schemaitat/herdr-aven-plugin**](https://github.com/schemaitat/herdr-aven-plugin) | 1 | Dispatches Aven tasks to OpenCode agents in Git worktrees through herdr-core and supervises them from your terminal. Adds optional Herdr app mods with a task panel and a kanban board. |
 | [**Gn0m0-dei/the-forgerdr**](https://github.com/Gn0m0-dei/the-forgerdr) | 1 | Provides a Claude Code workflow plugin and Herdr app layout, theme, and mod for spec-to-plan-to-build development across isolated git worktrees and Herdr tabs. Coordinates design approvals, PR reviews, memory via engram, and persistent terminal sessions through herdr-core (hc). |
 | [**amoniacou/agent-skills**](https://github.com/amoniacou/agent-skills) | 0 | Provides a Claude Code and Codex plugin whose /amoniac:review workflow runs multi-round diff and plan debates between Claude and Codex in herdr-core panes. Also includes session-spawning, planning, and Go or Helm skills alongside PreToolUse guard hooks. |

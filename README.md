@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -73,7 +73,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## Contents
 
-1. [Run and orchestrate agents (115)](#1-run-and-orchestrate-agents)
+1. [Run and orchestrate agents (116)](#1-run-and-orchestrate-agents)
    - [Official Herdr projects and skill (3)](#official-herdr-projects-and-skill)
    - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
    - [Orchestration skills for lead agents (16)](#orchestration-skills-for-lead-agents)
@@ -83,7 +83,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
    - [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
    - [Fleet monitoring dashboards and human-decision queues (4)](#fleet-monitoring-dashboards-and-human-decision-queues)
-   - [Task pipelines, code review and approval gates (10)](#task-pipelines-code-review-and-approval-gates)
+   - [Task pipelines, code review and approval gates (11)](#task-pipelines-code-review-and-approval-gates)
    - [Issue, PR and tracker-driven agent launchers (6)](#issue-pr-and-tracker-driven-agent-launchers)
    - [Kanban and shared task boards for agents (4)](#kanban-and-shared-task-boards-for-agents)
    - [Scheduled routines, prompt queues and event triggers (10)](#scheduled-routines-prompt-queues-and-event-triggers)
@@ -222,7 +222,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 1. Run and orchestrate agents
 
-*115 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
+*116 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
 
 **Top 16 in this domain**:
 
@@ -367,7 +367,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Task pipelines, code review and approval gates
 
-*10 projects. Run structured coding pipelines, cross-model reviews, and approval gates that guide tasks from spec to pull request.*
+*11 projects. Run structured coding pipelines, cross-model reviews, and approval gates that guide tasks from spec to pull request.*
 
 | Project | Stars | What it does | Pipeline Phases | Approval Gates | Specs & Artifacts |
 |---|--:|---|---|---|---|
@@ -377,7 +377,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**robi42/factory**](https://github.com/robi42/factory) | 4 | Pairs Claude Code planning and building with Codex in Herdr TUI panes, enforcing dual approval, Beads tasks, and test and branch guardrails. | 5 phases (plan→…→merge) | Dual review, tests, human | Beads (bd), guardrails.txt |
 | [**DanielFGray/foreman**](https://github.com/DanielFGray/foreman) | 2 | Routes backlog tasks through user-drawn block pipelines with on/ask/off gates, model-ladder Reviewer escalation, and a Herdr app pane. | 5 phases (queue→…→land) | on/ask/off at 4 stages | Blocks, tasks / GitHub |
 
-**[All 10 projects →](catalog/01-run-and-orchestrate.md#task-pipelines-code-review-and-approval-gates)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=task-pipelines-code-review-and-approval-gates)
+**[All 11 projects →](catalog/01-run-and-orchestrate.md#task-pipelines-code-review-and-approval-gates)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=task-pipelines-code-review-and-approval-gates)
 
 ### Issue, PR and tracker-driven agent launchers
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -26894,7 +26894,7 @@
       "title": "Worktrees, sessions, editors and terminal",
       "file": "catalog/05-worktrees-sessions-and-editors.md",
       "blurb": "Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app",
-      "count": 88,
+      "count": 89,
       "subcategories": [
         {
           "title": "Neovim, Vim and terminal-editor setups",
@@ -27237,7 +27237,7 @@
           "title": "Workspace restore, agent resume and session forks",
           "slug": "workspace-restore-agent-resume-and-session-forks",
           "blurb": "Save and restore Herdr workspaces, hibernate idle agents, and auto-resume coding sessions across restarts",
-          "count": 14,
+          "count": 15,
           "projects": [
             {
               "label": "pattont/RexAgentRestore",
@@ -27452,6 +27452,25 @@
                 "+text:hc_cmd",
                 "+text:herdr_app",
                 "-text:herdr_tui_cmd"
+              ]
+            },
+            {
+              "label": "hgrd-sh/hgrd",
+              "url": "https://github.com/hgrd-sh/hgrd",
+              "stars": 0,
+              "description": "Groups Claude Code agents into named 2\u00d72 grids in Herdr TUI and the Herdr app, and moves a grid between them with each conversation resumed. Closes a grid to free memory and reopens it where each agent left off, from one keyboard menu in both.",
+              "era": "both",
+              "pushed_at": "2026-12-16T22:28:13Z",
+              "evidence": [
+                "+topic:herdr-mod",
+                "+tree:app_mod_files",
+                "+text:hc_cmd",
+                "+text:herdr_core",
+                "+text:hc_env",
+                "-tree:herdr-plugin.toml",
+                "-text:herdr_sock_cfg",
+                "-text:herdr_tui_cmd",
+                "-topic:herdr-plugin"
               ]
             }
           ]

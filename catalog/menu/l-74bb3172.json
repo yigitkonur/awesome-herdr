@@ -4,7 +4,7 @@
 "domain":5,
 "title":"Workspace restore, agent resume and session forks",
 "blurb":"Save and restore Herdr workspaces, hibernate idle agents, and auto-resume coding sessions across restarts",
-"projects":14,
+"projects":15,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/05-worktrees-sessions-and-editors.md#workspace-restore-agent-resume-and-session-forks",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=workspace-restore-agent-resume-and-session-forks",
 "items":[

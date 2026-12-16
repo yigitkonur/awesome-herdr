@@ -5,7 +5,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 - [Neovim, Vim and terminal-editor setups (6)](#neovim-vim-and-terminal-editor-setups)
 - [VS Code, Emacs, Obsidian and prompt-editor bridges (5)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
 - [Workspace pickers, launchers and session managers (10)](#workspace-pickers-launchers-and-session-managers)
-- [Workspace restore, agent resume and session forks (14)](#workspace-restore-agent-resume-and-session-forks)
+- [Workspace restore, agent resume and session forks (15)](#workspace-restore-agent-resume-and-session-forks)
 - [Multi-plugin bundles, icons and themes (4)](#multi-plugin-bundles-icons-and-themes)
 - [Git worktree and multi-repo workspace tools (5)](#git-worktree-and-multi-repo-workspace-tools)
 - [Live diff reviewers and turn checkpoints (4)](#live-diff-reviewers-and-turn-checkpoints)
@@ -20,7 +20,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
+*89 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
 
 ### Neovim, Vim and terminal-editor setups
 
@@ -66,7 +66,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ### Workspace restore, agent resume and session forks
 
-*14 projects. Save and restore Herdr workspaces, hibernate idle agents, and auto-resume coding sessions across restarts.*
+*15 projects. Save and restore Herdr workspaces, hibernate idle agents, and auto-resume coding sessions across restarts.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -84,6 +84,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 | [**CamiloClaure/herdr-resume**](https://github.com/CamiloClaure/herdr-resume) | 0 | Records Claude Code session IDs, working directories, and hc terminal creation timestamps through hooks on Windows and resumes them automatically in PowerShell after a reboot. Verifies that the shell's parent process is herdr-core and matches the saved terminal timestamp before running claude --resume. |
 | [**fahrizkyputra/herdr-tui-to-desktop**](https://github.com/fahrizkyputra/herdr-tui-to-desktop) | 0 | Migrates Herdr TUI workspaces, tabs, split panes, and Pi conversations into the Herdr desktop app through a Pi skill. Dry-runs layout discovery, recreates spaces and split grids, quits active Pi panes safely, and resumes each session in its new desktop tab. |
 | [**izerozlu/herdr-fork-claude**](https://github.com/izerozlu/herdr-fork-claude) | 0 | Adds a /fork hook and herdr-fork command for Claude Code that opens forked sessions in separate Herdr TUI or Herdr app panes, tabs, or spaces. Automatically closes a fork when its pane exits. |
+| [**hgrd-sh/hgrd**](https://github.com/hgrd-sh/hgrd) | 0 | Groups Claude Code agents into named 2×2 grids in Herdr TUI and the Herdr app, and moves a grid between them with each conversation resumed. Closes a grid to free memory and reopens it where each agent left off, from one keyboard menu in both. |
 
 ### Multi-plugin bundles, icons and themes
 

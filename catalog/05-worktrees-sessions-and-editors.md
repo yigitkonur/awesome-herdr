@@ -10,7 +10,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 - [Git worktree and multi-repo workspace tools (5)](#git-worktree-and-multi-repo-workspace-tools)
 - [Live diff reviewers and turn checkpoints (4)](#live-diff-reviewers-and-turn-checkpoints)
 - [Git status, pull request and issue panels (7)](#git-status-pull-request-and-issue-panels)
-- [File managers, link openers and in-pane previews (7)](#file-managers-link-openers-and-in-pane-previews)
+- [File managers, link openers and in-pane previews (8)](#file-managers-link-openers-and-in-pane-previews)
 - [Pane navigation, tiled overviews and keybinding helpers (4)](#pane-navigation-tiled-overviews-and-keybinding-helpers)
 - [Sidebar agent grouping, attention and approval overlays (9)](#sidebar-agent-grouping-attention-and-approval-overlays)
 - [Automatic tab and workspace namers (6)](#automatic-tab-and-workspace-namers)
@@ -20,7 +20,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
+*89 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
 
 ### Neovim, Vim and terminal-editor setups
 
@@ -135,10 +135,11 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ### File managers, link openers and in-pane previews
 
-*7 projects. Extract paths and links from panes or transcripts, embed split-pane browsers, and preview diagrams or images.*
+*8 projects. Extract paths and links from panes or transcripts, embed split-pane browsers, and preview diagrams or images.*
 
 | Project | Stars | What it does |
 |---|--:|---|
+| [**qu8n/mddog**](https://github.com/qu8n/mddog) | 378 | Renders Markdown as a GitHub-style page in a Herdr app pane, with real fonts, images, Mermaid diagrams, math, and live reload. Runs on macOS and Linux, including in a space on a remote machine. |
 | [**iurysza/termscope**](https://github.com/iurysza/termscope) | 71 | Scans Herdr, tmux, or Rex viewports for disk-verified file:line paths and URLs, picking targets in a Television popup to open in a side split. |
 | [**MattJColes/herdr-web-browser**](https://github.com/MattJColes/herdr-web-browser) | 50 | Embeds a Rust Chrome split for Claude Code, Codex, OpenCode, or Pi, intercepting local/LAN links and exposing console, network, and screenshots. |
 | [**wraithyy/herdr-openr**](https://github.com/wraithyy/herdr-openr) | 8 | Pulls paths and URLs from panes or Claude Code JSONL transcripts into an fzf popup or herdr-app mod to open in browsers, editors, or Finder. |

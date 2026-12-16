@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -177,11 +177,11 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Chat bots, messaging bridges and webhook alerts (9)](#chat-bots-messaging-bridges-and-webhook-alerts)
    - [Voice control, dictation and audio alerts (5)](#voice-control-dictation-and-audio-alerts)
    - [Remote access and SSH helpers (4)](#remote-access-and-ssh-helpers)
-5. [Worktrees, sessions, editors and terminal (88)](#5-worktrees-sessions-editors-and-terminal)
+5. [Worktrees, sessions, editors and terminal (89)](#5-worktrees-sessions-editors-and-terminal)
    - [Neovim, Vim and terminal-editor setups (6)](#neovim-vim-and-terminal-editor-setups)
    - [VS Code, Emacs, Obsidian and prompt-editor bridges (5)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
    - [Workspace pickers, launchers and session managers (10)](#workspace-pickers-launchers-and-session-managers)
-   - [Workspace restore, agent resume and session forks (14)](#workspace-restore-agent-resume-and-session-forks)
+   - [Workspace restore, agent resume and session forks (15)](#workspace-restore-agent-resume-and-session-forks)
    - [Multi-plugin bundles, icons and themes (4)](#multi-plugin-bundles-icons-and-themes)
    - [Git worktree and multi-repo workspace tools (5)](#git-worktree-and-multi-repo-workspace-tools)
    - [Live diff reviewers and turn checkpoints (4)](#live-diff-reviewers-and-turn-checkpoints)
@@ -1869,7 +1869,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
+*89 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
 
 **Top 14 in this domain**:
 
@@ -1931,7 +1931,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Workspace restore, agent resume and session forks
 
-*14 projects. Save and restore Herdr workspaces, hibernate idle agents, and auto-resume coding sessions across restarts.*
+*15 projects. Save and restore Herdr workspaces, hibernate idle agents, and auto-resume coding sessions across restarts.*
 
 | Project | Stars | What it does | Agents | Triggers | State Preserved |
 |---|--:|---|---|---|---|
@@ -1942,7 +1942,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**hmu332233/herdr-agent-restart**](https://github.com/hmu332233/herdr-agent-restart) | 3 | Restarts idle Claude, Codex, Grok, or Agy agents in-pane via JS TUI plugin (prefix+r) or app mod to fix broken layouts or stuck updates. | Claude, Codex, Grok, Agy | Manual (prefix+r, app mod) | History, Cwd (same pane) |
 | [**emiwltz/pi-personal**](https://github.com/emiwltz/pi-personal) | 3 | Runs a persistent TypeScript Pi daemon in Herdr Core that restarts on crashes or reboots, with a pp menu, Telegram, and Claude/Codex helpers. | Pi (spawns Claude, Codex) | Auto (crash/reboot), pp | History, Memory, Active work |
 
-**[All 14 projects →](catalog/05-worktrees-sessions-and-editors.md#workspace-restore-agent-resume-and-session-forks)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=workspace-restore-agent-resume-and-session-forks)
+**[All 15 projects →](catalog/05-worktrees-sessions-and-editors.md#workspace-restore-agent-resume-and-session-forks)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=workspace-restore-agent-resume-and-session-forks)
 
 ### Multi-plugin bundles, icons and themes
 

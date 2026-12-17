@@ -1264,6 +1264,7 @@ mikedepo/herdr-agents-drag-n-drop		03-herdr-app-mods.md	Herdr app live diagrams 
 ausema/herdr-agents-subagents		03-herdr-app-mods.md	Herdr app live diagrams of agents and their helpers	v2	content	2026-11-27T10:56:58Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
 iurysza/herdr-chats		03-herdr-app-mods.md	Herdr app live diagrams of agents and their helpers	v2	content	2026-11-30T12:56:16Z	false	+text:hc_cmd,+text:herdr_app
 klinter007/herdr-agent-map		03-herdr-app-mods.md	Herdr app live diagrams of agents and their helpers	v2	content	2026-11-21T21:06:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_core,+text:herdr_app
+lunaticscode/agent-prism		03-herdr-app-mods.md	Herdr app live diagrams of agents and their helpers	v2	content	2026-12-17T13:06:49Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 chmarax/herdr-chat		03-herdr-app-mods.md	Herdr app chat views for agent terminals	v2	content	2026-12-01T10:10:57Z	false	+topic:herdr-mod,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 naruse/herdr-chat		03-herdr-app-mods.md	Herdr app chat views for agent terminals	v2	content	2026-11-11T03:07:55Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 aipixz/herdr-chat-plus		03-herdr-app-mods.md	Herdr app chat views for agent terminals	v2	content	2026-11-20T03:55:00Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app

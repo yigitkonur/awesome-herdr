@@ -31,7 +31,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app multi-account switchers and profile launchers (9)](#herdr-app-multi-account-switchers-and-profile-launchers)
 - [Herdr app token, cost and context usage dashboards (28)](#herdr-app-token-cost-and-context-usage-dashboards)
 - [Herdr app machine vitals and resource monitors (18)](#herdr-app-machine-vitals-and-resource-monitors)
-- [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
+- [Herdr app live diagrams of agents and their helpers (18)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
 - [Herdr app chat views for agent terminals (16)](#herdr-app-chat-views-for-agent-terminals)
 - [Herdr app prompt history, turn summaries and agent timelines (12)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
 - [Herdr app Git sidebar for staging, stashing and branch switching (32)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -954,7 +954,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app live diagrams of agents and their helpers
 
-*17 projects. Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists.*
+*18 projects. Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -975,6 +975,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**ausema/herdr-agents-subagents**](https://github.com/ausema/herdr-agents-subagents) | 0 | Replaces the Herdr app Agents sidebar to nest running Claude Code sub-agents as a live tree under each parent session, showing each sub-agent's description, model, and active spinner. Uses process metadata and an optional SessionStart hook that labels terminals via herdr-core. |
 | [**iurysza/herdr-chats**](https://github.com/iurysza/herdr-chats) | 0 | Captures hc send and hc put traffic through a transparent hc PATH shim and renders live 1:1 agent message threads in a Herdr app panel or overlay window. Tracks attachments and unread state and jumps straight to either peer terminal. |
 | [**klinter007/herdr-agent-map**](https://github.com/klinter007/herdr-agent-map) | 0 | Displays agents in the active Herdr app space on a live radial map with tool-colored pulses, call-history beads, and nested background subagents and shells. Reads local Claude Code, Codex, and Kimi Code transcripts via Python and jumps to an agent on click. |
+| [**lunaticscode/agent-prism**](https://github.com/lunaticscode/agent-prism) | 0 | Shows the team agents and Claude Code subagents of a split task as a status tree or boxes in a Herdr app panel. Includes a Claude Code skill that plans the split, asks for approval, and starts the agents. |
 
 ### Herdr app chat views for agent terminals
 

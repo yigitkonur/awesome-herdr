@@ -9,6 +9,6 @@
 {"id":"l-dfd4652c","title":"Herdr app status-column boards such as Needs you, Working and Done","blurb":"Herdr layouts and mods grouping agent cards in status columns like Needs you, Working, and Done, often across machines","projects":21},
 {"id":"l-c37571d5","title":"Herdr app multi-agent orchestration and supervisor panels","blurb":"Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr","projects":43},
 {"id":"l-4e7e9753","title":"Herdr app panels for external agent supervisors","blurb":"Sidebars, task boards, and dashboards connecting the Herdr app to standalone external agent supervisors","projects":8},
-{"id":"l-692f0821","title":"Herdr app live diagrams of agents and their helpers","blurb":"Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists","projects":17}
+{"id":"l-692f0821","title":"Herdr app live diagrams of agents and their helpers","blurb":"Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists","projects":18}
 ]
 }

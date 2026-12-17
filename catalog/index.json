@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1245,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -17930,7 +17930,7 @@
           "title": "Herdr app live diagrams of agents and their helpers",
           "slug": "herdr-app-live-diagrams-of-agents-and-their-helpers",
           "blurb": "Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists",
-          "count": 17,
+          "count": 18,
           "projects": [
             {
               "label": "MarcozVD/herdr-agent-flow",
@@ -18162,6 +18162,21 @@
               "evidence": [
                 "+topic:herdr-mod",
                 "+tree:app_mod_files",
+                "+text:herdr_core",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "lunaticscode/agent-prism",
+              "url": "https://github.com/lunaticscode/agent-prism",
+              "stars": 0,
+              "description": "Shows the team agents and Claude Code subagents of a split task as a status tree or boxes in a Herdr app panel. Includes a Claude Code skill that plans the split, asks for approval, and starts the agents.",
+              "era": "v2",
+              "pushed_at": "2026-12-17T13:06:49Z",
+              "evidence": [
+                "+topic:herdr-mod",
+                "+tree:app_mod_files",
+                "+text:hc_cmd",
                 "+text:herdr_core",
                 "+text:herdr_app"
               ]

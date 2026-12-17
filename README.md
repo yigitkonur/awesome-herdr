@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -108,7 +108,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (5)](#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Herdr app mods and panels (1244)](#3-herdr-app-mods-and-panels)
+3. [Herdr app mods and panels (1245)](#3-herdr-app-mods-and-panels)
    - [Herdr app developer workbench suites with Git, PR and file panels (38)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
    - [Herdr app agent inbox, session, quota and workspace suites (29)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
    - [Herdr app small standalone mod packs without layouts (34)](#herdr-app-small-standalone-mod-packs-without-layouts)
@@ -138,7 +138,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app multi-account switchers and profile launchers (9)](#herdr-app-multi-account-switchers-and-profile-launchers)
    - [Herdr app token, cost and context usage dashboards (28)](#herdr-app-token-cost-and-context-usage-dashboards)
    - [Herdr app machine vitals and resource monitors (18)](#herdr-app-machine-vitals-and-resource-monitors)
-   - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
+   - [Herdr app live diagrams of agents and their helpers (18)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
    - [Herdr app chat views for agent terminals (16)](#herdr-app-chat-views-for-agent-terminals)
    - [Herdr app prompt history, turn summaries and agent timelines (12)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
    - [Herdr app Git sidebar for staging, stashing and branch switching (32)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
@@ -773,7 +773,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 3. Herdr app mods and panels
 
-*1244 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
+*1245 projects in 61 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1271,7 +1271,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app live diagrams of agents and their helpers
 
-*17 projects. Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists.*
+*18 projects. Herdr app panels, overlays, and sidebar views that show agents, subagents, and helpers as live trees, diagrams, or lists.*
 
 | Project | Stars | What it does | Diagram Type | Detection | Agents |
 |---|--:|---|---|---|---|
@@ -1282,7 +1282,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**sanshansss/herdr-routing-layout**](https://github.com/sanshansss/herdr-routing-layout) | 2 | Animates live Magpie agent-to-model JSONL streams and context-window breakdowns in a toggleable Routing panel while keeping Skillshare. | Routing flow + context view | Magpie routing JSONL logs | Magpie |
 | [**jenthous/herdr-app-agent-map**](https://github.com/jenthous/herdr-app-agent-map) | 1 | Launches a ⌘G multi-host board overlay mapping hc sessions to sub-agents with terminal previews, wait timers, and click/Enter focus jumps. | ⌘G multi-host board + tree | hc tree + hc parent links | Herdr agents & shells (hc) |
 
-**[All 17 projects →](catalog/03-herdr-app-mods.md#herdr-app-live-diagrams-of-agents-and-their-helpers)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-live-diagrams-of-agents-and-their-helpers)
+**[All 18 projects →](catalog/03-herdr-app-mods.md#herdr-app-live-diagrams-of-agents-and-their-helpers)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-live-diagrams-of-agents-and-their-helpers)
 
 ### Herdr app chat views for agent terminals
 

@@ -1247,6 +1247,7 @@ umupa/herdr-better-status		03-herdr-app-mods.md	Herdr app machine vitals and res
 mattrafuse/herdr-system-status		03-herdr-app-mods.md	Herdr app machine vitals and resource monitors	v2	content	2026-11-13T00:21:06Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 zrmnelson/herdr-system-stats		03-herdr-app-mods.md	Herdr app machine vitals and resource monitors	v2	content	2026-11-13T17:27:29Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 faintghost/herdr-system-stats		03-herdr-app-mods.md	Herdr app machine vitals and resource monitors	v2	content	2026-11-12T06:54:18Z	false	+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+elliot-karp/herdr-host-monitor		03-herdr-app-mods.md	Herdr app machine vitals and resource monitors	v2	content	2026-12-19T02:31:06Z	false	+topic:herdr-app,+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 marcozvd/herdr-agent-flow		03-herdr-app-mods.md	Herdr app live diagrams of agents and their helpers	v2	content	2026-11-20T06:50:15Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 leavemyyard/herdr-panorama		03-herdr-app-mods.md	Herdr app live diagrams of agents and their helpers	both	content	2026-11-12T07:49:03Z	false	+text:herdr_app,-tree:herdr-plugin.toml,-text:herdr_sock_cfg,-text:herdr_tui_cmd,-topic:herdr-plugin
 adamentwistle/herdr-herd		03-herdr-app-mods.md	Herdr app live diagrams of agents and their helpers	v2	content	2026-11-05T23:29:54Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app

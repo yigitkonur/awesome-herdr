@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1245,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -17674,7 +17674,7 @@
           "title": "Herdr app machine vitals and resource monitors",
           "slug": "herdr-app-machine-vitals-and-resource-monitors",
           "blurb": "Panels, status bars, and popups tracking CPU, memory, GPU, disk, and network load across local or remote machines",
-          "count": 18,
+          "count": 19,
           "projects": [
             {
               "label": "mrolafsson/herdr-vitals",
@@ -17919,6 +17919,21 @@
               "era": "v2",
               "pushed_at": "2026-11-12T06:54:18Z",
               "evidence": [
+                "+tree:app_mod_files",
+                "+text:hc_cmd",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "elliot-karp/herdr-host-monitor",
+              "url": "https://github.com/elliot-karp/herdr-host-monitor",
+              "stars": 0,
+              "description": "Monitors load, RAM, disk, CPU, and network across local and remote Linux or macOS hc machines from the Herdr app status bar with a hover-or-click popover, rolling 1h/6h/24h sparklines, and a pop-out floating window. Supports drag-and-drop host ordering, custom thresholds, border resizing, and an optional HTTP telemetry hub.",
+              "era": "v2",
+              "pushed_at": "2026-12-19T02:31:06Z",
+              "evidence": [
+                "+topic:herdr-app",
+                "+topic:herdr-mod",
                 "+tree:app_mod_files",
                 "+text:hc_cmd",
                 "+text:herdr_app"

@@ -11947,7 +11947,7 @@
               "label": "jwu/herdr-sidebar-mods",
               "url": "https://github.com/jwu/herdr-sidebar-mods",
               "stars": 2,
-              "description": "Replaces Spaces and Agents panels with sidebar-spaces and sidebar-agents mods adding draggable host bands, Git status, CPU/mem, and ports.",
+              "description": "Groups workspaces by machine and sorts agents by priority in the sidebar. A child agent waiting for your input can move its parent up the list.",
               "era": "v2",
               "pushed_at": "2026-12-01T02:12:42Z",
               "evidence": [

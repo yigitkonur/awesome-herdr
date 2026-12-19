@@ -30,7 +30,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app per-provider quota and rate-limit panels (35)](#herdr-app-per-provider-quota-and-rate-limit-panels)
 - [Herdr app multi-account switchers and profile launchers (9)](#herdr-app-multi-account-switchers-and-profile-launchers)
 - [Herdr app token, cost and context usage dashboards (28)](#herdr-app-token-cost-and-context-usage-dashboards)
-- [Herdr app machine vitals and resource monitors (18)](#herdr-app-machine-vitals-and-resource-monitors)
+- [Herdr app machine vitals and resource monitors (19)](#herdr-app-machine-vitals-and-resource-monitors)
 - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
 - [Herdr app chat views for agent terminals (16)](#herdr-app-chat-views-for-agent-terminals)
 - [Herdr app prompt history, turn summaries and agent timelines (12)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -929,7 +929,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app machine vitals and resource monitors
 
-*18 projects. Panels, status bars, and popups tracking CPU, memory, GPU, disk, and network load across local or remote machines.*
+*19 projects. Panels, status bars, and popups tracking CPU, memory, GPU, disk, and network load across local or remote machines.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -951,6 +951,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**mattrafuse/herdr-system-status**](https://github.com/mattrafuse/herdr-system-status) | 0 | Replaces the Herdr app workspace-status bar with live Linux CPU, RAM, GPU, and disk metrics alongside the active machine, branch, and agent counts. Highlights high-usage warnings in red and opens a five-minute CPU and GPU trend-line popup on click. |
 | [**zrmnelson/herdr-system-stats**](https://github.com/zrmnelson/herdr-system-stats) | 0 | Displays local Linux CPU, NVIDIA GPU load, VRAM, and RAM readings with native SVG icons in the Herdr app bottom status bar. Preserves standard machine, branch, agent, and command controls while turning metrics a warning color above 90% load. |
 | [**FaintGhost/herdr-system-stats**](https://github.com/FaintGhost/herdr-system-stats) | 0 | Displays host CPU, memory, and disk metrics in a Herdr app status bar pill and companion details panel across local and remote hc machines. Ported from the v1 system-stats plugin with POSIX and Windows samplers. |
+| [**elliot-karp/herdr-host-monitor**](https://github.com/elliot-karp/herdr-host-monitor) | 0 | Monitors load, RAM, disk, CPU, and network across local and remote Linux or macOS hc machines from the Herdr app status bar with a hover-or-click popover, rolling 1h/6h/24h sparklines, and a pop-out floating window. Supports drag-and-drop host ordering, custom thresholds, border resizing, and an optional HTTP telemetry hub. |
 
 ### Herdr app live diagrams of agents and their helpers
 

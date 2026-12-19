@@ -4,7 +4,7 @@
 "domain":3,
 "title":"Herdr app machine vitals and resource monitors",
 "blurb":"Panels, status bars, and popups tracking CPU, memory, GPU, disk, and network load across local or remote machines",
-"projects":18,
+"projects":19,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-machine-vitals-and-resource-monitors",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-machine-vitals-and-resource-monitors",
 "items":[

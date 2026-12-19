@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -9,7 +9,7 @@
       "title": "Run and orchestrate agents",
       "file": "catalog/01-run-and-orchestrate.md",
       "blurb": "Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents",
-      "count": 115,
+      "count": 116,
       "subcategories": [
         {
           "title": "Official Herdr projects and skill",
@@ -1132,7 +1132,7 @@
           "title": "Task pipelines, code review and approval gates",
           "slug": "task-pipelines-code-review-and-approval-gates",
           "blurb": "Run structured coding pipelines, cross-model reviews, and approval gates that guide tasks from spec to pull request",
-          "count": 10,
+          "count": 11,
           "projects": [
             {
               "label": "aimpact-inc/repo-harness",
@@ -1157,6 +1157,15 @@
                 "+text:herdr_core",
                 "-text:herdr_tui_cmd"
               ]
+            },
+            {
+              "label": "herdr-spec-kit",
+              "url": "https://skills.phelanenda.com",
+              "stars": 14,
+              "description": "Drives spec-to-plan-to-task workflows in Herdr Core (`hc`) with model-tiered workers, gated retries, and read-only triage before escalating. Packages 8 Agent Skills for Claude Code, Codex, Antigravity, Mistral Vibe, and DeepSeek with an optional Herdr app control room ([source](https://github.com/craicoverflow/herdr-spec-kit)).",
+              "era": "v2",
+              "pushed_at": "",
+              "evidence": []
             },
             {
               "label": "captjt/rex-reviewer",

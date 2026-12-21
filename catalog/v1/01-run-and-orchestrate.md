@@ -9,7 +9,7 @@ Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the o
 - [Fleet control planes and CLI harnesses (36)](#fleet-control-planes-and-cli-harnesses)
 - [Role-based agent teams with planners and reviewers (26)](#role-based-agent-teams-with-planners-and-reviewers)
 - [Agent team definitions and role profiles (9)](#agent-team-definitions-and-role-profiles)
-- [Swarm orchestrators for parallel agent waves (6)](#swarm-orchestrators-for-parallel-agent-waves)
+- [Swarm orchestrators for parallel agent waves (5)](#swarm-orchestrators-for-parallel-agent-waves)
 - [Live panes for native Claude Code, Codex and OpenCode subagents (8)](#live-panes-for-native-claude-code-codex-and-opencode-subagents)
 - [Task delegation to other coding agents (23)](#task-delegation-to-other-coding-agents)
 - [Task routers that pick the agent and model (7)](#task-routers-that-pick-the-agent-and-model)
@@ -59,7 +59,7 @@ Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the o
 
 ## 1. Run and orchestrate agents
 
-*531 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*530 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr v1 projects and skill
 
@@ -241,11 +241,10 @@ Herdr v1 (TUI) projects for domain 1, ordered by GitHub stars. They target the o
 
 ### Swarm orchestrators for parallel agent waves
 
-*6 projects. Swarm-style orchestrators that run many agents in parallel waves across Herdr panes, branches or worktrees.*
+*5 projects. Swarm-style orchestrators that run many agents in parallel waves across Herdr panes, branches or worktrees.*
 
 | Project | Stars | What it does |
 |---|--:|---|
-| [**vib-z/stampede**](https://github.com/vib-z/stampede) | 12 | Spins up a team of Claude Code, Codex, and Cursor agents run by one lead in Herdr panes or herdr-core terminals, started locally or from a Grok Bot chat over Tailscale. Sends each gate question back to whoever started the job, on macOS and Linux. |
 | [**jmcjm/Hivemind**](https://github.com/jmcjm/Hivemind) | 3 | Coordinates a swarm of Claude Code agents in Herdr terminal panels using file-based briefs and asynchronous mail. |
 | [**tuanhung303/herdr-swarm**](https://github.com/tuanhung303/herdr-swarm) | 1 | Runs agent waves in Herdr pane grids, routes messages through an optional mailbox, and collects results from multiple harnesses. |
 | [**bandoyer/swarm-forge-herdr**](https://github.com/bandoyer/swarm-forge-herdr) | 0 | Runs role-based agent swarms in separate Git worktrees with validated handoffs and optional human approval. |

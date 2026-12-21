@@ -1,7 +1,7 @@
 # Awesome Herdr v1 (Herdr TUI)
 
 > [!NOTE]
-> This archived index holds **2883 projects in 326 subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)** or search active v2 tools in the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)**.
+> This archived index holds **2882 projects in 326 subcategories** for **Herdr v1 (Herdr TUI `herdr` 0.9.x)** and its `herdr-plugin.toml` / Socket API ecosystem. Herdr v1 projects do not work with **Herdr v2** (`herdr-core` `hc` or the Herdr app), and this list is frozen. Back to the main **[Herdr v2 catalog](../../README.md)** or search active v2 tools in the **[Live Web Explorer](https://yigitkonur.github.io/awesome-herdr/)**.
 
 ## Official Herdr v1 Links
 
@@ -11,7 +11,7 @@
 
 ## Domains and Subcategories
 
-### 1. [Run and orchestrate agents (531)](01-run-and-orchestrate.md)
+### 1. [Run and orchestrate agents (530)](01-run-and-orchestrate.md)
 
 - [Official Herdr v1 projects and skill (2)](01-run-and-orchestrate.md#official-herdr-v1-projects-and-skill)
 - [Skills that teach agents to operate Herdr (6)](01-run-and-orchestrate.md#skills-that-teach-agents-to-operate-herdr)
@@ -20,7 +20,7 @@
 - [Fleet control planes and CLI harnesses (36)](01-run-and-orchestrate.md#fleet-control-planes-and-cli-harnesses)
 - [Role-based agent teams with planners and reviewers (26)](01-run-and-orchestrate.md#role-based-agent-teams-with-planners-and-reviewers)
 - [Agent team definitions and role profiles (9)](01-run-and-orchestrate.md#agent-team-definitions-and-role-profiles)
-- [Swarm orchestrators for parallel agent waves (6)](01-run-and-orchestrate.md#swarm-orchestrators-for-parallel-agent-waves)
+- [Swarm orchestrators for parallel agent waves (5)](01-run-and-orchestrate.md#swarm-orchestrators-for-parallel-agent-waves)
 - [Live panes for native Claude Code, Codex and OpenCode subagents (8)](01-run-and-orchestrate.md#live-panes-for-native-claude-code-codex-and-opencode-subagents)
 - [Task delegation to other coding agents (23)](01-run-and-orchestrate.md#task-delegation-to-other-coding-agents)
 - [Task routers that pick the agent and model (7)](01-run-and-orchestrate.md#task-routers-that-pick-the-agent-and-model)

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -9,7 +9,7 @@
       "title": "Run and orchestrate agents",
       "file": "catalog/01-run-and-orchestrate.md",
       "blurb": "Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents",
-      "count": 115,
+      "count": 116,
       "subcategories": [
         {
           "title": "Official Herdr projects and skill",
@@ -1059,7 +1059,7 @@
           "title": "Fleet monitoring dashboards and human-decision queues",
           "slug": "fleet-monitoring-dashboards-and-human-decision-queues",
           "blurb": "Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions",
-          "count": 4,
+          "count": 5,
           "projects": [
             {
               "label": "zyrre/corgi",
@@ -1124,6 +1124,19 @@
                 "-text:herdr_sock_cfg",
                 "-text:herdr_tui_cmd",
                 "-topic:herdr-plugin"
+              ]
+            },
+            {
+              "label": "vib-z/faceplate",
+              "url": "https://github.com/vib-z/faceplate",
+              "stars": 0,
+              "description": "Builds terminal dashboards from TOML, including a herdr.toml board that lists hc terminals by their reported status, puts blocked and failed ones in a waiting-on-you panel, and answers one with hc send after a y/N showing the exact command.",
+              "era": "v2",
+              "pushed_at": "2026-12-08T11:37:38Z",
+              "evidence": [
+                "+topic:herdr-core",
+                "+text:hc_cmd",
+                "+text:herdr_core"
               ]
             }
           ]

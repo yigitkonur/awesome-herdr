@@ -10,7 +10,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
 - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
 - [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
-- [Fleet monitoring dashboards and human-decision queues (4)](#fleet-monitoring-dashboards-and-human-decision-queues)
+- [Fleet monitoring dashboards and human-decision queues (5)](#fleet-monitoring-dashboards-and-human-decision-queues)
 - [Task pipelines, code review and approval gates (10)](#task-pipelines-code-review-and-approval-gates)
 - [Issue, PR and tracker-driven agent launchers (6)](#issue-pr-and-tracker-driven-agent-launchers)
 - [Kanban and shared task boards for agents (4)](#kanban-and-shared-task-boards-for-agents)
@@ -22,7 +22,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ## 1. Run and orchestrate agents
 
-*115 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*116 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr projects and skill
 
@@ -154,7 +154,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Fleet monitoring dashboards and human-decision queues
 
-*4 projects. Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions.*
+*5 projects. Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -162,6 +162,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 | [**orascope/herdr-tower**](https://github.com/orascope/herdr-tower) | 0 | Groups Claude Code, Codex, Gemini, and opencode sessions by machine, workspace, tab, and pane in Herdr TUI with a resizable output preview. |
 | [**timjonez/herd-orchestrator-cli**](https://github.com/timjonez/herd-orchestrator-cli) | 0 | Watches Herdr TUI and hc Claude Code sessions without an LLM, queues decisions in queue.json for ack/dismiss, and sends desktop or Herdr toasts. |
 | [**simlf/captain-cards**](https://github.com/simlf/captain-cards) | 0 | Splits long firstmate replies into answerable decision cards, TL;DR summaries, and user-run shell commands inside a Herdr TUI or Herdr app popup before sending consolidated answers back. Also includes an interactive Herdr shortcut cheat sheet and flashcard trainer. |
+| [**vib-z/faceplate**](https://github.com/vib-z/faceplate) | 0 | Builds terminal dashboards from TOML, including a herdr.toml board that lists hc terminals by their reported status, puts blocked and failed ones in a waiting-on-you panel, and answers one with hc send after a y/N showing the exact command. |
 
 ### Task pipelines, code review and approval gates
 

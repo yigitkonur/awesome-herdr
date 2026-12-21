@@ -1978,6 +1978,7 @@ ryg40/tenant-herdr		06-apps-and-installation.md	Herdr app forks and custom build
 minchenlee/flockbook		06-apps-and-installation.md	Desktop agent-team and chat apps	v2	content	2026-11-30T15:09:44Z	false	+topic:herdr-layout,+text:hc_cmd,+text:herdr_core,+text:herdr_app
 jjyr/canban		06-apps-and-installation.md	Desktop agent-team and chat apps	v2	content	2026-11-30T04:43:21Z	false	+text:hc_cmd,+text:herdr_core
 captjt/wheelhouse		06-apps-and-installation.md	Desktop agent-team and chat apps	v2	content	2026-12-01T14:58:32Z	false	+topic:herdr-app,+topic:herdr-core,+text:hc_cmd,+text:herdr_core
+donovan-ratefison/toko		06-apps-and-installation.md	Desktop agent-team and chat apps	v2	content	2026-12-06T17:02:59Z	false	+topic:hc,+topic:herdr-app,+topic:herdr-core,+tree:app_mod_files,+text:hc_cmd,+text:herdr_core
 adari-app/adari		06-apps-and-installation.md	Desktop agent-team and chat apps	both	content	2026-11-29T11:11:33Z	false	+text:herdr_core,-text:herdr_tui_cmd
 fermat0118/tact		06-apps-and-installation.md	Desktop agent-team and chat apps	v2	content	2026-11-21T12:24:24Z	false	+text:hc_cmd
 sheprd-labs/sheprd		06-apps-and-installation.md	Windows, Linux and cross-platform desktop clients	both	content	2026-12-01T19:42:38Z	false	+text:herdr_core,-text:herdr_tui_cmd

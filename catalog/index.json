@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1245,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -18584,7 +18584,7 @@
           "title": "Herdr app Git sidebar for staging, stashing and branch switching",
           "slug": "herdr-app-git-sidebar-for-staging-stashing-and-branch-switching",
           "blurb": "Sidebars and lazygit launchers for reviewing diffs, staging, committing, stashing, and switching branches in Herdr",
-          "count": 32,
+          "count": 33,
           "projects": [
             {
               "label": "XicuM/smart-git",
@@ -19018,6 +19018,20 @@
               "evidence": [
                 "+topic:herdr-mod",
                 "+tree:app_mod_files",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "sonirahul/herdr-git",
+              "url": "https://github.com/sonirahul/herdr-git",
+              "stars": 0,
+              "description": "Adds a Git panel to the Herdr app with a commit graph and refs sidebar, staging and commit, interactive rebase, and a file viewer with split diffs, blame and history. Sends code selected in a diff to a running agent with Ask AI.",
+              "era": "v2",
+              "pushed_at": "2026-12-06T15:20:56Z",
+              "evidence": [
+                "+topic:herdr-mod",
+                "+text:hc_cmd",
+                "+text:herdr_core",
                 "+text:herdr_app"
               ]
             }

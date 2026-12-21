@@ -34,7 +34,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app live diagrams of agents and their helpers (17)](#herdr-app-live-diagrams-of-agents-and-their-helpers)
 - [Herdr app chat views for agent terminals (16)](#herdr-app-chat-views-for-agent-terminals)
 - [Herdr app prompt history, turn summaries and agent timelines (12)](#herdr-app-prompt-history-turn-summaries-and-agent-timelines)
-- [Herdr app Git sidebar for staging, stashing and branch switching (32)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
+- [Herdr app Git sidebar for staging, stashing and branch switching (33)](#herdr-app-git-sidebar-for-staging-stashing-and-branch-switching)
 - [Herdr app branch-graph overlays with merge and rebase actions (9)](#herdr-app-branch-graph-overlays-with-merge-and-rebase-actions)
 - [Herdr app code-review panes with inline comments and threads (33)](#herdr-app-code-review-panes-with-inline-comments-and-threads)
 - [Herdr app Plannotator, Roborev and plan-review panes (7)](#herdr-app-plannotator-roborev-and-plan-review-panes)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1020,7 +1020,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app Git sidebar for staging, stashing and branch switching
 
-*32 projects. Sidebars and lazygit launchers for reviewing diffs, staging, committing, stashing, and switching branches in Herdr.*
+*33 projects. Sidebars and lazygit launchers for reviewing diffs, staging, committing, stashing, and switching branches in Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1056,6 +1056,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**lln556/herdr-git-history**](https://github.com/lln556/herdr-git-history) | 0 | Adds a native Git commit history and diff viewer panel to the Herdr app alongside Files and Changes or as a popup across local and remote SSH spaces. Supports switching between current-branch and all-branch scopes, live filtering, paged loading, and line-numbered commit diffs. |
 | [**ReidenXerx/herdr-git-panel**](https://github.com/ReidenXerx/herdr-git-panel) | 0 | Replaces the Herdr app Changes panel with a source-control sidebar featuring staged and unstaged lists, per-hunk staging and discarding, branch switching, fetch, pull, push, stashes, and commit history. Includes inline merge-conflict resolution and optional Claude-generated commit messages across local and remote machines. |
 | [**s16777216/herdr-git**](https://github.com/s16777216/herdr-git) | 0 | Replaces the Herdr app Changes sidebar with a Source Control panel for staging files and hunks, committing, stashing, syncing remotes, and inspecting a commit graph. Automatically lists nested Git repositories when opened in a multi-repo folder. |
+| [**sonirahul/herdr-git**](https://github.com/sonirahul/herdr-git) | 0 | Adds a Git panel to the Herdr app with a commit graph and refs sidebar, staging and commit, interactive rebase, and a file viewer with split diffs, blame and history. Sends code selected in a diff to a running agent with Ask AI. |
 
 ### Herdr app branch-graph overlays with merge and rebase actions
 

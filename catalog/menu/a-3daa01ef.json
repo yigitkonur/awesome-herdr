@@ -4,7 +4,7 @@
 "domain":4,
 "title":"Agent status, MCP and notifications",
 "lists":[
-{"id":"l-af54690b","title":"MCP and ACP bridges for AI clients","blurb":"Expose local or remote Herdr panes, workspaces, and coding agents to ChatGPT, Claude, Grok, and other MCP clients","projects":8},
+{"id":"l-af54690b","title":"MCP and ACP bridges for AI clients","blurb":"Expose local or remote Herdr panes, workspaces, and coding agents to ChatGPT, Claude, Grok, and other MCP clients","projects":7},
 {"id":"l-daabf7bc","title":"Bridges to other terminals and agent platforms","blurb":"Connect Herdr workspaces and herdr-core terminals to Tern, Rex, deco.chat, Mux-Swarm, and external agents","projects":14},
 {"id":"l-578a6916","title":"Agent status reporters and telemetry exporters","blurb":"Report coding-agent lifecycle states via OSC 7501, plugins, or hooks and export live session feeds","projects":22},
 {"id":"l-48bd0ae9","title":"Chat bots, messaging bridges and webhook alerts","blurb":"Push agent alerts to chat or webhook channels and relay two-way replies, approvals, and prompts back to Herdr","projects":9},

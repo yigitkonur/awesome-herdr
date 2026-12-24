@@ -4,7 +4,7 @@
 "domain":3,
 "title":"Herdr app multi-agent orchestration and supervisor panels",
 "blurb":"Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr",
-"projects":43,
+"projects":44,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-multi-agent-orchestration-and-supervisor-panels",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-multi-agent-orchestration-and-supervisor-panels",
 "items":[

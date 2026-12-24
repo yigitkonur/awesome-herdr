@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -8342,7 +8342,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 1244,
+      "count": 1245,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -10263,7 +10263,7 @@
           "title": "Herdr app multi-agent orchestration and supervisor panels",
           "slug": "herdr-app-multi-agent-orchestration-and-supervisor-panels",
           "blurb": "Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr",
-          "count": 43,
+          "count": 44,
           "projects": [
             {
               "label": "eliasstravik/shepherdr",
@@ -10515,6 +10515,22 @@
                 "+tree:layouts/*.json",
                 "+tree:app_mod_files",
                 "+text:hc_cmd",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "gorfian/herdr-space-wall",
+              "url": "https://github.com/gorfian/herdr-space-wall",
+              "stars": 0,
+              "description": "Turns the Herdr app into a resizable multi-space terminal grid (Ctrl+Shift+A in, Exit restores the starting layout) with 8 px magnetic window borders, 2D corner drag, floating + Space docking, Answer Lap triage, a Constellation starfield radar, and five companion art packs. Core mods/space-wall/ is pure JS with zero exec or network calls, while an opt-in examples/user-hub/ helper adds Ask Many broadcasting, side-by-side comparison, and Pass Work On handoffs over safe hc send/read.",
+              "era": "v2",
+              "pushed_at": "2026-12-24T10:06:31Z",
+              "evidence": [
+                "+topic:herdr-layout",
+                "+tree:layouts/*.json",
+                "+tree:app_mod_files",
+                "+text:hc_cmd",
+                "+text:hc_env",
                 "+text:herdr_app"
               ]
             },

@@ -879,7 +879,7 @@ boianmihailov/herdr-mod-spaces-powerusers		03-herdr-app-mods.md	Herdr app space 
 diepsang13z/herdr-grouped-spaces		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-11-16T07:25:57Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 dmitry-borodin/herdr-grouped-spaces		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-11-30T16:27:23Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 fabianmelendezb/herdr-cards		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-11-17T15:18:53Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
-nishanthshankar/herdr-spaces-fold		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-12-01T12:18:43Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
+nishanthshankar/herdr-pages		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-12-24T07:59:04Z	false	+topic:herdr-layout,+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 samarkundal/super-herdr		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-11-24T15:11:21Z	false	+topic:herdr-layout,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 apostylee/herdr-space-profiles		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-12-01T18:27:02Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:hc_cmd,+text:herdr_app
 bean90638/herdr-workshop		03-herdr-app-mods.md	Herdr app space folders, groups and tab groups	v2	content	2026-11-16T08:21:05Z	false	+topic:herdr-mod,+text:herdr_app
@@ -2064,6 +2064,7 @@ jaygz316/termix-plugin-herdr		06-apps-and-installation.md	Phone web dashboards a
 stefmvp/herdr-mobile		06-apps-and-installation.md	Phone web dashboards and chat apps	v2	content	2026-11-29T23:02:42Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app
 syxc/alma-herdr-web		06-apps-and-installation.md	Phone web dashboards and chat apps	both	content	2026-11-14T21:22:27Z	false	+text:hc_cmd,+text:herdr_core,-text:herdr_sock_cfg,-text:herdr_tui_env
 vespenelabs/herdr-pwa		06-apps-and-installation.md	Phone web dashboards and chat apps	v2	content	2026-11-10T19:26:58Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app
+nishanthshankar/herdr-pages-web		06-apps-and-installation.md	Phone web dashboards and chat apps	v2	content	2026-12-24T00:20:27Z	false	+text:hc_cmd,+text:herdr_app
 0cv/herdr-mobile-relay		06-apps-and-installation.md	Self-hosted web terminals and session sharing	both	content	2026-11-30T14:22:17Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app,-tree:herdr-plugin.toml,-text:herdr_tui_cmd,-text:herdr_tui_text,-topic:herdr-plugin
 lamngockhuong/termote		06-apps-and-installation.md	Self-hosted web terminals and session sharing	v2	content	2026-12-01T16:01:12Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app
 afloury/wherdr		06-apps-and-installation.md	Self-hosted web terminals and session sharing	both	content	2026-12-01T16:10:42Z	false	+text:hc_cmd,+text:hc_env,+text:herdr_core,+text:herdr_app,-tree:herdr-plugin.toml,-topic:herdr-plugin

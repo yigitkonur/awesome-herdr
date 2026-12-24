@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -12737,14 +12737,16 @@
               ]
             },
             {
-              "label": "NishanthShankar/herdr-spaces-fold",
-              "url": "https://github.com/NishanthShankar/herdr-spaces-fold",
+              "label": "NishanthShankar/herdr-pages",
+              "url": "https://github.com/NishanthShankar/herdr-pages",
               "stars": 0,
-              "description": "Replaces the Herdr app Spaces sidebar to fold repository worktrees into counts, group spaces into custom projects with icons, and revive crashed or rebooted agents with one click. Spaces with busy, blocked, or recently active agents stay visible when folded.",
+              "description": "Groups Herdr app spaces into projects, one sidebar page each, that you swipe between with two fingers or jump to with Cmd+K and a one-key switcher. Filters the Agents list to the page's bots, blinks a page's icon when a bot there needs you, and still folds worktrees and revives crashed agents.",
               "era": "v2",
-              "pushed_at": "2026-12-01T12:18:43Z",
+              "pushed_at": "2026-12-24T07:59:04Z",
               "evidence": [
+                "+topic:herdr-layout",
                 "+topic:herdr-mod",
+                "+tree:layouts/*.json",
                 "+tree:app_mod_files",
                 "+text:hc_cmd",
                 "+text:herdr_app"
@@ -28386,7 +28388,7 @@
       "title": "Apps, clients and installation",
       "file": "catalog/06-apps-and-installation.md",
       "blurb": "Desktop, mobile and web clients, companion apps and installers for herdr-core",
-      "count": 158,
+      "count": 159,
       "subcategories": [
         {
           "title": "Native macOS terminal clients",
@@ -29569,7 +29571,7 @@
           "title": "Phone web dashboards and chat apps",
           "slug": "phone-web-dashboards-and-chat-apps",
           "blurb": "Phone-friendly web dashboards, chat UIs, and control pads for monitoring Herdr agents and replying to prompts remotely",
-          "count": 17,
+          "count": 18,
           "projects": [
             {
               "label": "AltanS/collie",
@@ -29811,6 +29813,18 @@
               "evidence": [
                 "+text:hc_cmd",
                 "+text:herdr_core",
+                "+text:herdr_app"
+              ]
+            },
+            {
+              "label": "NishanthShankar/herdr-pages-web",
+              "url": "https://github.com/NishanthShankar/herdr-pages-web",
+              "stars": 0,
+              "description": "Serves Herdr Pages projects to a phone as a Home Screen web app from a small Bun server on your Mac, reachable only over Tailscale. Swipes between project pages, opens live xterm.js terminals with a reply bar and shortcut keys, and sends push notifications when a bot finishes or waits on you.",
+              "era": "v2",
+              "pushed_at": "2026-12-24T00:20:27Z",
+              "evidence": [
+                "+text:hc_cmd",
                 "+text:herdr_app"
               ]
             }

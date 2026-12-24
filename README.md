@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -191,7 +191,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Sidebar agent grouping, attention and approval overlays (9)](#sidebar-agent-grouping-attention-and-approval-overlays)
    - [Automatic tab and workspace namers (6)](#automatic-tab-and-workspace-namers)
    - [Quota, context and system resource monitors (7)](#quota-context-and-system-resource-monitors)
-6. [Apps, clients and installation (158)](#6-apps-clients-and-installation)
+6. [Apps, clients and installation (159)](#6-apps-clients-and-installation)
    - [Native macOS terminal clients (6)](#native-macos-terminal-clients)
    - [Herdr app forks and custom builds (5)](#herdr-app-forks-and-custom-builds)
    - [Desktop agent-team and chat apps (5)](#desktop-agent-team-and-chat-apps)
@@ -203,7 +203,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [macOS menu bar agent trackers (8)](#macos-menu-bar-agent-trackers)
    - [macOS notch panels and floating widgets (6)](#macos-notch-panels-and-floating-widgets)
    - [Web workbenches and agent boards (5)](#web-workbenches-and-agent-boards)
-   - [Phone web dashboards and chat apps (17)](#phone-web-dashboards-and-chat-apps)
+   - [Phone web dashboards and chat apps (18)](#phone-web-dashboards-and-chat-apps)
    - [Self-hosted web terminals and session sharing (6)](#self-hosted-web-terminals-and-session-sharing)
    - [Hardware controllers, wearables and desk displays (7)](#hardware-controllers-wearables-and-desk-displays)
    - [Desktop pets and game-world agent viewers (4)](#desktop-pets-and-game-world-agent-viewers)
@@ -2062,7 +2062,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 6. Apps, clients and installation
 
-*158 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
+*159 projects in 22 subcategories. Desktop, mobile and web clients, companion apps and installers for herdr-core.* Full list: [catalog/06-apps-and-installation.md](catalog/06-apps-and-installation.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=6).
 
 **Top 19 in this domain**:
 
@@ -2256,7 +2256,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Phone web dashboards and chat apps
 
-*17 projects. Phone-friendly web dashboards, chat UIs, and control pads for monitoring Herdr agents and replying to prompts remotely.*
+*18 projects. Phone-friendly web dashboards, chat UIs, and control pads for monitoring Herdr agents and replying to prompts remotely.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -2269,7 +2269,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**AnnasCookies/bordr**](https://github.com/AnnasCookies/bordr) | 5 | Renders 7 harnesses in a push PWA as split-pane terminals or chat with folded tool calls and VS Code highlighting, pinning blocked agents. | Chat + list + terminal mode | Tap, text, dictate, keys | Tailscale (multi-host SSH) |
 | [**sroberts/tally**](https://github.com/sroberts/tally) | 1 | Presents Herdr TUI and desktop agents as a home-screen control pad with lit approval keys for Claude Code from a background login service. | Control pad / tile grid | Approve, interrupt, dictate | Tailscale HTTPS, password/QR |
 
-**[All 17 projects →](catalog/06-apps-and-installation.md#phone-web-dashboards-and-chat-apps)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=phone-web-dashboards-and-chat-apps)
+**[All 18 projects →](catalog/06-apps-and-installation.md#phone-web-dashboards-and-chat-apps)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=phone-web-dashboards-and-chat-apps)
 
 ### Self-hosted web terminals and session sharing
 

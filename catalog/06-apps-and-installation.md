@@ -13,7 +13,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 - [macOS menu bar agent trackers (8)](#macos-menu-bar-agent-trackers)
 - [macOS notch panels and floating widgets (6)](#macos-notch-panels-and-floating-widgets)
 - [Web workbenches and agent boards (5)](#web-workbenches-and-agent-boards)
-- [Phone web dashboards and chat apps (17)](#phone-web-dashboards-and-chat-apps)
+- [Phone web dashboards and chat apps (18)](#phone-web-dashboards-and-chat-apps)
 - [Self-hosted web terminals and session sharing (6)](#self-hosted-web-terminals-and-session-sharing)
 - [Hardware controllers, wearables and desk displays (7)](#hardware-controllers-wearables-and-desk-displays)
 - [Desktop pets and game-world agent viewers (4)](#desktop-pets-and-game-world-agent-viewers)
@@ -29,7 +29,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 
 ## 6. Apps, clients and installation
 
-*158 projects. Desktop, mobile and web clients, companion apps and installers for herdr-core.*
+*159 projects. Desktop, mobile and web clients, companion apps and installers for herdr-core.*
 
 ### Native macOS terminal clients
 
@@ -215,7 +215,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 
 ### Phone web dashboards and chat apps
 
-*17 projects. Phone-friendly web dashboards, chat UIs, and control pads for monitoring Herdr agents and replying to prompts remotely.*
+*18 projects. Phone-friendly web dashboards, chat UIs, and control pads for monitoring Herdr agents and replying to prompts remotely.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -238,6 +238,7 @@ The full list for domain 6 of [Awesome Herdr](../README.md#6-apps-clients-and-in
 | [**StefMVP/herdr-mobile**](https://github.com/StefMVP/herdr-mobile) | 0 | Serves a Tailscale-only mobile web app for herdr-core (hc) and the Herdr app with a status-grouped agent inbox, live xterm.js terminals, and mobile input and dictation controls. Also browses HTML, Markdown, PDF, and image report folders and supports creating or closing spaces via herdr-app. |
 | [**syxc/alma-herdr-web**](https://github.com/syxc/alma-herdr-web) | 0 | Provides a mobile web terminal client for both herdr-core and Herdr TUI with status-grouped agent lists, live output, key controls, and phone-friendly wrapping modes. Connects directly to a local Node agent or over an end-to-end encrypted Alma relay via QR code. |
 | [**VespeneLabs/herdr-pwa**](https://github.com/VespeneLabs/herdr-pwa) | 0 | Streams live herdr-core (hc) agent status and terminal screens to an installable phone web app over LAN or Tailscale. Lets you read output, reply, tap prompt keys, stop agents, and receive Web Push notifications without cloud relays or accounts. |
+| [**NishanthShankar/herdr-pages-web**](https://github.com/NishanthShankar/herdr-pages-web) | 0 | Serves Herdr Pages projects to a phone as a Home Screen web app from a small Bun server on your Mac, reachable only over Tailscale. Swipes between project pages, opens live xterm.js terminals with a reply bar and shortcut keys, and sends push notifications when a bot finishes or waits on you. |
 
 ### Self-hosted web terminals and session sharing
 

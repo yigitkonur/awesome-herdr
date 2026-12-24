@@ -2,7 +2,7 @@
 "schema":1,
 "catalog":"Awesome Herdr",
 "scope":"Herdr v2: herdr-core (hc), the Herdr desktop app and the mobile apps",
-"projects":2123,
+"projects":2124,
 "lists":135,
 "links":{"download":"https://herdr.dev/download/","mobile":"https://herdr.dev/mobile/","explorer":"https://yigitkonur.github.io/awesome-herdr/","catalog":"https://github.com/yigitkonur/awesome-herdr","stacks":"https://github.com/yigitkonur/awesome-herdr/blob/main/docs/starter-stacks.md","v1":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/v1/README.md"},
 "prompts":{"app":"Read ~/.config/herdr-app/AGENTS.md, inspect {url}, and install it if safe.","hc":"Run hc --skill, inspect {url}, and set it up for this workspace."},
@@ -12,7 +12,7 @@
 {"n":3,"title":"Herdr app mods and panels","blurb":"Mods that add sidebars, panels, boards and tools to the Herdr desktop app","projects":1244,"lists":61,"app":true},
 {"n":4,"title":"Agent status, MCP and notifications","blurb":"Status reporters, MCP servers, chat bridges and alerts that connect agents to herdr-core","projects":62,"lists":6,"app":false},
 {"n":5,"title":"Worktrees, sessions, editors and terminal","blurb":"Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app","projects":88,"lists":13,"app":false},
-{"n":6,"title":"Apps, clients and installation","blurb":"Desktop, mobile and web clients, companion apps and installers for herdr-core","projects":158,"lists":22,"app":false}
+{"n":6,"title":"Apps, clients and installation","blurb":"Desktop, mobile and web clients, companion apps and installers for herdr-core","projects":159,"lists":22,"app":false}
 ],
 "areas":[
 {"id":"a-62367d23","domain":1,"title":"Official tools and skills that teach agents Herdr","blurb":"The official app, runtime and examples, plus skills that teach an agent the hc commands","projects":12},
@@ -42,7 +42,7 @@
 {"id":"a-f1421b0a","domain":5,"title":"Git, worktrees and review","blurb":"Worktree and multi-repo tools, live diff reviewers, Git status, pull request and issue panels","projects":16},
 {"id":"a-6f3b7c79","domain":5,"title":"Panes, sidebars and monitors","blurb":"Pane navigation and overviews, sidebar grouping and approval overlays, quota and resource monitors","projects":20},
 {"id":"a-f55d5719","domain":6,"title":"Desktop clients and apps","blurb":"Native macOS clients, Herdr app forks, team and chat apps, Windows and Linux clients, tray widgets","projects":31},
-{"id":"a-e430bade","domain":6,"title":"Phone and tablet clients","blurb":"iPhone, iPad and Android clients, cross-platform mobile apps and phone web dashboards","projects":50},
+{"id":"a-e430bade","domain":6,"title":"Phone and tablet clients","blurb":"iPhone, iPad and Android clients, cross-platform mobile apps and phone web dashboards","projects":51},
 {"id":"a-a4b536a5","domain":6,"title":"Menu bar, notch and desk widgets","blurb":"macOS menu bar trackers, notch panels, hardware controllers, wearables and desktop pets","projects":25},
 {"id":"a-b803a7dd","domain":6,"title":"Web workbenches and shared terminals","blurb":"Browser workbenches, agent boards, self-hosted web terminals and session sharing","projects":11},
 {"id":"a-05acceca","domain":6,"title":"Sandboxes, remote hosts and system setup","blurb":"Agent sandboxes and microVMs, keep-awake helpers, Nix modules and environment setups","projects":26},

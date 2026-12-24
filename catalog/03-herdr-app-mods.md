@@ -7,7 +7,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app small standalone mod packs without layouts (34)](#herdr-app-small-standalone-mod-packs-without-layouts)
 - [Herdr app Windows, WSL, remote and TUI-bridged mod suites (17)](#herdr-app-windows-wsl-remote-and-tui-bridged-mod-suites)
 - [Herdr app status-column boards such as Needs you, Working and Done (21)](#herdr-app-status-column-boards-such-as-needs-you-working-and-done)
-- [Herdr app multi-agent orchestration and supervisor panels (43)](#herdr-app-multi-agent-orchestration-and-supervisor-panels)
+- [Herdr app multi-agent orchestration and supervisor panels (44)](#herdr-app-multi-agent-orchestration-and-supervisor-panels)
 - [Herdr app panels for external agent supervisors (8)](#herdr-app-panels-for-external-agent-supervisors)
 - [Herdr app Spaces sidebars with worktrees, branches and agent status (33)](#herdr-app-spaces-sidebars-with-worktrees-branches-and-agent-status)
 - [Herdr app one-list sidebars merging Spaces, tabs and agents (28)](#herdr-app-one-list-sidebars-merging-spaces-tabs-and-agents)
@@ -68,7 +68,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*1244 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*1245 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -248,7 +248,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app multi-agent orchestration and supervisor panels
 
-*43 projects. Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr.*
+*44 projects. Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -270,6 +270,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**farukEncoded/herdr-ai-relay**](https://github.com/farukEncoded/herdr-ai-relay) | 1 | Coordinates Claude Code, Codex, Antigravity, and optional OpenCode across planner, executor, tester, and reviewer roles using a live Herdr app panel and shared .ai/ memory on Windows. Includes task queues, overnight branching mode, and automatic quota fallback. |
 | [**jvdp11/drover**](https://github.com/jvdp11/drover) | 1 | Orchestrates coding-agent missions across all hc-connected machines from a Herdr app layout, placing coordinators, workers, and cross-family reviewers by machine capacity and remaining subscription quota. Includes isolated per-task worktrees, stuck-task recovery, and a live pixel-art pasture panel. |
 | [**Lapis0875/herdr-lazuli**](https://github.com/Lapis0875/herdr-lazuli) | 1 | Adds the Lazuli Herdr app layout and light and dark themes with a stage-based agent board, GitHub inbox, to-do list, and scheduled routines. Includes a line-comment diff review panel, file tabs with Markdown, HTML, PDF, and image previews, a live subagent call tree, prompt queue, and session restore. |
+| [**gorfian/herdr-space-wall**](https://github.com/gorfian/herdr-space-wall) | 0 | Turns the Herdr app into a resizable multi-space terminal grid (Ctrl+Shift+A in, Exit restores the starting layout) with 8 px magnetic window borders, 2D corner drag, floating + Space docking, Answer Lap triage, a Constellation starfield radar, and five companion art packs. Core mods/space-wall/ is pure JS with zero exec or network calls, while an opt-in examples/user-hub/ helper adds Ask Many broadcasting, side-by-side comparison, and Pass Work On handoffs over safe hc send/read. |
 | [**tikhomirov/herdr-agent-ide**](https://github.com/tikhomirov/herdr-agent-ide) | 0 | Turns the Herdr app into an agent IDE with a per-project Coordinator that dispatches worker and reviewer agents, task and artifact panels, and Chat or Terminal views for Claude Code, Codex, and Pi. Also includes diffs, a file editor, remote SSH file editing, and a shared Chrome panel with element selection. |
 | [**michaelasper/themes · conductor**](https://github.com/michaelasper/themes/tree/main/conductor) | 0 | Turns the Herdr app window into a three-column manager view with your own terminal on the left, agents grouped by what they need in the middle, and a reader for the selected agent on the right. |
 | [**oguzhan-arslan/herdr-helm**](https://github.com/oguzhan-arslan/herdr-helm) | 0 | Sets up the Herdr app for running many agents on many tasks, where each task is a space with its own git worktree and branch per repository. |

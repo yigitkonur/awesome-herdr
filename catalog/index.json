@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -26894,7 +26894,7 @@
       "title": "Worktrees, sessions, editors and terminal",
       "file": "catalog/05-worktrees-sessions-and-editors.md",
       "blurb": "Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app",
-      "count": 88,
+      "count": 89,
       "subcategories": [
         {
           "title": "Neovim, Vim and terminal-editor setups",
@@ -27526,7 +27526,7 @@
           "title": "Git worktree and multi-repo workspace tools",
           "slug": "git-worktree-and-multi-repo-workspace-tools",
           "blurb": "Helpers that automate Git worktree setup, dependency prep, PR checkouts, and Herdr workspaces",
-          "count": 5,
+          "count": 6,
           "projects": [
             {
               "label": "kimsuhan/herdr-worktree-hook",
@@ -27611,6 +27611,15 @@
                 "-text:herdr_tui_cmd",
                 "-topic:herdr-plugin"
               ]
+            },
+            {
+              "label": "swarmcns/herdr-swarmcns",
+              "url": "https://github.com/swarmcns/herdr-swarmcns",
+              "stars": 0,
+              "description": "Pairs SwarmCNS Git-native worktree coordination with herdr-core (hc), the Herdr app, and Herdr TUI via shell actions and an agent skill. Adds owns_paths collision locks, disjoint localhost port ranges, read-only verifier worktrees, Best-of-N worktree racing, offline merge audits, and herdr-dagr DAG exports.",
+              "era": "v2",
+              "pushed_at": "",
+              "evidence": []
             }
           ]
         },

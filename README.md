@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -177,13 +177,13 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Chat bots, messaging bridges and webhook alerts (9)](#chat-bots-messaging-bridges-and-webhook-alerts)
    - [Voice control, dictation and audio alerts (5)](#voice-control-dictation-and-audio-alerts)
    - [Remote access and SSH helpers (4)](#remote-access-and-ssh-helpers)
-5. [Worktrees, sessions, editors and terminal (88)](#5-worktrees-sessions-editors-and-terminal)
+5. [Worktrees, sessions, editors and terminal (89)](#5-worktrees-sessions-editors-and-terminal)
    - [Neovim, Vim and terminal-editor setups (6)](#neovim-vim-and-terminal-editor-setups)
    - [VS Code, Emacs, Obsidian and prompt-editor bridges (5)](#vs-code-emacs-obsidian-and-prompt-editor-bridges)
    - [Workspace pickers, launchers and session managers (10)](#workspace-pickers-launchers-and-session-managers)
    - [Workspace restore, agent resume and session forks (14)](#workspace-restore-agent-resume-and-session-forks)
    - [Multi-plugin bundles, icons and themes (4)](#multi-plugin-bundles-icons-and-themes)
-   - [Git worktree and multi-repo workspace tools (5)](#git-worktree-and-multi-repo-workspace-tools)
+   - [Git worktree and multi-repo workspace tools (6)](#git-worktree-and-multi-repo-workspace-tools)
    - [Live diff reviewers and turn checkpoints (4)](#live-diff-reviewers-and-turn-checkpoints)
    - [Git status, pull request and issue panels (7)](#git-status-pull-request-and-issue-panels)
    - [File managers, link openers and in-pane previews (7)](#file-managers-link-openers-and-in-pane-previews)
@@ -1869,7 +1869,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
+*89 projects in 13 subcategories. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.* Full list: [catalog/05-worktrees-sessions-and-editors.md](catalog/05-worktrees-sessions-and-editors.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=5).
 
 **Top 14 in this domain**:
 
@@ -1958,15 +1958,16 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Git worktree and multi-repo workspace tools
 
-*5 projects. Helpers that automate Git worktree setup, dependency prep, PR checkouts, and Herdr workspaces.*
+*6 projects. Helpers that automate Git worktree setup, dependency prep, PR checkouts, and Herdr workspaces.*
 
 | Project | Stars | What it does | Auto-Setup | Herdr Workspace | Cleanup / Merge |
 |---|--:|---|---|---|---|
 | [**kimsuhan/herdr-worktree-hook**](https://github.com/kimsuhan/herdr-worktree-hook) | 3 | Registers a JS/Python3 git post-checkout hook (preserving Husky) to copy .env/.vscode/, run async setup commands, and add a Herdr app panel. | post-checkout: .env + cmds | No (companion app panel) | Hook uninstall only |
 | [**bfreed/herdr-corral**](https://github.com/bfreed/herdr-corral) | 1 | Provisions worktrees via Python with .env, CoW deps, 4100-4199 port leases, and 3 Herdr TUI tabs for Hermes, Claude Code, Codex, and OpenCode. | .env, CoW deps, start agent | Agent, shell & server tabs | hwt cleanup (merge check) |
 | [**cirdes/herdr-reviewq**](https://github.com/cirdes/herdr-reviewq) | 1 | Polls GitHub via gh every 60s (Rust/launchd) to create per-PR worktrees, run setup, and open a Herdr workspace and Portuguese review/CI panel. | 60s PR poll + setup cmds | Workspace + review/CI panel | Auto-removes (15m grace) |
+| [**steig/worktender**](https://github.com/steig/worktender) | 1 | Creates an isolated Git worktree and Herdr agent session for a GitHub issue. One command handles the branch, worktree, agent launch, and final cleanup. | — | — | — |
 
-**[All 5 projects →](catalog/05-worktrees-sessions-and-editors.md#git-worktree-and-multi-repo-workspace-tools)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=git-worktree-and-multi-repo-workspace-tools)
+**[All 6 projects →](catalog/05-worktrees-sessions-and-editors.md#git-worktree-and-multi-repo-workspace-tools)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=git-worktree-and-multi-repo-workspace-tools)
 
 ### Live diff reviewers and turn checkpoints
 

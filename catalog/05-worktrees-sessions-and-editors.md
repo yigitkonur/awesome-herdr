@@ -7,7 +7,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 - [Workspace pickers, launchers and session managers (10)](#workspace-pickers-launchers-and-session-managers)
 - [Workspace restore, agent resume and session forks (14)](#workspace-restore-agent-resume-and-session-forks)
 - [Multi-plugin bundles, icons and themes (4)](#multi-plugin-bundles-icons-and-themes)
-- [Git worktree and multi-repo workspace tools (5)](#git-worktree-and-multi-repo-workspace-tools)
+- [Git worktree and multi-repo workspace tools (6)](#git-worktree-and-multi-repo-workspace-tools)
 - [Live diff reviewers and turn checkpoints (4)](#live-diff-reviewers-and-turn-checkpoints)
 - [Git status, pull request and issue panels (7)](#git-status-pull-request-and-issue-panels)
 - [File managers, link openers and in-pane previews (7)](#file-managers-link-openers-and-in-pane-previews)
@@ -20,7 +20,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ## 5. Worktrees, sessions, editors and terminal
 
-*88 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
+*89 projects. Worktree, session, editor and terminal tools that work with herdr-core and the Herdr app.*
 
 ### Neovim, Vim and terminal-editor setups
 
@@ -98,7 +98,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 
 ### Git worktree and multi-repo workspace tools
 
-*5 projects. Helpers that automate Git worktree setup, dependency prep, PR checkouts, and Herdr workspaces.*
+*6 projects. Helpers that automate Git worktree setup, dependency prep, PR checkouts, and Herdr workspaces.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -107,6 +107,7 @@ The full list for domain 5 of [Awesome Herdr](../README.md#5-worktrees-sessions-
 | [**cirdes/herdr-reviewq**](https://github.com/cirdes/herdr-reviewq) | 1 | Polls GitHub via gh every 60s (Rust/launchd) to create per-PR worktrees, run setup, and open a Herdr workspace and Portuguese review/CI panel. |
 | [**steig/worktender**](https://github.com/steig/worktender) | 1 | Creates an isolated Git worktree and Herdr agent session for a GitHub issue. One command handles the branch, worktree, agent launch, and final cleanup. |
 | [**multiversectl/herdr-plugin**](https://github.com/multiversectl/herdr-plugin) | 1 | Connects `multiversectl` multi-repository universes to both the Herdr app (a Universes side panel with gem rings and service controls) and Herdr TUI (universe picker, status popup, and sidebar tokens). Opens each universe as a workspace and individual repositories as tabs. |
+| [**swarmcns/herdr-swarmcns**](https://github.com/swarmcns/herdr-swarmcns) | 0 | Pairs SwarmCNS Git-native worktree coordination with herdr-core (hc), the Herdr app, and Herdr TUI via shell actions and an agent skill. Adds owns_paths collision locks, disjoint localhost port ranges, read-only verifier worktrees, Best-of-N worktree racing, offline merge audits, and herdr-dagr DAG exports. |
 
 ### Live diff reviewers and turn checkpoints
 

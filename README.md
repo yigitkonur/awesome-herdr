@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -89,12 +89,12 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Scheduled routines, prompt queues and event triggers (10)](#scheduled-routines-prompt-queues-and-event-triggers)
    - [Pi subagents and Herdr control extensions (5)](#pi-subagents-and-herdr-control-extensions)
    - [Pi foremen and crews that coordinate workers (4)](#pi-foremen-and-crews-that-coordinate-workers)
-2. [Herdr app layouts and themes (456)](#2-herdr-app-layouts-and-themes)
+2. [Herdr app layouts and themes (457)](#2-herdr-app-layouts-and-themes)
    - [Herdr app multi-layout packs (18)](#herdr-app-multi-layout-packs)
    - [Herdr app compact sidebar and borderless window layouts (32)](#herdr-app-compact-sidebar-and-borderless-window-layouts)
    - [Herdr app layouts with built-in usage and system panels (14)](#herdr-app-layouts-with-built-in-usage-and-system-panels)
    - [Herdr app layouts that look like a code editor (22)](#herdr-app-layouts-that-look-like-a-code-editor)
-   - [Herdr app layouts with Files, Changes and Git panels (46)](#herdr-app-layouts-with-files-changes-and-git-panels)
+   - [Herdr app layouts with Files, Changes and Git panels (47)](#herdr-app-layouts-with-files-changes-and-git-panels)
    - [Herdr app dark and monochrome minimal layouts (16)](#herdr-app-dark-and-monochrome-minimal-layouts)
    - [Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula (35)](#herdr-app-layouts-in-named-color-palettes-such-as-catppuccin-nord-and-dracula)
    - [Herdr app glass, islands and floating-card layouts (29)](#herdr-app-glass-islands-and-floating-card-layouts)
@@ -446,7 +446,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 2. Herdr app layouts and themes
 
-*456 projects in 18 subcategories. Full-window layouts, scenes and color themes for the Herdr desktop app.* Full list: [catalog/02-herdr-app-layouts.md](catalog/02-herdr-app-layouts.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=2).
+*457 projects in 18 subcategories. Full-window layouts, scenes and color themes for the Herdr desktop app.* Full list: [catalog/02-herdr-app-layouts.md](catalog/02-herdr-app-layouts.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=2).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -540,7 +540,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app layouts with Files, Changes and Git panels
 
-*46 projects. Herdr app layouts pairing terminals with file trees, Git diff and staging panels, commit graphs, and PR views.*
+*47 projects. Herdr app layouts pairing terminals with file trees, Git diff and staging panels, commit graphs, and PR views.*
 
 | Project | Stars | What it does | Git, Diff & PR | File Explorer | Layout & Mods |
 |---|--:|---|---|---|---|
@@ -555,7 +555,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**jaskranx1/herdr-agent-lens**](https://github.com/jaskranx1/herdr-agent-lens) | 2 | Adds a 4-mode workspace (Build, Understand, Changes, Activity) with Claude/Codex inspection, split/unified diffs, commit graph, and GitHub PRs. | VS Code Git; diff/graph/PR | — | 4-mode; Agent Lens & themes |
 | [**johanvillalbab/sho-herdr-mode**](https://github.com/johanvillalbab/sho-herdr-mode) | 2 | Builds the Craft-themed main-craft 3-column layout and 8 mods with localhost/Lima CI monitors, Files, craft-issues, git-graph, notes, and plans. | git-graph, branch & issues | Herdr shipped files panel | main-craft 3-col; 8 mods |
 
-**[All 46 projects →](catalog/02-herdr-app-layouts.md#herdr-app-layouts-with-files-changes-and-git-panels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-layouts-with-files-changes-and-git-panels)
+**[All 47 projects →](catalog/02-herdr-app-layouts.md#herdr-app-layouts-with-files-changes-and-git-panels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-layouts-with-files-changes-and-git-panels)
 
 ### Herdr app dark and monochrome minimal layouts
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -1754,7 +1754,7 @@
       "title": "Herdr app layouts and themes",
       "file": "catalog/02-herdr-app-layouts.md",
       "blurb": "Full-window layouts, scenes and color themes for the Herdr desktop app",
-      "count": 456,
+      "count": 457,
       "subcategories": [
         {
           "title": "Herdr app multi-layout packs",
@@ -2991,7 +2991,7 @@
           "title": "Herdr app layouts with Files, Changes and Git panels",
           "slug": "herdr-app-layouts-with-files-changes-and-git-panels",
           "blurb": "Herdr app layouts pairing terminals with file trees, Git diff and staging panels, commit graphs, and PR views",
-          "count": 46,
+          "count": 47,
           "projects": [
             {
               "label": "munza/herdr-mods",
@@ -3640,6 +3640,15 @@
                 "+tree:app_mod_files",
                 "+text:herdr_app"
               ]
+            },
+            {
+              "label": "mdesantis1984/thiscloud-mod-herdr",
+              "url": "https://github.com/mdesantis1984/thiscloud-mod-herdr",
+              "stars": 0,
+              "description": "Adds the Thiscloud Herdr layout (3 mods, 9 live GPUI themes) with a searchable spaces and agents sidebar, multi-line composer with offline CPU voice dictation, live subagent and background-job panels, file tree, Git diff inspector, per-session MCP controls, and inline notes across Linux, Windows, and macOS.",
+              "era": "v2",
+              "pushed_at": "",
+              "evidence": []
             }
           ]
         },

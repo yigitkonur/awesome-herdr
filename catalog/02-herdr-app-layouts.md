@@ -6,7 +6,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 - [Herdr app compact sidebar and borderless window layouts (32)](#herdr-app-compact-sidebar-and-borderless-window-layouts)
 - [Herdr app layouts with built-in usage and system panels (14)](#herdr-app-layouts-with-built-in-usage-and-system-panels)
 - [Herdr app layouts that look like a code editor (22)](#herdr-app-layouts-that-look-like-a-code-editor)
-- [Herdr app layouts with Files, Changes and Git panels (46)](#herdr-app-layouts-with-files-changes-and-git-panels)
+- [Herdr app layouts with Files, Changes and Git panels (47)](#herdr-app-layouts-with-files-changes-and-git-panels)
 - [Herdr app dark and monochrome minimal layouts (16)](#herdr-app-dark-and-monochrome-minimal-layouts)
 - [Herdr app layouts in named color palettes such as Catppuccin, Nord and Dracula (35)](#herdr-app-layouts-in-named-color-palettes-such-as-catppuccin-nord-and-dracula)
 - [Herdr app glass, islands and floating-card layouts (29)](#herdr-app-glass-islands-and-floating-card-layouts)
@@ -25,7 +25,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 
 ## 2. Herdr app layouts and themes
 
-*456 projects. Full-window layouts, scenes and color themes for the Herdr desktop app.*
+*457 projects. Full-window layouts, scenes and color themes for the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -145,7 +145,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 
 ### Herdr app layouts with Files, Changes and Git panels
 
-*46 projects. Herdr app layouts pairing terminals with file trees, Git diff and staging panels, commit graphs, and PR views.*
+*47 projects. Herdr app layouts pairing terminals with file trees, Git diff and staging panels, commit graphs, and PR views.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -195,6 +195,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 | [**oselcukk/herdr-panels-plus**](https://github.com/oselcukk/herdr-panels-plus) | 0 | Extends the default Herdr app layout with sub-agent and one-shot CLI tracking for Claude Code, Codex, and Antigravity, plus Files and Changes panels that follow the repository the focused agent is editing. Also adds right-click file actions to send paths to the active agent, create or rename files, and move items to Trash across local and SSH machines. |
 | [**yakovlevfa/herdr-beacon**](https://github.com/yakovlevfa/herdr-beacon) | 0 | Adds the Beacon GUI-first Herdr app layout and ten companion mods with a workspace-and-agent tree, a bottom status bar, and a seven-page right inspector. Covers repository overview and Claude spend, file browsing, pull requests, direct hc agent chat, fleet and Hermes model launching, Git diffs, and Claude Code or Codex session history. |
 | [**ziyht/herdr-hanfang**](https://github.com/ziyht/herdr-hanfang) | 0 | Packages the Hanfang Simplified Chinese Herdr app workbench layout with a compact space-rail sidebar, tabbed Neovim editing, Git diff staging, pull requests, issues, file browsing, and click-to-open source links. Includes localized interface patches, a Catppuccin Mocha theme, and an optional Hermes Agent status bridge. |
+| [**mdesantis1984/thiscloud-mod-herdr**](https://github.com/mdesantis1984/thiscloud-mod-herdr) | 0 | Adds the Thiscloud Herdr layout (3 mods, 9 live GPUI themes) with a searchable spaces and agents sidebar, multi-line composer with offline CPU voice dictation, live subagent and background-job panels, file tree, Git diff inspector, per-session MCP controls, and inline notes across Linux, Windows, and macOS. |
 
 ### Herdr app dark and monochrome minimal layouts
 

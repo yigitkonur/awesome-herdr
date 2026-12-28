@@ -15,7 +15,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 - [Herdr app sci-fi, space, anime and tactical HUD layouts (28)](#herdr-app-sci-fi-space-anime-and-tactical-hud-layouts)
 - [Herdr app cyberpunk, Matrix and neon layouts (21)](#herdr-app-cyberpunk-matrix-and-neon-layouts)
 - [Herdr app pixel-art RPG, retro game and franchise layouts (44)](#herdr-app-pixel-art-rpg-retro-game-and-franchise-layouts)
-- [Herdr app pixel-art offices, buildings and coworker scenes (27)](#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
+- [Herdr app pixel-art offices, buildings and coworker scenes (28)](#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
 - [Herdr app animated pets, creatures and farm scenes (38)](#herdr-app-animated-pets-creatures-and-farm-scenes)
 - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
 - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
@@ -25,7 +25,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 
 ## 2. Herdr app layouts and themes
 
-*456 projects. Full-window layouts, scenes and color themes for the Herdr desktop app.*
+*457 projects. Full-window layouts, scenes and color themes for the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -464,7 +464,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 
 ### Herdr app pixel-art offices, buildings and coworker scenes
 
-*27 projects. Herdr layouts and mods depict coding agents as coworkers, pets, or workers in pixel-art offices, buildings, and towns.*
+*28 projects. Herdr layouts and mods depict coding agents as coworkers, pets, or workers in pixel-art offices, buildings, and towns.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -484,6 +484,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 | [**LexingtonStanley/herdr-mainframe**](https://github.com/LexingtonStanley/herdr-mainframe) | 1 | Turns the Herdr app into a pixel-art city ("The Grid") with one tower per machine, one room per space, and 44 pixel characters for agents, alongside a traditional desk layout and Cyan Matrix theme. Bundles panels for Asks, Files, Changes, To-do, Timeline, Blender MCP viewports, cross-machine resources, dev server screenshots, pull requests, and usage. |
 | [**thundermiracle/herdr-ai-office**](https://github.com/thundermiracle/herdr-ai-office) | 1 | Turns Herdr app spaces into pixel-art office rooms where coding agents act out their live status as animated characters and clicking a character opens its terminal. Includes a whiteboard for agent plans and Markdown docs, a skills bookshelf, agent hiring, and a live city weather window. |
 | [**dogancanyildiz/herdr-agent-hq**](https://github.com/dogancanyildiz/herdr-agent-hq) | 1 | Turns the Herdr app into a dark Ayu pixel-art office layout and companion mods with department rooms, project cards, and agents at desks. Switches between work terminals, the office floor, Claude, Codex, and Antigravity quota and cost boards, rtk savings, skillshare inventory, and machine vitals. |
+| [**MoatCast/herdr-concert-hall**](https://github.com/MoatCast/herdr-concert-hall) | 1 | Turns the Herdr app sidebar into a pixel-art concert hall where each coding agent is a musician that plays while it works and raises a hand when it needs an answer. Clicking a musician opens its terminal, and clicking the conductor opens the agent that has waited longest. |
 | [**LuKodo/cubicles**](https://github.com/LuKodo/cubicles) | 0 | Draws your Herdr app spaces as pixel-art office cubicles where each agent is a developer at a desk and sub-agents appear as speech bubbles. |
 | [**BilliamBrown/herdr-ryokan**](https://github.com/BilliamBrown/herdr-ryokan) | 0 | Redraws the Herdr app sidebar as a Japanese pixel-art inn, with spaces as rooms grouped by machine and agents as guest cards with pixel avatars. |
 | [**trellis-grow-org/herdr-hakoniwa**](https://github.com/trellis-grow-org/herdr-hakoniwa) | 0 | Shows your coding agents as staff in an isometric pixel-art office in the Herdr app, with each agent at a desk that reflects whether it works, waits or reports. |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -9,7 +9,7 @@
       "title": "Run and orchestrate agents",
       "file": "catalog/01-run-and-orchestrate.md",
       "blurb": "Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents",
-      "count": 115,
+      "count": 116,
       "subcategories": [
         {
           "title": "Official Herdr projects and skill",
@@ -525,7 +525,7 @@
           "title": "Fleet control planes and CLI harnesses",
           "slug": "fleet-control-planes-and-cli-harnesses",
           "blurb": "Control planes and CLI harnesses for launching, routing, and supervising multi-agent fleets",
-          "count": 10,
+          "count": 11,
           "projects": [
             {
               "label": "meviusisback/agent-orchestr",
@@ -551,6 +551,20 @@
               "pushed_at": "2026-12-01T19:37:57Z",
               "evidence": [
                 "+tree:app_mod_files"
+              ]
+            },
+            {
+              "label": "vibest-dev/vibest",
+              "url": "https://github.com/vibest-dev/vibest",
+              "stars": 12,
+              "description": "Runs Claude Code, Grok Build, Pi, Antigravity and OpenCode on one project as herdr-core terminals that message each other, while the project keeps rules, notes and issues. Moves a running task to another agent with its folder and waiting messages, and comes with a Herdr app layout.",
+              "era": "v2",
+              "pushed_at": "2026-12-28T14:15:35Z",
+              "evidence": [
+                "+topic:herdr-app",
+                "+topic:herdr-core",
+                "+text:herdr_core",
+                "+text:herdr_app"
               ]
             },
             {

@@ -6,7 +6,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
 - [Orchestration skills for lead agents (16)](#orchestration-skills-for-lead-agents)
 - [Lead-agent coordinators with worker tabs (7)](#lead-agent-coordinators-with-worker-tabs)
-- [Fleet control planes and CLI harnesses (10)](#fleet-control-planes-and-cli-harnesses)
+- [Fleet control planes and CLI harnesses (11)](#fleet-control-planes-and-cli-harnesses)
 - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
 - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
 - [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
@@ -22,7 +22,7 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ## 1. Run and orchestrate agents
 
-*115 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
+*116 projects. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.*
 
 ### Official Herdr projects and skill
 
@@ -89,12 +89,13 @@ The full list for domain 1 of [Awesome Herdr](../README.md#1-run-and-orchestrate
 
 ### Fleet control planes and CLI harnesses
 
-*10 projects. Control planes and CLI harnesses for launching, routing, and supervising multi-agent fleets.*
+*11 projects. Control planes and CLI harnesses for launching, routing, and supervising multi-agent fleets.*
 
 | Project | Stars | What it does |
 |---|--:|---|
 | [**meviusisback/agent-orchestr**](https://github.com/meviusisback/agent-orchestr) | 23 | Tracks live Herdr, terminal, T3 Code, and Hermes sessions in a Python/QML Omarchy bar with one-click Hyprland focus and API-key redaction. |
 | [**mupt-ai/context-drop**](https://github.com/mupt-ai/context-drop) | 20 | Discovers herdr, tmux, Rex, and desktop sessions in a Go CLI/TUI to route prompts and files and start or stop agents across an org mesh. |
+| [**vibest-dev/vibest**](https://github.com/vibest-dev/vibest) | 12 | Runs Claude Code, Grok Build, Pi, Antigravity and OpenCode on one project as herdr-core terminals that message each other, while the project keeps rules, notes and issues. Moves a running task to another agent with its folder and waiting messages, and comes with a Herdr app layout. |
 | [**ShenghaiWang/helm**](https://github.com/ShenghaiWang/helm) | 2 | Enforces human-confirmed gates before launching multi-role agents in isolated git worktrees via Python CLI with Herdr panes and a cost ledger. |
 | [**fabriciof807/Tchelvis-Supervisor**](https://github.com/fabriciof807/Tchelvis-Supervisor) | 1 | Supervises parallel hc sessions via a Rust FSM daemon, SQLite WAL, Ratatui TUI queue, shell pruning, and deterministic or local-LLM triage. |
 | [**jeffarese/herdr-pool**](https://github.com/jeffarese/herdr-pool) | 1 | Launches agents and sharded tests across local and SSH hc hosts by CPU/RAM load via a daemonless Rust CLI with worktree sync and pull --apply. |

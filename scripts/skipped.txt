@@ -571,7 +571,6 @@ karaokemugen/karaokemugen-server  # general project; mentions code query only, n
 ofirgall/dotfiles  # general project; mentions code query only, not a Herdr tool
 arhen/agents  # general project; mentions code query only, not a Herdr tool
 Palpitate-xus/hoimsystem  # general project; mentions code query only, not a Herdr tool
-vibest-dev/vibest  # general project; mentions code query only, not a Herdr tool
 orrybaram/manor  # general project; mentions code query only, not a Herdr tool
 vibeke-ai/vibeke  # general project; mentions code query only, not a Herdr tool
 fosskar/nixfiles  # general project; mentions code query only, not a Herdr tool

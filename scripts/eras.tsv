@@ -36,6 +36,7 @@ alexjpower74-create/rig		01-run-and-orchestrate.md	Lead-agent coordinators with 
 tonours/fleet		01-run-and-orchestrate.md	Lead-agent coordinators with worker tabs	both	content	2026-12-01T14:26:19Z	false	+text:herdr_core,-tree:herdr-plugin.toml,-text:herdr_tui_cmd
 meviusisback/agent-orchestr		01-run-and-orchestrate.md	Fleet control planes and CLI harnesses	both	content	2026-12-01T16:55:21Z	false	+text:hc_env,+text:herdr_core,+text:herdr_app,-text:herdr_sock_cfg,-text:herdr_tui_cmd
 mupt-ai/context-drop		01-run-and-orchestrate.md	Fleet control planes and CLI harnesses	v2	content	2026-12-01T19:37:57Z	false	+tree:app_mod_files
+ajaxzhan/muho		01-run-and-orchestrate.md	Fleet control planes and CLI harnesses	v2	content	2026-12-28T11:36:04Z	false	+text:hc_cmd
 shenghaiwang/helm		01-run-and-orchestrate.md	Fleet control planes and CLI harnesses	both	content	2026-12-01T07:34:17Z	false	+text:hc_cmd,+text:hc_env,-text:herdr_tui_env,-text:herdr_tui_cmd
 fabriciof807/tchelvis-supervisor		01-run-and-orchestrate.md	Fleet control planes and CLI harnesses	v2	content	2026-12-01T19:07:37Z	false	+text:hc_cmd,+text:herdr_core,+text:herdr_app
 jeffarese/herdr-pool		01-run-and-orchestrate.md	Fleet control planes and CLI harnesses	v2	content	2026-11-27T19:35:16Z	false	+text:hc_cmd,+text:hc_env,+text:herdr_core

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 2123,
+  "v2_total": 2124,
   "v1_total": 2883,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -9,7 +9,7 @@
       "title": "Run and orchestrate agents",
       "file": "catalog/01-run-and-orchestrate.md",
       "blurb": "Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents",
-      "count": 115,
+      "count": 116,
       "subcategories": [
         {
           "title": "Official Herdr projects and skill",
@@ -525,7 +525,7 @@
           "title": "Fleet control planes and CLI harnesses",
           "slug": "fleet-control-planes-and-cli-harnesses",
           "blurb": "Control planes and CLI harnesses for launching, routing, and supervising multi-agent fleets",
-          "count": 10,
+          "count": 11,
           "projects": [
             {
               "label": "meviusisback/agent-orchestr",
@@ -551,6 +551,17 @@
               "pushed_at": "2026-12-01T19:37:57Z",
               "evidence": [
                 "+tree:app_mod_files"
+              ]
+            },
+            {
+              "label": "AjaxZhan/Muho",
+              "url": "https://github.com/AjaxZhan/Muho",
+              "stars": 9,
+              "description": "Coordinates coding agents in herdr-core (`hc`) terminals on local machines and remote SSH hosts. Shows parent and child agents in a tree and queues routine messages while recipients are busy.",
+              "era": "v2",
+              "pushed_at": "2026-12-28T11:36:04Z",
+              "evidence": [
+                "+text:hc_cmd"
               ]
             },
             {

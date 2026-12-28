@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -73,12 +73,12 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## Contents
 
-1. [Run and orchestrate agents (115)](#1-run-and-orchestrate-agents)
+1. [Run and orchestrate agents (116)](#1-run-and-orchestrate-agents)
    - [Official Herdr projects and skill (3)](#official-herdr-projects-and-skill)
    - [Skills that teach agents to operate Herdr (9)](#skills-that-teach-agents-to-operate-herdr)
    - [Orchestration skills for lead agents (16)](#orchestration-skills-for-lead-agents)
    - [Lead-agent coordinators with worker tabs (7)](#lead-agent-coordinators-with-worker-tabs)
-   - [Fleet control planes and CLI harnesses (10)](#fleet-control-planes-and-cli-harnesses)
+   - [Fleet control planes and CLI harnesses (11)](#fleet-control-planes-and-cli-harnesses)
    - [Role-based agent teams and crew profiles (13)](#role-based-agent-teams-and-crew-profiles)
    - [Subagent spawning, routing and task delegation (6)](#subagent-spawning-routing-and-task-delegation)
    - [Peer messaging, mailboxes and context handoffs (8)](#peer-messaging-mailboxes-and-context-handoffs)
@@ -222,7 +222,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 1. Run and orchestrate agents
 
-*115 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
+*116 projects in 15 subcategories. Supervisors, delegation tools, coding loops, queues, and reusable workflow packs for running one or many agents.* Full list: [catalog/01-run-and-orchestrate.md](catalog/01-run-and-orchestrate.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=1).
 
 **Top 16 in this domain**:
 
@@ -301,17 +301,17 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Fleet control planes and CLI harnesses
 
-*10 projects. Control planes and CLI harnesses for launching, routing, and supervising multi-agent fleets.*
+*11 projects. Control planes and CLI harnesses for launching, routing, and supervising multi-agent fleets.*
 
 | Project | Stars | What it does | Runtime | Agents | Multi-Host |
 |---|--:|---|---|---|---|
 | [**meviusisback/agent-orchestr**](https://github.com/meviusisback/agent-orchestr) | 23 | Tracks live Herdr, terminal, T3 Code, and Hermes sessions in a Python/QML Omarchy bar with one-click Hyprland focus and API-key redaction. | Omarchy bar, hc, terminals | 8: Claude, Codex, Hermes +5 | Herdr remote + Hermes peers |
 | [**mupt-ai/context-drop**](https://github.com/mupt-ai/context-drop) | 20 | Discovers herdr, tmux, Rex, and desktop sessions in a Go CLI/TUI to route prompts and files and start or stop agents across an org mesh. | CLI/TUI · herdr, tmux, Rex | Claude, Codex, Pi, OpenCode | Org mesh across machines |
+| [**AjaxZhan/Muho**](https://github.com/AjaxZhan/Muho) | 9 | Coordinates coding agents in herdr-core (`hc`) terminals on local machines and remote SSH hosts. Shows parent and child agents in a tree and queues routine messages while recipients are busy. | — | — | — |
 | [**ShenghaiWang/helm**](https://github.com/ShenghaiWang/helm) | 2 | Enforces human-confirmed gates before launching multi-role agents in isolated git worktrees via Python CLI with Herdr panes and a cost ledger. | CLI · Herdr panes / procs | 8: Claude, Cursor, Devin +5 | No (local-first) |
 | [**fabriciof807/Tchelvis-Supervisor**](https://github.com/fabriciof807/Tchelvis-Supervisor) | 1 | Supervises parallel hc sessions via a Rust FSM daemon, SQLite WAL, Ratatui TUI queue, shell pruning, and deterministic or local-LLM triage. | hc, Ratatui TUI, UDS daemon | 8: Claude, Aider, Goose +5 | No (local-first UDS daemon) |
-| [**jeffarese/herdr-pool**](https://github.com/jeffarese/herdr-pool) | 1 | Launches agents and sharded tests across local and SSH hc hosts by CPU/RAM load via a daemonless Rust CLI with worktree sync and pull --apply. | hc CLI + SSH remotes | Claude Code | Yes (SSH pool, CPU/RAM) |
 
-**[All 10 projects →](catalog/01-run-and-orchestrate.md#fleet-control-planes-and-cli-harnesses)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=fleet-control-planes-and-cli-harnesses)
+**[All 11 projects →](catalog/01-run-and-orchestrate.md#fleet-control-planes-and-cli-harnesses)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=fleet-control-planes-and-cli-harnesses)
 
 ### Role-based agent teams and crew profiles
 

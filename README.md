@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,123 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 2,124 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 2123 tools in 135 lists · Herdr v2
+│ start · 2124 tools in 135 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -89,7 +89,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Scheduled routines, prompt queues and event triggers (10)](#scheduled-routines-prompt-queues-and-event-triggers)
    - [Pi subagents and Herdr control extensions (5)](#pi-subagents-and-herdr-control-extensions)
    - [Pi foremen and crews that coordinate workers (4)](#pi-foremen-and-crews-that-coordinate-workers)
-2. [Herdr app layouts and themes (456)](#2-herdr-app-layouts-and-themes)
+2. [Herdr app layouts and themes (457)](#2-herdr-app-layouts-and-themes)
    - [Herdr app multi-layout packs (18)](#herdr-app-multi-layout-packs)
    - [Herdr app compact sidebar and borderless window layouts (32)](#herdr-app-compact-sidebar-and-borderless-window-layouts)
    - [Herdr app layouts with built-in usage and system panels (14)](#herdr-app-layouts-with-built-in-usage-and-system-panels)
@@ -103,7 +103,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app sci-fi, space, anime and tactical HUD layouts (28)](#herdr-app-sci-fi-space-anime-and-tactical-hud-layouts)
    - [Herdr app cyberpunk, Matrix and neon layouts (21)](#herdr-app-cyberpunk-matrix-and-neon-layouts)
    - [Herdr app pixel-art RPG, retro game and franchise layouts (44)](#herdr-app-pixel-art-rpg-retro-game-and-franchise-layouts)
-   - [Herdr app pixel-art offices, buildings and coworker scenes (27)](#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
+   - [Herdr app pixel-art offices, buildings and coworker scenes (28)](#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
    - [Herdr app animated pets, creatures and farm scenes (38)](#herdr-app-animated-pets-creatures-and-farm-scenes)
    - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
@@ -446,7 +446,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 2. Herdr app layouts and themes
 
-*456 projects in 18 subcategories. Full-window layouts, scenes and color themes for the Herdr desktop app.* Full list: [catalog/02-herdr-app-layouts.md](catalog/02-herdr-app-layouts.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=2).
+*457 projects in 18 subcategories. Full-window layouts, scenes and color themes for the Herdr desktop app.* Full list: [catalog/02-herdr-app-layouts.md](catalog/02-herdr-app-layouts.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=2).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -692,7 +692,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app pixel-art offices, buildings and coworker scenes
 
-*27 projects. Herdr layouts and mods depict coding agents as coworkers, pets, or workers in pixel-art offices, buildings, and towns.*
+*28 projects. Herdr layouts and mods depict coding agents as coworkers, pets, or workers in pixel-art offices, buildings, and towns.*
 
 | Project | Stars | What it does | Scene | Avatars | Animations |
 |---|--:|---|---|---|---|
@@ -705,7 +705,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**trongkhoidev/uc-workspace**](https://github.com/trongkhoidev/uc-workspace) | 3 | Maps repos to ladder-linked floors (FAST, FE, ATS, BE) under a top HALL, animating construction workers scaled by session token count. | Multi-floor hall + ladders | Token-scaled workers | Ladder climb, walk, dozing |
 | [**zuccs/herdr-office-layout**](https://github.com/zuccs/herdr-office-layout) | 2 | Groups spaces onto colored desk rugs with clickable workers, agent-colored shirts, NEEDS YOU and DVD states, a cat, and day-night lighting. | Office floor + space rugs | Custom workers, shirts, cat | Typing, jump !, zZz, DVD |
 
-**[All 27 projects →](catalog/02-herdr-app-layouts.md#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
+**[All 28 projects →](catalog/02-herdr-app-layouts.md#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
 
 ### Herdr app animated pets, creatures and farm scenes
 

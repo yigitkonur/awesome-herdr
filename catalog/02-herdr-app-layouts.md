@@ -15,7 +15,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 - [Herdr app sci-fi, space, anime and tactical HUD layouts (28)](#herdr-app-sci-fi-space-anime-and-tactical-hud-layouts)
 - [Herdr app cyberpunk, Matrix and neon layouts (21)](#herdr-app-cyberpunk-matrix-and-neon-layouts)
 - [Herdr app pixel-art RPG, retro game and franchise layouts (44)](#herdr-app-pixel-art-rpg-retro-game-and-franchise-layouts)
-- [Herdr app pixel-art offices, buildings and coworker scenes (27)](#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
+- [Herdr app pixel-art offices, buildings and coworker scenes (28)](#herdr-app-pixel-art-offices-buildings-and-coworker-scenes)
 - [Herdr app animated pets, creatures and farm scenes (38)](#herdr-app-animated-pets-creatures-and-farm-scenes)
 - [Herdr app airport, sports and ship scene layouts (15)](#herdr-app-airport-sports-and-ship-scene-layouts)
 - [Herdr app color themes and theme generators (29)](#herdr-app-color-themes-and-theme-generators)
@@ -25,7 +25,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 
 ## 2. Herdr app layouts and themes
 
-*456 projects. Full-window layouts, scenes and color themes for the Herdr desktop app.*
+*457 projects. Full-window layouts, scenes and color themes for the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -464,7 +464,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 
 ### Herdr app pixel-art offices, buildings and coworker scenes
 
-*27 projects. Herdr layouts and mods depict coding agents as coworkers, pets, or workers in pixel-art offices, buildings, and towns.*
+*28 projects. Herdr layouts and mods depict coding agents as coworkers, pets, or workers in pixel-art offices, buildings, and towns.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -493,6 +493,7 @@ The full list for domain 2 of [Awesome Herdr](../README.md#2-herdr-app-layouts-a
 | [**Kaubes/frituur-herdr**](https://github.com/Kaubes/frituur-herdr) | 0 | Turns the Herdr desktop app into a pixel-art Belgian frituur where each coding agent is a customer waiting at the counter and its work is an order being cooked. Adds an urgency-sorted order rail, a toggleable terminal drawer, optional Claude Code hooks, and time-of-day, season, and weather scenes. |
 | [**lcalmsky/herdr-cozy-office**](https://github.com/lcalmsky/herdr-cozy-office) | 0 | Displays coding-agent sessions as coworkers at desks in a startup-loft office inside a Herdr app picture-in-picture window. Groups sessions into Needs you, Working, and Done cards with a repository rail and Claude account usage badges. |
 | [**lcalmsky/herdr-x-mas-paper**](https://github.com/lcalmsky/herdr-x-mas-paper) | 0 | Turns the Herdr app into a paper-cut Christmas village where each agent session occupies a house on the snow with animated lights, smoke, bells, and gift boxes. Includes a repository-grouped agent rail, account usage badges, and light and dark themes. |
+| [**longmon/herdr-studio-3d**](https://github.com/longmon/herdr-studio-3d) | 0 | Turns the Herdr app into a 3-mode adaptive 0° modern studio where 24 unique 3D blind-box colleagues walk, run, type, and stroll by live Claude Code, Codex, Gemini, Kimi, and Herdr session state. Adds 52px two-line session cards with 34px 3D avatars and model badges, independent scene day/night auto-switching, and two-way `tab.rename` sync. |
 | [**SashimiEthan/herdr-silicon-valley**](https://github.com/SashimiEthan/herdr-silicon-valley) | 0 | Styles the Herdr app in pixel art after HBO's Silicon Valley (`pied-piper`), turning the sidebar into the Hacker Hostel where agents work at office desks or rest on bedroom bunks by priority. Includes a custom right-click priority menu, Departure Mono font, and synthesized show-theme notification sounds. |
 | [**stardino2lab/herdr-office**](https://github.com/stardino2lab/herdr-office) | 0 | Adds the Gilbak Office Herdr app layout showing coding agents as small animals around a pond. Includes a reorderable top-strip dashboard with AI usage gauges, Git status, system and port monitors, and a dockable Control Tower. |
 

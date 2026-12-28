@@ -4,7 +4,7 @@
 "domain":3,
 "title":"Git, code review and pull requests",
 "lists":[
-{"id":"l-fb83bd61","title":"Herdr app Git sidebar for staging, stashing and branch switching","blurb":"Sidebars and lazygit launchers for reviewing diffs, staging, committing, stashing, and switching branches in Herdr","projects":32},
+{"id":"l-fb83bd61","title":"Herdr app Git sidebar for staging, stashing and branch switching","blurb":"Sidebars and lazygit launchers for reviewing diffs, staging, committing, stashing, and switching branches in Herdr","projects":30},
 {"id":"l-a54313ec","title":"Herdr app branch-graph overlays with merge and rebase actions","blurb":"Herdr panels and overlays for commit or change graphs, diff inspection, and merge, rebase, or history actions","projects":9},
 {"id":"l-ea8fb6a4","title":"Herdr app code-review panes with inline comments and threads","blurb":"Herdr panes show agent diffs, walkthroughs, or outputs with inline comments and threads, then send feedback to agents","projects":33},
 {"id":"l-4b36aa3d","title":"Herdr app Plannotator, Roborev and plan-review panes","blurb":"Herdr mods that surface Plannotator reviews, inbox threads, and Roborev job queues in panes beside your agent","projects":7},

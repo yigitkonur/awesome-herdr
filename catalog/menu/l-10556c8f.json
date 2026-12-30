@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-10556c8f",
+"domain":1,
+"title":"Orchestration skills for parallel code reviews",
+"blurb":"Skills that ask agents to review patches, compare findings or check changes independently",
+"projects":22,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#orchestration-skills-for-parallel-code-reviews",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=orchestration-skills-for-parallel-code-reviews",
+"items":[
+{"name":"robertodf99/fde-toolkit","url":"https://github.com/robertodf99/fde-toolkit","stars":23,"pushed":"2026-12-01","does":"Coordinates planner, implementer, and reviewer roles via herdr-core and agent-workflow, bundling Hook Me Up for macOS notification replies.","agents":["Claude Code","Codex"],"facts":{"Target Agents":"Claude Code, Codex","Coordinator Pattern":"Planner/implementer/reviewer via hc","Verification / Review Step":"Dedicated reviewer role","Skill Format":"agent-workflow skill (methodology/)"}},
+{"name":"digitaltracer/agent-skills","url":"https://github.com/digitaltracer/agent-skills","stars":6,"pushed":"2026-11-14","does":"Leads a 2-4 Herdr tab council without writing code, adding --worktree runs, code-checked --autofix reviews, plus commit, PR, and CI skills.","agents":["Claude Code","Codex","OpenCode"],"facts":{"Target Agents":"Claude (lead), Codex, OpenCode","Coordinator Pattern":"Lead-only council across 2-4 tabs","Worktree Support":"Yes (--worktree on implement)","Verification / Review Step":"Cross-agent diff review + --autofix","Skill Format":"SKILL.md folders (skills/)"}},
+{"name":"c0mbateRxd/claude-conductor","url":"https://github.com/c0mbateRxd/claude-conductor","stars":4,"pushed":"2026-12-09","does":"Teaches Claude Code to split a plan among visible Herdr workers for coding and review."},
+{"name":"conscientiousness/herdr-rex-pstack-orchestrator","url":"https://github.com/conscientiousness/herdr-rex-pstack-orchestrator","stars":4,"pushed":"2026-12-01","does":"Runs pstack review loops in Herdr, Rex, or herdr-core, verifying diffs via independent reviewers and routing accepted findings to fix workers.","agents":["Pi","Codex","Claude Code","Antigravity"],"facts":{"Target Agents":"Pi, Codex, Claude Code, Antigravity","Coordinator Pattern":"Controller + pstack worker loop","Verification / Review Step":"Diff check + multi-reviewer panel","Skill Format":"Vercel skills (skills/)"}},
+{"name":"maxanstey-meridian/workflow-skills","url":"https://github.com/maxanstey-meridian/workflow-skills","stars":2,"pushed":"2026-12-28","does":"Sends review requests to a separate Herdr terminal and wakes the requester on reply."},
+{"name":"caronyan/cc-dispatcher","url":"https://github.com/caronyan/cc-dispatcher","stars":1,"pushed":"2026-12-22","does":"Teaches Claude Code to delegate reviews and tests to visible Herdr child terminals."},
+{"name":"minfengyuan/harness-knowledge-base","url":"https://github.com/minfengyuan/harness-knowledge-base","stars":1,"pushed":"2026-12-29","does":"Routes tasks to Herdr Core role templates for repeated review and repair cycles."},
+{"name":"fr3akX/pair-with","url":"https://github.com/fr3akX/pair-with","stars":1,"pushed":"2026-12-14","does":"Pairs Claude Code and Codex in Herdr to share a backlog and review changes."}
+]
+}

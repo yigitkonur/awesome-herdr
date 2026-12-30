@@ -4,13 +4,17 @@
 "domain":1,
 "title":"Fleet monitoring dashboards and human-decision queues",
 "blurb":"Dashboards and attention queues that surface live agent states, blocked workers, and pending human decisions",
-"projects":4,
+"projects":26,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#fleet-monitoring-dashboards-and-human-decision-queues",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=fleet-monitoring-dashboards-and-human-decision-queues",
 "items":[
-{"name":"zyrre/corgi","url":"https://github.com/zyrre/corgi","stars":1,"pushed":"2026-11-30","does":"Runs Git worktree supervisors for Claude Code and Codex with a Herdr sidebar card, Omarchy widget, context and plan usage, and click-to-merge.","agents":["Claude Code","Codex"],"facts":{"Attention States Tracked":"WORKING, BLOCKED, DONE, IDLE","Human Reply / Approve":"Click-to-merge in Herdr list","Interface Type (TUI/Web/App)":"Herdr app plugin + Omarchy widget"}},
-{"name":"orascope/herdr-tower","url":"https://github.com/orascope/herdr-tower","stars":0,"pushed":"2026-11-19","does":"Groups Claude Code, Codex, Gemini, and opencode sessions by machine, workspace, tab, and pane in Herdr TUI with a resizable output preview.","agents":["Claude Code","Codex","Gemini CLI","OpenCode"],"facts":{"Attention States Tracked":"working, idle/waiting, done","Multi-Machine Scope":"Grouped by machine in Herdr","Interface Type (TUI/Web/App)":"TUI (Herdr TUI workspace/popup)"}},
-{"name":"timjonez/herd-orchestrator-cli","url":"https://github.com/timjonez/herd-orchestrator-cli","stars":0,"pushed":"2026-11-24","does":"Watches Herdr TUI and hc Claude Code sessions without an LLM, queues decisions in queue.json for ack/dismiss, and sends desktop or Herdr toasts.","agents":["Claude Code"],"facts":{"Attention States Tracked":"needs_decision, settled","Human Reply / Approve":"Ack/dismiss queue items via CLI","Interface Type (TUI/Web/App)":"CLI + desktop/Herdr toasts"}},
-{"name":"simlf/captain-cards","url":"https://github.com/simlf/captain-cards","stars":0,"pushed":"2026-11-30","does":"Splits long firstmate replies into answerable decision cards, TL;DR summaries, and user-run shell commands inside a Herdr TUI or Herdr app popup before sending consolidated answers back. Also includes an interactive Herdr shortcut cheat sheet and flashcard trainer."}
+{"name":"johannstark/claude-agents-hub","url":"https://github.com/johannstark/claude-agents-hub","stars":59,"pushed":"2026-12-23","does":"Tracks Herdr workers and Claude subagents together in a Claude Code sidebar."},
+{"name":"execution-associates/throne","url":"https://github.com/execution-associates/throne","stars":9,"pushed":"2026-12-30","does":"Collects questions from herdr-core agents across machines so you can answer them together."},
+{"name":"vib-z/faceplate","url":"https://github.com/vib-z/faceplate","stars":2,"pushed":"2026-12-28","does":"Lists blocked and failed Herdr Core terminals first and lets you confirm a reply before sending it."},
+{"name":"doitian/hc-inbox","url":"https://github.com/doitian/hc-inbox","stars":2,"pushed":"2026-12-28","does":"Collects messages from agents and webhooks in a terminal inbox and routes replies back to each sender."},
+{"name":"dbaggott/crook","url":"https://github.com/dbaggott/crook","stars":1,"pushed":"2026-12-27","does":"Collects agent decisions across machines in one queue you can answer from Herdr or a phone."},
+{"name":"snj-adhikari/agent-dashboard","url":"https://github.com/snj-adhikari/agent-dashboard","stars":1,"pushed":"2026-12-29","does":"Lists live Herdr agents by host alongside their Git worktrees."},
+{"name":"CuddlerAI/troupe","url":"https://github.com/CuddlerAI/troupe","stars":1,"pushed":"2026-12-28","does":"Displays live herdr-core terminals beside a task board with step-by-step dispatch replay."},
+{"name":"zyrre/corgi","url":"https://github.com/zyrre/corgi","stars":1,"pushed":"2026-11-30","does":"Runs Git worktree supervisors for Claude Code and Codex with a Herdr sidebar card, Omarchy widget, context and plan usage, and click-to-merge.","agents":["Claude Code","Codex"],"facts":{"Attention States Tracked":"WORKING, BLOCKED, DONE, IDLE","Human Reply / Approve":"Click-to-merge in Herdr list","Interface Type (TUI/Web/App)":"Herdr app plugin + Omarchy widget"}}
 ]
 }

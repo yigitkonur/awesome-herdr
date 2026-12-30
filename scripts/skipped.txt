@@ -460,7 +460,6 @@ rshelekhov/herdr-linear-kickoff  # Herdr v1 (TUI) only (PR #58)
 nwiizo/herdr-goal-manager  # Herdr v1 (TUI) only (PR #60)
 cantona/xcomm  # Herdr v1 (TUI) only (PR #63)
 ythx-101/herd-skill  # Herdr v1 (TUI) only (PR #71)
-ivanlutsenko/herdr-prompt-nav  # Herdr v1 (TUI) only (PR #73)
 itigancov/phosglow  # Herdr v1 (TUI) only (PR #75)
 ayberkone/nightlane  # Herdr v1 (TUI) only (PR #77)
 jok8675/herdr-minimal  # repository returns 404
@@ -571,7 +570,6 @@ karaokemugen/karaokemugen-server  # general project; mentions code query only, n
 ofirgall/dotfiles  # general project; mentions code query only, not a Herdr tool
 arhen/agents  # general project; mentions code query only, not a Herdr tool
 Palpitate-xus/hoimsystem  # general project; mentions code query only, not a Herdr tool
-vibest-dev/vibest  # general project; mentions code query only, not a Herdr tool
 orrybaram/manor  # general project; mentions code query only, not a Herdr tool
 vibeke-ai/vibeke  # general project; mentions code query only, not a Herdr tool
 fosskar/nixfiles  # general project; mentions code query only, not a Herdr tool
@@ -658,3 +656,495 @@ yeisme/dsh-fleet  # Herdr v1 (TUI) only
 zaki2993/nudge  # Herdr v1 (TUI) only
 zeelinkCN/ZeeAI_Term  # Herdr v1 (TUI) only
 zhenq-zq/one-person-lab  # Herdr v1 (TUI) only
+alexjpower74-create/rig  # repository returns 404
+cineraria01/herdr-tools-public  # repository returns 404
+simlf/captain-cards  # repository is archived
+philals/mission-control-capcom  # repository returns 404
+andrewfung729/pi-herdr-subagents  # repository returns 404
+toriskr/herdr-toris-neon  # repository returns 404
+ozcberkay/herdr-coban  # repository is archived
+khwlgh/herdr-plus  # repository is archived
+mieluoxxx/herdr-mayonaka  # repository returns 404
+wilbeibi/herdr-qq2000  # repository returns 404
+rmandevs/mootion  # repository returns 404
+lineville/herdr-flightdeck-layout  # repository returns 404
+lineville/herdr-flightdeck  # repository returns 404
+00xnova/holo-waifu  # repository returns 404
+edsvo/herdr-catppuccin  # repository returns 404
+tqkng/khanh-agent-workspace  # repository returns 404
+jeffarese/herdr-cockpit  # repository returns 404
+dacello/herdr-mods  # repository is archived
+jakub-tucek/herdr-task-spaces  # repository is archived
+ecosquirrel-dev/e9l-herdr-sidebar  # repository returns 404
+jwandekoken/herdr-space-badges  # repository returns 404
+ingur/herdr-project-spaces  # repository is archived
+jeffarese/herdr-agents-sidebar  # repository returns 404
+chanyang721/herdr-theme  # repository returns 404
+omarabdul3ziz/herdr-machine-sidebar  # repository returns 404
+diepsang13z/herdr-grouped-spaces  # repository returns 404
+umupa/herdr-better-icons  # repository is archived
+fpopa/herdr-mods  # repository is archived
+leokenny/idle-agent-manager  # repository returns 404
+danielfgray/herdr-config  # repository returns 404
+lucasscariot/herdr-context  # repository returns 404
+umupa/herdr-better-status  # repository is archived
+quanticstudios/herdr-claude-chat  # repository returns 404
+nico-mayer/herdr-lazygit  # repository returns 404
+ukkiee/herdr-git  # repository returns 404
+ahmed-zhran/herdr-z-files  # repository is archived
+pascaltru/herdr-file-explorer  # repository returns 404
+ahmed-zhran/herdr-md-previewer  # repository is archived
+ailio-technologies-inc/paddock  # repository returns 404
+georgeaf18/herdr-dictate  # repository returns 404
+gaspb/furet  # repository returns 404
+umupa/herdr-tailscale-machines  # repository is archived
+yonatangross/herdr-desktop-bridge  # repository is archived
+nirmitpatel9714-hue/bubble  # repository is archived
+nyx-rattapoom/herdr-mobile-client  # repository returns 404
+stefmvp/herdr-mobile  # repository returns 404
+umupa/herdr-better-awake  # repository is archived
+travisjeffery/herdr-quartermaster  # repository is archived
+sfrangulov/prorab  # repository returns 404
+rodrigososa96/workflow-control-plane  # repository returns 404
+gmakezig/ninjatronics-ai  # repository returns 404
+naaaa0nn/agent-fleet-plugins  # repository is archived
+andybarilla/herdr-scuttlebutt  # repository returns 404
+thkt/herdr-agentchat  # repository is archived
+oldflag2333333/pi-facets  # repository returns 404
+vistyy/pi-herdr-agents  # repository is archived
+carrisharter/herdr-omp-attach-panes  # repository returns 404
+dando385/cockpit  # repository returns 404
+hoon-ch/herdr-gjc-plugin  # repository is archived
+terrifiedbug/omp-telegram  # repository is archived
+chrispachulski/session-sounds  # repository is archived
+naturalmoods/herdr-burnlog  # repository is archived
+ryutaro-asada/herdr-nav-with-preview  # repository returns 404
+eskelinenantti/zipln  # repository is archived
+ricardofelixb/herdr-project-picker  # repository is archived
+jeffarese/herdr-newtab-plus  # repository is archived
+dimon94/herdr-context-locator  # repository is archived
+joao-carmassi/herdr-respawn  # repository returns 404
+andrijaskontra/herdr-stash  # repository returns 404
+m1sk9/herdr-worktree-hooks-plugin  # repository is archived
+chriopter/lazyherd  # repository returns 404
+firew0rks/herdr-ci-tokens  # repository is archived
+polidog/herdr-gh-issue-label  # repository is archived
+osamahbeig/herdr-pane-mover  # repository returns 404
+macintacos/herdr-reshape  # repository is archived
+macintacos/herdr-scratch  # repository is archived
+cheunglok97/close-guard  # repository returns 404
+cheoljoo/herdr-space-activity-monitor  # repository returns 404
+vinhle1410/herdr-agent-priority  # repository returns 404
+qu8n/herdr-automatic-rename  # repository is archived
+agnostk/herdr-ai-usagebar  # repository is archived
+silencechung/herdr-subagent-watch  # repository is archived
+muhammedenesb100/herdrm  # repository returns 404
+lucasscariot/herdie  # repository returns 404
+lightheaded/kari  # repository is archived
+njpatel/omaherdr  # repository is archived
+0xarchiviste/herdr-dash  # repository returns 404
+bartholomewtj/sightr  # repository returns 404
+hdosys/herdr-sandbox  # repository returns 404
+lorikarikari/kubeflock  # repository is archived
+ericed11/coding-agents-on-a-vps  # repository returns 404
+austinsuyoyo/herdr-autoreload  # repository is archived
+0xharkirat/0xharkirat  # Profile README linking to a separate client
+44103/drovr  # Herdr v1 only, herdr-core.sh uses the old pane socket
+4phyra/tuigui  # Generic graphical terminal transport with no packaged Herdr integration
+abyigiter/agent-config  # Personal cross-tool agent configuration and machine setup.
+ac-santiago/nvim  # Personal Neovim configuration
+acostanzo/.config  # Personal macOS dotfiles.
+adaex/cron-up-deprecated  # The repository name explicitly marks this Claude scheduler as deprecated.
+adrianmcphee/workboard  # Describes the Herdr runner as future work.
+adshine/herdr-bridge-bench  # Experimental bridge benchmark without a working herdr-core connection.
+ag0os/troupe  # Explicitly describes Herdr support as a research plan with nothing built.
+agenttooling/herdr-subagent  # Herdr v1 (TUI) only
+akitoyamashita/slnk-preset  # General tool preset invokes the upstream Herdr installer.
+alessandroavi/moonboard_controllerled  # Bluetooth climbing wall LED controller unrelated to Herdr
+alexeyco/skills  # General project documentation skills without a Herdr integration
+alienhub/agent-catalog  # Catalog entry and icon only
+althafmjeelani/devbox-config  # Personal development machine configuration.
+ameyodas/steppe  # Personal desktop configuration with bundled Herdr settings.
+amterp/zeno  # Replaced Herdr with its own daemon
+anfs-io/homebrew-tap  # Packaging reference to another project’s Herdr dependency
+anfs-io/system  # General system bootstrap installing herdr-core as a dependency.
+anilmuppalla/herdr-config  # Personal Herdr settings checkout without a separately packaged integration.
+ansmonjol/herdr-config  # Personal Lago workflow with hard-coded machine paths
+apoorvdarshan/apoorvdarshan  # Personal GitHub profile and resume site
+arihanchopra/trailboss  # Herdr v1 (TUI) only
+arrushc/workstation  # Personal workstation provisioning and dotfiles with an optional herdr-core install.
+arthjean/paneflow  # Independent multiplexer with its own agent status handling
+artislismanis/herdr-workshop  # Herdr v1 (TUI) only
+ashfaqfarooqui/mydotfiles  # Personal GNU Stow dotfiles
+asynchronousx/haides  # Reads OSC reports for its own session list without a Herdr client
+atalariq/agents.fn  # References a removed herdr-core skill.
+atleugim/homebrew-tap  # Homebrew cask for a separate desktop client.
+atmask/configs  # Personal configuration collection for multiple desktop tools.
+atonovum/dev-settings  # Personal editor, shell and desktop configurations.
+auroxion/tunnelconnect  # The hc extension denotes mobile tunnel profiles
+aussetg/pi-extensions  # Personal Pi extension mirror explicitly limited to the author’s machine
+ax6030/herdr-dotfiles  # Personal Herdr dotfiles with local changes to bundled mods.
+bamirbay/five-point-palm-exploding-heart-technique  # Personal workstation setup with user-specific agent permissions and settings.
+benbellick/config  # Personal machine dotfiles spanning multiple editors and terminals
+berlinguyinca/herdr-engineering  # Compatibility checks target the legacy Herdr TUI socket API only.
+bharaththirumavalavan/ai_sloth  # Bundles a local terminal controller that imitates hc commands
+blackveilprecision/work-distributor  # Uses hc only as an example for running a generic watcher
+blurname/df  # Personal Linux dotfiles and desktop configuration.
+bournouw/workstation-bootstrap  # Personal workstation bootstrap with shell, editor and Herdr settings.
+boxpositron/absolute-dotfiles  # Personal macOS dotfiles and editor settings.
+brieucdlf/dotdotdots  # Personal dotfiles for two Linux machines.
+briqt/peer-agents  # Uses tmux and cites Herdr only as prior art
+btl00/btl00  # Profile README linking to a separate Herdr client.
+btl00/homebrew-tap  # Homebrew packaging for the separate hc-tui project.
+bymriganka/herdr-wheelhouse  # Unfinished layout relies on external mod patches and a copied keep-awake control.
+byun-jinyoung/oh-my-env  # General Claude Code environment configuration with bundled terminal settings.
+campbellricing/nix-dotfiles  # Personal NixOS desktop configuration with unrelated dotfiles.
+carboncmdr/dev-agent  # Explicitly removed herdr-core support
+carboncmdr/herdr-core  # Core fork with no documented standalone changes.
+carlosjortiz/herdr-config  # Personal machine settings and scripts tied to the author's local task server.
+carteakey/carteakey  # Personal profile listing an external Herdr Core project.
+caspian-x/herdr-app  # Local Mac configuration with no documented reusable package
+ccamel/chez-ccamel  # Personal Nix home configuration
+chenrui333/homebrew-tap  # General Homebrew tap listing the Core formula.
+citizenhicks/mobius  # Generic OSC 7501 reporter without a Herdr integration
+clintecker/clintecker  # Personal profile linking to a separate Herdr client.
+cllpse/omarchy-cllpse-macos  # Omarchy theme setup with optional Herdr installation
+cloudholic/homebrew-tap  # Homebrew cask for a separate MCP server.
+cloudholic/scoop-bucket  # Scoop manifest for a separate MCP server without implementation.
+cloudmanic/shellacapp.com  # Shellac marketing website, client ships separately
+co-meng-2/cmprojecttemplate  # Personal Windows project configuration
+codersauce/detty  # Recognizes the multiplexer but cannot identify attached clients.
+codey-byrne/taith  # Author explicitly marks the Herdr backend unverified and tests only native workers.
+condrdev/condr  # Independent terminal reads OSC 7501 and only references Herdr in research
+cpatrickalves/dev-os  # Personal development workflow and agent settings.
+criisspl/claude-config  # Personal Claude settings with optional desktop configuration.
+cyber-nexus-75/herdr-arm-client  # Matches upstream Herdr app commits with no documented ARM-specific changes.
+cywp/dotvibes  # Personal Neovim and shell dotfiles with bundled Herdr configuration.
+daemonum/platform-dotfiles  # Personal stow-managed dotfiles for multiple tools.
+dafrick/herdr-voice-old  # Planning documents only
+dahiorus/herdr-tools  # Personal Herdr configuration tracked directly in the app home.
+dananjaya2002/multivision-agent-orchestrator  # Herdr v1 (TUI) only
+danielnadar75/vix  # Standalone editor uses OSC resume metadata without a Herdr integration
+datasophie/pergola-application-gallery  # README gallery pointing to an external deployment example.
+davegonzalez/herdr-config  # Personal desktop configuration tied to local deployment and dashboard files.
+davidli17/leader-worker-agents  # Documents hc setup but ships only a standalone worker launcher
+dbharris2/herdr-app-config  # Personal Herdr settings and layout backup.
+deevsdeevs/deevs-pi-kit  # Pi prompt hint only, no Herdr controls or bundled skills
+deevsdeevs/dotfiles  # Personal chezmoi configuration for macOS and Linux
+dereknex/immune-brain  # Claude version requirement mentions status support without a distinct Herdr integration.
+dev1antdev/remuda-core  # Separate Remuda runtime with no demonstrated Herdr app integration.
+devfinite-ai/git-fighter  # Herdr v1 (TUI) only
+devookim/my-herdr  # Personal work and home computer profiles with linked configuration files.
+dgelios/herdr-config  # Personal Windows settings sync with a hard-coded project path
+dhondtlaurens/aiterm  # iTerm2 sidebar uses OSC 7501 through iTerm2 session variables
+dizzyd/herdx  # Targets the legacy Herdr multiplexer and its vendored protocol.
+djambrosic/herdr  # Personal settings snapshot without a documented standalone mod or template.
+dlandman27/herdr_setup  # Project-specific workflow depends on a fixed Chalkboard workspace and Linear
+doanhtu07/agent-tools  # Stub that loads the installed Herdr Core manual.
+dongmin-bear/herdr-editor-kit  # Installer mostly repackages herdr-powertools with shortcuts and a selection patch.
+drdreo/config  # Personal agent and workstation configuration repository.
+dreamnet-code-studio/wikirea  # Research article about Herdr internals without a reusable integration.
+drewburchfield/agentic-setup  # Documents Herdr workflows alongside personal setup scripts.
+drsh4dow/pi-harness  # Personal Linux Pi configuration.
+drucial/drucial-dots  # Personal chezmoi setup for macOS and Omarchy
+dusk1644/.config  # Personal configuration archive spanning multiple terminal applications
+dusk1644/agent-buffer.nvim  # Independent Neovim terminal buffers without a Herdr backend
+dusking1/dusking1  # GitHub profile listing other projects.
+duxlabs-dev/dux-plugin-registry  # Lists a third-party Herdr plugin in a registry.
+dvakatsiienko/frame  # Personal Mac dotfiles and private agent fleet configuration.
+dynamotn/zj-herdr  # Independent Zellij runtime with its own similarly named crate
+earlabides/laptop-init  # Personal laptop bootstrap and dotfiles.
+easelyard/canvas  # Herdr v1 (TUI) only
+eddy-lau/opencode-agy-plugin  # Herdr v1 (TUI) only
+edespino/cloudberry-image-factory  # General virtual machine build with herdr-core in a software list.
+ekberndt/linux-utils  # General workstation configuration and package installation scripts.
+eli0shin/.dotfiles  # Personal GNU Stow dotfiles with machine-specific SSH forwarding
+eljaska/mac-settings  # Personal macOS dotfiles with bundled Herdr settings.
+emasoft/emasoft-herdr-setup  # Personal setup backup and restore scripts patch several external mod packs.
+emnopal/herdr-config  # Personal Orca configuration bundling existing third-party mods with minor changes.
+enchang1017/wells  # Independent terminal runtime inspired by herdr-core without a Herdr integration.
+enpk/config  # Personal terminal and editor dotfiles
+enzeeo/research-cv  # Research-specific smoke test with no standalone Herdr tool.
+erson/orchestration-atlas  # Index lists Herdr projects without integrating them.
+etimmyqq-lab/ai-collaboration-platform  # Herdr v1 (TUI) only
+f0x-it-llc/muxr-core  # Supports only Herdr TUI 0.9.x and explicitly excludes herdr-core.
+fantaxii/herdr-ctrl  # Herdr v1 only, README explicitly distinguishes hctrl from hc
+faun/dotfiles  # Personal shell and machine configuration
+firesquid6/my-sysdef  # Personal system configuration for the author's own machines.
+fldc/omarchy-papercraft-icons  # Generic icon bundle with a Herdr icon
+fleetingecho/lazygitgo  # Borrows Herdr detection rules for its own terminal
+fleetlayer/fleetlayer  # Herdr v1 (TUI) only
+florianpalabost/ai-setup  # Personal Claude Code configuration and workstation installer.
+fmontes/dotfiles  # Personal Mac bootstrap and dotfiles
+fred-drake/nix  # Personal Nix workstation and homelab configuration
+fredsystems/freminal  # Generic terminal emulator without a packaged Herdr adapter
+gandriyko/deckchair  # Mentions Herdr Core only in macOS permissions guidance.
+gandriyko/herdr-app-config  # Personal configuration cloned directly into the Herdr app home.
+gaocong8/config  # Personal Linux configuration backup containing Herdr keyboard shortcuts.
+gaugusto/my-dotfiles  # Personal Arch Linux dotfiles for several Wayland compositors.
+gbmilady/kiroku  # Generic memory daemon suggests starting hc panes manually but ships no Herdr adapter
+geonu/dot  # Personal macOS dotfiles managed with Dotbot.
+ghqqqq/herdr-link  # Herdr v1 (TUI) only
+giovanicavila/herdr-dotfiles  # Personal dotfiles snapshot with copied third-party mods.
+gkmngrgn/emacs.d  # Personal Emacs configuration
+godmodeai2025/sw_factory  # Herdr v1 (TUI) only
+gordonbeeming/myterm  # Standalone Mac terminal with its own server and no Herdr adapter
+grantmegrabyan/herdr-config  # Personal keybindings and a single configuration snapshot.
+grouzen/lamdness-overlay  # General Gentoo package collection listing Herdr
+guangminju/mellos-workstation  # Reads agent status for a separate desktop environment without Herdr support
+haiethan1/agent-setup  # Personal cross-machine agent configuration and global hooks.
+happy531/agentic_setup  # Personal Herdr layout and Claude settings snapshot.
+hardmax-as/tamok  # Uses the Herdr TUI 0.9.5 socket and mentions herdr-core only for comparison.
+hatchetman111/herdragent-proxmox  # Herdr v1 (TUI) only
+herdrex/herdrex.github.io  # Project website without a Herdr client implementation
+hexarevenant/huoxia-es-assets  # Artwork only, requires separate layouts
+hfudev/clean-agents  # Lists Herdr among supported software removal targets without a runtime integration.
+hmob-app/cloudflare-relay  # Cloudflare relay speaks the hmob protocol without a documented Herdr Core connection
+holtetx/dots  # Personal shell and desktop dotfiles
+horizon-loop/horizon-tui  # Generic card renderer only adjusts glyphs when it detects Herdr
+hsablonniere/dotfiles  # Personal shell, editor and desktop dotfiles
+huacnlee/nex  # Standalone Rex-style terminal that reads OSC 7501 without Herdr support
+hundredeyed/argus-journal  # Mentions a fake Herdr Core test fixture from another module.
+hupeyy/herdr-app-config  # Live personal Herdr configuration
+hyprial/mobe  # Credits hc as tooling without documenting a usable integration.
+iammrduncan/fxbot  # Existing plugin targets Herdr TUI and the Core plugin remains a roadmap item.
+ian030590/herdrappagenthooks  # README-only hook instructions with no packaged implementation.
+igorwarzocha/zelda-blood-recomp  # Uses hc for project benchmarks without a reusable integration.
+igunublue/my-hyde-dots  # Personal Hyprland dotfiles with generated themes for several applications.
+ilfpns/saturnloft  # Herdr v1 (TUI) only
+ishiyu/herdr-app-config  # Personal Mac app configuration and settings.
+itc-steve/meshcentral-stack  # Lists Herdr as a workstation prerequisite only
+ivorycirrus/herdr-mod-custom-setup  # Personal installer for existing viewer forks
+j-em/jos-kde  # Personal operating system image that bundles the standard Herdr desktop app.
+jaden0747/agent-kit  # Personal Pi configuration and plugin pins
+jadmadi/opencode-herdr-native-bridge  # Herdr v1 (TUI) only
+jasonraimondi/dotfiles  # Personal macOS and Linux dotfiles
+jasonwc/json-workstation  # Personal Nix workstation configuration
+jay-jasper/berth  # Separate terminal multiplexer uses OSC status as a fallback
+jefftriplett/dotfiles  # Personal macOS dotfiles
+jeongsoonmin/herdr-plugin-llmon  # Herdr v1 (TUI) only
+jeongsoonmin/herdr-plugin-macmon  # Herdr v1 (TUI) only
+jeongsoonmin/herdr-plugin-plugman  # Herdr v1 (TUI) only
+jermen/herdr-plugin-agent-usage  # Supports only the legacy Herdr 0.9 terminal plugin API.
+jermen/herdr-plugin-nostr-inbox  # Herdr v1 (TUI) only
+jermen/herdr-plugin-status-indicator  # Herdr v1 (TUI) only, desktop successor maintained separately.
+jerryqtqcjl/my-herdr-radar  # Herdr v1 only, README contrasts the plugin with desktop features
+jiangshuuu/my_herdr-layout  # Personal app configuration synced across machines
+jimmywang0417/nur-packages  # Personal Nix package collection distributing a third-party frontend
+jiuhau/agent-console  # Windows plugin host with Herdr support delegated to a separate legacy plugin
+jkob/session-canvas  # Explicitly supports Herdr TUI only and excludes Herdr Core.
+jkob/streamline  # Herdr v1 only, explicitly excludes herdr-core
+jmchilton/galaxy-brain  # Galaxy research notes without a Herdr tool
+jmeagher/dotfiles  # Personal dotfiles explicitly maintained for the author’s machines
+jnatten/dots  # Personal Stow dotfiles.
+johnrdorazio/ansible-wsl-development-setup  # General WSL bootstrap installs the upstream Core binary.
+jonnyasmith/omarchy  # Personal chezmoi dotfiles.
+josepfernande/ferna-dots  # Personal terminal dotfiles for WSL and WezTerm.
+joshdonnell/mac-dot-files  # Personal macOS dotfiles.
+jshawnwang/herdr-mods  # Archived after moving the Gameboy mod to jshawnwang/herdr-rtui.
+justrojas/magi  # Herdr v1 (TUI) only
+jvortmann/vim-files  # Personal Neovim configuration with local pane shortcuts
+jys1025/herdr-relay  # Targets v1 commands and only suggests checking hc compatibility.
+kai-chen-ustc/custom_config  # Personal shell and workstation configuration
+kazuma-desu/dots  # Personal CachyOS dotfiles managed with GNU Stow
+keepdeck/keepdeck  # KeepDeck reads generic terminal status reports in its own panes
+kei-55/session-panel  # Archived repository superseded by kei-55/folders-status
+keiosstarqua/toikhoi-kit  # Borrows CLI output conventions without integrating with Herdr.
+keithxm23/herdr-config  # Personal app configuration bundling imported mods
+kelsierbot/pet-party-for-herdr  # Herdr v1 (TUI) only
+kenchan/nix-config  # Personal Mac configuration managed with nix-darwin.
+kepard/kstack  # Personal skills list names Herdr as a recommended runtime.
+kerneldottoday/hail  # Compares its own job runner with Herdr without integrating with Core.
+kevin-weitgenant/herdr-chat-openui  # Experimental personal fork explicitly marked unready
+kimmnt/elan  # Game repository mentioning Herdr only in contributor instructions.
+kissy24/dotfiles  # Personal cross-platform shell and machine setup
+kitknox/rootplex  # Comparison describes rootshell’s separate Herdr backend.
+kitsunekode/kirx  # Kitty workspace tool with its own OSC 7501 relay
+kkloudtarus/tauminus  # Removed Herdr session support
+kkman021/my-herdr  # Personal desktop configuration with custom mail folders and settings.
+kmaltcev/herdr-config  # Personal configuration tied to local clusters and a specific Jira setup.
+kzumelvin/mydotfiles  # Personal terminal and editor dotfiles.
+leemiracle/work4ai  # AI research notes and repository summaries without a Herdr tool
+lenhuttan97/code-ladder  # Personal programming curriculum that mentions its own agent workflow.
+leovera-dev/void-thinkpad-setup  # Personal ThinkPad dotfiles and Linux setup.
+lhongyan/lore  # Mentions Herdr only for troubleshooting font loading.
+littlecabbage/herdr-setup  # Personal machine backup of installed mods and local settings
+liyu1981/suwu  # General remote shell lists Herdr Core among bundled command-line utilities.
+lofi-tools/todo-lofi  # Lists Herdr repositories as optional development references only.
+lomi-dev/lomi  # Independent desktop terminal parses generic OSC 7501 reports
+louis-relandeau/herdr-config  # Personal Herdr home directory backup with keys and settings.
+lucasmsoares96/herdr-customizations  # Personal app configuration based on the default layout
+lucindo/herdr-backup  # Personal Herdr configuration backup.
+lunemoe/pi-roam-herdr  # Herdr v1 (TUI) only
+m-pull/manager  # Firstmate fork without documented changes to its Herdr integration.
+magic3007/dotfiles  # Personal configuration bundle for shells, editors and Herdr
+mahendraputra21/hermes-on-stb  # Mentions herdr-core without implementing it in the setup scripts
+malafronte/ai-tools-lab  # Publishes remote access guides without a reusable integration.
+maseunghyun/herdr-config  # Personal settings repository for synchronizing the author’s computers.
+matthieuelie/todo  # Herdr v1 (TUI) only
+maxgb23/max-s-portfolio  # Portfolio article describing a separate Orca status extension
+mfh7/anjir  # Herdr v1 (TUI) only
+mgohmann/herdr-app-config  # Windows configuration repackaging an existing layout and third-party mods.
+mhngu23/herdr-zalo-agents  # Herdr v1 (TUI) only
+mhudack/crew  # Standalone Crew terminal without a Herdr backend
+minhhuy1201/herdr-app  # Personal app configuration for the author’s own use
+minifish-org/homebrew-tap  # Homebrew cask definitions for a separate Herdr client.
+miraius-llc/azami  # Herdr v1 (TUI) only
+mjmeijerman/pi  # Personal Pi configuration with Herdr as an optional installed tool.
+mnercessian/billcode  # Describes manual Herdr setup without a dedicated integration
+mobile-ssh/mobile-ssh.github.io  # Public website for Mobile SSH without client code
+mohamadhoseinsabour/phaseherd  # Herdr v1 (TUI) only
+mondary/macos_sheprdpk  # Personal Sheprd profiles with client code in another repository
+moneytosms/claude-crew  # Herdr v1 (TUI) only
+mongkhonthampeg/my_own_taste_stack  # Personal terminal setup across multiple operating systems
+morgandavidinf/herdr-config  # Personal Herdr configuration for replicating one Mac
+mortenvp/install-arch  # Personal Arch Linux bootstrap configuration.
+mrcsxsiq/herdr-config  # Personal workstation configuration combining existing mods and keybindings.
+mrlasdt/firstmate  # Duplicates the listed Firstmate project and its existing Herdr Core backend.
+mrmodest/ai-sandbox-playbook  # Generic VM playbook lists Herdr Core among bundled command-line tools.
+mrsmithz/dstack  # Explicitly excludes Herdr Core.
+mrsmithz/pi-herdr-agents-lite  # Supports legacy Herdr panes only and explicitly excludes Herdr Core.
+musey168/museloop-app  # Empty desktop shell with planned agent orchestration.
+nairadithya/dotfiles  # Personal NixOS dotfiles
+najy97/najy97  # Profile README listing past contributions
+nanoboom/rodeo-splits.nvim  # Targets Rodeo panes and only checks Herdr environment variables for loading.
+nanoboom/starter  # Personal LazyVim configuration using an existing navigation plugin.
+natersalad/my-agent-setup  # Personal setup notes without packaged configuration or implementation
+nebula19/herdr-settings  # Personal Mac and Linux worker settings backup without a packaged integration.
+nelsonalmeida-18/herdr-shepherd  # Herdr v1 (TUI) only
+nine-ropes-polarized-light/omp-claude-desktop  # Herdr chat provider is a design only and the implemented extensions target Oh My Pi
+ninestonelee/herdr-app-install-manual  # Installation manual only, without a working integration.
+nklmilojevic/thurm  # Independent macOS terminal with no packaged Herdr integration
+noman-git/my-dot-files  # Personal laptop dotfiles bundling Herdr with unrelated desktop settings.
+obiknows/herdr-config  # Personal app home snapshot with pinned mods and local overrides.
+ocdbytes/herdr-conductor  # Herdr v1 (TUI) only
+ocx-contrib/mirror-herdrdev  # Mirrors upstream packages without additional functionality
+odnudev/odnu  # Offers a generic terminal wrapper and compares Core with its own runtime.
+oianthony/.agents  # Copies the upstream skill that delegates to the built-in manuals.
+olafkfreund/nixos_config  # Personal multi-host NixOS configuration
+oldflag2333333/pi-subagent  # Maintainer explicitly discontinued the project.
+olohmann/homebrew-tap  # Homebrew cask for an existing menu bar app
+omerfarukoruc/nixos-config  # Personal NixOS fleet configuration
+oops-rs/senate  # Independent agent host uses generic OSC 7501 for activity detection
+openhatos/tuido  # Generic terminal todo app with only a suggested hc launch command.
+ormus-solutions/people-desk-kit  # Prompts ask agents to build a workspace without shipping a working v2 integration
+oysteinkrog/dotfiles  # Personal Linux and WSL dotfiles
+pablogarciajc/herdr-config  # Personal Deck patches and machine setup
+passionate11/herdr-app-config  # Personal Mac settings and theme snapshot for device synchronization.
+pat9496/install-herdr  # Herdr v1 installer explicitly excludes the desktop app
+patsevanton/ansible-for-ubuntu-devops-workstation  # General Ubuntu workstation bootstrap lists Herdr among many applications.
+pavelkv94/herdr-setup  # Machine-specific Herdr configuration synchronized through separate branches per computer.
+pebneter/agent-vm  # Bootstrap installs Herdr TUI 0.9.5 and leaves v2 enrollment to the reader.
+pechorin/my-dotfiles  # Personal macOS and Neovim setup managed with mise
+pelegharnof/studentcrew  # Herdr v1 (TUI) only
+ph1p/boo  # Independent Ghostty terminal without a Herdr client
+phiripp/phiripp-herdr  # Personal Mac configuration for replicating one desktop
+phouse512/circlefiles  # Personal Unix configuration and machine provisioning files.
+phyulwin/one_person_company_game_studio  # Class project built using Herdr without a reusable integration
+pi-dal/homebrew-tap  # Homebrew entry for a separate private application.
+pi-in-go/pig  # Generic OSC 7501 reporter with only a TUI test fixture for Herdr
+picklehik3/claude-setup  # Personal Claude Code setup
+pierzchalski/static-bins  # Repackages upstream herdr-core binaries in a general Linux tool collection.
+pintchom/herdr-config  # Personal Herdr configuration directory with local preferences and pinned forks.
+pixellifetime/herdr-releases  # Release feed only for separate Herdr forks.
+pj-99/hedr-linux-build  # Mirrors existing Linux releases without distinct Herdr functionality.
+poitee/nomarchy  # Lists herdr-core only as a package in an Arch Linux server role.
+poryatlas/sheba  # Lists herdr-core as a blocked evaluation target.
+prasetiady/herdr-tab-autoname  # Herdr v1 (TUI) only.
+ptrkhh/rc-dashboard  # Mentions Herdr only in a product comparison
+pwm/nix-home  # Personal Nix home environment with unrelated package and workstation settings.
+q07k/dot-company  # Planning stage with no runnable app
+qapquiz/bmux  # Standalone Blood multiplexer with native OSC status handling
+r0nny8000/terminal-config  # Personal terminal dotfiles with linked Herdr settings and theme.
+ramialosmann/omarchy-herdr-dots  # Personal Omarchy desktop dotfiles and keyboard bindings.
+redrem95/agentbox  # Herdr v1 (TUI) only
+renan2pacheco-source/herdr-app-fork  # App fork with no documented changes beyond upstream.
+reta-ygs/agent-wait-graph  # Generic wait specification mentions Herdr as a possible sensor without implementing an adapter.
+richard-better/homebrew-tap  # General Homebrew tap redistributing upstream binaries
+richardstgg/rw-orca-workflow  # Targets Orca and directs Herdr users to a different repository.
+rishabhrao/littlehq  # Herdr v1 (TUI) only
+rstacruz/cheatsheets  # Herdr reference sheets only, no packaged tool
+rtrin/herdr-config  # Personal Herdr and OpenCode configuration backup
+ruixin-tang/herdr-layout  # Personal backup of edited mods, settings and Claude configuration.
+ryg40/tenant-herdr-core  # Core fork snapshots without a documented distinguishing feature.
+ryo2120-sa/firstmate  # Firstmate working copy without a distinct Herdr feature.
+sacalito/sacherd.sacal.dev  # Website for a separate mobile app
+sainteye/clawdline  # Describes Herdr only in a comparison with competing tools.
+sairithik9849/agent-setup  # Personal Mac setup backup with copied and modified add-ons
+sam-burrell/herdr-app  # Personal Herdr app configuration snapshot with local settings and overrides.
+sazardev/herdr-app-config-laptop  # Personal laptop configuration containing keys, settings and custom panels.
+seblful/herdr-config  # Personal Herdr home backup and synchronization setup.
+sergio-farfan/herdr-rex-setup  # Personal workstation files accompanying a setup article.
+sergio-farfan/rex-team  # Rex team plugin with only incidental Herdr presence detection.
+sethyanow/firstmate  # Self-described personal fork directing readers to upstream Firstmate.
+seven7thirty3five5/bootstrap  # Personal machine bootstrap and dotfiles
+sfrangulov/claude-code-handbook-ru  # Reference handbook mentioning Herdr without an integration.
+sgoroshko/herdr-app  # Personal Herdr configuration mirror with machine-specific setup instructions.
+shakfu/pma  # Mentions herdr-core only among sockets removed from the environment.
+shanyouli/nur-packages  # General Nix package index listing a third-party Emacs client
+shepherdjerred/monorepo  # Personal homelab registry and internal toolkit lack a standalone Herdr package
+shoaibkhanz/macos-dev-bootstrap  # General macOS bootstrap and personal dotfiles.
+sighthesia/codex-auto-switch  # Herdr v1 (TUI) only
+silas0023/herdport  # Download site duplicates the HerdPort app and Core repositories.
+sjennings/model-runway  # Mentions Herdr workflows without a dedicated integration.
+snakez115/herdr-artifact-pane  # Herdr v1 (TUI) only
+snyt45/workspace  # Personal Mac dotfiles install Herdr mods from a separate checkout
+so-vanilla/nixos-configurations  # Personal NixOS dotfiles with machine-specific Herdr templates
+songqian0888/homelab  # Personal homelab journal listing installed software versions.
+soycodetrail/deepseek-harness-plugins  # Catalogs a separate DeepSeek bridge.
+spi-ca/pi-presence  # Shared Pi protocol points to a separate Herdr consumer.
+stevendejongnl/herdr-config  # Personal Arch setup requiring separate configuration and manually copied state.
+stich9208/oh_my_herdr  # Personal multi-Mac settings sync tied to the author's GitHub setup.
+stujay/omarchy-setup  # Personal Omarchy desktop configuration.
+sudo-ciallo-world/herdr-phone-panel  # Herdr v1 (TUI) only
+sumoward/pi-legion-setup  # Herdr v1 (TUI) only
+suttonbradley/configs  # Personal development environment dotfiles with Herdr settings.
+swarmcns/herdr-swarmcns  # Thin wrappers around the external cns CLI with no standalone Herdr v2 integration.
+syntaxboybe/herdr-app-config  # Windows machine snapshot with ten personal spaces and local settings.
+t3pro/herdr-windows-setup  # Herdr v1 (TUI) only
+taha-daboussi/blacken-config  # Personal Herdr settings and Claude hooks.
+tamlok/herdr-coco  # Placeholder mod renders only the word Coco
+tamlok/tconf  # Personal Linux and Windows configuration bundle.
+tantrh/sharbh  # Research notes compare Herdr protocols without packaging an integration
+tarungka/vian  # Research notes and design artifacts without an implemented agent harness
+taufique74/herdr-todo-labels  # Near-duplicate of listed herunan/herdr-over9k with only a task label and tooltip change
+temikus/homebrew-tap  # General Homebrew tap redistributing upstream binaries
+terminal-graphics/tgk  # Generic graphics library only lists Herdr among compatible terminals
+thaodangspace/pi-stuff  # Personal Pi setup imports a separate interactive subagent extension.
+timmaffett/herdr_plugin_survey  # Catalogs legacy TUI plugins and endpoints without a working Core integration.
+tkabala/dotfiles  # Personal chezmoi dotfiles
+tobias314/skills  # Repackages the upstream skill with a narrower trigger.
+tomashm/agent-remote-mcp  # Herdr v1 (TUI) only
+tonyhsieh/setup-linux-scripts  # Personal Nix and dotfiles bootstrap with optional Herdr installation.
+tsirysndr/unkernel-assets  # General kernel downloads with bundled Herdr executables
+tui-lipan/rozi  # Independent multiplexer implements generic OSC 7577 session restore
+tukucorp/tstack  # Personal configuration mirror for several coding tools and terminals.
+tunepolo/dotfiles  # Personal chezmoi setup for managing dotfiles
+umage-ai/codeshellmanager  # Lists herdr-core only in a product comparison table.
+unsaltedhash42/medinastation  # Runs OMP compatibility tests inside disposable Core sessions without a dedicated runtime integration.
+vaportown/vapor  # Rex terminal with its own OSC parser and no Herdr backend
+vedangp57/cowbell  # Herdr v1 (TUI) only
+vibd01/axiomframework  # Product development framework documents with no packaged Herdr tools
+vibevm/vibevm  # Parses OSC 7501 for its own workspace UI without a Herdr adapter
+villoh/data-engineer-challenge-ams  # Data engineering exercise mentioning Herdr only as a development tool.
+villoh/scoop-bucket  # Scoop bucket distributes existing Herdr packages.
+vimkim/vimkim  # GitHub profile linking to a separate Herdr project.
+vinsli/herdr-ohos-project  # HarmonyOS port backlog and coordination files point to separate implementation repositories
+virgorpa-developer/virgo-herdr-layout  # Personal vim-dark recolor depends on unbundled custom Virgo mods.
+vvhynot/hx  # Herdr v1 (TUI) only
+walkercito/blood-core  # Independent runtime rewrite with imports limited to Herdr v1
+wangyuzhao0118-sketch/kiminai-desktop  # Uses a standalone service and explicitly requires no Herdr Core.
+wilgnne/homeprod  # Personal self-hosted infrastructure configuration.
+xchacha20-poly1305/alma-lite  # Lists herdr-core as an optional packaging dependency only.
+yeong-hwan/herdr-config  # Personal configuration replacing the entire Herdr app home.
+yetpocket/hcapp  # Mirrors the official desktop app without documented independent features.
+yigitkonur/apify-mcps-catalog  # Apify catalog mentions its internal build workflow.
+yigitkonur/herdr-config  # Private machine-specific Herdr configuration
+yorth21/herdr-app-config  # Personal Claude defaults bundled with a forked folder picker.
+yquaresma/devkit  # General machine installer invokes the standard Herdr installer without added Herdr functionality.
+yuandaimaahao/herdr2-website  # Documentation website only, without a working Herdr integration.
+zbarakzai/kavex  # Rebranded desktop fork without a distinct documented workflow.
+zeimhahnu/pi-local-bootstrap  # Two workflow prompts without a packaged Herdr integration
+ziyics/dotfiles  # Personal dotfiles with a legacy Herdr configuration
+zunh-dev/riposte  # Pull request inbox with Rex remote access and no packaged Herdr integration
+adelfetner/herdr-config  # repository returns 404

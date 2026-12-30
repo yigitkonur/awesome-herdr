@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-92835582",
+"domain":2,
+"title":"Herdr app cat and kitten companions",
+"blurb":"Cats that react to agent activity in the desktop app",
+"projects":8,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/02-herdr-app-layouts.md#herdr-app-cat-and-kitten-companions",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-cat-and-kitten-companions",
+"items":[
+{"name":"tomasz-tomczykiewicz/herdr-kitty","url":"https://github.com/tomasz-tomczykiewicz/herdr-kitty","stars":2,"pushed":"2026-12-22","does":"Pairs pixel cats with a Claude Code session panel and keyboard shortcuts."},
+{"name":"qb-bbq-bq/nyaherdr-layout","url":"https://github.com/qb-bbq-bq/nyaherdr-layout","stars":1,"pushed":"2026-12-21","does":"Gives each agent a Nyan Cat that flies through portals beneath the terminal while the agent works."},
+{"name":"itriumid/felterra-deskmate-herdr","url":"https://github.com/itriumid/felterra-deskmate-herdr","stars":0,"pushed":"2026-12-25","does":"Adds a pixel art cat that walks along the dock to the space where an agent needs you."},
+{"name":"nowgnas/herdr-cat-garden","url":"https://github.com/nowgnas/herdr-cat-garden","stars":0,"pushed":"2026-12-22","does":"Switches between a garden of pixel cats and a four-column Kanban board showing agent terminals across spaces."},
+{"name":"ricks774/herdr-cat-cafe","url":"https://github.com/ricks774/herdr-cat-cafe","stars":0,"pushed":"2026-12-09","does":"Portrays agents as cats and dogs staffing a pixel café with a seating chart and staff cards."},
+{"name":"justmaocom/herdr-buddy","url":"https://github.com/justmaocom/herdr-buddy","stars":0,"pushed":"2026-12-18","does":"Adds a pixel cat named Mochi to the bottom of the window that you can feed and pet."},
+{"name":"insung52/Herdr-Craft","url":"https://github.com/insung52/Herdr-Craft","stars":0,"pushed":"2026-12-22","does":"Represents Claude Code sessions as cats in a Minecraft-style yard beneath the terminals."},
+{"name":"AsiaH-dev/scratch-pad-herdr","url":"https://github.com/AsiaH-dev/scratch-pad-herdr","stars":0,"pushed":"2026-12-01","does":"Turns the top of the Herdr app window into a pastel pixel-art cat room where each coding agent appears as a cat that plays, panics, naps, or sits proudly according to its status. Includes a lavender navigation rail, matching pastel theme, and tab archiving into a cardboard box that pops back open when an agent needs you."}
+]
+}

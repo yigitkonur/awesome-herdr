@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-4c7dcb5e",
+"domain":3,
+"title":"Herdr app workbenches for pull requests and issue trackers",
+"blurb":"Development suites that bring pull requests, CI results and issue trackers into the workspace",
+"projects":40,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-workbenches-for-pull-requests-and-issue-trackers",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-workbenches-for-pull-requests-and-issue-trackers",
+"items":[
+{"name":"saefty/herdr-corgi","url":"https://github.com/saefty/herdr-corgi","stars":13,"pushed":"2026-12-01","does":"Installs Herdr mods and layout with GitHub/GitLab PR review, risk & blast-radius maps, Cmd+Shift+P Go-to, waiting-agent chat, and dictation.","agents":["Claude Code"],"facts":{"Git & PR Capabilities":"GitHub/GitLab PR review, risk & diff","Ships Layout?":"Yes (layouts/ dir, herdr-layout)"}},
+{"name":"allen-hsu/herdr-ranch","url":"https://github.com/allen-hsu/herdr-ranch","stars":10,"pushed":"2026-11-24","does":"Bundles 20 mods and focus layout on macOS with PR/Git-graph panels, nested worktrees, Kanban, Cmd+K bar, and Claude/Codex account switching.","agents":["Claude Code","Codex"],"facts":{"Included Mods Count":"20 mods","Git & PR Capabilities":"Pull-request & Git-graph panels","CI / Issue / Worktree Tools":"Kanban board, worktree space nesting","Ships Layout?":"Yes (focus layout)"}},
+{"name":"s3rgiosan/argus","url":"https://github.com/s3rgiosan/argus","stars":10,"pushed":"2026-11-30","does":"Adds 10 mods and the Argus layout with GitHub/GitLab PR reviews/merges, issue-to-worktree panels, a tsk board, and multi-agent job templates.","agents":["Claude Code"],"facts":{"Included Mods Count":"10 mods","Git & PR Capabilities":"GitHub/GitLab PR panel, review & merge","CI / Issue / Worktree Tools":"GitHub/GitLab issues, tsk, new worktree","Ships Layout?":"Yes (Argus layout)"}},
+{"name":"VladTemp27/herdr-mods","url":"https://github.com/VladTemp27/herdr-mods","stars":9,"pushed":"2026-11-16","does":"Ships 7 mods adding GitHub issues, Projects, and PR diffs/merges, worktree creation with Claude prompts, live ports, hibernation, and usage.","agents":["Claude Code","Codex"],"facts":{"Included Mods Count":"7 mods (6 folders)","Git & PR Capabilities":"GitHub PR viewer, checks, diffs, merge","CI / Issue / Worktree Tools":"GitHub issues/Projects, Create worktree","Ships Layout?":"No (uses separate herdr-orca)"}},
+{"name":"PostHog/herdr","url":"https://github.com/PostHog/herdr","stars":9,"pushed":"2026-12-01","does":"Collects 14 PostHog pieces and layouts synced via install.sh for a PR sidebar, Trunk merge queue, review ranking, and inbox worktree launches.","agents":["Claude Code"],"facts":{"Included Mods Count":"14 piece folders","Git & PR Capabilities":"PR sidebar, merge queue, full PR view","CI / Issue / Worktree Tools":"PostHog inbox tasks, git worktree launch","Ships Layout?":"Yes (Pull-Requests, claude-usage, etc.)"}},
+{"name":"enchang1017/herdr-mod","url":"https://github.com/enchang1017/herdr-mod","stars":7,"pushed":"2026-11-16","does":"Bundles ten Herdr app mods and a unified sidebar layout covering agent attention alerts, GitLab merge requests and diffs, session history, team templates, Jira, Kubernetes logs, Orbit environments, and IDE launching."},
+{"name":"filippoliverani/sheep-it","url":"https://github.com/filippoliverani/sheep-it","stars":3,"pushed":"2026-12-28","does":"Links Jira, Linear and GitHub tickets to their worktrees and highlights pull requests awaiting your review."},
+{"name":"andostronaut/herdr-mods","url":"https://github.com/andostronaut/herdr-mods","stars":3,"pushed":"2026-12-15","does":"Groups worktrees under their checkout in a collapsible sidebar with each branch and pull request."}
+]
+}

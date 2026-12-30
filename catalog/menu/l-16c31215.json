@@ -1,0 +1,17 @@
+{
+"schema":1,
+"id":"l-16c31215",
+"domain":3,
+"title":"Herdr app Claude Code usage and quota panels",
+"blurb":"Panels focused on Claude account usage, subscription windows and remaining capacity",
+"projects":9,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-claude-code-usage-and-quota-panels",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-claude-code-usage-and-quota-panels",
+"items":[
+{"name":"gabriel-mend/herdr-claude-plan-usage","url":"https://github.com/gabriel-mend/herdr-claude-plan-usage","stars":5,"pushed":"2026-12-01","does":"Displays collapsible 5h and 7d Claude Pro/Max usage bars and countdowns via a Claude Code status-line hook, pairing with herdr-claude-accounts.","agents":["Claude Code"],"facts":{"Providers Tracked":"Claude Pro/Max","Quota & Rate-Limit Metrics":"5h & 7d used % bars, reset countdown","Multi-Account / Gateway Support":"Multi-account (via herdr-claude-accounts)","UI Placement (Side Panel/Popup/Sidebar)":"Collapsible sidebar block (min 42px)","Refresh / Data Source":"Claude Code status-line hook"}},
+{"name":"cunderw/herdr-claude-usage","url":"https://github.com/cunderw/herdr-claude-usage","stars":2,"pushed":"2026-11-04","does":"Tracks 5h, weekly, and per-model Claude usage from ~/.claude JSONL logs with run-out forecasts, a 7-day cost chart, and top-spender interrupt.","agents":["Claude Code"],"facts":{"Providers Tracked":"Claude Code","Quota & Rate-Limit Metrics":"5h/weekly/model bars, forecast, cost","UI Placement (Side Panel/Popup/Sidebar)":"Popup (ctrl-b u) + side panel (ctrl-b y)","Refresh / Data Source":"Local ~/.claude JSONL transcripts"}},
+{"name":"broken-byte/herdr-usage-dials","url":"https://github.com/broken-byte/herdr-usage-dials","stars":0,"pushed":"2026-12-20","does":"Displays five-hour, weekly and per-model Claude usage as a row of sidebar dials."},
+{"name":"akhilnalliboina/herdr-claude-profiles-usage","url":"https://github.com/akhilnalliboina/herdr-claude-profiles-usage","stars":0,"pushed":"2026-11-03","does":"Shows a popup in the Herdr app with the remaining plan limits of every Claude Code profile it finds, next to CPU, memory and GPU load."},
+{"name":"wrmroot/herdr-mod-claude-usage","url":"https://github.com/wrmroot/herdr-mod-claude-usage","stars":0,"pushed":"2026-11-27","does":"Adds a Herdr app sidebar block displaying Claude Code 5-hour session and weekly plan usage. Reads local Claude Code credentials to query usage directly from Anthropic."}
+]
+}

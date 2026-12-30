@@ -4,7 +4,7 @@
 "domain":3,
 "title":"Herdr app closing, pinning and archiving spaces and tabs",
 "blurb":"Mods that confirm closes, reopen closed tabs and spaces, pin items, and add click shortcuts to open or close tabs",
-"projects":20,
+"projects":24,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-closing-pinning-and-archiving-spaces-and-tabs",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-closing-pinning-and-archiving-spaces-and-tabs",
 "items":[
@@ -13,8 +13,8 @@
 {"name":"mustafaTokmak/herdr-reopen-tab","url":"https://github.com/mustafaTokmak/herdr-reopen-tab","stars":2,"pushed":"2026-10-30","does":"Reopens closed tabs, spaces, and remote tabs via a multi-step Cmd+Shift+T, CLI, or MCP stack, resuming Claude Code and Codex in old folders.","agents":["Claude Code","Codex"],"facts":{"Core Actions (Confirm/Reopen/Pin/Archive)":"Reopen closed tabs & spaces","Undo / Restore Stack":"Multi-step stack (tab/space)","Trigger (Shortcut/Middle-Click/Menu)":"Cmd+Shift+T, CLI, MCP, API","Applies To (Spaces/Tabs/Panes)":"Tabs, Spaces, Panes"}},
 {"name":"dmazlum/herdr-doubletap","url":"https://github.com/dmazlum/herdr-doubletap","stars":1,"pushed":"2026-11-01","does":"Opens a terminal, + chooser, or installed agent tab on tab-bar double-click, saving single-click or mod.open:doubletap config across restarts.","agents":["Claude Code","Codex"],"facts":{"Core Actions (Confirm/Reopen/Pin/Archive)":"New tab on bar double-click","Trigger (Shortcut/Middle-Click/Menu)":"Double-click, click, key","Applies To (Spaces/Tabs/Panes)":"Tabs","Persistence":"State survives restarts"}},
 {"name":"ayayaQ/herdr-quick-close","url":"https://github.com/ayayaQ/herdr-quick-close","stars":1,"pushed":"2026-10-30","does":"Closes tabs on middle-click over top tabs or agent rows and adds an × row button across two mods via tab.close, keeping native tab behavior.","facts":{"Core Actions (Confirm/Reopen/Pin/Archive)":"Close via native tab.close","Trigger (Shortcut/Middle-Click/Menu)":"Middle-click & row × button","Applies To (Spaces/Tabs/Panes)":"Tabs, Agent rows"}},
-{"name":"werlang/herdr-tab-actions","url":"https://github.com/werlang/herdr-tab-actions","stars":0,"pushed":"2026-11-26","does":"Pins tabs first with cmd+w close protection, copies tab/pane references, and dims temporary editor preview tabs until pinned or double-clicked.","facts":{"Core Actions (Confirm/Reopen/Pin/Archive)":"Pin tab, Close guard, Preview","Trigger (Shortcut/Middle-Click/Menu)":"Right-click, cmd+w, double-click","Applies To (Spaces/Tabs/Panes)":"Tabs, Panes, Toasts","Persistence":"View toggle survives restarts"}},
-{"name":"markduan/herdr-close-guard","url":"https://github.com/markduan/herdr-close-guard","stars":0,"pushed":"2026-11-06","does":"Confirms cmd-w or cmd-shift-w only for targets with agents, showing program, title, and status while closing shell-only targets immediately.","agents":["Claude Code"],"facts":{"Core Actions (Confirm/Reopen/Pin/Archive)":"Confirm close if agent present","Trigger (Shortcut/Middle-Click/Menu)":"cmd-w, cmd-shift-w","Applies To (Spaces/Tabs/Panes)":"Tabs, Panes"}},
-{"name":"ceilf6/herdr-tabs-quick-close","url":"https://github.com/ceilf6/herdr-tabs-quick-close","stars":0,"pushed":"2026-11-05","does":"Changes the Herdr app tab bar so the x on a space's last tab closes the space at once, without the Close space confirmation."}
+{"name":"klekanger/herdr-agent-close-guard","url":"https://github.com/klekanger/herdr-agent-close-guard","stars":0,"pushed":"2026-12-14","does":"Asks for confirmation before a keyboard shortcut closes a tab or pane containing an agent."},
+{"name":"SemonCat/herdr-tab-steward","url":"https://github.com/SemonCat/herdr-tab-steward","stars":0,"pushed":"2026-12-06","does":"Tracks idle shells across machines and lets you hide them without closing their terminals."},
+{"name":"SunnyRx/herdr-auto-tidy","url":"https://github.com/SunnyRx/herdr-auto-tidy","stars":0,"pushed":"2026-12-26","does":"Parks idle agents on a schedule and lets you retrieve their terminals across machines."}
 ]
 }

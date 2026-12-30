@@ -4,13 +4,17 @@
 "domain":6,
 "title":"Desktop tray and Linux bar widgets",
 "blurb":"System-tray, overlay, and Linux bar widgets that surface live Herdr agent states and jump to active panes",
-"projects":4,
+"projects":11,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/06-apps-and-installation.md#desktop-tray-and-linux-bar-widgets",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=6&sub=desktop-tray-and-linux-bar-widgets",
 "items":[
-{"name":"jankeesvw/omarchy-herdr","url":"https://github.com/jankeesvw/omarchy-herdr","stars":62,"pushed":"2026-11-16","does":"Displays an urgency-colored server badge in the QML Omarchy bar, listing local and saved SSH sessions so clicking any row opens that agent.","facts":{"Target OS / Bar (Waybar/Polybar/macOS/Linux Tray)":"Omarchy bar (QML)","Agent States Shown":"needs you, done, working, idle (ready)","Click-to-Jump Pane":"Yes (click row/agent to open)"}},
-{"name":"shu-go/hcagents","url":"https://github.com/shu-go/hcagents","stars":0,"pushed":"2026-11-28","does":"Renders an always-on-top Wails v3 overlay and tray for herdr-app and hc agents with pinned groups and subagent trees to switch tabs or peek.","facts":{"Target OS / Bar (Waybar/Polybar/macOS/Linux Tray)":"Win/macOS/Linux system tray","Agent States Shown":"Pinned, Needs you, Done, Working, Idle","Click-to-Jump Pane":"Yes (space/tab; peek subagent)","Always-on-Top / Overlay":"Yes (frameless, always-on-top, tray)","Install Method":"task build / go build (Go 1.27+)"}},
-{"name":"jmmaranan/omarchy-herdr-core","url":"https://github.com/jmmaranan/omarchy-herdr-core","stars":0,"pushed":"2026-11-26","does":"Tracks claude, codex, agy, and pi across herdr-app and hc terminals in an Omarchy Quickshell bar, jumping to split panes with Hyprland focus.","agents":["Claude Code","Codex","Antigravity","Pi"],"facts":{"Target OS / Bar (Waybar/Polybar/macOS/Linux Tray)":"Omarchy bar (Quickshell / Hyprland)","Agent States Shown":"Blocked/error, Working, Done, Idle","Click-to-Jump Pane":"Yes (space/tab/pane + Hyprland focus)","Install Method":"omarchy plugin add ... --enable"}},
-{"name":"Mor-dev/herdr-agent-monitor","url":"https://github.com/Mor-dev/herdr-agent-monitor","stars":0,"pushed":"2026-11-01","does":"Shows live Herdr TUI and Herdr app agent states in a DankMaterialShell bar widget and focuses an agent on click."}
+{"name":"jankeesvw/omarchy-herdr","url":"https://github.com/jankeesvw/omarchy-herdr","stars":65,"pushed":"2026-11-16","does":"Displays an urgency-colored server badge in the QML Omarchy bar, listing local and saved SSH sessions so clicking any row opens that agent.","facts":{"Target OS / Bar (Waybar/Polybar/macOS/Linux Tray)":"Omarchy bar (QML)","Agent States Shown":"needs you, done, working, idle (ready)","Click-to-Jump Pane":"Yes (click row/agent to open)"}},
+{"name":"arqueon/dux-herdr-fleet","url":"https://github.com/arqueon/dux-herdr-fleet","stars":2,"pushed":"2026-12-23","does":"Monitors agents across machines and handles requests from a Dux Shell popup."},
+{"name":"Odonno/linux-shells","url":"https://github.com/Odonno/linux-shells","stars":1,"pushed":"2026-12-29","does":"Counts Herdr agents by status in a custom Hyprland desktop widget."},
+{"name":"tekiomo/gnome-herdr-indicator","url":"https://github.com/tekiomo/gnome-herdr-indicator","stars":0,"pushed":"2026-12-22","does":"Marks waiting and finished Herdr agents with different colored dots in the GNOME top bar."},
+{"name":"typhoon1217/omaafk","url":"https://github.com/typhoon1217/omaafk","stars":0,"pushed":"2026-12-29","does":"Overlays live Herdr agent status on Omarchy screensavers across all connected machines."},
+{"name":"irrg/managr","url":"https://github.com/irrg/managr","stars":0,"pushed":"2026-12-27","does":"Shows waiting agents alongside app activity in a macOS dock using Herdr’s mod runtime."},
+{"name":"tuanbinhtran/noctalia-plugins","url":"https://github.com/tuanbinhtran/noctalia-plugins","stars":0,"pushed":"2026-12-14","does":"Previews and launches Herdr Core runs from the Noctalia desktop bar."},
+{"name":"hsanson/omarchy-agent-status","url":"https://github.com/hsanson/omarchy-agent-status","stars":0,"pushed":"2026-12-24","does":"Displays live Herdr Core agent events in the Omarchy desktop bar."}
 ]
 }

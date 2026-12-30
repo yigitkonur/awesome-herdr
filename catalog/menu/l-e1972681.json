@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-e1972681",
+"domain":3,
+"title":"Herdr app agent teams and role assignment panels",
+"blurb":"Panels for assigning agents to teams, defining roles and following lead and worker relationships",
+"projects":46,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-agent-teams-and-role-assignment-panels",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-agent-teams-and-role-assignment-panels",
+"items":[
+{"name":"leo-kling/herdr-director","url":"https://github.com/leo-kling/herdr-director","stars":89,"pushed":"2026-12-27","does":"Gives a lead agent one tab to delegate tickets across worktrees, review changes and merge results."},
+{"name":"victorGPT/loomr","url":"https://github.com/victorGPT/loomr","stars":77,"pushed":"2026-12-25","does":"Displays a lead agent and its workers as a tree beside chat and an inbox for pending decisions."},
+{"name":"catundercar/dudu","url":"https://github.com/catundercar/dudu","stars":18,"pushed":"2026-11-28","does":"Pairs a manager agent and persistent ledger with Threads, Library, Memory, and Board panels to verify worker changes and surface blockers.","agents":["Claude Code","Codex","Gemini CLI","Pi","OpenCode"],"facts":{"Orchestration Model":"Per-project manager & worker ledger","Role / Task Templates":"Threads, dependencies, inline cards, Board","Worktree Automation":"Auto worker worktrees & change checks","Human Controls":"Question cards, review gate, terminal jump"}},
+{"name":"adamentwistle/orchi-build","url":"https://github.com/adamentwistle/orchi-build","stars":10,"pushed":"2026-11-24","does":"Plans Legwork, GitHub, Linear, or Markdown tickets and supervises Claude Code workers via Orchi and Herd panels with optional Haiku review.","agents":["Claude Code"],"facts":{"Orchestration Model":"Planner & orchestrator with workers","Role / Task Templates":"Tickets, Orchi & Herd panels; Legwork","Human Controls":"Orchi decision panel, terminal/chat toggle"}},
+{"name":"jonathan-fielding/herdr-project-coordinator","url":"https://github.com/jonathan-fielding/herdr-project-coordinator","stars":9,"pushed":"2026-11-06","does":"Assigns a non-coding coordinator per worktree in a Projects sidebar to split features into worker branches, track 7 statuses, and auto-merge.","agents":["Claude Code"],"facts":{"Orchestration Model":"Per-worktree coordinator & worker pool","Role / Task Templates":"Task briefs, standing rules, 7 statuses","Worktree Automation":"Isolated branch/checkout & auto-merge","Human Controls":"Escalations, terminal peek, log view"}},
+{"name":"egagofur/herdr-pzn-template","url":"https://github.com/egagofur/herdr-pzn-template","stars":5,"pushed":"2026-12-29","does":"Pairs a coordinator with worker agents, a shared inbox and Kanban board."},
+{"name":"automagik-si/automagik","url":"https://github.com/automagik-si/automagik","stars":5,"pushed":"2026-12-01","does":"Adds the Automagik layout and nine-mod pack to the Herdr app for running multi-agent bot teams and workers across Claude Code, Codex, Antigravity, Kimi, and Oh My Pi. Pairs with the Automagik desktop app to switch between DeepSeek Harness chat bots and Herdr coding spaces."},
+{"name":"dsmailes/stampede","url":"https://github.com/dsmailes/stampede","stars":3,"pushed":"2026-12-15","does":"Lets a lead agent coordinate parallel workers from different coding tools through a Herdr panel."}
+]
+}

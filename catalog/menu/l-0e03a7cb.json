@@ -4,13 +4,17 @@
 "domain":5,
 "title":"Live diff reviewers and turn checkpoints",
 "blurb":"Live diff reviewers and turn checkpoints for inspecting, annotating, and sending feedback on agent edits",
-"projects":4,
+"projects":10,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/05-worktrees-sessions-and-editors.md#live-diff-reviewers-and-turn-checkpoints",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=5&sub=live-diff-reviewers-and-turn-checkpoints",
 "items":[
-{"name":"umputun/revdiff","url":"https://github.com/umputun/revdiff","stars":974,"pushed":"2026-11-28","does":"Annotates Git, jj, and hg diffs, files, and plans in a Go TUI with word-diff, blame gutter, and Claude Code, Codex, OpenCode, and Pi plugins.","agents":["Claude Code","Codex","OpenCode","Pi"],"facts":{"Review Mode (Inline Annotations/Checkpoints/Turns)":"Inline line & file annotations","Pipe Feedback to Agent":"Yes (structured stdout on quit)","Surface (TUI Pane/App Overlay)":"TUI tab/split or app overlay","Language / Install":"Go"}},
+{"name":"umputun/revdiff","url":"https://github.com/umputun/revdiff","stars":1038,"pushed":"2026-11-28","does":"Annotates Git, jj, and hg diffs, files, and plans in a Go TUI with word-diff, blame gutter, and Claude Code, Codex, OpenCode, and Pi plugins.","agents":["Claude Code","Codex","OpenCode","Pi"],"facts":{"Review Mode (Inline Annotations/Checkpoints/Turns)":"Inline line & file annotations","Pipe Feedback to Agent":"Yes (structured stdout on quit)","Surface (TUI Pane/App Overlay)":"TUI tab/split or app overlay","Language / Install":"Go"}},
+{"name":"aduverger/lumiere","url":"https://github.com/aduverger/lumiere","stars":55,"pushed":"2026-12-29","does":"Sends line comments from a terminal diff to coding agents it discovers through Herdr Core."},
 {"name":"flupke/herdr-progressive-reviewer","url":"https://github.com/flupke/herdr-progressive-reviewer","stars":5,"pushed":"2026-11-04","does":"Folds reviewed hunks across turns for Claude Code and Codex in Rust, with line threads, browser/phone Explore, and run-ahead forking.","agents":["Claude Code","Codex"],"facts":{"Review Mode (Inline Annotations/Checkpoints/Turns)":"Progressive hunks & line threads","Pipe Feedback to Agent":"Yes (in-thread replies & Explore)","Surface (TUI Pane/App Overlay)":"Herdr TUI pane & browser Explore","Language / Install":"Rust · make install"}},
 {"name":"dorshinar/hunk-checkpoint","url":"https://github.com/dorshinar/hunk-checkpoint","stars":3,"pushed":"2026-11-10","does":"Snapshots the working tree at Herdr turn boundaries via a TypeScript Hunk extension, reloading Hunk --watch with C/x/X/S checkpoint keys.","facts":{"Review Mode (Inline Annotations/Checkpoints/Turns)":"Turn-boundary diff checkpoints","Pipe Feedback to Agent":"Via Hunk notes (c) & CLI","Surface (TUI Pane/App Overlay)":"Hunk live window (TUI extension)","Language / Install":"TS · hunk extension install"}},
-{"name":"derangga/herdr-review-annotate","url":"https://github.com/derangga/herdr-review-annotate","stars":0,"pushed":"2026-12-01","does":"Reviews a diff in a Herdr pane, lets you comment on lines, and sends the comments to Claude Code. Installs a prebuilt binary with checksum verification."}
+{"name":"hosenur/onlydiffs","url":"https://github.com/hosenur/onlydiffs","stars":2,"pushed":"2026-12-11","does":"Sends diff feedback to agents in matching local or remote herdr-core terminals."},
+{"name":"liliumapps/hop","url":"https://github.com/liliumapps/hop","stars":0,"pushed":"2026-12-25","does":"Sends review notes directly to a Herdr agent already running in the selected repository."},
+{"name":"NickDurnev/hunk-live-review","url":"https://github.com/NickDurnev/hunk-live-review","stars":0,"pushed":"2026-12-03","does":"Refreshes a live diff pane with changes from every repository touched by a Claude Code session."},
+{"name":"nxxxsooo/open-annotate","url":"https://github.com/nxxxsooo/open-annotate","stars":0,"pushed":"2026-12-25","does":"Opens an interactive terminal reviewer for annotating OpenCode replies and Markdown in Herdr."}
 ]
 }

@@ -13,6 +13,7 @@
       "blurb": "Orchestration skills, worker-tab coordinators, role-based crews, subagent routing and agent messaging",
       "lists": [
         "orchestration-skills-for-lead-agents",
+        "orchestration-skills-for-parallel-code-reviews",
         "lead-agent-coordinators-with-worker-tabs",
         "role-based-agent-teams-and-crew-profiles",
         "subagent-spawning-routing-and-task-delegation",
@@ -32,6 +33,7 @@
       "blurb": "Review and approval pipelines, issue and PR launchers, kanban boards, schedules and prompt queues",
       "lists": [
         "task-pipelines-code-review-and-approval-gates",
+        "automated-review-and-verification-pipelines",
         "issue-pr-and-tracker-driven-agent-launchers",
         "kanban-and-shared-task-boards-for-agents",
         "scheduled-routines-prompt-queues-and-event-triggers"
@@ -55,7 +57,8 @@
         "herdr-app-compact-sidebar-and-borderless-window-layouts",
         "herdr-app-layouts-with-built-in-usage-and-system-panels",
         "herdr-app-layouts-that-look-like-a-code-editor",
-        "herdr-app-layouts-with-files-changes-and-git-panels"
+        "herdr-app-layouts-with-files-changes-and-git-panels",
+        "herdr-app-layouts-with-sidebars-and-project-trees"
       ]
     },
     {
@@ -88,8 +91,10 @@
       "blurb": "RPG and retro game worlds, pixel offices, animated pets, farms, airports and ships",
       "lists": [
         "herdr-app-pixel-art-rpg-retro-game-and-franchise-layouts",
+        "herdr-app-fantasy-villages-dungeons-and-adventuring-parties",
         "herdr-app-pixel-art-offices-buildings-and-coworker-scenes",
         "herdr-app-animated-pets-creatures-and-farm-scenes",
+        "herdr-app-cat-and-kitten-companions",
         "herdr-app-airport-sports-and-ship-scene-layouts"
       ]
     },
@@ -108,8 +113,11 @@
       "blurb": "Bundles that add many mods at once, and tools that install and update mods",
       "lists": [
         "herdr-app-developer-workbench-suites-with-git-pr-and-file-panels",
+        "herdr-app-workbenches-for-pull-requests-and-issue-trackers",
         "herdr-app-agent-inbox-session-quota-and-workspace-suites",
+        "herdr-app-workspace-suites-with-usage-and-quota-gauges",
         "herdr-app-small-standalone-mod-packs-without-layouts",
+        "herdr-app-mod-packs-for-tabs-and-panes",
         "herdr-app-windows-wsl-remote-and-tui-bridged-mod-suites",
         "herdr-app-mod-managers-updaters-and-launchers"
       ]
@@ -122,6 +130,7 @@
         "herdr-app-desktop-and-phone-alerts-for-finished-agents",
         "herdr-app-status-column-boards-such-as-needs-you-working-and-done",
         "herdr-app-multi-agent-orchestration-and-supervisor-panels",
+        "herdr-app-agent-teams-and-role-assignment-panels",
         "herdr-app-panels-for-external-agent-supervisors",
         "herdr-app-live-diagrams-of-agents-and-their-helpers"
       ]
@@ -167,6 +176,7 @@
       "lists": [
         "herdr-app-plan-usage-gauges-in-the-status-bar",
         "herdr-app-per-provider-quota-and-rate-limit-panels",
+        "herdr-app-claude-code-usage-and-quota-panels",
         "herdr-app-multi-account-switchers-and-profile-launchers",
         "herdr-app-token-cost-and-context-usage-dashboards",
         "herdr-app-machine-vitals-and-resource-monitors"
@@ -205,7 +215,8 @@
         "herdr-app-linear-issue-panels",
         "herdr-app-github-jira-and-self-hosted-issue-panels",
         "herdr-app-spec-plan-file-and-ticket-file-panels",
-        "herdr-app-project-task-boards-and-to-do-lists"
+        "herdr-app-project-task-boards-and-to-do-lists",
+        "herdr-app-kanban-and-drag-and-drop-task-panels"
       ]
     },
     {

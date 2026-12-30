@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-f062bf1c",
+"domain":2,
+"title":"Herdr app fantasy villages, dungeons and adventuring parties",
+"blurb":"Layouts that turn agents into adventurers exploring a fantasy setting or members of a party",
+"projects":33,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/02-herdr-app-layouts.md#herdr-app-fantasy-villages-dungeons-and-adventuring-parties",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-fantasy-villages-dungeons-and-adventuring-parties",
+"items":[
+{"name":"kevinpardo/world-of-codecraft","url":"https://github.com/kevinpardo/world-of-codecraft","stars":65,"pushed":"2026-11-08","does":"Maps coding agents to hero classes in an isometric fantasy village with activity-hook animations, subagent wisps, and day-night lighting.","agents":["Claude Code","Codex","Gemini CLI","OpenCode"],"facts":{"Game / Franchise Style":"High-fantasy isometric MMO","Agent-to-Character Mapping":"Program -> hero class & race","Animated States":"!, ? badges, combat, campfire idle","Interactive Mechanics":"Immersive map swap & drag pan"}},
+{"name":"franky5440-afk/herdr-traveler","url":"https://github.com/franky5440-afk/herdr-traveler","stars":51,"pushed":"2026-11-16","does":"Renders eight RPG job sprites with HP/SP context-quota bars, fantasy machine buildings, and git counts for Claude Code, Codex, and OpenCode.","agents":["Claude Code","Codex","OpenCode"],"facts":{"Game / Franchise Style":"Dusk pixel RPG (fantasy map)","Agent-to-Character Mapping":"8 jobs (warrior-dancer) + HP/SP","Animated States":"Work, rest, wave sprites + HP/SP","Interactive Mechanics":"Inbox click-open & right-click","Bundled Mods":"traveler-chrome, agents, spaces"}},
+{"name":"joaovitorwoliveira/herdr-middle-earth","url":"https://github.com/joaovitorwoliveira/herdr-middle-earth","stars":30,"pushed":"2026-11-26","does":"Turns agents into Fellowship pixel sprites across seven realms, shifting Shire light to Mordor dark themes with context bars and alert sounds.","facts":{"Game / Franchise Style":"Lord of the Rings (Shire/Mordor)","Agent-to-Character Mapping":"7 Fellowship heroes + 7 realms","Animated States":"Pipe idle, fight, !, Ring done","Interactive Mechanics":"Light/dark Shire-Mordor + alerts"}},
+{"name":"FunnyQ/herdr-layout-p5","url":"https://github.com/FunnyQ/herdr-layout-p5","stars":11,"pushed":"2026-11-08","does":"Restyles Herdr after Persona 5 across ten p5-* mods with slanted headers, cache-HP and context-SP party cards, dialogs, and a command palette.","facts":{"Game / Franchise Style":"Persona 5 red-striped menus","Agent-to-Character Mapping":"Party cards with HP & SP bars","Interactive Mechanics":"cmd-p picker, cmd-shift-p, dialog","Bundled Mods":"10 p5-* mods (agents, pane, etc.)"}},
+{"name":"davidvgilmore/RuneSpace","url":"https://github.com/davidvgilmore/RuneSpace","stars":7,"pushed":"2026-11-20","does":"Shows agents at work in a medieval village and opens each terminal when you click its character."},
+{"name":"NaufalRozan/herdventure","url":"https://github.com/NaufalRozan/herdventure","stars":3,"pushed":"2026-12-14","does":"Turns agents into island heroes who battle while working and gather at the quest board when they need input."},
+{"name":"cubha/herdr-pixel-quest","url":"https://github.com/cubha/herdr-pixel-quest","stars":3,"pushed":"2026-12-01","does":"Styles Herdr as a Korean-labeled dungeon RPG inventory with gold frames, 48 tiered portraits, 24px animated status icons, and 8-bit alert SFX.","agents":["Claude Code"],"facts":{"Game / Franchise Style":"Dark pixel dungeon RPG inventory","Agent-to-Character Mapping":"Party: 48 portraits + 6 frames","Animated States":"Swords, campfire, chest, ! bounce","Interactive Mechanics":"Portrait picker, rename, 8-bit SFX","Bundled Mods":"pixel-quest + modified changes"}},
+{"name":"fboucher/prime-time-dungeon","url":"https://github.com/fboucher/prime-time-dungeon","stars":1,"pushed":"2026-12-29","does":"Casts agents as dungeon game show contestants who wave for attention and rest by a campfire when idle."}
+]
+}

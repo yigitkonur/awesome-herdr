@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-edb27090",
+"domain":2,
+"title":"Herdr app layouts with sidebars and project trees",
+"blurb":"Layouts that pair a sidebar or project tree with panels for files and changes",
+"projects":29,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/02-herdr-app-layouts.md#herdr-app-layouts-with-sidebars-and-project-trees",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=2&sub=herdr-app-layouts-with-sidebars-and-project-trees",
+"items":[
+{"name":"munza/herdr-mods","url":"https://github.com/munza/herdr-mods","stars":73,"pushed":"2026-11-25","does":"Pairs the Estro layout with 10 mod folders for Better Changes diffs, Better Files, Better Search, and Go-backed Branch PR and Issue panels.","agents":["Claude Code"],"facts":{"Git / Diff Panels":"Better Changes sidebar & diff tab","File Explorer Features":"Better Files browser & Better Search","PR / Commit History":"Branch PR & Branch Issue panels","Panel Split Geometry":"Estro layout; sidebar, tabs, panels","Bundled Mods":"10 mod folders + Estro layout"}},
+{"name":"hexxt-git/herdr-code","url":"https://github.com/hexxt-git/herdr-code","stars":15,"pushed":"2026-12-25","does":"Groups spaces by folder and opens files from the sidebar in code or Markdown editor tabs."},
+{"name":"SOUMITRO-SAHA/herdr-mIDE","url":"https://github.com/SOUMITRO-SAHA/herdr-mIDE","stars":6,"pushed":"2026-11-21","does":"Adds a minimal IDE layout (4 mods) with a 440px right panel, Git-colored file tree, inline editor, tri-state staging, and syntax diff viewer.","facts":{"Git / Diff Panels":"Tri-state staging & syntax diff","File Explorer Features":"Git-colored tree, editor, context menu","Panel Split Geometry":"268px left; 440px (300-900) right","Bundled Mods":"4 mods incl. mide-files & layout"}},
+{"name":"theblack-don/don-layout","url":"https://github.com/theblack-don/don-layout","stars":3,"pushed":"2026-12-08","does":"Frames terminal panes between a fixed project rail with Git details and a panel for files and changes."},
+{"name":"bepaldes/heimdall-agent","url":"https://github.com/bepaldes/heimdall-agent","stars":3,"pushed":"2026-12-28","does":"Adds a Git-aware file tree and live skills monitor to a Herdr layout."},
+{"name":"senrecep/drover","url":"https://github.com/senrecep/drover","stars":2,"pushed":"2026-11-19","does":"Adds the Drover layout and standalone mods to the Herdr app, pairing a collapsible spaces and background-agent sidebar with switchable side panels for files, Git, code review, ports, pull requests, data, and a device simulator. Confirms destructive Git, process, and broadcast actions before running them."},
+{"name":"wilfredinni/herdr-noodle","url":"https://github.com/wilfredinni/herdr-noodle","stars":2,"pushed":"2026-11-28","does":"Adds a compact macOS Herdr app layout combining a workspace-and-agent tree sidebar, file browser and editor, Git changes and commit graph, and AI commit-message generation via installed agent CLIs."},
+{"name":"UNICKCHENG/Herdr-Git-Workspace","url":"https://github.com/UNICKCHENG/Herdr-Git-Workspace","stars":1,"pushed":"2026-12-27","does":"Follows local and SSH terminals with a Git sidebar for staging files, reviewing commits and tracking pull requests."}
+]
+}

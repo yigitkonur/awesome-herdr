@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-a2d3f7ff",
+"domain":3,
+"title":"Herdr app Kanban and drag-and-drop task panels",
+"blurb":"Task boards with Kanban columns or cards you can drag between stages",
+"projects":24,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-kanban-and-drag-and-drop-task-panels",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-kanban-and-drag-and-drop-task-panels",
+"items":[
+{"name":"mjanjic01/herdr-kelpie","url":"https://github.com/mjanjic01/herdr-kelpie","stars":11,"pushed":"2026-12-01","does":"Tracks 5-column repo/worktree Kanban boards with dependencies, handing tasks to agent teams via a local Mac engine that outlives Herdr.","agents":["any agent","Codex"],"facts":{"Board Type (Kanban/To-Do/Beads/Per-Agent)":"Kanban (5-col, per-repo)","Storage (Local/Repo File/Beads)":"Task folders (local files)","Hand Task to Agent":"Yes (team agent handoffs)","Subtasks / Priority / Filters":"Task dependencies","UI Placement":"Window or space tab"}},
+{"name":"softspike-io/kanbaa","url":"https://github.com/softspike-io/kanbaa","stars":5,"pushed":"2026-11-12","does":"Renders a 5-status Kanban board in a layout column from repo to-do/*.md files, with Agent/Model fields and new-tab agent launch.","agents":["Claude Code"],"facts":{"Board Type (Kanban/To-Do/Beads/Per-Agent)":"Kanban / To-Do (5-status)","Storage (Local/Repo File/Beads)":"Repo Markdown (to-do/*.md)","Hand Task to Agent":"Yes (launch in new tab)","UI Placement":"Layout column"}},
+{"name":"Srv-02/herdr-hermeskanban","url":"https://github.com/Srv-02/herdr-hermeskanban","stars":4,"pushed":"2026-11-28","does":"Follows the focused pane's machine in a live Hermes Kanban right panel and overlay to filter, create, assign, comment, and unblock tasks.","agents":["Hermes Agent"],"facts":{"Board Type (Kanban/To-Do/Beads/Per-Agent)":"Per-agent Kanban (Hermes)","Storage (Local/Repo File/Beads)":"Remote Hermes board state","Hand Task to Agent":"Yes (assign/create Hermes)","Subtasks / Priority / Filters":"Priority sort; status/agent/text","UI Placement":"Right panel + task overlay"}},
+{"name":"augustocdias/herdr-hermes-shepherd","url":"https://github.com/augustocdias/herdr-hermes-shepherd","stars":2,"pushed":"2026-11-10","does":"Shows a live Hermes kanban board in a Herdr app tab, where you can read task history, edit descriptions, comment, create tasks and run Hermes task actions. An optional layout panel keeps the Hermes coordinator beside every tab."},
+{"name":"shuguangnet/herdr-slate","url":"https://github.com/shuguangnet/herdr-slate","stars":1,"pushed":"2026-12-14","does":"Adds a persistent four-column Kanban board with sticky notes beside the Spaces and Agents sidebar."},
+{"name":"YOIMIYA66/herdr-kanban","url":"https://github.com/YOIMIYA66/herdr-kanban","stars":1,"pushed":"2026-12-22","does":"Pairs a Kanban board with stacked terminals and checks task dependencies for cycles."},
+{"name":"duartecaldascardoso/caldas-stack","url":"https://github.com/duartecaldascardoso/caldas-stack","stars":1,"pushed":"2026-11-15","does":"Runs a keyboard-driven 5-column Markdown Kanban tab (⌘⇧K) to spawn worktree agents, link PRs, and send snappy-diff review comments.","agents":["Claude Code"],"facts":{"Board Type (Kanban/To-Do/Beads/Per-Agent)":"Kanban (5-col, per-project)","Storage (Local/Repo File/Beads)":"Repo Markdown file","Hand Task to Agent":"Yes (worktree + diff review)","UI Placement":"Dedicated tab (⌘⇧K)"}},
+{"name":"anakafeel/herdr-nightshift","url":"https://github.com/anakafeel/herdr-nightshift","stars":1,"pushed":"2026-11-23","does":"Queues Kanban cards to run N chained tasks concurrently in git worktrees with herdr-core templates for Claude, Gemini, Copilot, or OpenCode.","agents":["Claude Code","Gemini CLI","Copilot","OpenCode"],"facts":{"Board Type (Kanban/To-Do/Beads/Per-Agent)":"Kanban queue (per-repo)","Hand Task to Agent":"Yes (queued hc templates)","Subtasks / Priority / Filters":"Chained dependencies","UI Placement":"Pane"}}
+]
+}

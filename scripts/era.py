@@ -49,12 +49,12 @@ TOPICS_OLD = {"herdr-plugin"}
 # Sentences containing negative compatibility disclaimers are dropped cleanly in linear time.
 DISCLAIMER_KW_RE = re.compile(
     r"not\s+(?:for|compatible|supported|yet)|does\s+not\s+support|doesn['’]t\s+support|"
-    r"do\s+not\s+work\s+with|without\s+herdr-core|not\s+herdr-core|separate\s+runtime|no\s+herdr-core|"
+    r"do\s+not\s+work\s+with|(?:without|not|no)\s+herdr[- ]core|separate\s+runtime|"
     r"requires?\s+herdr-tui\b|不支持",
     re.IGNORECASE,
 )
 HERDR_WORD_RE = re.compile(r"\bherdr\b", re.IGNORECASE)
-HC_COOCCUR_RE = re.compile(r"\b(?:herdr-core|\bhc\b)\b", re.IGNORECASE)
+HC_COOCCUR_RE = re.compile(r"\b(?:herdr[- ]core|\bhc\b)\b", re.IGNORECASE)
 OSC7577_RE = re.compile(r"\bOSC\s*7577\b", re.IGNORECASE)
 APP_COOCCUR_RE = re.compile(r'"link_handlers"\s*:\s*\[|\bhandleLink\b', re.IGNORECASE)
 
@@ -68,7 +68,7 @@ SIGNALS_NEW_TEXT: dict[str, re.Pattern[str]] = {
         re.IGNORECASE,
     ),
     "herdr_core": re.compile(
-        r"\bherdr-core\b|~/\.config/herdr-core|\.config/herdr-core|\bherdr-core\s+connect\b",
+        r"\bherdr[- ]core\b",
         re.IGNORECASE,
     ),
     "herdr_app": re.compile(

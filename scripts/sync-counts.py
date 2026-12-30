@@ -685,6 +685,8 @@ enriched_domains = load_enriched_domains()
 v2_total = sum(len(s["rows"]) for d in v2_domains for s in d["subs"])
 v2_subs = sum(len(d["subs"]) for d in v2_domains)
 
+head = re.sub(r"across [\d,]+ Herdr v2 projects", f"across {v2_total:,} Herdr v2 projects", head)
+
 menu_files, menu_notes = build_menu(v2_domains, enriched_domains, era_map)
 new_files.update(menu_files)
 menu_orphans = [f for f in sorted(MENU_DIR.glob("*.json")) if f not in menu_files]

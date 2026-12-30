@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-042ed518",
+"domain":3,
+"title":"Herdr app workspace suites with usage and quota gauges",
+"blurb":"Suites that track provider limits, token spending or remaining context alongside workspace tools",
+"projects":30,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-workspace-suites-with-usage-and-quota-gauges",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-workspace-suites-with-usage-and-quota-gauges",
+"items":[
+{"name":"speardragon/herdr-app-config","url":"https://github.com/speardragon/herdr-app-config","stars":10,"pushed":"2026-12-23","does":"Combines machine tabs, worker conversations and usage gauges in the Ray layout."},
+{"name":"jchen0824/herdr-mods","url":"https://github.com/jchen0824/herdr-mods","stars":2,"pushed":"2026-11-30","does":"Provides 7 standalone mods for an OpenLens Kubernetes panel, artifact inbox, 4-CLI session search and revival, and a 6-provider usage strip.","agents":["Claude Code","Codex","Kiro","OpenCode","Google AI","DeepSeek"],"facts":{"Included Mods Count":"7 (artifacts, sessions, usage-limits +4)","Inbox / Attention Features":"artifacts inbox (comments, send to agent)","Quota & Usage Tracking":"usage-limits strip (6 providers/spend)","Session & Sidebar Mods":"sessions search, revive, worktree-sidebar","Ships Layout?":"No (assign in user layout)"}},
+{"name":"vtinev/herdr-setup","url":"https://github.com/vtinev/herdr-setup","stars":1,"pushed":"2026-12-23","does":"Groups agents and helpers by project in an amber workspace with shortcuts to plan limits and past chats."},
+{"name":"PsyChaos/herdr-mods","url":"https://github.com/PsyChaos/herdr-mods","stars":1,"pushed":"2026-11-18","does":"Combines 4 mods and a team CLI to add an 8-tab Deck console for host stats, swarm tasks, PR/CI, usage limits, browser panes, and file attach.","facts":{"Included Mods Count":"4 mods + team CLI (deck, browser, attach+1)","Inbox / Attention Features":"Deck swarm/team/PRs/CI notifications","Quota & Usage Tracking":"Deck usage tab (5h & weekly limits)","Session & Sidebar Mods":"Deck agents/swarm, palette-plus, attach"}},
+{"name":"JacobAtchley/herdr-addons","url":"https://github.com/JacobAtchley/herdr-addons","stars":1,"pushed":"2026-12-01","does":"Pairs 7 addons, 3 layouts, and Catppuccin themes with an orchestrator inbox, cc-usage tracking, kanban board, village map, and ADO/Datadog.","agents":["Claude Code"],"facts":{"Included Mods Count":"7 addons + my-main layout & themes","Inbox / Attention Features":"Orchestrator inbox, kanban, ADO/DD triage","Quota & Usage Tracking":"cc-usage (cost, tokens, 5h block, plan)","Session & Sidebar Mods":"Orchestrator sidebar, pane-cycle, village","Ships Layout?":"Yes (my-main, board, village)"}},
+{"name":"DarkoKuzmanovic/herdr-mods","url":"https://github.com/DarkoKuzmanovic/herdr-mods","stars":1,"pushed":"2026-11-24","does":"Collects Herdr app mods for agent session IDs and terminal addresses with copy-on-click, AI provider quota, CPU and memory stats, a markdown opener, session search and an enhanced Spaces list."},
+{"name":"progamesigner/shepherd","url":"https://github.com/progamesigner/shepherd","stars":0,"pushed":"2026-12-29","does":"Shows blocked agents and remaining account quota for each machine in a shared Herdr sidebar."},
+{"name":"ThayalanGR/herdr-kit","url":"https://github.com/ThayalanGR/herdr-kit","stars":0,"pushed":"2026-12-28","does":"Adds notes beside Herdr’s Files panel and tracks Claude and Codex plan limits on macOS."}
+]
+}

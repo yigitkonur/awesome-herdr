@@ -1,0 +1,20 @@
+{
+"schema":1,
+"id":"l-7d01adfe",
+"domain":1,
+"title":"Automated review and verification pipelines",
+"blurb":"Pipelines for reviewing code, running checks and verifying changes before approval",
+"projects":48,
+"full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/01-run-and-orchestrate.md#automated-review-and-verification-pipelines",
+"explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=1&sub=automated-review-and-verification-pipelines",
+"items":[
+{"name":"aimpact-inc/repo-harness","url":"https://github.com/aimpact-inc/repo-harness","stars":437,"pushed":"2026-12-01","does":"Coordinates Claude Code, Codex, and Pi via herdr-core (hc) using CodeGraph context, typed guard hooks, and PR acceptance checks.","agents":["Claude Code","Codex","Pi"],"facts":{"Approval / Quality Gates":"Typed guard hooks; PR check & acceptance","Artifact / Spec Format":"GitHub issue/PR, capability contracts"}},
+{"name":"volekerb/hivemill","url":"https://github.com/volekerb/hivemill","stars":58,"pushed":"2026-12-22","does":"Runs Claude Code tasks in persistent Herdr terminals and checks results before merging."},
+{"name":"craicoverflow/herdr-spec-kit","url":"https://github.com/craicoverflow/herdr-spec-kit","stars":15,"pushed":"2026-12-24","does":"Dispatches planned tasks to Herdr Core agents in dependency order and retries failed checks in the same session."},
+{"name":"captjt/rex-reviewer","url":"https://github.com/captjt/rex-reviewer","stars":15,"pushed":"2026-11-17","does":"Runs parallel blind Codex and Claude Code PR reviews in worktrees on herdr-core or Rex, plus a checker agent and macOS menu bar queue.","agents":["Codex","Claude Code"],"facts":{"Pipeline Phases":"request → prep → review → check → post","Cross-Model Review":"Yes (Codex & Claude Code + checker)","Approval / Quality Gates":"Checker verifies findings; ask/auto post","Artifact / Spec Format":".tmp/context/ (PR diff, CI), draft reviews"}},
+{"name":"olafsulich/0xagent","url":"https://github.com/olafsulich/0xagent","stars":9,"pushed":"2026-12-28","does":"Runs planning, implementation and verification through Pi or Claude Code on Herdr Core."},
+{"name":"kovarit/caliper","url":"https://github.com/kovarit/caliper","stars":6,"pushed":"2026-12-22","does":"Sends changes to independent Herdr reviewers and checks that documentation stays in sync before release."},
+{"name":"Bragaman/control-workflow","url":"https://github.com/Bragaman/control-workflow","stars":4,"pushed":"2026-12-29","does":"Runs parallel Codex tasks in isolated worktrees and tracks review decisions through Herdr terminals."},
+{"name":"MrErov/poseidon-agent","url":"https://github.com/MrErov/poseidon-agent","stars":3,"pushed":"2026-12-29","does":"Runs development tasks through hc and requires an independent specification review before test-driven coding begins."}
+]
+}

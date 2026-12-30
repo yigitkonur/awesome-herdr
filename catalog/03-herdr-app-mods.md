@@ -10,7 +10,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app mod packs for tabs and panes (24)](#herdr-app-mod-packs-for-tabs-and-panes)
 - [Herdr app Windows, WSL, remote and TUI-bridged mod suites (37)](#herdr-app-windows-wsl-remote-and-tui-bridged-mod-suites)
 - [Herdr app status-column boards such as Needs you, Working and Done (28)](#herdr-app-status-column-boards-such-as-needs-you-working-and-done)
-- [Herdr app multi-agent orchestration and supervisor panels (66)](#herdr-app-multi-agent-orchestration-and-supervisor-panels)
+- [Herdr app multi-agent orchestration and supervisor panels (67)](#herdr-app-multi-agent-orchestration-and-supervisor-panels)
 - [Herdr app agent teams and role assignment panels (46)](#herdr-app-agent-teams-and-role-assignment-panels)
 - [Herdr app panels for external agent supervisors (31)](#herdr-app-panels-for-external-agent-supervisors)
 - [Herdr app Spaces sidebars with worktrees, branches and agent status (56)](#herdr-app-spaces-sidebars-with-worktrees-branches-and-agent-status)
@@ -74,7 +74,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*2216 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*2217 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -460,7 +460,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app multi-agent orchestration and supervisor panels
 
-*66 projects. Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr.*
+*67 projects. Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -474,6 +474,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**bunyonline/LangHerdr**](https://github.com/bunyonline/LangHerdr) | 4 | Runs LangGraph agent workflows from a visual panel inside Herdr. |
 | [**adamentwistle/herdr-territory**](https://github.com/adamentwistle/herdr-territory) | 4 | Maps Claude Code transcripts to a live file block map above terminals, flashing collision warnings when two agents touch the same written file. |
 | [**Ramanan-Bala/herdr-ranch**](https://github.com/Ramanan-Bala/herdr-ranch) | 3 | Adds the Ranch layout, ten Herdr app mods, and the ranch-tasks bridge to organize multi-agent sessions across local and remote machines by space and git checkout. Displays live task plans, attention queues, git diffs, pull-request checks, subscription limits, and per-space CPU and memory stats. |
+| [**swarmcns/herdr-swarmcns**](https://github.com/swarmcns/herdr-swarmcns) | 3 | Adds a native Herdr app cockpit mod, desktop layout, terminal link handler, and herdr-core bridge for coordinating multi-agent Git worktrees and task boards. Displays live Epics, worktree Races, Board feeds, and Fleet status standalone, with OSC 7501/7577 status and resume hooks plus hc worker templates. |
 | [**ucouerbe/polyphem**](https://github.com/ucouerbe/polyphem) | 3 | Turns the Herdr app into a product-manager cockpit for Claude Code with a repo and worktree sidebar, conversation summary cards, side-by-side diffs, pull-request controls, and scheduled routines. Bundles the pm layout, a warm theme, and ten companion mods. |
 | [**bollekski/oxolotl**](https://github.com/bollekski/oxolotl) | 2 | Runs Claude Code and Codex through build, test and review steps for each story in a Herdr tab. |
 | [**shentry/herdr-swarm**](https://github.com/shentry/herdr-swarm) | 2 | Connects agents such as Claude Code, Codex and Pi through a shared message board with @mentions. |

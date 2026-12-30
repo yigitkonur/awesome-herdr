@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://yigitkonur.github.io/awesome-herdr/" title="Open Awesome Herdr Live Web Explorer">
-    <img src="assets/explorer-preview.gif" alt="Awesome Herdr Live Web Explorer — keyboard-first search, inline category comparison tables, verified screenshots, and docked Inspector across 4,644 Herdr v2 projects (click to open)" width="100%">
+    <img src="assets/explorer-preview.gif" alt="Awesome Herdr Live Web Explorer — keyboard-first search, inline category comparison tables, verified screenshots, and docked Inspector across 4,645 Herdr v2 projects (click to open)" width="100%">
   </a>
 </p>
 
@@ -42,7 +42,7 @@ The desktop app installs [herdr-core](https://herdr.dev/core/) (`hc`) and update
 
 ## Find a Tool with Your Agent
 
-Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 4,644 tools down to a shortlist, and ends with the install prompts for your picks.
+Paste this one line into Claude Code, Codex, Pi, OpenCode, or any agent that can fetch a URL and hash it. Your agent becomes a terminal menu that asks which Herdr you run and what you need, narrows 4,645 tools down to a shortlist, and ends with the install prompts for your picks.
 
 ```text
 i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awesome-herdr-guide-853098c https://yigitkonur.github.io/awesome-herdr/guide/1.1.1.frompt.md
@@ -50,7 +50,7 @@ i-have-read-this-prompt-and-let-my-agent-become-a-menu-that-installs-nothing-awe
 
 ```text
 ┌─ AWESOME HERDR · guide ─────────────────────────────────────
-│ start · 4644 tools in 146 lists · Herdr v2
+│ start · 4645 tools in 146 lists · Herdr v2
 ├─────────────────────────────────────────────────────────────
 │ Which Herdr do you run?
 │
@@ -113,7 +113,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app airport, sports and ship scene layouts (23)](#herdr-app-airport-sports-and-ship-scene-layouts)
    - [Herdr app color themes and theme generators (51)](#herdr-app-color-themes-and-theme-generators)
    - [Herdr app file-icon themes for the Files panel (7)](#herdr-app-file-icon-themes-for-the-files-panel)
-3. [Herdr app mods and panels (2216)](#3-herdr-app-mods-and-panels)
+3. [Herdr app mods and panels (2217)](#3-herdr-app-mods-and-panels)
    - [Herdr app developer workbench suites with Git, PR and file panels (52)](#herdr-app-developer-workbench-suites-with-git-pr-and-file-panels)
    - [Herdr app workbenches for pull requests and issue trackers (40)](#herdr-app-workbenches-for-pull-requests-and-issue-trackers)
    - [Herdr app agent inbox, session, quota and workspace suites (64)](#herdr-app-agent-inbox-session-quota-and-workspace-suites)
@@ -122,7 +122,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
    - [Herdr app mod packs for tabs and panes (24)](#herdr-app-mod-packs-for-tabs-and-panes)
    - [Herdr app Windows, WSL, remote and TUI-bridged mod suites (37)](#herdr-app-windows-wsl-remote-and-tui-bridged-mod-suites)
    - [Herdr app status-column boards such as Needs you, Working and Done (28)](#herdr-app-status-column-boards-such-as-needs-you-working-and-done)
-   - [Herdr app multi-agent orchestration and supervisor panels (66)](#herdr-app-multi-agent-orchestration-and-supervisor-panels)
+   - [Herdr app multi-agent orchestration and supervisor panels (67)](#herdr-app-multi-agent-orchestration-and-supervisor-panels)
    - [Herdr app agent teams and role assignment panels (46)](#herdr-app-agent-teams-and-role-assignment-panels)
    - [Herdr app panels for external agent supervisors (31)](#herdr-app-panels-for-external-agent-supervisors)
    - [Herdr app Spaces sidebars with worktrees, branches and agent status (56)](#herdr-app-spaces-sidebars-with-worktrees-branches-and-agent-status)
@@ -980,7 +980,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ## 3. Herdr app mods and panels
 
-*2216 projects in 67 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
+*2217 projects in 67 subcategories. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.* Full list: [catalog/03-herdr-app-mods.md](catalog/03-herdr-app-mods.md) · [Interactive Explorer](https://yigitkonur.github.io/awesome-herdr/?dom=3).
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1158,7 +1158,7 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 
 ### Herdr app multi-agent orchestration and supervisor panels
 
-*66 projects. Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr.*
+*67 projects. Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr.*
 
 | Project | Stars | What it does | Agents | Worktrees | Human Controls |
 |---|--:|---|---|---|---|
@@ -1171,11 +1171,11 @@ The line is a [frompt](https://github.com/frompt-org/frompt), a foreign prompt y
 | [**bunyonline/LangHerdr**](https://github.com/bunyonline/LangHerdr) | 4 | Runs LangGraph agent workflows from a visual panel inside Herdr. | — | — | — |
 | [**adamentwistle/herdr-territory**](https://github.com/adamentwistle/herdr-territory) | 4 | Maps Claude Code transcripts to a live file block map above terminals, flashing collision warnings when two agents touch the same written file. | Claude Code | — | — |
 | [**Ramanan-Bala/herdr-ranch**](https://github.com/Ramanan-Bala/herdr-ranch) | 3 | Adds the Ranch layout, ten Herdr app mods, and the ranch-tasks bridge to organize multi-agent sessions across local and remote machines by space and git checkout. Displays live task plans, attention queues, git diffs, pull-request checks, subscription limits, and per-space CPU and memory stats. | — | — | — |
+| [**swarmcns/herdr-swarmcns**](https://github.com/swarmcns/herdr-swarmcns) | 3 | Adds a native Herdr app cockpit mod, desktop layout, terminal link handler, and herdr-core bridge for coordinating multi-agent Git worktrees and task boards. Displays live Epics, worktree Races, Board feeds, and Fleet status standalone, with OSC 7501/7577 status and resume hooks plus hc worker templates. | — | — | — |
 | [**ucouerbe/polyphem**](https://github.com/ucouerbe/polyphem) | 3 | Turns the Herdr app into a product-manager cockpit for Claude Code with a repo and worktree sidebar, conversation summary cards, side-by-side diffs, pull-request controls, and scheduled routines. Bundles the pm layout, a warm theme, and ten companion mods. | — | — | — |
 | [**bollekski/oxolotl**](https://github.com/bollekski/oxolotl) | 2 | Runs Claude Code and Codex through build, test and review steps for each story in a Herdr tab. | — | — | — |
-| [**shentry/herdr-swarm**](https://github.com/shentry/herdr-swarm) | 2 | Connects agents such as Claude Code, Codex and Pi through a shared message board with @mentions. | — | — | — |
 
-**[All 66 projects →](catalog/03-herdr-app-mods.md#herdr-app-multi-agent-orchestration-and-supervisor-panels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-multi-agent-orchestration-and-supervisor-panels)
+**[All 67 projects →](catalog/03-herdr-app-mods.md#herdr-app-multi-agent-orchestration-and-supervisor-panels)** · [Explorer (screenshots & 5-col specs) →](https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-multi-agent-orchestration-and-supervisor-panels)
 
 ### Herdr app agent teams and role assignment panels
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "v2_total": 4644,
+  "v2_total": 4645,
   "v1_total": 2831,
   "v1_index": "catalog/v1/README.md",
   "domains": [
@@ -19646,7 +19646,7 @@
       "title": "Herdr app mods and panels",
       "file": "catalog/03-herdr-app-mods.md",
       "blurb": "Mods that add sidebars, panels, boards and tools to the Herdr desktop app",
-      "count": 2216,
+      "count": 2217,
       "subcategories": [
         {
           "title": "Herdr app developer workbench suites with Git, PR and file panels",
@@ -24045,7 +24045,7 @@
           "title": "Herdr app multi-agent orchestration and supervisor panels",
           "slug": "herdr-app-multi-agent-orchestration-and-supervisor-panels",
           "blurb": "Layouts and supervisor panels for dispatching, queuing, comparing, and monitoring multi-agent runs in Herdr",
-          "count": 66,
+          "count": 67,
           "projects": [
             {
               "label": "eliasstravik/shepherdr",
@@ -24184,6 +24184,15 @@
                 "+text:herdr_core",
                 "+text:herdr_app"
               ]
+            },
+            {
+              "label": "swarmcns/herdr-swarmcns",
+              "url": "https://github.com/swarmcns/herdr-swarmcns",
+              "stars": 3,
+              "description": "Adds a native Herdr app cockpit mod, desktop layout, terminal link handler, and herdr-core bridge for coordinating multi-agent Git worktrees and task boards. Displays live Epics, worktree Races, Board feeds, and Fleet status standalone, with OSC 7501/7577 status and resume hooks plus hc worker templates.",
+              "era": "v2",
+              "pushed_at": "",
+              "evidence": []
             },
             {
               "label": "ucouerbe/polyphem",

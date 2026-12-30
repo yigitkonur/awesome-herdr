@@ -1099,7 +1099,6 @@ stujay/omarchy-setup  # Personal Omarchy desktop configuration.
 sudo-ciallo-world/herdr-phone-panel  # Herdr v1 (TUI) only
 sumoward/pi-legion-setup  # Herdr v1 (TUI) only
 suttonbradley/configs  # Personal development environment dotfiles with Herdr settings.
-swarmcns/herdr-swarmcns  # Thin wrappers around the external cns CLI with no standalone Herdr v2 integration.
 syntaxboybe/herdr-app-config  # Windows machine snapshot with ten personal spaces and local settings.
 t3pro/herdr-windows-setup  # Herdr v1 (TUI) only
 taha-daboussi/blacken-config  # Personal Herdr settings and Claude hooks.

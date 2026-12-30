@@ -1949,7 +1949,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**azizuysal/herdr-app-workbench**](https://github.com/azizuysal/herdr-app-workbench) | 0 | Marks changed files in the project tree and opens a read-only diff when you select one. |
 | [**kaizen-inc/HerderFileExplorer**](https://github.com/kaizen-inc/HerderFileExplorer) | 0 | Follows the focused terminal’s repository in a file tree with Git status and text search. |
 | [**gn1793/herdr-file-transfer**](https://github.com/gn1793/herdr-file-transfer) | 0 | Transfers files and folders between your Mac and SSH hosts by dragging them in Herdr. |
-| [**8link/herdr-files**](https://github.com/8link/herdr-files) | 0 | Transfers files and folders between your computer and the SSH host of the active Herdr terminal. |
+| [**8link/herdr-files**](https://github.com/8link/herdr-files) | 0 | Adds six dockable tools to the Herdr app for the machine your terminal runs on: file transfer over SSH, a Markdown/image/log viewer with right-click preview of paths from terminal output, an AI agents panel, notes and reusable prompts, disk space, and updates. Works for local terminals and SSH servers, with installers for Linux, macOS and Windows. |
 | [**seikosantana/herdr-files-plus**](https://github.com/seikosantana/herdr-files-plus) | 0 | Adds file uploads, drag and drop, and a menu for copying paths to the Herdr Files panel. |
 | [**yogacp/polaris-explorer**](https://github.com/yogacp/polaris-explorer) | 0 | Lets Mac users drag files into Herdr agent chats and manage folders from a file browser. |
 | [**li-fo/herdr-files-workspace**](https://github.com/li-fo/herdr-files-workspace) | 0 | Browses and transfers files between local folders and remote SSH hosts in Herdr. |

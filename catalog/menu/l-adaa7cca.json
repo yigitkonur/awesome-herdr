@@ -4,7 +4,7 @@
 "domain":3,
 "title":"Herdr app worktree setup and per-worktree helpers",
 "blurb":"Herdr mods to create and track Git worktrees, copy ignored files, run setup scripts, and launch spaces or agents",
-"projects":23,
+"projects":24,
 "full":"https://github.com/yigitkonur/awesome-herdr/blob/main/catalog/03-herdr-app-mods.md#herdr-app-worktree-setup-and-per-worktree-helpers",
 "explorer":"https://yigitkonur.github.io/awesome-herdr/?dom=3&sub=herdr-app-worktree-setup-and-per-worktree-helpers",
 "items":[

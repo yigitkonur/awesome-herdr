@@ -2965,6 +2965,7 @@ meltin/herdr-issue-worktree		03-herdr-app-mods.md	Herdr app worktree setup and p
 shah21/herdr-worktrees		03-herdr-app-mods.md	Herdr app worktree setup and per-worktree helpers	v2	content	2026-11-19T06:09:52Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 sszakal/x86cc.herdr.worktreegroups		03-herdr-app-mods.md	Herdr app worktree setup and per-worktree helpers	v2	content	2026-11-23T09:30:48Z	false	+topic:herdr-mod,+tree:layouts/*.json,+tree:app_mod_files,+text:herdr_app
 heyfirst/herdr-worktree-include		03-herdr-app-mods.md	Herdr app worktree setup and per-worktree helpers	v2	content	2026-11-09T08:48:42Z	false	+tree:app_mod_files,+text:herdr_app
+chengyixu/herdr-layerfs		03-herdr-app-mods.md	Herdr app worktree setup and per-worktree helpers	v2	content	2027-01-02T07:03:58Z	false	+topic:herdr-mod,+text:herdr_app
 hta218/herdr-setup		03-herdr-app-mods.md	Herdr app file explorers and Files panel upgrades	v2	content	2026-12-21T08:47:07Z	false	+topic:herdr-app,+text:herdr_app
 srv-02/herdr-filerpro		03-herdr-app-mods.md	Herdr app file explorers and Files panel upgrades	v2	content	2026-11-26T12:08:46Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app
 werlang/herdr-file-editor		03-herdr-app-mods.md	Herdr app file explorers and Files panel upgrades	v2	content	2026-12-01T12:40:17Z	false	+topic:herdr-mod,+tree:app_mod_files,+text:herdr_app

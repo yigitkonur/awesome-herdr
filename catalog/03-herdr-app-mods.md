@@ -44,7 +44,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 - [Herdr app code-review panes with inline comments and threads (50)](#herdr-app-code-review-panes-with-inline-comments-and-threads)
 - [Herdr app Plannotator, Roborev and plan-review panes (10)](#herdr-app-plannotator-roborev-and-plan-review-panes)
 - [Herdr app GitHub and GitLab pull request panels (61)](#herdr-app-github-and-gitlab-pull-request-panels)
-- [Herdr app worktree setup and per-worktree helpers (23)](#herdr-app-worktree-setup-and-per-worktree-helpers)
+- [Herdr app worktree setup and per-worktree helpers (24)](#herdr-app-worktree-setup-and-per-worktree-helpers)
 - [Herdr app file explorers and Files panel upgrades (54)](#herdr-app-file-explorers-and-files-panel-upgrades)
 - [Herdr app Markdown readers and file previewers (59)](#herdr-app-markdown-readers-and-file-previewers)
 - [Herdr app file and content search dialogs (11)](#herdr-app-file-and-content-search-dialogs)
@@ -74,7 +74,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ## 3. Herdr app mods and panels
 
-*2216 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
+*2217 projects. Mods that add sidebars, panels, boards and tools to the Herdr desktop app.*
 
 > Herdr has an official [desktop app](https://herdr.dev/download/) for macOS, Windows, and Linux and an official [iPhone, iPad, and Android app](https://herdr.dev/mobile/); these community projects are alternatives or additions.
 
@@ -1889,7 +1889,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 
 ### Herdr app worktree setup and per-worktree helpers
 
-*23 projects. Herdr mods to create and track Git worktrees, copy ignored files, run setup scripts, and launch spaces or agents.*
+*24 projects. Herdr mods to create and track Git worktrees, copy ignored files, run setup scripts, and launch spaces or agents.*
 
 | Project | Stars | What it does |
 |---|--:|---|
@@ -1916,6 +1916,7 @@ The full list for domain 3 of [Awesome Herdr](../README.md#3-herdr-app-mods-and-
 | [**shah21/herdr-worktrees**](https://github.com/shah21/herdr-worktrees) | 0 | Adds a tab-bar count button and side panel to the Herdr app listing each Git worktree of the current project along with its disk and RAM usage on macOS or Linux. |
 | [**sszakal/x86cc.Herdr.WorktreeGroups**](https://github.com/sszakal/x86cc.Herdr.WorktreeGroups) | 0 | Groups Git worktrees from several sibling repositories on a shared branch into one Herdr app Space alongside copied agent files. Adds Space menu actions, tab and menu mods, and per-folder repository defaults. |
 | [**heyfirst/herdr-worktree-include**](https://github.com/heyfirst/herdr-worktree-include) | 0 | Copies gitignored files matching .worktreeinclude rules from the main checkout whenever a new linked-worktree space opens in the Herdr app. Runs automatically as a headless layout mod with zero external runtime dependencies. |
+| [**chengyixu/herdr-layerfs**](https://github.com/chengyixu/herdr-layerfs) | 0 | Adds a Herdr app sidebar panel and Ctrl+Shift+L popup for LayerFS copy-on-write workspaces with deduplicated Store stats, 1-click branch forks into new spaces, FastCDC checkpoints, and safe Git sync. Includes a 3-step onboarding wizard that installs LayerFS and wires stdio MCP across Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and Magpie. |
 
 ### Herdr app file explorers and Files panel upgrades
 
